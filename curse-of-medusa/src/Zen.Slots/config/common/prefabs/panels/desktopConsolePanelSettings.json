@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Settings_Panel",
+        "prefab": "Console_Panel",
+        "definition": {
+            "children": [
+                {
+                    "name": "Settings_Panel_Title",
+                    "text": "Console_Settings_Lbl_TitleSettings"
+                },
+                {
+                    "name": "Settings_Panel_Accent"
+                },
+                {
+                    "prefab": "Settings_Panel_Content"
+                }
+            ],
+            "behaviors": [
+                "Panel_Settings_Visibility"
+            ]
+        }
+    }
+]

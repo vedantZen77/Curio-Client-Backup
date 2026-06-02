@@ -1,0 +1,93 @@
+[
+    {
+        "name": "SomeoneWonMiniLabel",
+        "prefab": "InfoBarNotificationPrefab",
+        "description": "This notifies when someone wins the mini progressive jackpot.",
+        "definition": {
+            "text": "Prog_InfoBar_WinMini"
+        }
+    },
+    {
+        "name": "SomeoneWonMinorLabel",
+        "prefab": "InfoBarNotificationPrefab",
+        "description": "This notifies when someone wins the minor progressive jackpot.",
+        "definition": {
+            "text": "Prog_InfoBar_WinMinor"
+        }
+    },
+    {
+        "name": "SomeoneWonMajorLabel",
+        "prefab": "InfoBarNotificationPrefab",
+        "description": "This notifies when someone wins the major progressive jackpot.",
+        "definition": {
+            "text": "Prog_InfoBar_WinMajor"
+        }
+    },
+    {
+        "name": "SomeoneWonMegaLabel",
+        "prefab": "InfoBarNotificationPrefab",
+        "description": "This notifies when someone wins the mega progressive jackpot.",
+        "definition": {
+            "text": ""
+        }
+    },
+    {
+        "name": "InfoBarNotificationPrefab",
+        "definition": {
+            "type": "uiLabel",
+            "text": "",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "alpha": 0.0,
+            "fitToSize": true,
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "height": 24
+                        },
+                        "style": {
+                            "fontFamily": "Arial",
+                            "fontWeight": "bold",
+                            "fontSize": 22,
+                            "fill": "#e8e8e8"
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "height": 28
+                        },
+                        "style": {
+                            "fontFamily": "Arial",
+                            "fontWeight": "bold",
+                            "fontSize": 22,
+                            "fill": "#e8e8e8"
+                        }
+                    }
+                },
+                "desktop": {
+                    "size": {
+                        "height": 16,
+                        "width": 1280
+                    },
+                    "style": {
+                        "fontFamily": "Arial",
+                        "fontWeight": "bold",
+                        "fontSize": 22,
+                        "fill": "#e8e8e8"
+                    }
+                }
+            },
+            "style": {
+                "fontFamily": "Arial",
+                "fontWeight": "bold",
+                "fontSize": 22,
+                "fill": "#e8e8e8"
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "fitToParentWidth"
+            ]
+        }
+    }
+]

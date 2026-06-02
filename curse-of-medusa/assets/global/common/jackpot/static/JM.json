@@ -1,0 +1,1819 @@
+{
+	"skeleton": {
+		"hash": "WPWCH81AJWK4B9sXT3kpxYlhpGA",
+		"spine": "3.7.94",
+		"width": 335.69,
+		"height": 119.07,
+		"images": "./JM/",
+		"audio": "D:/Project Data/Studio/Medusa/Animation/Spine/Jackpot/Tickers/JM/JM"
+	},
+	"bones": [
+		{
+			"name": "root",
+			"scaleX": 0.25,
+			"scaleY": 0.25
+		},
+		{
+			"name": "MAIN",
+			"parent": "root",
+			"x": 5.15,
+			"y": 0.5
+		},
+		{
+			"name": "FrameMaster",
+			"parent": "MAIN",
+			"x": -5.15,
+			"y": -0.5
+		},
+		{
+			"name": "Frame",
+			"parent": "FrameMaster"
+		},
+		{
+			"name": "MeterColorAdjustments",
+			"parent": "MAIN",
+			"x": -1.15,
+			"y": 15.5,
+			"scaleX": -1
+		},
+		{
+			"name": "Glow",
+			"parent": "MAIN",
+			"x": -5.15,
+			"y": -139.88
+		},
+		{
+			"name": "FrameGlow",
+			"parent": "FrameMaster",
+			"x": 22.38
+		},
+		{
+			"name": "FrameUpGlow",
+			"parent": "MAIN",
+			"x": -5.15,
+			"y": -0.5
+		},
+		{
+			"name": "FXs",
+			"parent": "MAIN",
+			"x": -5.15,
+			"y": -0.5
+		},
+		{
+			"name": "Fork_1",
+			"parent": "FXs",
+			"rotation": 174.63,
+			"x": -183.14,
+			"y": -152.62,
+			"scaleX": 0.712,
+			"scaleY": 0.743
+		},
+		{
+			"name": "Fork_2",
+			"parent": "FXs",
+			"x": -79.83,
+			"y": 166.71
+		},
+		{
+			"name": "Fork_3",
+			"parent": "FXs",
+			"rotation": 83.55,
+			"x": -558.82,
+			"scaleX": 0.28,
+			"scaleY": 0.28
+		},
+		{
+			"name": "FXs2",
+			"parent": "MAIN",
+			"x": -5.15,
+			"y": -0.5,
+			"scaleX": -1.014
+		},
+		{
+			"name": "Fork_4",
+			"parent": "FXs2",
+			"rotation": 174.63,
+			"x": -183.14,
+			"y": -152.62,
+			"scaleX": 0.712,
+			"scaleY": 0.743
+		},
+		{
+			"name": "Fork_5",
+			"parent": "FXs2",
+			"x": -79.83,
+			"y": 166.71
+		},
+		{
+			"name": "Fork_6",
+			"parent": "FXs2",
+			"rotation": 83.55,
+			"x": -558.82,
+			"scaleX": 0.28,
+			"scaleY": 0.28
+		},
+		{
+			"name": "FrameMasterGlow",
+			"parent": "MAIN",
+			"x": -5.15,
+			"y": -0.5
+		},
+		{
+			"name": "Frame2",
+			"parent": "FrameMasterGlow"
+		},
+		{
+			"name": "FrameGlow2",
+			"parent": "FrameMasterGlow",
+			"x": 22.38
+		}
+	],
+	"slots": [
+		{
+			"name": "FrameGlow",
+			"bone": "FrameGlow",
+			"color": "ffffff00",
+			"attachment": "ColorChange"
+		},
+		{
+			"name": "FrameGlow2",
+			"bone": "FrameGlow2",
+			"color": "ffffff00",
+			"attachment": "ColorChange"
+		},
+		{
+			"name": "NormalTexture",
+			"bone": "MeterColorAdjustments",
+			"attachment": "ColorAdjustment"
+		},
+		{
+			"name": "Add_1",
+			"bone": "MeterColorAdjustments",
+			"attachment": "ColorAdjustment",
+			"blend": "additive"
+		},
+		{
+			"name": "FrameRight",
+			"bone": "Frame",
+			"color": "ffffff00",
+			"attachment": "BaseMeter"
+		},
+		{
+			"name": "FrameRight3",
+			"bone": "Frame2",
+			"color": "ffffff00",
+			"attachment": "BaseMeter",
+			"blend": "screen"
+		},
+		{
+			"name": "FrameRight2",
+			"bone": "FrameUpGlow",
+			"color": "ffffff00",
+			"attachment": "BaseMeterUpLight"
+		},
+		{
+			"name": "FrameLeft",
+			"bone": "Frame",
+			"color": "ffffff00",
+			"attachment": "BaseMeter"
+		},
+		{
+			"name": "FrameLeft3",
+			"bone": "Frame2",
+			"color": "ffffff00",
+			"attachment": "BaseMeter",
+			"blend": "screen"
+		},
+		{
+			"name": "FrameLeft2",
+			"bone": "FrameUpGlow",
+			"color": "ffffff00",
+			"attachment": "BaseMeterUpLight"
+		},
+		{
+			"name": "Txt",
+			"bone": "FrameMaster"
+		},
+		{
+			"name": "Txt2",
+			"bone": "FrameMasterGlow"
+		},
+		{
+			"name": "BlueGlow_10",
+			"bone": "Glow",
+			"color": "ffffff00",
+			"attachment": "BlueGlow_10",
+			"blend": "additive"
+		},
+		{
+			"name": "Lighting_24",
+			"bone": "Fork_1",
+			"color": "ffffff00",
+			"blend": "additive"
+		},
+		{
+			"name": "Lighting_27",
+			"bone": "Fork_4",
+			"color": "ffffff00",
+			"blend": "additive"
+		},
+		{
+			"name": "Lighting_25",
+			"bone": "Fork_2",
+			"color": "ffffff00",
+			"blend": "additive"
+		},
+		{
+			"name": "Lighting_28",
+			"bone": "Fork_5",
+			"color": "ffffff00",
+			"blend": "additive"
+		},
+		{
+			"name": "Lighting_26",
+			"bone": "Fork_3",
+			"color": "ffffff00",
+			"blend": "additive"
+		},
+		{
+			"name": "Lighting_29",
+			"bone": "Fork_6",
+			"color": "ffffff00",
+			"blend": "additive"
+		}
+	],
+	"skins": {
+		"default": {
+			"BlueGlow_10": {
+				"BlueGlow_10": {
+					"y": -6.74,
+					"width": 482,
+					"height": 276
+				}
+			},
+			"FrameLeft": {
+				"BaseMeter": {
+					"x": -225,
+					"y": 10.24,
+					"scaleX": -0.99,
+					"scaleY": 0.986,
+					"width": 458,
+					"height": 369
+				}
+			},
+			"FrameLeft2": {
+				"BaseMeterUpLight": {
+					"x": -327.65,
+					"y": 10.24,
+					"scaleX": -0.99,
+					"scaleY": 0.986,
+					"width": 684,
+					"height": 352
+				}
+			},
+			"FrameLeft3": {
+				"BaseMeter": {
+					"x": -225,
+					"y": 10.24,
+					"scaleX": -0.99,
+					"scaleY": 0.986,
+					"width": 458,
+					"height": 369
+				}
+			},
+			"FrameRight": {
+				"BaseMeter": {
+					"x": 226.8,
+					"y": 10.24,
+					"scaleX": 0.99,
+					"scaleY": 0.986,
+					"width": 458,
+					"height": 369
+				}
+			},
+			"FrameRight2": {
+				"BaseMeterUpLight": {
+					"x": 337.95,
+					"y": 10.24,
+					"scaleX": 0.99,
+					"scaleY": 0.986,
+					"width": 684,
+					"height": 352
+				}
+			},
+			"FrameRight3": {
+				"BaseMeter": {
+					"x": 226.8,
+					"y": 10.24,
+					"scaleX": 0.99,
+					"scaleY": 0.986,
+					"width": 458,
+					"height": 369
+				}
+			},
+			"Lighting_24": {
+				"Lighting_24": {
+					"scaleX": 0.534,
+					"scaleY": 0.534,
+					"width": 1996,
+					"height": 780
+				}
+			},
+			"Lighting_25": {
+				"Lighting_24": {
+					"x": 306.03,
+					"scaleX": 0.534,
+					"scaleY": 0.534,
+					"width": 1996,
+					"height": 780
+				}
+			},
+			"Lighting_26": {
+				"Lighting_24": {
+					"scaleX": 0.534,
+					"scaleY": 0.534,
+					"width": 1996,
+					"height": 780
+				}
+			},
+			"Lighting_27": {
+				"Lighting_24": {
+					"scaleX": 0.534,
+					"scaleY": 0.534,
+					"width": 1996,
+					"height": 780
+				}
+			},
+			"Lighting_28": {
+				"Lighting_24": {
+					"scaleX": 0.534,
+					"scaleY": 0.534,
+					"width": 1996,
+					"height": 780
+				}
+			},
+			"Lighting_29": {
+				"Lighting_24": {
+					"scaleX": 0.534,
+					"scaleY": 0.534,
+					"width": 1996,
+					"height": 780
+				}
+			}
+		},
+		"Tier_0": {
+			"Add_1": {
+				"ColorAdjustment": {
+					"name": "InnerTexture",
+					"color": "960c01ff",
+					"x": 5.15,
+					"y": 2,
+					"width": 649,
+					"height": 234
+				}
+			},
+			"FrameGlow": {
+				"ColorChange": {
+					"name": "Empty",
+					"color": "ff0000ff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"FrameGlow2": {
+				"ColorChange": {
+					"name": "Empty",
+					"color": "ff0000ff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"NormalTexture": {
+				"ColorAdjustment": {
+					"name": "InnerTexture",
+					"color": "960c01ff",
+					"x": 5.15,
+					"y": 2,
+					"width": 649,
+					"height": 234
+				}
+			},
+			"Txt": {
+				"JM_Title": {
+					"name": "Empty",
+					"x": 5.15,
+					"y": 162.27,
+					"scaleX": 0.75,
+					"scaleY": 0.75,
+					"width": 1,
+					"height": 1
+				}
+			}
+		},
+		"Tier_1": {
+			"Add_1": {
+				"ColorAdjustment": {
+					"name": "InnerTexture",
+					"color": "0831b6ff",
+					"x": 5.15,
+					"y": 0.5,
+					"width": 649,
+					"height": 234
+				}
+			},
+			"FrameGlow": {
+				"ColorChange": {
+					"name": "Empty",
+					"color": "fa00ffff",
+					"scaleX": 0.972,
+					"scaleY": 0.972,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"FrameGlow2": {
+				"ColorChange": {
+					"name": "Empty",
+					"color": "fa00ffff",
+					"scaleX": 0.972,
+					"scaleY": 0.972,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"NormalTexture": {
+				"ColorAdjustment": {
+					"name": "InnerTexture",
+					"color": "0831b6ff",
+					"x": 5.15,
+					"y": 0.5,
+					"width": 649,
+					"height": 234
+				}
+			},
+			"Txt": {
+				"JM_Title": {
+					"name": "Tier1Text",
+					"x": 5.15,
+					"y": 162.27,
+					"scaleX": 1.85,
+					"scaleY": 1.2,
+					"width": 386,
+					"height": 134
+				}
+			}
+		},
+		"Tier_2": {
+			"Add_1": {
+				"ColorAdjustment": {
+					"name": "InnerTexture",
+					"color": "137003ff",
+					"x": 5.15,
+					"y": 1,
+					"width": 649,
+					"height": 234
+				}
+			},
+			"FrameGlow": {
+				"ColorChange": {
+					"name": "Empty",
+					"color": "0047ffff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"FrameGlow2": {
+				"ColorChange": {
+					"name": "Empty",
+					"color": "0047ffff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"NormalTexture": {
+				"ColorAdjustment": {
+					"name": "InnerTexture",
+					"color": "137003ff",
+					"x": 5.15,
+					"y": 1,
+					"width": 649,
+					"height": 234
+				}
+			},
+			"Txt": {
+				"JM_Title": {
+					"name": "Tier2Text",
+					"x": 5.15,
+					"y": 162.27,
+					"scaleX": 1.85,
+					"scaleY": 1.2,
+					"width": 386,
+					"height": 134
+				}
+			}
+		},
+		"Tier_3": {
+			"Add_1": {
+				"ColorAdjustment": {
+					"name": "InnerTexture",
+					"color": "7609c4ff",
+					"x": 5.15,
+					"y": 1,
+					"width": 649,
+					"height": 234
+				}
+			},
+			"FrameGlow": {
+				"ColorChange": {
+					"name": "Empty",
+					"color": "fff600ff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"FrameGlow2": {
+				"ColorChange": {
+					"name": "Empty",
+					"color": "fff600ff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"NormalTexture": {
+				"ColorAdjustment": {
+					"name": "InnerTexture",
+					"color": "770ac4ff",
+					"x": 5.15,
+					"y": 1,
+					"width": 649,
+					"height": 234
+				}
+			},
+			"Txt": {
+				"JM_Title": {
+					"name": "Tier3Text",
+					"x": 5.15,
+					"y": 162.27,
+					"scaleX": 1.85,
+					"scaleY": 1.2,
+					"width": 386,
+					"height": 134
+				}
+			}
+		}
+	},
+	"animations": {
+		"Attract_Collect": {
+			"slots": {
+				"Add_1": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.5,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameLeft": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameLeft2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.5,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameLeft3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.5667,
+							"color": "ffffffb9",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.5667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameRight": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameRight2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.5,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameRight3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.5667,
+							"color": "ffffffb9",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.5667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Lighting_24": {
+					"color": [
+						{
+							"time": 0.1333,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.2333,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Lighting_25": {
+					"color": [
+						{
+							"time": 0.0333,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.1333,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Lighting_26": {
+					"color": [
+						{
+							"time": 0.1333,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.2667,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.4,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Lighting_27": {
+					"color": [
+						{
+							"time": 0.1333,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.2333,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Lighting_28": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.1,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Lighting_29": {
+					"color": [
+						{
+							"time": 0.1333,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.2667,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.4,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Txt": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				},
+				"Txt2": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				}
+			},
+			"bones": {
+				"Fork_2": {
+					"rotate": [
+						{
+							"time": 0,
+							"angle": 6.88
+						}
+					],
+					"translate": [
+						{
+							"time": 0,
+							"x": 176.83,
+							"y": -245.6
+						}
+					]
+				},
+				"Fork_5": {
+					"translate": [
+						{
+							"time": 0,
+							"x": 48.14,
+							"y": 1.08
+						}
+					],
+					"scale": [
+						{
+							"time": 0,
+							"x": 1.224,
+							"y": 1
+						}
+					]
+				},
+				"FXs": {
+					"translate": [
+						{
+							"time": 0,
+							"x": 0,
+							"y": 11.74
+						}
+					]
+				},
+				"FXs2": {
+					"translate": [
+						{
+							"time": 0,
+							"x": 0,
+							"y": 11.74
+						}
+					]
+				},
+				"MAIN": {
+					"rotate": [
+						{
+							"time": 0,
+							"angle": 0
+						},
+						{
+							"time": 0.0333,
+							"angle": -1.09
+						},
+						{
+							"time": 0.0667,
+							"angle": 1.26
+						},
+						{
+							"time": 0.1333,
+							"angle": 0
+						}
+					],
+					"translate": [
+						{
+							"time": 0,
+							"x": 0,
+							"y": 0
+						},
+						{
+							"time": 0.0333,
+							"x": 7.42,
+							"y": 11.14
+						},
+						{
+							"time": 0.0667,
+							"x": 0,
+							"y": 0
+						},
+						{
+							"time": 0.1,
+							"x": -11.14,
+							"y": 7.42
+						},
+						{
+							"time": 0.1333,
+							"x": 0,
+							"y": 0
+						}
+					]
+				}
+			}
+		},
+		"Attract_Timer": {
+			"slots": {
+				"FrameLeft": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameLeft2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.3,
+							"color": "ffffffbb",
+							"curve": [
+								0.25,
+								0,
+								0.625,
+								0.5
+							]
+						},
+						{
+							"time": 0.8667,
+							"color": "ffffff79",
+							"curve": [
+								0.375,
+								0.5,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.4333,
+							"color": "ffffffbb",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.9667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameLeft3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.7,
+							"color": "ffffffb9",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.9667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameRight": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameRight2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.3,
+							"color": "ffffffbb",
+							"curve": [
+								0.25,
+								0,
+								0.625,
+								0.5
+							]
+						},
+						{
+							"time": 0.8667,
+							"color": "ffffff79",
+							"curve": [
+								0.375,
+								0.5,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.4333,
+							"color": "ffffffbb",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.9667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameRight3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.7,
+							"color": "ffffffb9",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.9667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Txt": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				},
+				"Txt2": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				}
+			}
+		},
+		"Empty": {
+			"slots": {
+				"Add_1": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameLeft": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameLeft2": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameLeft3": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameRight": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameRight2": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameRight3": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"NormalTexture": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				}
+			}
+		},
+		"FG": {
+			"slots": {
+				"Add_1": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameLeft": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameLeft2": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameLeft3": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameRight": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameRight2": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameRight3": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"NormalTexture": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				}
+			}
+		},
+		"Glow_Loop": {
+			"slots": {
+				"FrameLeft": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameLeft3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameRight": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameRight3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Txt": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				},
+				"Txt2": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				}
+			}
+		},
+		"Glow_Spin": {
+			"slots": {
+				"FrameLeft": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameLeft3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameRight": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameRight3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Txt": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				},
+				"Txt2": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				}
+			}
+		},
+		"MeterFadeOut": {
+			"slots": {
+				"Add_1": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff7d"
+						},
+						{
+							"time": 0.6667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameLeft": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.6667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameLeft3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.6667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameRight": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.6667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameRight3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.6667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"NormalTexture": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.6667,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Txt": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.6667,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				},
+				"Txt2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.6667,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				}
+			}
+		},
+		"Static": {
+			"slots": {
+				"FrameLeft": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameLeft3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameRight": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"FrameRight3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Txt": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				},
+				"Txt2": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				}
+			}
+		},
+		"WinFadeOut": {
+			"slots": {
+				"Add_1": {
+					"color": [
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameGlow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.3,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 1,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.741,
+								0.48
+							]
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameGlow2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.3,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 1,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.741,
+								0.48
+							]
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"FrameLeft": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameLeft2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameLeft3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameRight": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameRight2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FrameRight3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"NormalTexture": {
+					"color": [
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Txt": {
+					"color": [
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				},
+				"Txt2": {
+					"color": [
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "JM_Title"
+						}
+					]
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Console_DaisyWheel",
+    "type": "uiPanel",
+    "description": "The prefab for the daisywheel overlay displayed if assets are not loaded.",
+    "definition": {
+      "isVisible": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "components": [
+        "daisyWheelSprite"
+      ]
+    }
+  },
+  {
+    "name": "daisyWheel",
+    "type": "uiPanel",
+    "description": "The prefab for the daisywheel overlay displayed if assets are not loaded, .",
+    "definition": {
+      "name": "daisyWheel",
+      "isVisible": false,
+      "invalidateParent": false,
+      "transform": {
+        "position": {
+          "x": 640,
+          "y": 360
+        }
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "behaviors": [
+        "invisibleOnDaisyWheelOff",
+        "visibleOnDaisyWheelOn",
+        "daisyWheelRotation"
+      ],
+      "components": [
+        "daisyWheelSprite"
+      ]
+    }
+  }
+]

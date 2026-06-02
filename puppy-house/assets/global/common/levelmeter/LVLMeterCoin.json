@@ -1,0 +1,1109 @@
+{
+    "skeleton": {
+        "hash": "S7kB7ldbrkRbQVnpk/hYCpmBC90",
+        "spine": "3.7.94",
+        "width": 1307,
+        "height": 193,
+        "images": "",
+        "audio": "D:/ProjectData/003_5LinonMaxways/Spine/LVLMeter/SpineFile"
+    },
+    "bones": [
+        {
+            "name": "root"
+        },
+        {
+            "name": "BG",
+            "parent": "root"
+        },
+        {
+            "name": "Coin",
+            "parent": "root",
+            "color": "ffffffff"
+        },
+        {
+            "name": "CoinAdd01",
+            "parent": "root",
+            "scaleX": 0.22,
+            "scaleY": 0.22
+        },
+        {
+            "name": "Sparkle",
+            "parent": "root",
+            "scaleX": 0.56,
+            "scaleY": 0.56
+        },
+        {
+            "name": "Sparkle2",
+            "parent": "root",
+            "scaleX": 0.56,
+            "scaleY": 0.56
+        },
+        {
+            "name": "CoinIdle",
+            "parent": "root",
+            "scaleX": 0.22,
+            "scaleY": 0.22,
+            "color": "ffffffff"
+        },
+        {
+            "name": "CoinDeact",
+            "parent": "root",
+            "scaleX": 0.22,
+            "scaleY": 0.22
+        }
+    ],
+    "slots": [
+        {
+            "name": "LVLMeterBG",
+            "bone": "BG"
+        },
+        {
+            "name": "Coin",
+            "bone": "Coin",
+            "attachment": "Coin"
+        },
+        {
+            "name": "Coin4",
+            "bone": "CoinIdle",
+            "attachment": "Coin",
+            "blend": "screen"
+        },
+        {
+            "name": "Coin2",
+            "bone": "CoinAdd01",
+            "attachment": "Coin",
+            "blend": "screen"
+        },
+        {
+            "name": "FX1_00",
+            "bone": "Sparkle",
+            "attachment": "FX1_30",
+            "blend": "screen"
+        },
+        {
+            "name": "FX1_0",
+            "bone": "Sparkle2",
+            "attachment": "FX1_30",
+            "blend": "screen"
+        },
+        {
+            "name": "CoinDeact",
+            "bone": "CoinDeact"
+        }
+    ],
+    "skins": {
+        "default": {
+            "CoinDeact": {
+                "CoinDeact": {
+                    "width": 200,
+                    "height": 200
+                }
+            },
+            "FX1_0": {
+                "FX1_00": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_01": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_02": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_03": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_04": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_05": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_06": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_07": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_08": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_09": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_10": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_11": {
+                    "path": "FX1_10",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_12": {
+                    "path": "FX1_11",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_13": {
+                    "path": "FX1_12",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_14": {
+                    "path": "FX1_13",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_15": {
+                    "path": "FX1_14",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_16": {
+                    "path": "FX1_15",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_17": {
+                    "path": "FX1_16",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_18": {
+                    "path": "FX1_17",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_19": {
+                    "path": "FX1_18",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_20": {
+                    "path": "FX1_19",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_21": {
+                    "path": "FX1_20",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_22": {
+                    "path": "FX1_21",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_23": {
+                    "path": "FX1_22",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_24": {
+                    "path": "FX1_23",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_25": {
+                    "path": "FX1_24",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_26": {
+                    "path": "FX1_25",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_27": {
+                    "path": "FX1_26",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_28": {
+                    "path": "FX1_27",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_29": {
+                    "path": "FX1_28",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_30": {
+                    "path": "FX1_29",
+                    "width": 450,
+                    "height": 450
+                }
+            },
+            "FX1_00": {
+                "FX1_00": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_01": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_02": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_03": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_04": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_05": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_06": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_07": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_08": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_09": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_10": {
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_11": {
+                    "path": "FX1_10",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_12": {
+                    "path": "FX1_11",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_13": {
+                    "path": "FX1_12",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_14": {
+                    "path": "FX1_13",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_15": {
+                    "path": "FX1_14",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_16": {
+                    "path": "FX1_15",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_17": {
+                    "path": "FX1_16",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_18": {
+                    "path": "FX1_17",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_19": {
+                    "path": "FX1_18",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_20": {
+                    "path": "FX1_19",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_21": {
+                    "path": "FX1_20",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_22": {
+                    "path": "FX1_21",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_23": {
+                    "path": "FX1_22",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_24": {
+                    "path": "FX1_23",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_25": {
+                    "path": "FX1_24",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_26": {
+                    "path": "FX1_25",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_27": {
+                    "path": "FX1_26",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_28": {
+                    "path": "FX1_27",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_29": {
+                    "path": "FX1_28",
+                    "width": 450,
+                    "height": 450
+                },
+                "FX1_30": {
+                    "path": "FX1_29",
+                    "width": 450,
+                    "height": 450
+                }
+            }
+        },
+        "Active": {
+            "Coin": {
+                "Coin": {
+                    "width": 200,
+                    "height": 200
+                }
+            },
+            "Coin2": {
+                "Coin": {
+                    "width": 600,
+                    "height": 600
+                }
+            },
+            "Coin4": {
+                "Coin": {
+                    "width": 600,
+                    "height": 600
+                }
+            }
+        },
+        "Deactive": {
+            "Coin": {
+                "Coin": {
+                    "name": "CoinDeact",
+                    "width": 200,
+                    "height": 200
+                }
+            },
+            "Coin2": {
+                "Coin": {
+                    "name": "CoinDeact",
+                    "width": 200,
+                    "height": 200
+                }
+            },
+            "Coin4": {
+                "Coin": {
+                    "name": "CoinDeact",
+                    "width": 200,
+                    "height": 200
+                }
+            }
+        }
+    },
+    "animations": {
+        "Active": {
+            "slots": {
+                "FX1_00": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "FX1_00"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "FX1_01"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "FX1_02"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "FX1_03"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "FX1_04"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "FX1_05"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "FX1_06"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "FX1_07"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "FX1_08"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "FX1_09"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "FX1_10"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "FX1_11"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "FX1_12"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "FX1_13"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "FX1_14"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "FX1_15"
+                        },
+                        {
+                            "time": 0.5333,
+                            "name": "FX1_16"
+                        },
+                        {
+                            "time": 0.5667,
+                            "name": "FX1_17"
+                        },
+                        {
+                            "time": 0.6,
+                            "name": "FX1_18"
+                        },
+                        {
+                            "time": 0.6333,
+                            "name": "FX1_19"
+                        },
+                        {
+                            "time": 0.6667,
+                            "name": "FX1_20"
+                        },
+                        {
+                            "time": 0.7,
+                            "name": "FX1_21"
+                        },
+                        {
+                            "time": 0.7333,
+                            "name": "FX1_22"
+                        },
+                        {
+                            "time": 0.7667,
+                            "name": "FX1_23"
+                        },
+                        {
+                            "time": 0.8,
+                            "name": "FX1_24"
+                        },
+                        {
+                            "time": 0.8333,
+                            "name": "FX1_25"
+                        },
+                        {
+                            "time": 0.8667,
+                            "name": "FX1_26"
+                        },
+                        {
+                            "time": 0.9,
+                            "name": "FX1_27"
+                        },
+                        {
+                            "time": 0.9333,
+                            "name": "FX1_28"
+                        },
+                        {
+                            "time": 0.9667,
+                            "name": "FX1_29"
+                        },
+                        {
+                            "time": 1,
+                            "name": "FX1_30"
+                        },
+                        {
+                            "time": 1.0333,
+                            "name": null
+                        }
+                    ]
+                },
+                "FX1_0": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "FX1_00"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "FX1_01"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "FX1_02"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "FX1_03"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "FX1_04"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "FX1_05"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "FX1_06"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "FX1_07"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "FX1_08"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "FX1_09"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "FX1_10"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "FX1_11"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "FX1_12"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "FX1_13"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "FX1_14"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "FX1_15"
+                        },
+                        {
+                            "time": 0.5333,
+                            "name": "FX1_16"
+                        },
+                        {
+                            "time": 0.5667,
+                            "name": "FX1_17"
+                        },
+                        {
+                            "time": 0.6,
+                            "name": "FX1_18"
+                        },
+                        {
+                            "time": 0.6333,
+                            "name": "FX1_19"
+                        },
+                        {
+                            "time": 0.6667,
+                            "name": "FX1_20"
+                        },
+                        {
+                            "time": 0.7,
+                            "name": "FX1_21"
+                        },
+                        {
+                            "time": 0.7333,
+                            "name": "FX1_22"
+                        },
+                        {
+                            "time": 0.7667,
+                            "name": "FX1_23"
+                        },
+                        {
+                            "time": 0.8,
+                            "name": "FX1_24"
+                        },
+                        {
+                            "time": 0.8333,
+                            "name": "FX1_25"
+                        },
+                        {
+                            "time": 0.8667,
+                            "name": "FX1_26"
+                        },
+                        {
+                            "time": 0.9,
+                            "name": "FX1_27"
+                        },
+                        {
+                            "time": 0.9333,
+                            "name": "FX1_28"
+                        },
+                        {
+                            "time": 0.9667,
+                            "name": "FX1_29"
+                        },
+                        {
+                            "time": 1,
+                            "name": "FX1_30"
+                        },
+                        {
+                            "time": 1.0333,
+                            "name": null
+                        }
+                    ]
+                },
+                "Coin2": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 0.4333,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 0.8333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Coin4": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "CoinAdd01": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1,
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 0.8333,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    ]
+                }
+            }
+        },
+        "Deactive": {
+            "slots": {
+                "FX1_00": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "FX1_0": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Coin2": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Coin4": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            }
+        },
+        "Idle": {
+            "slots": {
+                "FX1_0": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "FX1_00": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Coin2": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Coin4": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 1.6667,
+                            "color": "ffffff9e",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 3.3333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            }
+        },
+        "activeToDeactive": {
+            "slots": {
+                "CoinDeact": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.211,
+                                0.1,
+                                0.548,
+                                0.65
+                            ]
+                        },
+                        {
+                            "time": 0.3,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "CoinDeact"
+                        }
+                    ]
+                },
+                "FX1_00": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "FX1_0": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Coin2": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Coin4": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "Coin": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1,
+                            "curve": [
+                                0.273,
+                                0.14,
+                                0.607,
+                                0.52
+                            ]
+                        },
+                        {
+                            "time": 0.1333,
+                            "x": 1.2,
+                            "y": 1.2,
+                            "curve": [
+                                0.232,
+                                0.37,
+                                0.569,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 0.4,
+                            "x": 0,
+                            "y": 0
+                        }
+                    ]
+                },
+                "CoinDeact": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 0,
+                            "y": 0,
+                            "curve": [
+                                0.211,
+                                0.1,
+                                0.548,
+                                0.65
+                            ]
+                        },
+                        {
+                            "time": 0.3,
+                            "x": 1.2,
+                            "y": 1.2,
+                            "curve": [
+                                0.296,
+                                0.58,
+                                0.63,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 0.6,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "deactiveToActive": {
+            "slots": {
+                "CoinDeact": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "CoinDeact"
+                        }
+                    ]
+                },
+                "FX1_0": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "FX1_00": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Coin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 0.2667,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Coin2": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Coin4": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "Coin": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 0,
+                            "y": 0,
+                            "curve": [
+                                0.273,
+                                0.14,
+                                0.607,
+                                0.52
+                            ]
+                        },
+                        {
+                            "time": 0.2667,
+                            "x": 1.2,
+                            "y": 1.2,
+                            "curve": [
+                                0.232,
+                                0.37,
+                                0.569,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 0.4,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                },
+                "CoinDeact": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1,
+                            "curve": [
+                                0.211,
+                                0.1,
+                                0.548,
+                                0.65
+                            ]
+                        },
+                        {
+                            "time": 0.3,
+                            "x": 1.2,
+                            "y": 1.2,
+                            "curve": [
+                                0.296,
+                                0.58,
+                                0.63,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 0.6,
+                            "x": 0,
+                            "y": 0
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

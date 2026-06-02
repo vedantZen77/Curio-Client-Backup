@@ -1,0 +1,4808 @@
+{
+  "skeleton": {
+    "hash": "ApMIJQyK5pB6VOdT7frMFFuYo8A",
+    "spine": "3.7.94",
+    "width": 375,
+    "height": 375,
+    "images": "",
+    "audio": "D:/Project Data/Studio/Glory Of Poseidon/Spine/Jackpot/JackpotNew"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.3,
+      "scaleY": 0.3
+    },
+    {
+      "name": "MAIN",
+      "parent": "root"
+    },
+    {
+      "name": "ChestBehaviors",
+      "parent": "MAIN"
+    },
+    {
+      "name": "Jackpot",
+      "parent": "ChestBehaviors",
+      "y": -161.16
+    },
+    {
+      "name": "Chest_FullShakeMaster",
+      "parent": "Jackpot",
+      "y": 161.16
+    },
+    {
+      "name": "Chest",
+      "parent": "Chest_FullShakeMaster"
+    },
+    {
+      "name": "ChestLidOpen",
+      "parent": "Chest",
+      "rotation": 0.67,
+      "x": -50.89,
+      "y": 158.15
+    },
+    {
+      "name": "ChestLidClosed",
+      "parent": "Chest",
+      "x": -18.33,
+      "y": 126.12
+    },
+    {
+      "name": "CoinRefreshMaster",
+      "parent": "Chest",
+      "x": -4,
+      "y": 29.6
+    },
+    {
+      "name": "PileofCoins",
+      "parent": "CoinRefreshMaster",
+      "y": 137.82
+    },
+    {
+      "name": "CoinFlip",
+      "parent": "PileofCoins",
+      "y": -169.64,
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "CoinFlip3",
+      "parent": "CoinFlip",
+      "x": 225.6,
+      "y": 214.4
+    },
+    {
+      "name": "CoinFlip1",
+      "parent": "CoinFlip",
+      "y": 171.2
+    },
+    {
+      "name": "CoinFlip2",
+      "parent": "CoinFlip",
+      "x": -175.6,
+      "y": 102.4
+    },
+    {
+      "name": "SparklesMaster",
+      "parent": "PileofCoins",
+      "x": 18.39,
+      "y": -162.04
+    },
+    {
+      "name": "Sparkles1",
+      "parent": "SparklesMaster",
+      "x": -158.14,
+      "y": 256.12
+    },
+    {
+      "name": "Sparkles2",
+      "parent": "SparklesMaster",
+      "x": -15.38,
+      "y": 302.33,
+      "scaleX": 0.4,
+      "scaleY": 0.4
+    },
+    {
+      "name": "Sparkles3",
+      "parent": "SparklesMaster",
+      "x": 72.06,
+      "y": 224.76,
+      "scaleX": 0.2,
+      "scaleY": 0.2
+    },
+    {
+      "name": "Bubbles",
+      "parent": "Chest_FullShakeMaster",
+      "rotation": 2.62,
+      "x": 32.47,
+      "y": 147.85,
+      "scaleX": 0.349,
+      "scaleY": 0.349
+    },
+    {
+      "name": "LargeBubbles",
+      "parent": "Chest_FullShakeMaster",
+      "rotation": 2.62,
+      "x": 32.47,
+      "y": -55.99,
+      "scaleX": 0.67,
+      "scaleY": 0.67
+    },
+    {
+      "name": "HostOctopus",
+      "parent": "Chest"
+    },
+    {
+      "name": "FGRight",
+      "parent": "HostOctopus",
+      "x": -70.72,
+      "y": 44.41
+    },
+    {
+      "name": "RightTip",
+      "parent": "FGRight",
+      "x": 182.44,
+      "y": -11.55
+    },
+    {
+      "name": "FGLeft",
+      "parent": "HostOctopus",
+      "x": -107.5,
+      "y": 8.15
+    },
+    {
+      "name": "FGTopRight",
+      "parent": "HostOctopus",
+      "rotation": -33.85,
+      "x": 94.39,
+      "y": 72.91
+    },
+    {
+      "name": "Head",
+      "parent": "HostOctopus",
+      "x": -205.52,
+      "y": -141.12
+    },
+    {
+      "name": "Lid",
+      "parent": "HostOctopus",
+      "rotation": 20.87,
+      "x": -239.51,
+      "y": 168.28
+    },
+    {
+      "name": "LidTen",
+      "parent": "Lid",
+      "x": 33.74,
+      "y": 121.78
+    },
+    {
+      "name": "LidBG",
+      "parent": "Lid",
+      "x": 250.76,
+      "y": -163.54
+    },
+    {
+      "name": "LightGlow",
+      "parent": "Chest",
+      "x": -17.78,
+      "y": 126.46
+    },
+    {
+      "name": "MaskGlow",
+      "parent": "Chest"
+    },
+    {
+      "name": "CoinDepositGlow",
+      "parent": "Chest",
+      "x": -17.78,
+      "y": 126.46
+    },
+    {
+      "name": "Trigger_BlueGlow",
+      "parent": "MAIN",
+      "y": -57.42,
+      "scaleX": 0.185,
+      "scaleY": 0.185
+    },
+    {
+      "name": "SmallBubbleFX",
+      "parent": "MAIN",
+      "rotation": 2.62,
+      "x": 32.47,
+      "y": 147.85,
+      "scaleX": 0.349,
+      "scaleY": 0.349
+    },
+    {
+      "name": "LargeBubbleFX",
+      "parent": "MAIN",
+      "rotation": 2.62,
+      "x": 32.47,
+      "y": 147.85,
+      "scaleX": 0.339,
+      "scaleY": 0.339
+    },
+    {
+      "name": "ChestGlow",
+      "parent": "Chest",
+      "x": -17.78,
+      "y": 126.46
+    },
+    {
+      "name": "DepositGlow",
+      "parent": "Chest",
+      "y": 90,
+      "scaleX": 0.499,
+      "scaleY": 0.499
+    },
+    {
+      "name": "DepositGlowMask",
+      "parent": "DepositGlow"
+    },
+    {
+      "name": "Chest_Base",
+      "parent": "Chest"
+    },
+    {
+      "name": "Chest_BaseGlow",
+      "parent": "Chest"
+    },
+    {
+      "name": "EyeBase",
+      "parent": "PileofCoins",
+      "y": -183.62
+    }
+  ],
+  "slots": [
+    {
+      "name": "OctopusLid",
+      "bone": "LidBG"
+    },
+    {
+      "name": "OctopusFGTopRight",
+      "bone": "FGTopRight"
+    },
+    {
+      "name": "OctopusFGBottomRightTip",
+      "bone": "RightTip"
+    },
+    {
+      "name": "OctopusFGRight",
+      "bone": "FGRight"
+    },
+    {
+      "name": "Chest_Lid_Open",
+      "bone": "ChestLidOpen"
+    },
+    {
+      "name": "Chest_Lid_OpenGlow",
+      "bone": "ChestLidOpen",
+      "color": "ffffff00",
+      "blend": "additive"
+    },
+    {
+      "name": "MiniRays",
+      "bone": "LightGlow",
+      "color": "ffffff00",
+      "attachment": "MiniRays",
+      "blend": "additive"
+    },
+    {
+      "name": "MaskGlow",
+      "bone": "MaskGlow"
+    },
+    {
+      "name": "Chest_Base",
+      "bone": "Chest_Base",
+      "attachment": "Chest_Base"
+    },
+    {
+      "name": "Chest_BaseGlow",
+      "bone": "Chest_BaseGlow",
+      "color": "ffffff00",
+      "attachment": "Chest_Base",
+      "blend": "additive"
+    },
+    {
+      "name": "MiniRays2",
+      "bone": "CoinDepositGlow",
+      "color": "ffffff00",
+      "blend": "additive"
+    },
+    {
+      "name": "MiniRays3",
+      "bone": "ChestGlow",
+      "color": "ffffff00",
+      "attachment": "MiniRays",
+      "blend": "additive"
+    },
+    {
+      "name": "Coin_1_00",
+      "bone": "EyeBase",
+      "attachment": "CoinPile"
+    },
+    {
+      "name": "Coin_2_00",
+      "bone": "CoinFlip3",
+      "color": "ffffff00",
+      "attachment": "Coin_1_00"
+    },
+    {
+      "name": "Coin_3_00",
+      "bone": "CoinFlip1",
+      "color": "ffffff00",
+      "attachment": "Coin_2_00"
+    },
+    {
+      "name": "Coin_8_00",
+      "bone": "CoinFlip2",
+      "color": "ffffff00",
+      "attachment": "Coin_1_00"
+    },
+    {
+      "name": "Sparkle2",
+      "bone": "Sparkles2",
+      "color": "ffffff00",
+      "attachment": "Sparkle",
+      "blend": "additive"
+    },
+    {
+      "name": "Sparkle5",
+      "bone": "Sparkles1",
+      "color": "ffffff00",
+      "attachment": "Sparkle",
+      "blend": "additive"
+    },
+    {
+      "name": "Sparkle3",
+      "bone": "Sparkles3",
+      "color": "ffffff00",
+      "attachment": "Sparkle",
+      "blend": "additive"
+    },
+    {
+      "name": "Sparkle4",
+      "bone": "Trigger_BlueGlow",
+      "color": "ffffff00",
+      "attachment": "BlueGlow_10",
+      "blend": "additive"
+    },
+    {
+      "name": "Chest_Lid_Closed",
+      "bone": "ChestLidClosed",
+      "color": "ffffff00"
+    },
+    {
+      "name": "Chest_Lid_ClosedGlow",
+      "bone": "ChestLidClosed",
+      "color": "ffffff00",
+      "blend": "additive"
+    },
+    {
+      "name": "OctopusFGLeft",
+      "bone": "FGLeft"
+    },
+    {
+      "name": "OctopusLidFG",
+      "bone": "LidTen"
+    },
+    {
+      "name": "SplashGlow",
+      "bone": "DepositGlow",
+      "color": "ffffff00",
+      "attachment": "MiniRays2",
+      "blend": "additive"
+    },
+    {
+      "name": "SplashGlow2",
+      "bone": "DepositGlow",
+      "color": "ffffff00",
+      "attachment": "MiniRays2",
+      "blend": "additive"
+    }
+  ],
+  "skins": {
+    "default": {
+      "Chest_Base": {
+        "Chest_Base": {
+          "x": 0.5,
+          "y": 0.5,
+          "width": 482,
+          "height": 232
+        }
+      },
+      "Chest_BaseGlow": {
+        "Chest_Base": {
+          "x": 0.5,
+          "y": 0.5,
+          "width": 482,
+          "height": 232
+        }
+      },
+      "Coin_1_00": {
+        "CoinPile": {
+          "x": 0.5,
+          "y": 150.8,
+          "width": 401,
+          "height": 391
+        }
+      },
+      "Coin_2_00": {
+        "Coin_1_00": {
+          "x": 0.5,
+          "width": 46,
+          "height": 46
+        }
+      },
+      "Coin_3_00": {
+        "Coin_2_00": {
+          "width": 46,
+          "height": 46
+        }
+      },
+      "Coin_8_00": {
+        "Coin_1_00": {
+          "x": 0.5,
+          "width": 46,
+          "height": 46
+        }
+      },
+      "MaskGlow": {
+        "MaskGlow": {
+          "type": "clipping",
+          "end": "Sparkle3",
+          "vertexCount": 7,
+          "vertices": [
+            -108.53, 48.31, -42.12, 17.23, 113, 39.57, 132.51, 52.46, 139.28,
+            673.5, -372.66, 542.83, -310.01, 143.66
+          ],
+          "color": "3a3acdff"
+        }
+      },
+      "MiniRays": {
+        "MiniRays": {
+          "color": "65f538ff",
+          "x": 19.95,
+          "y": 36.66,
+          "scaleX": 2.5,
+          "scaleY": 2.5,
+          "width": 250,
+          "height": 250
+        }
+      },
+      "MiniRays2": {
+        "MiniRays": {
+          "y": -40.13,
+          "scaleX": 1.251,
+          "scaleY": 1.25,
+          "width": 250,
+          "height": 250
+        }
+      },
+      "MiniRays3": {
+        "MiniRays": {
+          "y": -40.13,
+          "scaleX": 1.251,
+          "scaleY": 1.25,
+          "width": 250,
+          "height": 250
+        }
+      },
+      "OctopusFGBottomRightTip": {
+        "OctopusFGBottomRightTip": {
+          "x": 37.68,
+          "y": 50.84,
+          "width": 181,
+          "height": 124
+        }
+      },
+      "OctopusFGLeft": {
+        "OctopusFGLeft": {
+          "x": 24.74,
+          "y": -65.58,
+          "width": 136,
+          "height": 151
+        }
+      },
+      "OctopusFGRight": {
+        "OctopusFGRight": {
+          "x": -133.5,
+          "y": 14.66,
+          "width": 90,
+          "height": 203
+        }
+      },
+      "OctopusFGTopRight": {
+        "OctopusFGTopRight": {
+          "x": -40.95,
+          "y": 56.12,
+          "rotation": 70.69,
+          "width": 114,
+          "height": 164
+        }
+      },
+      "Sparkle2": {
+        "Sparkle": {
+          "x": 0.5,
+          "y": 0.36,
+          "width": 156,
+          "height": 150
+        }
+      },
+      "Sparkle3": {
+        "Sparkle": {
+          "x": 0.5,
+          "y": 0.36,
+          "width": 156,
+          "height": 150
+        }
+      },
+      "Sparkle4": {
+        "BlueGlow_10": {
+          "x": 0.5,
+          "scaleX": 26.407,
+          "scaleY": 26.407,
+          "width": 458,
+          "height": 458
+        }
+      },
+      "Sparkle5": {
+        "Sparkle": {
+          "x": -1.12,
+          "y": 5.16,
+          "width": 156,
+          "height": 150
+        }
+      },
+      "SplashGlow": {
+        "MiniRays2": {
+          "path": "MiniRays",
+          "color": "70ec24ff",
+          "x": -11.07,
+          "y": 47,
+          "scaleX": 2.398,
+          "scaleY": 2.719,
+          "width": 250,
+          "height": 250
+        }
+      },
+      "SplashGlow2": {
+        "MiniRays2": {
+          "path": "MiniRays",
+          "x": -11.07,
+          "y": 47,
+          "scaleX": 2.398,
+          "scaleY": 2.719,
+          "width": 250,
+          "height": 250
+        }
+      }
+    }
+  },
+  "animations": {
+    "Coin_Lvl_0": {
+      "slots": {
+        "MiniRays": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff63",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "color": "ffffffd5",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "color": "ffffff63"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -25.82
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 27.62
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.55,
+              "y": 0.55
+            }
+          ]
+        },
+        "LightGlow": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -62.5,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 17.78,
+              "y": -54.46,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0,
+              "y": -62.5
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.2,
+              "y": 0.2,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 0.3,
+              "y": 0.3,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0.2,
+              "y": 0.2
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Lvl_1": {
+      "slots": {
+        "MiniRays": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff63",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "color": "ffffffd5",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "color": "ffffff63"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -17.82
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 19.62
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.65,
+              "y": 0.65
+            }
+          ]
+        },
+        "LightGlow": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -62.5,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 17.78,
+              "y": -54.46,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0,
+              "y": -62.5
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.25,
+              "y": 0.25,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 0.35,
+              "y": 0.35,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0.25,
+              "y": 0.25
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Lvl_2": {
+      "slots": {
+        "MiniRays": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff63",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "color": "ffffffd5",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "color": "ffffff63"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -13.82
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 15.62
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.7,
+              "y": 0.7
+            }
+          ]
+        },
+        "LightGlow": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -62.5,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 17.78,
+              "y": -54.46,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0,
+              "y": -62.5
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.35,
+              "y": 0.35,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 0.45,
+              "y": 0.45,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0.35,
+              "y": 0.35
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Lvl_3": {
+      "slots": {
+        "MiniRays": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff63",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "color": "ffffffd5",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "color": "ffffff63"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -9.82
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 11.62
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        "LightGlow": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -62.5,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 17.78,
+              "y": -54.46,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0,
+              "y": -62.5
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.66,
+              "y": 0.66,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 0.72,
+              "y": 0.72,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0.66,
+              "y": 0.66
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Lvl_4": {
+      "slots": {
+        "MiniRays": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff63",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "color": "ffffffd5",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "color": "ffffff63"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -5.82
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 7.62
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.8,
+              "y": 0.8
+            }
+          ]
+        },
+        "LightGlow": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -62.5,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 17.78,
+              "y": -54.46,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0,
+              "y": -62.5
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.45,
+              "y": 0.45,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 0.55,
+              "y": 0.55,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0.45,
+              "y": 0.45
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Lvl_5": {
+      "slots": {
+        "MiniRays": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff63",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "color": "ffffffd5",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "color": "ffffff63"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -1.82
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 3.62
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.85,
+              "y": 0.85
+            }
+          ]
+        },
+        "LightGlow": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -62.5,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 17.78,
+              "y": -54.46,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0,
+              "y": -62.5
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.7,
+              "y": 0.7,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 0.8,
+              "y": 0.8,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0.7,
+              "y": 0.7
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Lvl_6": {
+      "slots": {
+        "MiniRays": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff63",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "color": "ffffffd5",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "color": "ffffff63"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 2.18
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.95,
+              "y": 0.95
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -10.07
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.95,
+              "y": 0.95
+            }
+          ]
+        },
+        "LightGlow": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -62.5,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 17.78,
+              "y": -54.46,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0,
+              "y": -62.5
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.8,
+              "y": 0.8,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 0.9,
+              "y": 0.9,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0.8,
+              "y": 0.8
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Lvl_7": {
+      "slots": {
+        "MiniRays": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff63",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "color": "ffffffd5",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "color": "ffffff63"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 2.18
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -0.38
+            }
+          ]
+        },
+        "LightGlow": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -62.5,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 17.78,
+              "y": -54.46,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0,
+              "y": -62.5
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.9,
+              "y": 0.9,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 1.0,
+              "y": 1.0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 0.9,
+              "y": 0.9
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Up_0-1": {
+      "bones": {
+        "Chest": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1333,
+              "x": 0,
+              "y": -5.38
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "x": 1.027,
+              "y": 0.991
+            },
+            {
+              "time": 0.3333,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -25.82
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": -21.82
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 27.62
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.55,
+              "y": 0.55
+            },
+            {
+              "time": 0.0333,
+              "x": 0.6,
+              "y": 0.6
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Up_1-2": {
+      "bones": {
+        "Chest": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1333,
+              "x": 0,
+              "y": -5.38
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "x": 1.027,
+              "y": 0.991
+            },
+            {
+              "time": 0.3333,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -21.82
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": -17.82
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 23.62
+            },
+            {
+              "time": 0.0333,
+              "x": 0,
+              "y": 24.49
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.6,
+              "y": 0.6
+            },
+            {
+              "time": 0.0333,
+              "x": 0.65,
+              "y": 0.65
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Up_2-3": {
+      "bones": {
+        "Chest": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1333,
+              "x": 0,
+              "y": -5.38
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "x": 1.027,
+              "y": 0.991
+            },
+            {
+              "time": 0.3333,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -17.82
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": -13.82
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 19.62
+            },
+            {
+              "time": 0.0333,
+              "x": 0,
+              "y": 20.49
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.65,
+              "y": 0.65
+            },
+            {
+              "time": 0.0333,
+              "x": 0.7,
+              "y": 0.7
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Up_3-4": {
+      "bones": {
+        "Chest": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1333,
+              "x": 0,
+              "y": -5.38
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "x": 1.027,
+              "y": 0.991
+            },
+            {
+              "time": 0.3333,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -13.82
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": -9.82
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 15.62
+            },
+            {
+              "time": 0.0333,
+              "x": 0,
+              "y": 16.49
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.7,
+              "y": 0.7
+            },
+            {
+              "time": 0.0333,
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Up_4-5": {
+      "bones": {
+        "Chest": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1333,
+              "x": 0,
+              "y": -5.38
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "x": 1.027,
+              "y": 0.991
+            },
+            {
+              "time": 0.3333,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -9.82
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": -5.82
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 11.62
+            },
+            {
+              "time": 0.0333,
+              "x": 0,
+              "y": 12.49
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "time": 0.0333,
+              "x": 0.8,
+              "y": 0.8
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Up_5-6": {
+      "bones": {
+        "Chest": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1333,
+              "x": 0,
+              "y": -5.38
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "x": 1.027,
+              "y": 0.991
+            },
+            {
+              "time": 0.3333,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -5.82
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": -1.82
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 7.62
+            },
+            {
+              "time": 0.0333,
+              "x": 0,
+              "y": 8.49
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.8,
+              "y": 0.8
+            },
+            {
+              "time": 0.0333,
+              "x": 0.85,
+              "y": 0.85
+            }
+          ]
+        }
+      }
+    },
+    "Coin_Up_6-7": {
+      "bones": {
+        "Chest": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1333,
+              "x": 0,
+              "y": -5.38
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "x": 1.027,
+              "y": 0.991
+            },
+            {
+              "time": 0.3333,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -1.82
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": 2.18
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 3.62
+            },
+            {
+              "time": 0.0333,
+              "x": 0,
+              "y": 4.49
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.95,
+              "y": 0.95
+            }
+          ]
+        }
+      }
+    },
+    "Deposit_Anim_0": {
+      "slots": {
+        "Coin_2_00": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Coin_3_00": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Coin_8_00": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "MiniRays2": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2,
+              "color": "fffffffb",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.2667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "SplashGlow": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "Chest": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.171, 0.38, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "angle": 1,
+              "curve": [0.171, 0.38, 0.75, 1]
+            },
+            {
+              "time": 0.2333,
+              "angle": -0.2,
+              "curve": [0.171, 0.38, 0.75, 1]
+            },
+            {
+              "time": 0.5,
+              "angle": 0
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2,
+              "x": 0,
+              "y": 11.96,
+              "curve": [0.202, 0.61, 0.621, 1]
+            },
+            {
+              "time": 0.5,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "ChestLidOpen": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2667,
+              "angle": 3.09,
+              "curve": [0.197, 0.61, 0.75, 1]
+            },
+            {
+              "time": 0.8333,
+              "angle": 0
+            }
+          ]
+        },
+        "CoinFlip3": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8333,
+              "angle": 160
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -180.12,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4,
+              "x": -105.89,
+              "y": 298.69,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "x": -105.65,
+              "y": 300.63,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8333,
+              "x": -192.28,
+              "y": -103.79
+            }
+          ]
+        },
+        "CoinFlip1": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3,
+              "angle": 87.53,
+              "curve": [0.479, 0.89, 0.482, 0.96]
+            },
+            {
+              "time": 0.7667,
+              "angle": -179
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -170.64,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3,
+              "x": 2.51,
+              "y": 665.74,
+              "curve": [0.479, 0.89, 0.482, 0.96]
+            },
+            {
+              "time": 0.7667,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3,
+              "x": 1.508,
+              "y": 1.508,
+              "curve": [0.479, 0.89, 0.482, 0.96]
+            },
+            {
+              "time": 0.7667,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "CoinFlip2": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3,
+              "angle": 87.53,
+              "curve": [0.479, 0.89, 0.482, 0.96]
+            },
+            {
+              "time": 0.7667,
+              "angle": -179
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -97.96,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3,
+              "x": 89.41,
+              "y": 665.92,
+              "curve": [0.479, 0.89, 0.482, 0.96]
+            },
+            {
+              "time": 0.7667,
+              "x": 103.01,
+              "y": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3,
+              "x": 1.508,
+              "y": 1.508,
+              "curve": [0.479, 0.89, 0.482, 0.96]
+            },
+            {
+              "time": 0.7667,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "RightTip": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8,
+              "angle": 15.61,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 2,
+              "angle": 0
+            }
+          ]
+        },
+        "FGLeft": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4333,
+              "angle": 2.31,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.1667,
+              "angle": 0
+            }
+          ]
+        },
+        "FGRight": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.0333,
+              "angle": -2.63,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.8667,
+              "angle": 0
+            }
+          ]
+        },
+        "FGTopRight": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.5,
+              "angle": -23.37,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3333,
+              "angle": 0
+            }
+          ]
+        },
+        "LidTen": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3667,
+              "angle": -8.22,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.9,
+              "angle": 0
+            }
+          ]
+        },
+        "Lid": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4667,
+              "angle": 5,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.8,
+              "angle": 0
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4667,
+              "x": 0,
+              "y": -16.38,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.8,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -25.82
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 27.62
+            }
+          ]
+        }
+      }
+    },
+    "Deposit_Anim_1": {
+      "slots": {
+        "Coin_2_00": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Coin_3_00": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Coin_8_00": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "MiniRays2": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2,
+              "color": "fffffffb",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.2667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "SplashGlow": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffffff",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "Chest": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.171, 0.38, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "angle": 1,
+              "curve": [0.171, 0.38, 0.75, 1]
+            },
+            {
+              "time": 0.2333,
+              "angle": -0.2,
+              "curve": [0.171, 0.38, 0.75, 1]
+            },
+            {
+              "time": 0.5,
+              "angle": 0
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2,
+              "x": 0,
+              "y": 11.96,
+              "curve": [0.202, 0.61, 0.621, 1]
+            },
+            {
+              "time": 0.5,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "ChestLidOpen": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2667,
+              "angle": 3.09,
+              "curve": [0.197, 0.61, 0.75, 1]
+            },
+            {
+              "time": 0.8333,
+              "angle": 0
+            }
+          ]
+        },
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -9.82
+            }
+          ]
+        },
+        "CoinFlip3": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4333,
+              "angle": 160
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": -85.33,
+              "y": -233.16
+            },
+            {
+              "time": 0.2,
+              "x": -153.1,
+              "y": 215.54,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4333,
+              "x": -193.87,
+              "y": -138.52
+            }
+          ]
+        },
+        "CoinFlip1": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.7,
+              "angle": 160
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -219.92,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3333,
+              "x": -1.23,
+              "y": 295.34,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4,
+              "x": -1.23,
+              "y": 295.34,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.7,
+              "x": 0,
+              "y": -102.01
+            }
+          ]
+        },
+        "CoinFlip2": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3,
+              "angle": 87.53,
+              "curve": [0.479, 0.89, 0.482, 0.96]
+            },
+            {
+              "time": 0.7667,
+              "angle": -179
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -140.57,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3,
+              "x": 60.38,
+              "y": 390.95,
+              "curve": [0.479, 0.89, 0.482, 0.96]
+            },
+            {
+              "time": 0.7667,
+              "x": 116.1,
+              "y": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3,
+              "x": 1.329,
+              "y": 1.329,
+              "curve": [0.479, 0.89, 0.482, 0.96]
+            },
+            {
+              "time": 0.7667,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "RightTip": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8,
+              "angle": 15.61,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 2,
+              "angle": 0
+            }
+          ]
+        },
+        "FGLeft": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4333,
+              "angle": 2.31,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.1667,
+              "angle": 0
+            }
+          ]
+        },
+        "FGRight": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.0333,
+              "angle": -2.63,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.8667,
+              "angle": 0
+            }
+          ]
+        },
+        "FGTopRight": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.5,
+              "angle": -23.37,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3333,
+              "angle": 0
+            }
+          ]
+        },
+        "LidTen": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3667,
+              "angle": -8.22,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.9,
+              "angle": 0
+            }
+          ]
+        },
+        "Lid": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4667,
+              "angle": 5,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.8,
+              "angle": 0
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4667,
+              "x": 0,
+              "y": -16.38,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.8,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 11.62
+            }
+          ]
+        }
+      }
+    },
+    "Deposit_Anim_2": {
+      "slots": {
+        "Coin_2_00": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Coin_3_00": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Coin_8_00": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "MiniRays2": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2,
+              "color": "fffffffb",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.2667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "SplashGlow": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffffff",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "Chest": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.171, 0.38, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "angle": 1,
+              "curve": [0.171, 0.38, 0.75, 1]
+            },
+            {
+              "time": 0.2333,
+              "angle": -0.2,
+              "curve": [0.171, 0.38, 0.75, 1]
+            },
+            {
+              "time": 0.5,
+              "angle": 0
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2,
+              "x": 0,
+              "y": 11.96,
+              "curve": [0.202, 0.61, 0.621, 1]
+            },
+            {
+              "time": 0.5,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "ChestLidOpen": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2667,
+              "angle": 3.09,
+              "curve": [0.197, 0.61, 0.75, 1]
+            },
+            {
+              "time": 0.8333,
+              "angle": 0
+            }
+          ]
+        },
+        "CoinFlip3": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8333,
+              "angle": 160
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": -19.82,
+              "y": -256.3,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4,
+              "x": -141.93,
+              "y": 295.24,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "x": -141.66,
+              "y": 295.32,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8333,
+              "x": -184.79,
+              "y": -189.74
+            }
+          ]
+        },
+        "CoinFlip1": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8333,
+              "angle": 160
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -244.96,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4,
+              "x": -1.23,
+              "y": 295.34,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "x": -1.23,
+              "y": 295.34,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8333,
+              "x": 0,
+              "y": -139.32
+            }
+          ]
+        },
+        "CoinFlip2": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3,
+              "angle": 87.53,
+              "curve": [0.479, 0.89, 0.482, 0.96]
+            },
+            {
+              "time": 0.7667,
+              "angle": -179
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 89.74,
+              "y": -178.51
+            },
+            {
+              "time": 0.3,
+              "x": 147.64,
+              "y": 321.41
+            },
+            {
+              "time": 0.7667,
+              "x": 131.33,
+              "y": -36.61
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3,
+              "x": 1.375,
+              "y": 1.375,
+              "curve": [0.479, 0.89, 0.482, 0.96]
+            },
+            {
+              "time": 0.7667,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "RightTip": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8,
+              "angle": 15.61,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 2,
+              "angle": 0
+            }
+          ]
+        },
+        "FGLeft": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4333,
+              "angle": 2.31,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.1667,
+              "angle": 0
+            }
+          ]
+        },
+        "FGRight": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.0333,
+              "angle": -2.63,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.8667,
+              "angle": 0
+            }
+          ]
+        },
+        "FGTopRight": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.5,
+              "angle": -23.37,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3333,
+              "angle": 0
+            }
+          ]
+        },
+        "LidTen": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3667,
+              "angle": -8.22,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.9,
+              "angle": 0
+            }
+          ]
+        },
+        "Lid": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4667,
+              "angle": 5,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.8,
+              "angle": 0
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4667,
+              "x": 0,
+              "y": -16.38,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.8,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 2.18
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -0.38
+            }
+          ]
+        }
+      }
+    },
+    "Deposit_Tier": {
+      "slots": {
+        "Chest_BaseGlow": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffffa2",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Chest_Lid_OpenGlow": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffffa2"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "MiniRays2": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2,
+              "color": "fffffffb",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "SplashGlow": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffffff",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "SplashGlow2": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffffff",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "Chest": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "angle": 0.9,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4333,
+              "angle": 0
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "x": 0,
+              "y": 13.73,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.4333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "ChestLidOpen": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.2,
+              "angle": 2.55
+            },
+            {
+              "time": 0.5667,
+              "angle": 0
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1333,
+              "x": 0.02,
+              "y": 1.53
+            },
+            {
+              "time": 0.5667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "FGTopRight": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.5667,
+              "angle": -7.91,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3667,
+              "angle": 0
+            }
+          ]
+        },
+        "FGLeft": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.2667,
+              "angle": 2.15,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.2,
+              "angle": 0
+            }
+          ]
+        },
+        "RightTip": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.3,
+              "angle": -3.72
+            },
+            {
+              "time": 0.9667,
+              "angle": 5.96,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3667,
+              "angle": 0
+            }
+          ]
+        }
+      }
+    },
+    "Idle_FadeIn": {
+      "slots": {
+        "Chest_Base": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "Chest_Lid_Open": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "Coin_1_00": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "Coin_2_00": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "OctopusFGBottomRightTip": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "OctopusFGLeft": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "OctopusFGRight": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "OctopusFGTopRight": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "OctopusLid": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "OctopusLidFG": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "Sparkle2": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "Sparkle3": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "Sparkle5": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            }
+          ]
+        }
+      }
+    },
+    "Idle_Glow": {
+      "slots": {
+        "MiniRays": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff63",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "color": "ffffffd5",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "color": "ffffff63"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "LightGlow": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -62.5
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1.0,
+              "y": 1.0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.3,
+              "x": 1.0,
+              "y": 1.0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": 1.0,
+              "y": 1.0
+            }
+          ]
+        }
+      }
+    },
+    "Idle_Sparkles": {
+      "slots": {
+        "Sparkle2": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.4,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Sparkle3": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.8667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.5333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Sparkle5": {
+          "color": [
+            {
+              "time": 4.5,
+              "color": "ffffff00"
+            },
+            {
+              "time": 4.8,
+              "color": "ffffffff"
+            },
+            {
+              "time": 5.9,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "Sparkles1": {
+          "rotate": [
+            {
+              "time": 3.9333,
+              "angle": 0
+            },
+            {
+              "time": 6.4333,
+              "angle": 170
+            }
+          ],
+          "scale": [
+            {
+              "time": 3.9333,
+              "x": 0,
+              "y": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 4.8,
+              "x": 0.64,
+              "y": 0.64
+            },
+            {
+              "time": 6.4333,
+              "x": 0,
+              "y": 1
+            }
+          ]
+        },
+        "Sparkles2": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 1.4,
+              "angle": 170
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.3,
+              "x": 2,
+              "y": 2
+            },
+            {
+              "time": 1.4,
+              "x": 0,
+              "y": 1
+            }
+          ]
+        },
+        "Sparkles3": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 2.5333,
+              "angle": 170
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 25.8
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.8667,
+              "x": 0,
+              "y": 0.634
+            },
+            {
+              "time": 2.5333,
+              "x": 0,
+              "y": 1
+            }
+          ]
+        },
+        "Lid": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.566, 0.6]
+            },
+            {
+              "time": 3.2667,
+              "angle": 2.93,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 6.5667,
+              "angle": 0
+            }
+          ]
+        },
+        "FGRight": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.9667,
+              "angle": -1.45,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 5.4333,
+              "angle": 0
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.9,
+              "x": 0,
+              "y": -2.02,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 5.4333,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.9667,
+              "x": 1,
+              "y": 0.948,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 5.4333,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "RightTip": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 2.3667,
+              "angle": -1.54,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 6,
+              "angle": 0
+            }
+          ]
+        },
+        "FGLeft": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 1.4,
+              "angle": 1.06,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 2.9667,
+              "angle": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.7,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 5.1,
+              "angle": 1.06,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 6.6333,
+              "angle": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.1333,
+              "x": 0.964,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 6.6333,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        "FGTopRight": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 3.2667,
+              "angle": -5.39
+            },
+            {
+              "time": 6,
+              "angle": 0
+            }
+          ]
+        }
+      }
+    },
+    "Peak": {
+      "bones": {
+        "Head": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 77.14,
+              "y": 0,
+              "curve": [0.268, 0, 0.618, 0.42]
+            },
+            {
+              "time": 0.5,
+              "x": 21.24,
+              "y": 7.12,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.2,
+              "x": 21.24,
+              "y": 7.12,
+              "curve": [0.346, 0.38, 0.757, 1]
+            },
+            {
+              "time": 1.6333,
+              "x": 77.14,
+              "y": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1
+            },
+            {
+              "time": 0.2333,
+              "x": 0.904,
+              "y": 1
+            },
+            {
+              "time": 0.3667,
+              "x": 0.946,
+              "y": 0.948
+            },
+            {
+              "time": 0.5,
+              "x": 1,
+              "y": 1
+            },
+            {
+              "time": 1,
+              "x": 1.022,
+              "y": 1
+            },
+            {
+              "time": 1.2,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        }
+      }
+    },
+    "Reveal_Intro": {
+      "slots": {
+        "Chest_BaseGlow": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Chest_Lid_Closed": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "Chest_Lid_ClosedGlow": {
+          "color": [
+            {
+              "time": 0.2333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff81"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Chest_Lid_Open": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Chest_Lid_OpenGlow": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "OctopusFGBottomRightTip": {
+          "attachment": [
+            {
+              "time": 0.2,
+              "name": "OctopusFGBottomRightTip"
+            }
+          ]
+        },
+        "OctopusFGLeft": {
+          "attachment": [
+            {
+              "time": 0.2,
+              "name": "OctopusFGLeft"
+            }
+          ]
+        },
+        "OctopusFGRight": {
+          "attachment": [
+            {
+              "time": 0.2,
+              "name": "OctopusFGRight"
+            }
+          ]
+        },
+        "OctopusFGTopRight": {
+          "attachment": [
+            {
+              "time": 0.2,
+              "name": "OctopusFGTopRight"
+            }
+          ]
+        },
+        "OctopusLid": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "OctopusLidFG": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "ChestLidClosed": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 26.62,
+              "y": -97.12
+            }
+          ]
+        },
+        "ChestLidOpen": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.1333,
+              "angle": 2.51
+            },
+            {
+              "time": 0.2333,
+              "angle": 0
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2,
+              "x": 1,
+              "y": 1
+            },
+            {
+              "time": 0.2333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "Chest_FullShakeMaster": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1667,
+              "x": 0,
+              "y": 11.07
+            },
+            {
+              "time": 0.3333,
+              "x": 0,
+              "y": -13.73
+            },
+            {
+              "time": 0.5333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "MAIN": {
+          "scale": [
+            {
+              "time": 0,
+              "x": 1,
+              "y": 1
+            },
+            {
+              "time": 0.3,
+              "x": 1.018,
+              "y": 0.961
+            },
+            {
+              "time": 0.7667,
+              "x": 1,
+              "y": 1
+            }
+          ]
+        }
+      }
+    },
+    "Reveal_Loop": {
+      "slots": {
+        "Chest_BaseGlow": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffff8f",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Chest_Lid_Closed": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "Chest_Lid_ClosedGlow": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffffff",
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3,
+              "color": "ffffff2f"
+            }
+          ]
+        },
+        "Chest_Lid_Open": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "OctopusFGLeft": {
+          "attachment": [
+            {
+              "time": 0,
+              "name": "OctopusFGLeft"
+            }
+          ]
+        },
+        "OctopusLid": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "OctopusLidFG": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Sparkle4": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "ChestLidClosed": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.1,
+              "angle": -3.42
+            },
+            {
+              "time": 0.2,
+              "angle": 1.5
+            },
+            {
+              "time": 0.2667,
+              "angle": 0
+            },
+            {
+              "time": 0.3667,
+              "angle": -3.42
+            },
+            {
+              "time": 0.4667,
+              "angle": 1.5
+            },
+            {
+              "time": 0.5333,
+              "angle": 0
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 23.42,
+              "y": -86.48
+            }
+          ]
+        },
+        "ChestLidOpen": {
+          "scale": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "Trigger_BlueGlow": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": -0.56
+            },
+            {
+              "time": 0.1,
+              "angle": 1.32,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1333,
+              "angle": -0.56,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2333,
+              "angle": -1.67,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3333,
+              "angle": -0.56
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 98.7
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.687,
+              "y": 0.107
+            },
+            {
+              "time": 0.1,
+              "x": 0.846,
+              "y": 0.149
+            },
+            {
+              "time": 0.2,
+              "x": 0.687,
+              "y": 0.107
+            }
+          ]
+        },
+        "Jackpot": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": -0.56
+            },
+            {
+              "time": 0.1667,
+              "angle": 1.32,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2,
+              "angle": -0.56,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.3667,
+              "angle": -1.67,
+              "curve": [0.245, 0, 0.637, 0.56]
+            },
+            {
+              "time": 0.4667,
+              "angle": 1.09,
+              "curve": [0.381, 0.55, 0.742, 1]
+            },
+            {
+              "time": 0.5333,
+              "angle": -0.56
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.0667,
+              "x": -14.15,
+              "y": 8.49
+            },
+            {
+              "time": 0.1,
+              "x": -2.83,
+              "y": 8.49
+            },
+            {
+              "time": 0.2,
+              "x": -19.81,
+              "y": 0
+            },
+            {
+              "time": 0.2667,
+              "x": 0,
+              "y": 14.15
+            },
+            {
+              "time": 0.3667,
+              "x": -14.15,
+              "y": -8.49
+            },
+            {
+              "time": 0.5333,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      }
+    },
+    "Reveal_Outro": {
+      "slots": {
+        "Chest_Base": {
+          "color": [
+            {
+              "time": 0.5667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.8667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Chest_Lid_Closed": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Chest_Lid_ClosedGlow": {
+          "color": [
+            {
+              "time": 1.2,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Chest_Lid_Open": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.1667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Coin_1_00": {
+          "color": [
+            {
+              "time": 0.5667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.8667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Coin_3_00": {
+          "color": [
+            {
+              "time": 0.5667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.8667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "OctopusFGTopRight": {
+          "attachment": [
+            {
+              "time": 0,
+              "name": "OctopusFGTopRight"
+            }
+          ]
+        },
+        "OctopusLid": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "OctopusLidFG": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Sparkle4": {
+          "color": [
+            {
+              "time": 0,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "ChestLidClosed": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 19.01,
+              "y": -102.76
+            }
+          ]
+        },
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0.58
+            },
+            {
+              "time": 0.3333,
+              "x": 8.53,
+              "y": -3.89
+            }
+          ]
+        },
+        "CoinFlip3": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.1,
+              "x": 2.34,
+              "y": 158.17
+            },
+            {
+              "time": 0.2667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "CoinFlip2": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0
+            },
+            {
+              "time": 0.7667,
+              "angle": -179
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "time": 0.4,
+              "x": 5.82,
+              "y": 338.43,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.7667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        },
+        "LargeBubbles": {
+          "translate": [
+            {
+              "time": 0,
+              "x": -1.17,
+              "y": 195.58
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.631,
+              "y": 1.31
+            }
+          ]
+        },
+        "SmallBubbleFX": {
+          "translate": [
+            {
+              "time": 0,
+              "x": -46.06,
+              "y": -32.9
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1.042,
+              "y": 2.343
+            }
+          ]
+        },
+        "LargeBubbleFX": {
+          "translate": [
+            {
+              "time": 0,
+              "x": -46.06,
+              "y": -200.69
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 1.369,
+              "y": 3.078
+            }
+          ]
+        },
+        "Trigger_BlueGlow": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 108.57
+            },
+            {
+              "time": 0.1,
+              "x": 0,
+              "y": 179.85
+            },
+            {
+              "time": 0.6667,
+              "x": 0,
+              "y": 337.93
+            }
+          ],
+          "scale": [
+            {
+              "time": 0,
+              "x": 0.162,
+              "y": 0.062
+            },
+            {
+              "time": 0.1,
+              "x": 0.876,
+              "y": 0.697
+            },
+            {
+              "time": 0.6667,
+              "x": 0.745,
+              "y": 0.593
+            }
+          ]
+        },
+        "Jackpot": {
+          "rotate": [
+            {
+              "time": 0,
+              "angle": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.1,
+              "angle": -2.75,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2667,
+              "angle": 3.55
+            }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 0,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.2667,
+              "x": 0,
+              "y": 107.97
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.5333,
+              "x": 1,
+              "y": 1,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 0.8667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      }
+    },
+    "Static": {
+      "bones": {
+        "PileofCoins": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": -19.64
+            }
+          ]
+        },
+        "EyeBase": {
+          "translate": [
+            {
+              "time": 0,
+              "x": 0,
+              "y": 21.44
+            }
+          ]
+        },
+        "MAIN": {
+          "translate": [
+            {
+              "time": 0.0667,
+              "x": 0,
+              "y": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

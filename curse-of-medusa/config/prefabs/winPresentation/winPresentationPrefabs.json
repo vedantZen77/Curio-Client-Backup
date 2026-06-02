@@ -1,0 +1,418 @@
+[
+    {
+        // Container for countup related effects (including particles and big win.
+        "name": "winPresentationContainer",
+        "definition": {
+            "behaviors": [
+                "winPresentationClearProxy"
+            ],
+            "transform": {
+                "position": {
+                    "x": -26
+                }
+            },
+            "children": [
+                {
+                    "name": "winParticleContainer",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.PARTICLES}"
+                    ],
+                    "children": [
+                        {
+                            "name": "winParticles",
+                            "creationConditions": {
+                                "dataKeys": {
+                                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                                }
+                            },
+                            "components": [
+                                "coinFountain_Tier0",
+                                "coinFountain_Tier1",
+                                "coinFountain_Tier2",
+                                "coinBurst"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    // Contains the multiplier value which appears over the reels per-cascade in free spins.
+                    "name": "freeSpinsMultiplierValueContainer",
+                    "alpha": 0,
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "children": [
+                        {
+                            "name": "freeSpinsMultiplierShakeContainer",
+                            "components": [
+                                // "blackScrim60",
+                                "freeSpinsMultiplierValue"
+                            ],
+                            "behaviors": [
+                                "multiplierShakeTier1",
+                                "multiplierShakeTier2"
+                            ]
+                        }
+                    ],
+                    "behaviors": [
+                        "multiplierIncrementTimeline",
+                        "multiplierHitEffectsProxy",
+                        "showDuringMultiplier",
+                        "reparentMultiplierValueToUpperLayer"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 650,
+                                    "y": 200
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 630,
+                                        "y": 220
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 335,
+                                        "y": 480
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    // Contains the retrigger value which appears over the reels on retrigger in free spins.
+                    "name": "freeSpinsRetriggerBubbleContainer",
+                    "alpha": 0,
+                    "creationConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    },
+                    "components": [
+                        "blackScrim70",
+                        "bubbleRetrigger"
+                    ],
+                    "behaviors": [
+                        "showDuringRetrigger"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": -76
+                        }
+                    }
+                },
+                {
+                    // Contains the retrigger value which appears over the reels on retrigger in free spins.
+                    "name": "freeSpinsRetriggerValueContainer",
+                    "alpha": 0,
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "retriggerGlowSprite",
+                        "freeSpinsRetriggerValue"
+                    ],
+                    "behaviors": [
+                        "retriggerTimeline",
+                        "cascadeRetriggerLandTimeline",
+                        "showDuringRetrigger"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -29,
+                            "y": -96
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "winSymbolContainer",
+        "description": "-----------------------------------------------   Winning Symbol Presentation   -----------------------------------------------",
+        "definition": {
+            "isVisible": false,
+            "behaviors": [
+                "winPresentationManager",
+                "winPresentationSequencer",
+                "bonusMatrixWinPresentationSequencer"
+            ]
+        }
+    },
+    {
+        "name": "waysWinTextContainer",
+        "definition": {
+            "components": [
+                "waysWinDisplayScrimComponent",
+                "waysWinText"
+            ],
+            "behaviors": [
+                "waysWinPresentation"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 383,
+                            "y": 630
+                        },
+                        "scale": {
+                            "x": 0.95,
+                            "y": 0.95
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 940,
+                                "y": 602
+                            },
+                            "scale": {
+                                "x": 0.9,
+                                "y": 0.9
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 527,
+                                "y": 938
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        // Contains the total win value that appears at the bottom of the reels during free spins.
+        "name": "freeSpinsTotalWinContainer",
+        "definition": {
+            "alpha": 0,
+            "isVisible": false,
+            "isActive": false,
+            "children": [
+                {
+                    "name": "freeSpinsTotalWinValueScrim",
+                    "components": [
+                        "winScrimComponent"
+                    ],
+                    "alpha": 0.5,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 12
+                        },
+                        "scale": {
+                            "x": 7,
+                            "y": 1
+                        }
+                    }
+                },
+                {
+                    "name": "freeSpinsTotalWinValueText",
+                    "components": [
+                        "freeSpinsTotalWinValue"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 6
+                        }
+                    }
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 782,
+                            "y": 610
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 712,
+                                "y": 600
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 360,
+                                "y": 910
+                            },
+                            "scale": {
+                                "x": 1.15,
+                                "y": 1.15
+                            }
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "tweenFreeSpinsTotalWinText"
+            ]
+        }
+    },
+    {
+        // Contains the main win value that appears on top of the reels.
+        "name": "winSummaryValueContainer",
+        "definition": {
+            "alpha": 0,
+            "behaviors": [
+                "winCountupTweens",
+                "basicWinCountupCompleteConverter",
+                "winSummaryLiftDuringBigWin",
+                "hideWinSummaryContainerUntilCountUp",
+                "hideWinSummaryContainerOnFreeSpinsSummaryFlow"
+            ],
+            "children": [
+                {
+                    "name": "winSummaryTotalWinValueScrim",
+                    "components": [
+                        "winScrimComponent"
+                    ],
+                    "alpha": 0.8,
+                    "transform": {
+                        "position": {
+                            "x": -8,
+                            "y": 12
+                        },
+                        "scale": {
+                            "x": 16,
+                            "y": 8
+                        }
+                    }
+                },
+                {
+                    "name": "winSummaryValueGameObject",
+                    "components": [
+                        "winSummaryValue"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 12
+                        }
+                    }
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 782,
+                            "y": 398
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 704,
+                                "y": 395
+                            },
+                            "scale": {
+                                "x": 0.9,
+                                "y": 0.9
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 349,
+                                "y": 721
+                            },
+                            "scale": {
+                                "x": 0.9,
+                                "y": 0.9
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        // Standalone scrim for Free Spins multiplier to ensure it renders above foreground lava.
+        "name": "freeSpinsMultiplierScrimContainer",
+        "definition": {
+            "alpha": 0,
+            "components": [
+                "blackScrim60"
+            ],
+            "behaviors": [
+                "showDuringMultiplier"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 650,
+                            "y": 365
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 650,
+                                "y": 0
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait":{
+                        "transform": {
+                            "position": {
+                                "x": 650,
+                                "y": 642
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

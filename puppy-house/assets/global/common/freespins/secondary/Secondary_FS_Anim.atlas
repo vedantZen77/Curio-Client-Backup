@@ -1,0 +1,342 @@
+FS_Anim-0.png
+size: 951, 1885
+format: png
+filter: Linear, Linear
+repeat: none
+BG_Coin_00
+  rotate: false
+  xy: 2, 2
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_69
+  rotate: false
+  xy: 2, 2
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_06
+  rotate: false
+  xy: 2, 192
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_18
+  rotate: false
+  xy: 192, 2
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_21
+  rotate: false
+  xy: 2, 382
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_24
+  rotate: false
+  xy: 192, 192
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_36
+  rotate: false
+  xy: 382, 2
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_45
+  rotate: false
+  xy: 2, 572
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_54
+  rotate: false
+  xy: 192, 382
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_57
+  rotate: false
+  xy: 382, 192
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_66
+  rotate: false
+  xy: 572, 2
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_00
+  rotate: false
+  xy: 762, 2
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_69
+  rotate: false
+  xy: 762, 2
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_03
+  rotate: false
+  xy: 2, 762
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_06
+  rotate: false
+  xy: 192, 572
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_18
+  rotate: false
+  xy: 382, 382
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_21
+  rotate: false
+  xy: 572, 192
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_24
+  rotate: false
+  xy: 762, 192
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_27
+  rotate: false
+  xy: 2, 952
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_30
+  rotate: false
+  xy: 192, 762
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_33
+  rotate: false
+  xy: 382, 572
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_36
+  rotate: false
+  xy: 572, 382
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_39
+  rotate: false
+  xy: 762, 382
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_45
+  rotate: false
+  xy: 2, 1142
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_48
+  rotate: false
+  xy: 192, 952
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_51
+  rotate: false
+  xy: 382, 762
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_54
+  rotate: false
+  xy: 572, 572
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_57
+  rotate: false
+  xy: 762, 572
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_60
+  rotate: false
+  xy: 2, 1332
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_63
+  rotate: false
+  xy: 192, 1142
+  size: 187, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_42
+  rotate: false
+  xy: 382, 952
+  size: 187, 186
+  orig: 187, 187
+  offset: 0, 1
+  index: -1
+BG_Coin_12
+  rotate: false
+  xy: 572, 762
+  size: 186, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_27
+  rotate: false
+  xy: 2, 1522
+  size: 186, 187
+  orig: 187, 187
+  offset: 1, 0
+  index: -1
+BG_Coin_39
+  rotate: false
+  xy: 192, 1332
+  size: 186, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_51
+  rotate: false
+  xy: 382, 1141
+  size: 186, 187
+  orig: 187, 187
+  offset: 1, 0
+  index: -1
+BG_Coin_60
+  rotate: false
+  xy: 761, 762
+  size: 186, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_09
+  rotate: true
+  xy: 572, 952
+  size: 187, 186
+  orig: 187, 187
+  offset: 1, 0
+  index: -1
+Bg_Parti_12
+  rotate: true
+  xy: 762, 952
+  size: 187, 186
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+Bg_Parti_15
+  rotate: false
+  xy: 191, 1522
+  size: 186, 187
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_09
+  rotate: false
+  xy: 571, 1141
+  size: 187, 185
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_33
+  rotate: false
+  xy: 761, 1141
+  size: 187, 185
+  orig: 187, 187
+  offset: 0, 2
+  index: -1
+BG_Coin_30
+  rotate: false
+  xy: 571, 1329
+  size: 187, 180
+  orig: 187, 187
+  offset: 0, 7
+  index: -1
+BG_Coin_63
+  rotate: false
+  xy: 761, 1329
+  size: 187, 183
+  orig: 187, 187
+  offset: 0, 4
+  index: -1
+Bg_Parti_66
+  rotate: false
+  xy: 382, 1331
+  size: 186, 186
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_42
+  rotate: true
+  xy: 571, 1512
+  size: 187, 183
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+BG_Coin_48
+  rotate: false
+  xy: 761, 1515
+  size: 187, 184
+  orig: 187, 187
+  offset: 0, 3
+  index: -1
+BG_Coin_03
+  rotate: true
+  xy: 381, 1520
+  size: 187, 185
+  orig: 187, 187
+  offset: 2, 0
+  index: -1
+BG_Coin_15
+  rotate: true
+  xy: 571, 1698
+  size: 187, 185
+  orig: 187, 187
+  offset: 0, 0
+  index: -1
+

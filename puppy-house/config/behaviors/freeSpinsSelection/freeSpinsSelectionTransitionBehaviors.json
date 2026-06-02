@@ -1,0 +1,126 @@
+[
+  {
+    "name": "fadeInDuringFreeSpinsChoice",
+    "type": "tweenOnMessage",
+    "definition": {
+      "tweenEntries": [
+        {
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+              "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}"
+            ]
+          },
+          "tweens": [
+            {
+              "name": "fadeIn",
+              "ease": "linear",
+              "duration": 0.25,
+              "to": {
+                "isVisible": true,
+                "alpha": 1
+              }
+            }
+          ]
+        },
+        {
+          "messages": {
+            "start": ["${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"]
+          },
+          "tweens": [
+            {
+              "name": "fadeOut",
+              "ease": "linear",
+              "duration": 0.25,
+              "to": {
+                "isVisible": false,
+                "alpha": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "fadeOutDuringFreeSpinsChoice",
+    "template": "fadeInDuringFreeSpinsChoice",
+    "definition": {
+      "tweenEntries": [
+        {
+          // Hide when transitioning to FreeSpinsChoice
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}"
+            ],
+            "skip": [
+              "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}"
+            ]
+          },
+          "tweens": [
+            {
+              "ease": "linear",
+              "duration": 0.25,
+              "to": {
+                "isVisible": false,
+                "alpha": 0
+              }
+            }
+          ]
+        },
+        {
+          // Show when transitioning to actual FreeSpins
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+              "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+            ]
+          },
+          "tweens": [
+            {
+              "ease": "linear",
+              "duration": 0.25,
+              "to": {
+                "isVisible": true,
+                "alpha": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "fadeOutPayoutDisplayDuringFreeSpinsChoice",
+    "template": "fadeInDuringFreeSpinsChoice",
+    "definition": {
+      "tweenEntries": [
+        {
+          // Hide when transitioning to FreeSpinsChoice
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+              "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}"
+            ],
+            "skip": [
+              "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}",
+              "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}"
+            ]
+          },
+          "tweens": [
+            {
+              "ease": "linear",
+              "duration": 0.25,
+              "to": {
+                "isVisible": false,
+                "alpha": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

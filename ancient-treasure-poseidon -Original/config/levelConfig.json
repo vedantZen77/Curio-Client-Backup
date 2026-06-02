@@ -1,0 +1,33 @@
+{
+    "inputs": {
+        "levelsPath": "config/levels/"
+    },
+    "targets": {
+        "desktop": {
+            "targetFile": "dist/config/levels/desktop/levels.json",
+            "levels": [
+                "background",
+                "base",
+                "desktop_ui"
+            ]
+        },
+        "mobile": {
+            "targetFile": "dist/config/levels/mobile/levels.json",
+            "levels": [
+                "background",
+                "base",
+                "mobile_ui"
+            ]
+        }
+    },
+    "sources": {
+        "local": [
+            "src/Zen.Slots/config/common/",
+            "config/"
+        ],
+        "release": [
+            "src/Zen.Slots/config/common/",
+            "config/"
+        ]
+    }
+}

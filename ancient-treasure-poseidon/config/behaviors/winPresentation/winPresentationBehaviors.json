@@ -1,0 +1,476 @@
+[
+    {
+        "name": "winPresentationManager",
+        "type": "winPresentationManager",
+        "definition": {
+            "defaultPostType": "postPriority",
+            "doStartMessages": [
+                "${Game.WinPresentation.Operations.DO_START_PRESENTATION}"
+            ],
+            "doCountupCompleteMessages": [
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}"
+            ],
+            "doInterruptMessages": [
+                "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                "${Zen.Slots.AutoPlayMessage.START}",
+                "${Zen.Slots.BetMessages.BET_UPDATED}",
+                "${Zen.Slots.FinancialMessage.BET_CHANGED}"
+            ],
+            "onFinishedMessages": [
+                {
+                    "code": "${Game.WinPresentation.Notifications.ON_PRESENTATION_COMPLETED}"
+                }
+            ],
+            "driverConfigs": [
+                {
+                    "name": "${Game.WinPresentation.Driver.REFRESH_LINE_CYCLE}",
+                    "type": "loopingWinCycleWinPresentationDriver"
+                },
+                {
+                    "name": "${Game.WinPresentation.Driver.BASE_NO_TRIGGER}",
+                    "type": "winSummaryWinPresentationDriver",
+                    "timers": {
+                        "${Game.GameFeature.FREE_SPINS}": {
+                            "duration": 2
+                        }
+                    },
+                    "includeTriggers": false
+                },
+                {
+                    "name": "${Game.WinPresentation.Driver.CASCADES_COMPLETE}",
+                    "type": "winCountupWinPresentationDriver",
+                    "doCountupCondition": {
+                        // Do the countup if the current feature isn't base game OR if the multiple >= 1x bet
+                        "requireAllMatches": false,
+                        "dataKeys": {
+                            "${Game.General.Data.CURRENT_FEATURE}": "!${Game.GameFeature.BASE_GAME}"
+                        },
+                        "context": {
+                            "winMultiple": ">=1"
+                        }
+                    },
+                    "awaitCountupCondition": {
+                        "dataKeys": [
+                            {
+                                "${Zen.Slots.AutoPlayData.IS_ACTIVE}": true
+                            },
+                            {
+                                "${Zen.Slots.GameServiceData.GAME_STATE}": "!${Game.GameStates.BASE_GAME}"
+                            }
+                        ]
+                    },
+                    "startCountupFromRunningWin": false,
+                    "endCountupOnRunningTotal": false
+                },
+                {
+                    "name": "${Game.WinPresentation.Driver.FEATURE_TRIGGER}",
+                    "type": "triggerCycleWinPresentationDriver",
+                    "allowInterruption": true
+                },
+                {
+                    "name": "${Game.WinPresentation.Driver.FEATURE_ACCUMULATION}",
+                    "type": "winSummaryWinPresentationDriver",
+                    "includeTriggers": false
+                }
+            ]
+        }
+    },
+    {
+        "name": "waysWinPresentation",
+        "type": "waysWinPresentation",
+        "definition": {
+            "showWinningSymbol": false,
+            "localizationKey": "Modal_WaysValue",
+            "localizationKeySingular":"Modal_WaysValue_2",
+            "textComponentName": "waysWinText",
+            "presentationDuration": 2.5,
+            "clearMessages": [
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.REMOVE_ENDED}"
+            ],
+            "displayMessage": "${Zen.Slots.WinPresentationMessage.SHOW_WAYS_PAY_INFO}"
+        }
+    },
+    {
+        "name": "winPresentationSequencer",
+        "type": "winPresentationSequencer",
+        "description": "Win Presentation sequences",
+        "definition": {
+            "symbolMatrixName": "symbolMatrix",
+            "winCycleContainerName": "winSymbolContainer",
+            "winningSymbolsContainer": "explodingSymbolsContainer"
+        }
+    },
+    {
+        "name": "bonusMatrixWinPresentationSequencer",
+        "type": "winPresentationSequencer",
+        "description": "Win Presentation sequences",
+        "definition": {
+            "symbolMatrixName": "bonusSymbolMatrix",
+            "winCycleContainerName": "winSymbolContainer"
+        }
+    },
+    {
+        "name": "winPresentationClearProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.BetMessages.BET_UPDATED}",
+                "${Zen.Slots.FinancialMessage.BET_CHANGED}"
+            ],
+            "outputs": [
+                "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                {
+                    "code": "${Zen.Slots.FinancialMessage.SET_CONSOLE_WIN_TEXT}",
+                    "parcel": {
+                        "text": 0,
+                        "delay": 0.0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "winAmountPulseOnMessage",
+        "type": "tweenOnMessage",
+        "description": "Pulses the win amount when triggered.",
+        "definition": {
+            "messages": {
+                "start": [
+                    "PulseWinAmount"
+                ]
+            },
+            "tweens": [
+                {
+                    "duration": 0.15,
+                    "from": {
+                        "transform.scale.x": 1,
+                        "transform.scale.y": 1
+                    },
+                    "to": {
+                        "transform.scale.x": 1.3,
+                        "transform.scale.y": 1.3
+                    },
+                    "options": {
+                        "bounce": true,
+                        "ease": "EASE_IN_OUT"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "destroyOnQuickStopDisabled",
+        "type": "destroyOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "messages": [
+                "${Zen.Slots.RuleSetMessages.QUICK_STOP_NOT_AVAILABLE}"
+            ]
+        }
+    },
+    {
+        "name": "winSummaryLiftDuringBigWin",
+        "type": "tweenOnMessage",
+        "description": "Lift win value only when big win first appears (ON_GENERIC_BIG_WIN_COUNTING_START). Do not re-trigger on DO_FADE_OUT/DO_FADE_OUT_IMMEDIATELY so turbo clicks do not lift repeatedly.",
+        "definition": {
+          "messages": {
+            "start": [
+              "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START"
+            ]
+          },
+          "tweens": [
+            {
+              "duration": 0.12,
+              "ease": "linear",
+              "from": {
+                "transform.position.x": 782,
+                "transform.position.y": 398
+              },
+              "to": {
+                "transform.position.x": 782,
+                "transform.position.y": 462
+              },
+              "deviceOverrides": {
+                "mobile": {
+                  "landscape": {
+                    "from": {
+                      "transform.position.x": 704,
+                      "transform.position.y": 395
+                    },
+                    "to": {
+                      "transform.position.x": 704,
+                      "transform.position.y": 446
+                    }
+                  },
+                  "portrait": {
+                    "from": {
+                      "transform.position.x": 349,
+                      "transform.position.y": 721
+                    },
+                    "to": {
+                      "transform.position.x": 378,
+                      "transform.position.y": 784.5
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+       "name": "hideWinScrimDuringBigWin",
+       "type": "tweenOnMessage",
+       "description": "Hide win scrim when bigWin appears, show it again when bigWin fades out. Ensure scrim is visible when countup starts.",
+       "definition": {
+         "tweenEntries": [
+           {
+             "messages": {
+               "start": [
+                 "${Zen.Slots.WinPresentationMessage.COUNT_UP_START}"
+               ],
+               "skip": [
+                 "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                 "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                 "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+               ]
+             },
+             "triggerConditions": {
+               "dataKeys": {
+                 "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": true
+               }
+             },
+             "tweens": [
+               {
+                 "ease": "linear",
+                 "duration": 0,
+                 "to": {
+                   "alpha": 0.75,
+                   "isVisible": true
+                 },
+                 "completeImmediately": true
+               }
+             ]
+           },
+           {
+             "messages": {
+               "start": [
+                 "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                 "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                 "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                 "${Zen.Slots.BetMessages.BET_UPDATED}",
+                 "GAME_START_ROUND"
+               ],
+               "skip": [
+                 "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                 "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                 "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                 "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+               ]
+             },
+             "triggerConditions": {
+               "dataKeys": {
+                 "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": true
+               }
+             },
+             "tweens": [
+               {
+                 "ease": "linear",
+                 "duration": 0,
+                 "to": {
+                   "alpha": 0.75,
+                   "isVisible": true
+                 },
+                 "completeImmediately": true
+               }
+             ]
+           },
+           {
+             "messages": {
+               "start": [
+                 "Config.Countup.Notifications.ON_HIT_15x",
+                 "Config.Countup.Notifications.ON_HIT_30x",
+                 "Config.Countup.Notifications.ON_HIT_60x",
+                 "Config.BigWin.Notifications.ON_BIG_WIN_INTERRUPT",
+                 "Config.BigWin.Notifications.ON_SUPER_WIN_INTERRUPT",
+                 "Config.BigWin.Notifications.ON_MAGMA_WIN_INTERRUPT",
+                 "GAME_START_ROUND"
+               ]
+             },
+             "tweens": [
+               {
+                 "ease": "linear",
+                 "duration": 0,
+                 "to": {
+                   "alpha": 0
+                 }
+               }
+             ]
+           },
+           {
+             "messages": {
+               "start": [
+                 "${Game.BigWin.Operations.DO_FADE_OUT}",
+                 "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY"
+               ]
+             },
+             "tweens": [
+               {
+                 "ease": "linear",
+                 "duration": 0,
+                 "to": {
+                   "alpha": 0.75,
+                   "isVisible": true
+                 }
+               }
+             ]
+           }
+         ]
+       }
+     },
+      {
+       "name": "hideWinSummaryContainerUntilCountUp",
+       "type": "tweenOnMessage",
+       "description": "Hide winSummaryValueContainer by default and only show it when count up starts (after symbol cascade/explosion has ended). Hide it from spin start to end and until next spin starts.",
+       "definition": {
+         "tweenEntries": [
+           {
+             "messages": {
+               "start": [
+                 "GAME_START_ROUND",
+                 "${Zen.Slots.ReelMessage.SPIN_START}",
+                 "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                 "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                 "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                 "${Zen.Slots.BetMessages.BET_UPDATED}",
+                 "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                 "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                 "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                 "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                 "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+                 "${Game.WinPresentation.Notifications.ON_PRESENTATION_COMPLETED}"
+               ]
+             },
+             "tweens": [
+               {
+                 "ease": "linear",
+                 "duration": 0,
+                 "to": {
+                   "alpha": 0,
+                   "isVisible": false
+                 },
+                 "completeImmediately": true
+               }
+             ]
+           },
+           {
+             "messages": {
+               "start": [
+                 "${Zen.Slots.WinPresentationMessage.COUNT_UP_START}"
+               ]
+             },
+             "triggerConditions": {
+               "dataKeys": {
+                 "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": true
+               }
+             },
+             "tweens": [
+               {
+                 "ease": "linear",
+                 "duration": 0,
+                 "to": {
+                   "alpha": 1,
+                   "isVisible": true
+                 },
+                 "completeImmediately": true
+               }
+             ]
+           },
+           {
+             "messages": {
+               "start": [
+                 "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                 "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_USER_INTERRUPT}"
+               ]
+             },
+             "triggerConditions": {
+               "dataKeys": {
+                 "${Zen.Slots.WinPresentationData.COUNT_UP_ACTIVE}": true
+               }
+             },
+             "tweens": [
+               {
+                 "ease": "linear",
+                 "duration": 0,
+                 "to": {
+                   "alpha": 1,
+                   "isVisible": true
+                 },
+                 "completeImmediately": true
+               }
+             ]
+           }
+         ]
+       }
+     }
+     ,
+ {
+  "name": "hideWinSummaryContainerOnFreeSpinsSummaryFlow",
+  "type": "tweenOnMessage",
+  "description": "Forces winSummaryValueContainer hidden on free spin summary screen and during transitions. Also hides when COUNT_UP_START or interrupt fires during summary (overrides other show logic).",
+  "definition": {
+    "tweenEntries": [
+      {
+        "messages": {
+          "start": [
+            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+          ]
+        },
+        "tweens": [
+          {
+            "ease": "linear",
+            "duration": 0,
+            "to": {
+              "alpha": 0,
+              "isVisible": false
+            },
+            "completeImmediately": true
+          }
+        ]
+      },
+      {
+        "messages": {
+          "start": [
+            "${Zen.Slots.WinPresentationMessage.COUNT_UP_START}",
+            "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+            "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_USER_INTERRUPT}"
+          ]
+        },
+        "triggerConditions": {
+          "dataKeys": {
+            "${Game.General.Data.FREE_SPINS_SUMMARY_ACTIVE}": true
+          }
+        },
+        "tweens": [
+          {
+            "ease": "linear",
+            "duration": 0,
+            "to": {
+              "alpha": 0,
+              "isVisible": false
+            },
+            "completeImmediately": true
+          }
+        ]
+      }
+    ]
+  }
+}
+]

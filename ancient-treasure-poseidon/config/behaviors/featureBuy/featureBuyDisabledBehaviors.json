@@ -1,0 +1,129 @@
+[
+    {
+        "name": "destroyOnFeatureBuyUnavailable",
+        "type": "destroyOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "messages": [
+                "Config.BuyFeature.Notifications.ON_FEATURE_BUY_UNAVAILABLE"
+            ]
+        }
+    },
+    {
+        // NOTE: A race condition was discovered that will show the feature buy buttons
+        // even when maxcost is 0. The race is caused by PurchaseOptionsDataProvider not
+        // being initialized until the posting of REFRESH_COMPLETE, and therefore yielding
+        // undefined for Zen.Slots.PurchaseData.MAX_ALLOWED_PURCHASE_COST, and creation
+        // conditions on featureBuyButtonContainer and featureBuyMenuContainer which
+        // sometimes evaluate before REFRESH_COMPLETE. This fix is not ideal but ensures
+        // that if the race condition is hit then a once-a-launch message will still
+        // come around after REFRESH_COMPLETE which will redo the feature buy availability
+        // condition and destroy the previously mentioned containers in the event they
+        // were erroneously created.
+        "name": "featureBuyUnavailableMessageProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.Tutorial.Operations.DO_HIDE_TUTORIAL_PANEL}"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Game.General.Data.IS_FEATURE_BUY_ALLOWED}": false
+                }
+            },
+            "outputs": [
+                "Config.BuyFeature.Notifications.ON_FEATURE_BUY_UNAVAILABLE"
+            ]
+        }
+    },
+    {
+        "name": "selection0MessageProxy",
+        "type": "messageProxy",
+        "description": "Sends the message to enable/disable the button if bet amount reaches a certain threshold",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.BetMessages.BET_UPDATED}",
+                "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                "${Zen.ClientServiceMessage.GAME_READY}",
+                "${Zen.Slots.ClientMessage.UPDATE_BALANCE}",
+                "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.PurchaseData.IS_PURCHASE_INDEX_AVAILABLE}:0": true,
+                    "${Game.General.Data.IS_FEATURE_BUY_SELECTION0_AVAILABLE}": true
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION0_BUTTON"
+                }
+            ],
+            "outputsOnFailure": [
+                {
+                    "code": "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION0_BUTTON"
+                }
+            ]
+        }
+    },
+    {
+        "name": "selection1MessageProxy",
+        "type": "messageProxy",
+        "description": "Sends the message to enable/disable the button if bet amount reaches a certain threshold",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.BetMessages.BET_UPDATED}",
+                "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                "${Zen.ClientServiceMessage.GAME_READY}",
+                "${Zen.Slots.ClientMessage.UPDATE_BALANCE}",
+                "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.PurchaseData.IS_PURCHASE_INDEX_AVAILABLE}:1": true,
+                    "${Game.General.Data.IS_FEATURE_BUY_SELECTION1_AVAILABLE}": true
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION1_BUTTON"
+                }
+            ],
+            "outputsOnFailure": [
+                {
+                    "code": "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION1_BUTTON"
+                }
+            ]
+        }
+    },
+    {
+        "name": "selection2MessageProxy",
+        "type": "messageProxy",
+        "description": "Sends the message to enable/disable the button if bet amount reaches a certain threshold",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.BetMessages.BET_UPDATED}",
+                "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                "${Zen.ClientServiceMessage.GAME_READY}",
+                "${Zen.Slots.ClientMessage.UPDATE_BALANCE}",
+                "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.PurchaseData.IS_PURCHASE_INDEX_AVAILABLE}:2": true,
+                    "${Game.General.Data.IS_FEATURE_BUY_SELECTION2_AVAILABLE}": true
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION2_BUTTON"
+                }
+            ],
+            "outputsOnFailure": [
+                {
+                    "code": "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION2_BUTTON"
+                }
+            ]
+        }
+    }
+]

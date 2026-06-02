@@ -1,0 +1,103 @@
+Secondary_Reel_Frame.png
+size: 1741, 401
+format: png
+filter: Linear, Linear
+repeat: none
+BaseColumn_Base
+  rotate: false
+  xy: 2, 2
+  size: 167, 237
+  orig: 167, 237
+  offset: 0, 0
+  index: -1
+TopRow_Block
+  rotate: false
+  xy: 2, 241
+  size: 192, 158
+  orig: 192, 158
+  offset: 0, 0
+  index: -1
+BaseColumn_FS
+  rotate: false
+  xy: 171, 2
+  size: 167, 237
+  orig: 167, 237
+  offset: 0, 0
+  index: -1
+TopRow_Block_FS
+  rotate: false
+  xy: 196, 241
+  size: 192, 158
+  orig: 192, 158
+  offset: 0, 0
+  index: -1
+TopColumn_Base
+  rotate: false
+  xy: 340, 2
+  size: 113, 229
+  orig: 113, 229
+  offset: 0, 0
+  index: -1
+TopBaseReels_Base
+  rotate: false
+  xy: 390, 233
+  size: 1349, 62
+  orig: 1349, 62
+  offset: 0, 0
+  index: -1
+TopColumn_FS
+  rotate: false
+  xy: 455, 2
+  size: 113, 229
+  orig: 113, 229
+  offset: 0, 0
+  index: -1
+TopRowLargeColumn_FS
+  rotate: false
+  xy: 570, 2
+  size: 114, 228
+  orig: 114, 228
+  offset: 0, 0
+  index: -1
+MidColumn_Base
+  rotate: false
+  xy: 686, 2
+  size: 106, 227
+  orig: 106, 227
+  offset: 0, 0
+  index: -1
+MidColumn_FS
+  rotate: false
+  xy: 794, 2
+  size: 106, 227
+  orig: 106, 227
+  offset: 0, 0
+  index: -1
+TopBaseReels_FS
+  rotate: false
+  xy: 390, 297
+  size: 1349, 62
+  orig: 1349, 62
+  offset: 0, 0
+  index: -1
+BottomBaseReels_Base
+  rotate: false
+  xy: 902, 2
+  size: 756, 63
+  orig: 756, 63
+  offset: 0, 0
+  index: -1
+Megaways_Block
+  rotate: false
+  xy: 902, 67
+  size: 602, 92
+  orig: 602, 92
+  offset: 0, 0
+  index: -1
+BottomBaseReels_FS
+  rotate: false
+  xy: 902, 161
+  size: 756, 63
+  orig: 756, 63
+  offset: 0, 0
+  index: -1

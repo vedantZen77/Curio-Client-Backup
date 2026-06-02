@@ -1,0 +1,13 @@
+[
+    {
+        "name": "winRealMoneyFadeInOut",
+        "type": "buttonFadeInOut",
+        "description": "Continually cycles the visibility of the button with disproportionate timings.",
+        "definition": {
+            "visibleDuration": 2.5,
+            "fadeOutDuration": 0.25,
+            "hiddenDuration": 5,
+            "fadeInDuration": 0.25
+        }
+    }
+]

@@ -1,0 +1,146 @@
+[
+    {
+        "name": "Mobile_Panel",
+        "type": "uiPanel",
+        "definition": {
+            "isVisible": false,
+            "interactive": true,
+            "displayComponents": [
+                "Panel_Black_Backing"
+            ],
+            "children": [
+                {
+                    "prefab": "Mobile_Panel_Title"
+                },
+                {
+                    "prefab": "Mobile_Panel_Content"
+                },
+                {
+                    "prefab": "Mobile_Panel_Accent"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Panel_Title",
+        "definition": {
+            "type": "uiLabel",
+            "text": "TITLE",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "fitToSize": true,
+            "size": {
+                "height": 32
+            },
+            "transform": {
+                "position": {
+                    "y": 46
+                }
+            },
+            "style": {
+                "fontFamily": "Helvetica",
+                "fontWeight": "bold",
+                "fontSize": "24pt",
+                "fill": "#00a55a",
+                "align": "center"
+            },
+            "components": [],
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "fitToParentWidth"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Panel_Close_Button",
+        "prefab": "Console_Button",
+        "definition": {
+            "type": "uiButton",
+            "size": {
+                "height": 74,
+                "width": 64
+            },
+            "isVisible": false,
+            "postMessages": [
+                "HIDE_CONSOLE_MENU",
+                "CLOSE_ALL_DIALOGS",
+                "ClientManager.MenuClosed"
+            ],
+            "hitSourceDisplayComponent": "spriteSettingsClose_enabledToggle",
+            "displayComponents": {
+                "enabled": "spriteSettingsClose_enabledToggle",
+                "over": "spriteSettingsClose_overToggle",
+                "down": "spriteSettingsClose_downToggle"
+            },
+            "behaviors": [
+                "positionUpperRightParent_Portrait",
+                "positionUpperRightParent_Landscape",
+                "consoleSettingsPanelVisibilityOn_Mobile",
+                "consoleSettingsPanelVisibilityOff_Mobile"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Panel_Accent",
+        "definition": {
+            "type": "uiPanel",
+            "size": {
+                "width": 180,
+                "height": 4
+            },
+            "transform": {
+                "position": {
+                    "x": 135,
+                    "y": 84
+                }
+            },
+            "displayComponents": [
+                "Panel_Menu_AccentColor"
+            ],
+            "components": [],
+            "behaviors": [
+                "centerToParentHorizontally"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Panel_Content",
+        "definition": {
+            "type": "uiPanel",
+            "interactive": true,
+            "layout": {
+                "layoutMode": "flow",
+                "flowPriority": "vertical",
+                "overflowMode": "clip",
+                "overflowXMode": "clip",
+                "overflowYMode": "auto",
+                "wrapContent": false
+            },
+            "transform": {
+                "position": {
+                    "y": 88
+                }
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "width": 600,
+                            "height": 128
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "width": 1200,
+                            "height": 128
+                        }
+                    }
+                }
+            },
+            "components": [],
+            "behaviors": [
+                "centerToParentAndGrowDown"
+            ]
+        }
+    }
+]

@@ -1,0 +1,105 @@
+[
+    {
+        "name": "ConsoleBar_FeatureContainer_Active",
+        "description": "The bar elements that show while in the feature, a child of ConsoleBar_GameScreens.",
+        "override": "replace",
+        "isVisible": false,
+        "invalidateParent": false,
+        "type": "uiPanel",
+        "size": {
+            "width": 1260,
+            "height": 54
+        },
+        "behaviors": [
+            "ConsoleBarElementsDistributor",
+            "SetIsVisible_Consolebar_Feature"
+        ],
+        "children": [
+            {
+                "name": "ConsoleBar_Left_Feature",
+                "prefab": "ConsoleBar_Left",
+                "description": "Flows content relative to the left edge of the base game console bar.",
+                "override": "replace",
+                "layout": {
+                    "layoutMode": "flow",
+                    "horizontalOrigin": "left",
+                    "verticalOrigin": "top"
+                },
+                "size": {
+                    "width": 1280,
+                    "height": 54
+                },
+                "deviceOverrides": {
+                    "mobile": {
+                        "portrait": {
+                            "size": {
+                                "height": 90
+                            }
+                        },
+                        "landscape": {
+                            "size": {
+                                "height": 66
+                            }
+                        }
+                    }
+                },
+                "behaviors": [
+                    "ConsoleElementsFadeOut",
+                    "ConsoleElementsFadeIn"
+                ],
+                "children": [
+                    {
+                        "prefab": "Menu_Spacer"
+                    },
+                    {
+                        "prefab": "Console_Sounds_Button",
+                        "margin": {
+                            "top": 0,
+                            "left": 16
+                        }
+                    },
+                    {
+                        "prefab": "Console_Credits",
+                        "margin": {
+                            "left": 60,
+                            "right": 35,
+                            "top": 13
+                        },
+                        "behaviors": [
+                            "Console_Transition_Enable",
+                            "Console_Transition_Disable"
+                        ]
+                    },
+                    {
+                        "prefab": "Console_Bet_Demo_Container",
+                        "margin": {
+                            "left": 38,
+                            "right": 25,
+                            "top": 10
+                        }
+                    },
+                    {
+                        "prefab": "Console_FreeGames_Count",
+                        "margin": {
+                            "left": 65,
+                            "right": 45,
+                            "top": 13
+                        },
+                        "displayComponents": {
+                            "enabled": "Panel_Backing",
+                            "over": "Panel_Backing",
+                            "down": "Panel_Backing"
+                        }
+                    },
+                    {
+                        "prefab": "Console_Win",
+                        "margin": {
+                            "left": 65,
+                            "top": 13
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+]

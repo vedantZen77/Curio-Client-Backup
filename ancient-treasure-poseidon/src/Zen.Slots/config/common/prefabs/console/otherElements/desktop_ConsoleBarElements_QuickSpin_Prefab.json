@@ -1,0 +1,246 @@
+[
+    {
+        "name": "Console_Quick_Spin_Button_Size",
+        "prefab": "Console_Button",
+        "abstract": true,
+        "definition": {
+            "size": {
+                "width": 36,
+                "height": 54
+            }
+        }
+    },
+    {
+        "name": "Console_Quick_Spin_Button_Fade_Container",
+        "prefab": "Console_Quick_Spin_Button_Size",
+        "description": "The parent of the quick spin button.  This gets faded in and out with the other console elements",
+        "definition": {
+            "type": "uiPanel",
+            "children": [
+                {
+                    "prefab": "Console_Quick_Spin_Button"
+                }
+            ],
+            "behaviors": [
+                "ConsoleElementsFadeOut",
+                "ConsoleElementsFadeIn"
+            ]
+        }
+    },
+    {
+        "name": "Console_Quick_Spin_Button",
+        "prefab": "Console_Quick_Spin_Button_Size",
+        "description": "The quickspin button for the console",
+        "definition": {
+            "type": "uiToggleButton",
+            "postMessages": [
+                "QUICK_SPIN_CLICKED",
+                "Analytics:QuickspinLastFromBottom"
+            ],
+            "hitSourceDisplayComponent": "spriteConsoleButtonQuickspins_enabled",
+            "displayComponents": {},
+            "children": [
+                {
+                    "name": "LightningIcons_Normal",
+                    "type": "uiPanel",
+                    "isVisible": true,
+                    "behaviors": [
+                        "LightningIcons_Normal"
+                    ],
+                    "children": [
+                        {
+                            "name": "Lightning1",
+                            "type": "uiPanel",
+                            "components": [
+                                "spriteConsoleButtonQuickspins_enabled"
+                            ],
+                            "transform": {
+                                "position": {
+                                    "x": -6,
+                                    "y": 0
+                                },
+                                "scale": {
+                                    "x": 1.0,
+                                    "y": 1.0
+                                }
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "transform": {
+                                        "position": {
+                                            "x": -12,
+                                            "y": 0
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "name": "Lightning2",
+                            "type": "uiPanel",
+                            "components": [
+                                "spriteConsoleButtonQuickspins_enabled"
+                            ],
+                            "transform": {
+                                "position": {
+                                    "x": 6,
+                                    "y": 4
+                                },
+                                "scale": {
+                                    "x": 1.0,
+                                    "y": 1.0
+                                }
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 12,
+                                            "y": 4
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "LightningIcons_Quick",
+                    "type": "uiPanel",
+                    "isVisible": false,
+                    "behaviors": [
+                        "LightningIcons_Quick"
+                    ],
+                    "children": [
+                        {
+                            "name": "Lightning1",
+                            "type": "uiPanel",
+                            "components": [
+                                "spriteConsoleButtonQuickspins_enabledToggle"
+                            ],
+                            "transform": {
+                                "position": {
+                                    "x": -6,
+                                    "y": 0
+                                },
+                                "scale": {
+                                    "x": 1.0,
+                                    "y": 1.0
+                                }
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "transform": {
+                                        "position": {
+                                            "x": -12,
+                                            "y": 0
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "name": "Lightning2",
+                            "type": "uiPanel",
+                            "components": [
+                                "spriteConsoleButtonQuickspins_enabled"
+                            ],
+                            "transform": {
+                                "position": {
+                                    "x": 6,
+                                    "y": 4
+                                },
+                                "scale": {
+                                    "x": 1.0,
+                                    "y": 1.0
+                                }
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 12,
+                                            "y": 4
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "LightningIcons_Turbo",
+                    "type": "uiPanel",
+                    "isVisible": false,
+                    "behaviors": [
+                        "LightningIcons_Turbo"
+                    ],
+                    "children": [
+                        {
+                            "name": "Lightning1",
+                            "type": "uiPanel",
+                            "components": [
+                                "spriteConsoleButtonQuickspins_enabledToggle"
+                            ],
+                            "transform": {
+                                "position": {
+                                    "x": -6,
+                                    "y": 0
+                                },
+                                "scale": {
+                                    "x": 1.0,
+                                    "y": 1.0
+                                }
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "transform": {
+                                        "position": {
+                                            "x": -12,
+                                            "y": 0
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "name": "Lightning2",
+                            "type": "uiPanel",
+                            "components": [
+                                "spriteConsoleButtonQuickspins_enabledToggle"
+                            ],
+                            "transform": {
+                                "position": {
+                                    "x": 6,
+                                    "y": 4
+                                },
+                                "scale": {
+                                    "x": 1.0,
+                                    "y": 1.0
+                                }
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 12,
+                                            "y": 4
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "behaviors": [
+                "consoleToggleButtonTransitionBehavior",
+                "consoleSpinSpeedButtonBehavior",
+                "ConsoleView_Visible_BaseFreeSpins_RealDemoFreeGames",
+                "ConsoleRuleset_QuickSpin",
+                "Console_Transition_Enable",
+                "Console_Transition_Disable"
+            ]
+        }
+    }
+]

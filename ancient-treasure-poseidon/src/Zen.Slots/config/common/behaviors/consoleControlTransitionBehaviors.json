@@ -1,0 +1,402 @@
+[
+  {
+    "name": "consoleButtonTransitionBehavior",
+    "type": "uiControlTransition",
+    "description": "Control transition behavior for console buttons",
+    "definition": {
+      "states": {
+        "enabled": {
+          "displayComponent": "enabled"
+        },
+        "disabled": {
+          "displayComponent": "enabled",
+          "alpha": 0.50
+        },
+        "over": {
+          "displayComponent": "over"
+        },
+        "down": {
+          "displayComponent": "over",
+          "scale": {
+            "x": 0.90,
+            "y": 0.90
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "consoleNoAlphaButtonTransitionBehavior",
+    "type": "uiControlTransition",
+    "description": "Control transition behavior for console buttons whose disabled state looks identical to enabled",
+    "definition": {
+      "states": {
+        "enabled": {
+          "displayComponent": "enabled"
+        },
+        "disabled": {
+          "displayComponent": "enabled"
+        },
+        "over": {
+          "displayComponent": "over"
+        },
+        "down": {
+          "displayComponent": "over",
+          "scale": {
+            "x": 0.90,
+            "y": 0.90
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "consoleToggleButtonTransitionBehavior",
+    "type": "uiControlTransition",
+    "description": "Control transition behavior for console toggle buttons",
+    "definition": {
+      "states": {
+        "enabled": {
+          "displayComponent": "enabled",
+          "labelFill": "#e8e8e8"
+        },
+        "disabled": {
+          "displayComponent": "enabled",
+          "alpha": 0.50,
+          "labelFill": "#e8e8e8"
+        },
+        "over": {
+          "displayComponent": "over",
+          "labelFill": "#ffffff"
+        },
+        "down": {
+          "displayComponent": "over",
+          "scale": {
+            "x": 0.90,
+            "y": 0.90
+          },
+          "labelFill": "#e8e8e8"
+        },
+        "enabledToggle": {
+          "displayComponent": "enabledToggle",
+          "labelFill": "#00a55a"
+        },
+        "disabledToggle": {
+          "displayComponent": "enabledToggle",
+          "alpha": 0.50,
+          "labelFill": "#00a55a"
+        },
+        "overToggle": {
+          "displayComponent": "overToggle",
+          "labelFill": "#00a55a"
+        },
+        "downToggle": {
+          "displayComponent": "overToggle",
+          "scale": {
+            "x": 0.90,
+            "y": 0.90
+          },
+          "labelFill": "#00a55a"
+        }
+      }
+    }
+  },
+  {
+    "name": "consoleMenuToggleButtonTransitionBehavior",
+    "type": "uiControlTransition",
+    "description": "Control transition behavior for console toggle buttons",
+    "definition": {
+      "states": {
+        "enabled": {
+          "displayComponent": "enabled"
+        },
+        "disabled": {
+          "displayComponent": "enabled",
+          "alpha": 0.50
+        },
+        "over": {
+          "displayComponent": "over"
+        },
+        "down": {
+          "displayComponent": "over",
+          "scale": {
+            "x": 0.90,
+            "y": 0.90
+          }
+        },
+        "enabledToggle": {
+          "displayComponent": [
+            "tab",
+            "enabledToggle"
+          ]
+        },
+        "disabledToggle": {
+          "displayComponent": "enabledToggle",
+          "alpha": 0.50
+        },
+        "overToggle": {
+          "displayComponent": [
+            "tab",
+            "overToggle"
+          ]
+        },
+        "downToggle": {
+          "displayComponent": [
+            "tab",
+            "overToggle"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "name": "consoleBetButtonTransitionBehavior",
+    "type": "uiControlTransition",
+    "description": "Control transition behavior for bet panel grid buttons",
+    "definition": {
+      "states": {
+        "enabled": {
+          "displayComponent": "enabled",
+          "labelFill": "#e8e8e8"
+        },
+        "disabled": {
+          "displayComponent": "enabled",
+          "alpha": 0.50,
+          "labelFill": "#e8e8e8"
+        },
+        "over": {
+          "displayComponent": "over",
+          "labelFill": "#ffffff"
+        },
+        "down": {
+          "displayComponent": "over",
+          "scale": {
+            "x": 0.90,
+            "y": 0.90
+          },
+          "labelFill": "#e8e8e8"
+        },
+        "enabledToggle": {
+          "displayComponent": "enabledToggle",
+          "labelFill": "#00a55a"
+        },
+        "disabledToggle": {
+          "displayComponent": "enabledToggle",
+          "alpha": 0.50,
+          "labelFill": "#00a55a"
+        },
+        "overToggle": {
+          "displayComponent": "enabledToggle",
+          "labelFill": "#00a55a"
+        },
+        "downToggle": {
+          "displayComponent": "enabledToggle",
+          "labelFill": "#00a55a"
+        }
+      }
+    }
+  },
+  {
+    "name": "consoleAutoplayButtonStartTransitionBehavior",
+    "type": "uiControlTransition",
+    "description": "Control transition behavior for the autoplay button",
+    "definition": {
+      "states": {
+        "enabled": {
+          "displayComponent": [
+            "enabled",
+            "icon"
+          ],
+          "scale": {
+            "x": 1,
+            "y": 1
+          }
+        },
+        "disabled": {
+          "displayComponent": [
+            "enabled",
+            "icon"
+          ],
+          "alpha": 0.50,
+          "scale": {
+            "x": 1,
+            "y": 1
+          }
+        },
+        "over": {
+          "displayComponent": [
+            "over",
+            "icon"
+          ],
+          "scale": {
+            "x": 1,
+            "y": 1
+          }
+        },
+        "down": {
+          "displayComponent": [
+            "over",
+            "icon"
+          ],
+          "scale": {
+            "x": 0.90,
+            "y": 0.90
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "consoleSpinButtonTransitionBehavior",
+    "type": "uiControlTransition",
+    "description": "Control transition behavior for console spin button",
+    "definition": {
+      "states": {
+        "enabled": {
+          "displayComponent": "enabled"
+        },
+        "disabled": {
+          "displayComponent": "enabled",
+          "alpha": 0.50
+        },
+        "over": {
+          "displayComponent": "enabled"
+        },
+        "down": {
+          "displayComponent": "enabled",
+          "scale": {
+            "x": 0.90,
+            "y": 0.90
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "consoleTabTransitionBehavior",
+    "type": "uiControlTransition",
+    "description": "Control transition behavior for console spin button",
+    "definition": {
+      "states": {
+        "enabled": {
+          "displayComponent": "enabled"
+        },
+        "over": {
+          "displayComponent": "enabled"
+        },
+        "down": {
+          "displayComponent": "enabled"
+        }
+      }
+    }
+  },
+  {
+    "name": "consoleSimpleToggleButtonTransitionBehavior",
+    "type": "uiControlTransition",
+    "description": "Control transition behavior for console toggle buttons",
+    "definition": {
+      "states": {
+        "enabled": {
+          "displayComponent": "enabled"
+        },
+        "disabled": {
+          "displayComponent": "enabled",
+          "alpha": 0.50
+        },
+        "over": {
+          "displayComponent": "over"
+        },
+        "down": {
+          "displayComponent": "over",
+          "scale": {
+            "x": 0.90,
+            "y": 0.90
+          }
+        },
+        "enabledToggle": {
+          "displayComponent": "enabledToggle"
+        },
+        "disabledToggle": {
+          "displayComponent": "enabledToggle",
+          "alpha": 0.50
+        },
+        "overToggle": {
+          "displayComponent": "overToggle"
+        },
+        "downToggle": {
+          "displayComponent": "overToggle",
+          "scale": {
+            "x": 0.90,
+            "y": 0.90
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Mobile_BetAutoplay_ControlTransition",
+    "type": "uiControlTransition",
+    "definition": {
+      "states": {
+        "enabled": {
+          "displayComponent": [
+            "enabled",
+            "icon"
+          ]
+        },
+        "disabled": {
+          "displayComponent": [
+            "enabled",
+            "icon"
+          ],
+          "alpha": 0.50
+        },
+        "over": {
+          "displayComponent": [
+            "over",
+            "icon"
+          ]
+        },
+        "down": {
+          "displayComponent": [
+            "over",
+            "icon"
+          ],
+          "scale": {
+            "x": 0.90,
+            "y": 0.90
+          }
+        },
+        "enabledToggle": {
+          "displayComponent": [
+            "enabled",
+            "icon"
+          ]
+        },
+        "disabledToggle": {
+          "displayComponent": [
+            "enabled",
+            "icon"
+          ],
+          "alpha": 0.50
+        },
+        "overToggle": {
+          "displayComponent": [
+            "over",
+            "icon"
+          ]
+        },
+        "downToggle": {
+          "displayComponent": [
+            "over",
+            "icon"
+          ],
+          "scale": {
+            "x": 0.90,
+            "y": 0.90
+          }
+        }
+      }
+    }
+  }
+]

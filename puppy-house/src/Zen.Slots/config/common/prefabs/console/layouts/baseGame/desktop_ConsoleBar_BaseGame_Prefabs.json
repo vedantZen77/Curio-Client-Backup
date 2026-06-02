@@ -1,0 +1,200 @@
+[
+    {
+        "name": "ConsoleBar_BaseGameContainer",
+        "description": "The bar elements that show while in base game, a child of ConsoleBar_GameScreens.",
+        "definition": {
+            "isVisible": true,
+            "invalidateParent": false,
+            "type": "uiPanel",
+            "size": {
+                "width": 1260,
+                "height": 54
+            },
+            "behaviors": [
+                "Console_BetProxy_BetClicked",
+                "Console_BetProxy_DecreaseBet",
+                "Console_BetProxy_IncreaseBet",
+                "Console_BetKeyboardOpenOnArrow",
+                "SetIsVisible_Consolebar_BaseGame",
+                "consoleKeyboardSpinController",
+                "consoleEscapeDialogStack",
+                "Console_BetKeyboardNavigateLeft",
+                "Console_BetKeyboardNavigateRight",
+                "Console_BetKeyboardNavigateUp",
+                "Console_BetKeyboardNavigateDown",
+                "Console_BetKeyboardIncrease",
+                "Console_BetKeyboardDecrease",
+                "Console_BetKeyboardConfirm",
+                "Console_EscapeCloseDialogs",
+                "Console_EscapeStack_RegisterBetPanel",
+                "Console_EscapeStack_RemoveBetPanel"
+            ],
+            "children": [
+                {
+                    "prefab": "ConsoleBar_Left_BaseGame"
+                },
+                {
+                    "prefab": "ConsoleBar_Center_BaseGame"
+                },
+                {
+                    "prefab": "ConsoleBar_CenterOverRight_BaseGame"
+                },
+                {
+                    "prefab": "ConsoleBar_Right_BaseGame"
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleBar_Left_BaseGame",
+        "prefab": "ConsoleBar_Left",
+        "description": "Flows content relative to the left edge of the base game console bar.",
+        "definition": {
+            "behaviors": [
+                "ConsoleElementsFadeOut",
+                "ConsoleElementsFadeIn"
+            ],
+            "children": [
+                {
+                    "prefab": "Menu_Spacer"
+                },
+                {
+                    "prefab": "Console_Sounds_Button",
+                    "margin": {
+                        "left": 10,
+                        "right": 10
+                    }
+                },
+                {
+                    "prefab": "Console_Quick_Spin_Button_Fade_Container",
+                    "margin": {
+                        "left": 10,
+                        "right": 10
+                    }
+                },
+                {
+                    "prefab": "Console_Credits",
+                    "margin": {
+                        "left": 10,
+                        "right": 10,
+                        "bottom": 3
+                    },
+                    "behaviors": [
+                        "Console_Transition_Enable",
+                        "Console_Transition_Disable"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleBar_Center_BaseGame",
+        "prefab": "ConsoleBar_Center",
+        "description": "Flows content relative to the center of the base game console bar.",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": -175,
+                    "y": 0
+                }
+            },
+            "behaviors": [
+                "ConsoleElementsFadeOut",
+                "ConsoleElementsFadeIn",
+                "ConsoleButterflyVisibility"
+            ],
+            "children": [
+                {
+                    "prefab": "Console_Win"
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleBar_CenterOverRight_BaseGame",
+        "prefab": "ConsoleBar_CenterOverRight",
+        "description": "Flows content relative to the center of the base game rightmost third of the console bar.",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 509,
+                    "y": 0
+                }
+            },
+            "behaviors": [
+                "ConsoleElementsFadeOut",
+                "ConsoleElementsFadeIn"
+            ],
+            "children": [
+                {
+                    "prefab": "Console_Bet_Demo_Container"
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleBar_Right_BaseGame",
+        "prefab": "ConsoleBar_Right",
+        "description": "Flows content relative to the right most edge of the base game console bar.",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": -76,
+                    "y": -35
+                }
+            },
+            "behaviors": [
+                "ConsoleElementsFadeOut",
+                "ConsoleElementsFadeIn",
+                "ConsoleButterflyVisibility"
+            ],
+            "children": [
+                {
+                    "prefab": "Console_FreeGames_Count",
+                    "margin": {
+                        "right": 15,
+                        "top": 38,
+                        "bottom": 5
+                    }
+                },
+                {
+                    "prefab": "Console_Max_Bet_Container"
+                },
+                {
+                    "prefab": "Console_AutoPick_Buttons_Container"
+                },
+                {
+                    "name": "Spin_Button_Visibility_Box",
+                    "type": "uiPanel",
+                    "autoCenterPivot": true,
+                    "size": {
+                        "width": 88,
+                        "height": 88
+                    },
+                    "margin": {
+                        "top": 9,
+                        "right": 3,
+                        "left": 3,
+                        "bottom": 26
+                    },
+                    "description": "This extra layer lets the spin button hide in responce to older game systems without disrupting newer ones.",
+                    "behaviors": [
+                        "ConsoleStates_FreeSpins_Enable",
+                        "ConsoleStates_Base_On",
+                        "ConsoleStates_FreeSpins_On",
+                        "ConsoleStates_Picks_Off",
+                        "DesktopSpinButtonSizeByConsoleState"
+                    ],
+                    "children": [
+                        {
+                            "prefab": "Console_Spin_Button"
+                        }
+                    ]
+                },
+                {
+                    "prefab": "Console_Autoplay_Buttons_Container"
+                }
+            ]
+        }
+    }
+]

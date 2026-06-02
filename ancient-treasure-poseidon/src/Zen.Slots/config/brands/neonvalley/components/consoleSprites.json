@@ -1,0 +1,305 @@
+[
+  // overrides to set the opacity on the console bar backgrounds
+  {
+    // mobile
+    "name": "Panel_InfoBar_Background",
+    "override": "merge",
+    "alpha": 0
+  },
+  {
+    // desktop
+    "name": "Console_Background",
+    "override": "merge",
+    "alpha": 0
+  },
+  {
+    "name": "Console_Menu_Item_Menu",
+    "template": "Console_Menu_Item_Home_Selected",
+    "definition": {
+      "assetName": "Btn_Menu_Back.png"
+    }
+  },
+  {
+    "name": "Outer_Console_Panel_Large",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Panel_Outer_Large.png",
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": 75,
+              "y": 25
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 87,
+                "y": 28
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 87,
+                "y": 28
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Outer_Console_Panel_Win",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Panel_Outer_Win.png",
+      "transform": {
+        "position": {
+          "x": 72,
+          "y": 25
+        },
+        "scale": {
+          "x": -1
+        }
+      }
+    }
+  },
+  {
+    "name": "Outer_Console_Panel_Small",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Panel_Outer_Small.png",
+      "transform": {
+        "position": {
+          "x": 80,
+          "y": 29
+        }
+      },
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": 80,
+              "y": 25
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 120,
+                "y": 29
+              },
+              "scale": {
+                "x": 1.2,
+                "y": 1.2
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 80,
+                "y": 27
+              },
+              "scale": {
+                "x": 1,
+                "y": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Outer_Console_Panel_Small_Bet",
+    "template": "Outer_Console_Panel_Small",
+    "definition": {
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": 108,
+              "y": 28
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 80,
+                "y": 29
+              },
+              "scale": {
+                "x": 1.2,
+                "y": 1.2
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 80,
+                "y": 27
+              },
+              "scale": {
+                "x": 1,
+                "y": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Center_Console_Panel",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Panel_Inner.png",
+      "transform": {
+        "position": {
+          "x": 76,
+          "y": 24
+        }
+      },
+      "deviceOverrides": {
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 120,
+                "y": 29.5
+              },
+              "scale": {
+                "x": 1.2,
+                "y": 1.2
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 76,
+                "y": 27.5
+              },
+              "scale": {
+                "x": 1,
+                "y": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Outer_Console_Panel_Large_Flipped",
+    "template": "Outer_Console_Panel_Large",
+    "definition": {
+      "transform": {
+        "scale": {
+          "x": -1
+        }
+      }
+    }
+  },
+  {
+    "name": "Outer_Console_Panel_Small_Flipped",
+    "template": "Outer_Console_Panel_Small",
+    "definition": {
+      "transform": {
+        "scale": {
+          "x": -1
+        }
+      },
+      "deviceOverrides": {
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 120,
+                "y": 29
+              },
+              "scale": {
+                "x": -1.2,
+                "y": 1.2
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 80,
+                "y": 27
+              },
+              "scale": {
+                "x": -1,
+                "y": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Icon_Autoplay_Enabled",
+    "override": "merge",
+    "transform": {
+      "position": {
+        "x": 39,
+        "y": 20
+      }
+    }
+  },
+  {
+    "name": "Button_WinRealMoney",
+    "override": "merge",
+    "top": 0,
+    "right": 24,
+    "bottom": 0,
+    "left": 24,
+    "deviceOverrides": {
+      "mobile": {
+        "transform": {
+          "position": {
+            "x": 180
+          },
+          "scale": {
+            "x": -1
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Button_WinRealMoney_Over",
+    "override": "merge",
+    "top": 0,
+    "right": 24,
+    "bottom": 0,
+    "left": 24,
+    "deviceOverrides": {
+      "mobile": {
+        "transform": {
+          "position": {
+            "x": 180
+          },
+          "scale": {
+            "x": -1
+          }
+        }
+      }
+    }
+  }
+]

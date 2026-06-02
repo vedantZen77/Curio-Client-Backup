@@ -1,0 +1,237 @@
+Secondary_LVLMeter.png
+size: 1884, 958
+format: png
+filter: Linear, Linear
+repeat: none
+Coin
+  rotate: false
+  xy: 1, 1
+  size: 614, 604
+  orig: 614, 604
+  offset: 0, 0
+  index: -1
+LVLMeterBG
+  rotate: false
+  xy: 1, 607
+  size: 1307, 193
+  orig: 1307, 193
+  offset: 0, 0
+  index: -1
+CoinDeact
+  rotate: false
+  xy: 617, 1
+  size: 614, 604
+  orig: 614, 604
+  offset: 0, 0
+  index: -1
+FX1_00
+  rotate: false
+  xy: 1, 802
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_01
+  rotate: false
+  xy: 158, 802
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_02
+  rotate: false
+  xy: 315, 802
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_03
+  rotate: false
+  xy: 472, 802
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_04
+  rotate: false
+  xy: 629, 802
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_05
+  rotate: false
+  xy: 786, 802
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_06
+  rotate: false
+  xy: 943, 802
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_07
+  rotate: false
+  xy: 1100, 802
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_08
+  rotate: false
+  xy: 1257, 802
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_09
+  rotate: false
+  xy: 1414, 1
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_10
+  rotate: false
+  xy: 1233, 1
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_11
+  rotate: false
+  xy: 1571, 1
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_12
+  rotate: false
+  xy: 1728, 1
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_13
+  rotate: false
+  xy: 1233, 158
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_14
+  rotate: false
+  xy: 1233, 315
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_15
+  rotate: false
+  xy: 1310, 472
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_16
+  rotate: false
+  xy: 1310, 629
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_17
+  rotate: false
+  xy: 1414, 786
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_18
+  rotate: false
+  xy: 1390, 158
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_19
+  rotate: false
+  xy: 1390, 315
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_20
+  rotate: false
+  xy: 1467, 472
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_21
+  rotate: false
+  xy: 1467, 629
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_22
+  rotate: false
+  xy: 1571, 786
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_23
+  rotate: false
+  xy: 1728, 158
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_24
+  rotate: false
+  xy: 1547, 315
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_25
+  rotate: false
+  xy: 1547, 158
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_26
+  rotate: false
+  xy: 1728, 315
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_27
+  rotate: false
+  xy: 1728, 472
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_28
+  rotate: false
+  xy: 1624, 629
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+FX1_29
+  rotate: false
+  xy: 1728, 786
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+

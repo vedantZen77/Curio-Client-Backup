@@ -1,0 +1,662 @@
+[
+    // ===== External meter tower =====
+    {
+        "name": "jackpotMeterExternalContainer",
+        "description": "Main container for both jackpot meters",
+        "definition": {
+            "behaviors": [
+                "jackpotSecondaryDynamicLoader",
+                "pickBonusOrientationConverter",
+                "staticJackpotAttractTimer",
+                "jackpotMeterAttractTimerTimeline",
+                "jackpotMeterAttractCollectTimeline",
+                "fadeOutDuringFreeSpinsSummary",
+                "winHistorySelector",
+                "pokerStarsJackpotPositionController"
+            ],
+            "children": [
+                {
+                    "prefab": "jackpotMeter_Tier_0_Container"
+                },
+                {
+                    "prefab": "jackpotMeter_Tier_1_Container"
+                },
+                {
+                    "prefab": "jackpotMeter_Tier_2_Container"
+                },
+                {
+                    "prefab": "jackpotMeter_Tier_3_Container"
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 192,
+                            "y": 218
+                        },
+                        "scale": {
+                            "x": 0.9,
+                            "y": 0.9
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 170,
+                                "y": 265
+                            },
+                            "scale": {
+                                "x": 0.8,
+                                "y": 0.8
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 482,
+                                "y": 240
+                            },
+                            "scale": {
+                                "x": 0.7,
+                                "y": 0.75
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    // ===== Tier containers =====
+    {
+        "name": "jackpotMeter_Tier_0_Container",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": -28,
+                            "y": -120
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": -136
+                            },
+                            "scale": {
+                                "x": 1.1,
+                                "y": 1.1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": -190
+                            },
+                            "scale": {
+                                "x": 1.1,
+                                "y": 1.1
+                            }
+                        }
+                    }
+                }
+            },
+            "components": [
+                // A custom component to fit the new JM_GFX
+                "jackpotMeter_Tier_0_BK_Custom"
+            ],
+            "children": [
+                {
+                    "name": "Jackpot_Tier0_FG_Container",
+                    "components": [
+                        "jackpotMeter_Tier_0_FG"
+                    ],
+                    "children": [
+                        {
+                            "name": "tier0PipsContainer",
+                            "assetDependencies": [
+                                "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                            ],
+                            "components": [
+                                "pickBonus_Tier_0_Pips"
+                            ]
+                        },
+                        {
+                            // Tier 0 Particle Container
+                            "name": "tier0ParticleContainer",
+                            "assetDependencies": [
+                                "${Game.AssetSetNames.PARTICLES}"
+                            ],
+                            "children": [
+                                {
+                                    // Meter Particle
+                                    "name": "tier0Particles",
+                                    "creationConditions": {
+                                        "dataKeys": {
+                                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false,
+                                            "${Game.General.Data.IS_PROGRESSIVE}": false
+                                        }
+                                    },
+                                    "components": [
+                                        "particlesMeter_Tier0",
+                                        "particleBetUpdate_Tier0"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Jackpot_Tier0_Value_Container",
+                    "components": [
+                        "jackpotMeter_Static_Value_Tier_0"
+                    ],
+                    "children": [
+                        {
+                            "prefab": "odometer_Tier_0"
+                        },
+                        {
+                            "prefab": "winHistoryContainer_Tier0"
+                        }
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": -5.5,
+                                    "y": -29
+                                },
+                                "scale": {
+                                    "x": 0.75,
+                                    "y": 0.9
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -2.5,
+                                        "y": -31.5
+                                    },
+                                    "scale": {
+                                        "x": 0.75,
+                                        "y": 0.9
+                                    }
+                                }
+                            },
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": -2.5,
+                                        "y": -31.5
+                                    },
+                                    "scale": {
+                                        "x": 0.75,
+                                        "y": 0.9
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "behaviors": [
+                "jackpotTweenT0Behavior"
+            ]
+        }
+    },
+    {
+        "name": "jackpotMeter_Tier_1_Container",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": -27.5,
+                            "y": -25
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": -33
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": -88
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    }
+                }
+            },
+            "components": [
+                "jackpotMeter_Tier_1_BK"
+            ],
+            "children": [
+                {
+                    "name": "Jackpot_Tier1_Value_Container",
+                    "components": [
+                        "jackpotMeter_Static_Value_Tier_1"
+                    ],
+                    "children": [
+                        {
+                            "prefab": "odometer_Tier_1"
+                        },
+                        {
+                            "prefab": "winHistoryContainer_Tier1"
+                        }
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": 3
+                                },
+                                "scale": {
+                                    "x": 0.75,
+                                    "y": 0.75
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -4,
+                                        "y": 5
+                                    },
+                                    "scale": {
+                                        "x": 0.8,
+                                        "y": 0.9
+                                    }
+                                }
+                            },
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": -4,
+                                        "y": 5
+                                    },
+                                    "scale": {
+                                        "x": 0.8,
+                                        "y": 0.9
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "Jackpot_Tier1_FG_Container",
+                    "components": [
+                        "jackpotMeter_Tier_1_FG"
+                    ],
+                    "children": [
+                        {
+                            "name": "tier1PipsContainer",
+                            "assetDependencies": [
+                                "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                            ],
+                            "components": [
+                                "pickBonus_Tier_1_Pips"
+                            ]
+                        },
+                        {
+                            // Tier 1 Particle Container
+                            "name": "tier1ParticleContainer",
+                            "assetDependencies": [
+                                "${Game.AssetSetNames.PARTICLES}"
+                            ],
+                            "children": [
+                                {
+                                    // Meter Particle
+                                    "name": "tier1Particles",
+                                    "creationConditions": {
+                                        "dataKeys": {
+                                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false,
+                                            "${Game.General.Data.IS_PROGRESSIVE}": false
+                                        }
+                                    },
+                                    "components": [
+                                        "particlesMeter_Tier1",
+                                        "particleBetUpdate_Tier1"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "behaviors": [
+                "jackpotTweenT1Behavior"
+            ]
+        }
+    },
+    {
+        "name": "jackpotMeter_Tier_2_Container",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": -24.5,
+                            "y": 87
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": 77
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": 26
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    }
+                }
+            },
+            "components": [
+                "jackpotMeter_Tier_2_BK"
+            ],
+            "children": [
+                {
+                    "name": "Jackpot_Tier2_Value_Container",
+                    "components": [
+                        "jackpotMeter_Static_Value_Tier_2"
+                    ],
+                    "children": [
+                        {
+                            "prefab": "odometer_Tier_2"
+                        },
+                        {
+                            "prefab": "winHistoryContainer_Tier2"
+                        }
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": 3
+                                },
+                                "scale": {
+                                    "x": 0.75,
+                                    "y": 0.75
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "y": 5.5
+                                    },
+                                    "scale": {
+                                        "x": 0.8,
+                                        "y": 0.9
+                                    }
+                                }
+                            },
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": -2.5,
+                                        "y": 2.5
+                                    },
+                                    "scale": {
+                                        "x": 0.8,
+                                        "y": 0.8
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "Jackpot_Tier2_FG_Container",
+                    "components": [
+                        "jackpotMeter_Tier_2_FG"
+                    ],
+                    "children": [
+                        {
+                            "name": "tier2PipsContainer",
+                            "assetDependencies": [
+                                "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                            ],
+                            "components": [
+                                "pickBonus_Tier_2_Pips"
+                            ]
+                        },
+                        {
+                            // Tier 2 Particle Container
+                            "name": "tier2ParticleContainer",
+                            "assetDependencies": [
+                                "${Game.AssetSetNames.PARTICLES}"
+                            ],
+                            "children": [
+                                {
+                                    // Meter Particle
+                                    "name": "tier2Particles",
+                                    "creationConditions": {
+                                        "dataKeys": {
+                                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false,
+                                            "${Game.General.Data.IS_PROGRESSIVE}": false
+                                        }
+                                    },
+                                    "components": [
+                                        "particlesMeter_Tier2",
+                                        "particleBetUpdate_Tier2"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "behaviors": [
+                "jackpotTweenT2Behavior"
+            ]
+        }
+    },
+    {
+        "name": "jackpotMeter_Tier_3_Container",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": -24.5,
+                            "y": 198
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": 185
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": 140
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    }
+                }
+            },
+            "components": [
+                "jackpotMeter_Tier_3_BK"
+            ],
+            "children": [
+                {
+                    "name": "Jackpot_Tier3_Value_Container",
+                    "components": [
+                        "jackpotMeter_Static_Value_Tier_3"
+                    ],
+                    "children": [
+                        {
+                            "prefab": "odometer_Tier_3"
+                        },
+                        {
+                            "prefab": "winHistoryContainer_Tier3"
+                        }
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": 3
+                                },
+                                "scale": {
+                                    "x": 0.75,
+                                    "y": 0.75
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -3.5,
+                                        "y": 1.5
+                                    },
+                                    "scale": {
+                                        "x": 0.8,
+                                        "y": 0.8
+                                    }
+                                }
+                            },
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": -8,
+                                        "y": 3
+                                    },
+                                    "scale": {
+                                        "x": 0.8,
+                                        "y": 0.8
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "Jackpot_Tier3_FG_Container",
+                    "components": [
+                        "jackpotMeter_Tier_3_FG"
+                    ],
+                    "children": [
+                        {
+                            "name": "tier3PipsContainer",
+                            "assetDependencies": [
+                                "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                            ],
+                            "components": [
+                                "pickBonus_Tier_3_Pips"
+                            ]
+                        },
+                        {
+                            // Tier 3 Particle Container
+                            "name": "tier3ParticleContainer",
+                            "assetDependencies": [
+                                "${Game.AssetSetNames.PARTICLES}"
+                            ],
+                            "children": [
+                                {
+                                    // Meter Particle
+                                    "name": "tier3Particles",
+                                    "creationConditions": {
+                                        "dataKeys": {
+                                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false,
+                                            "${Game.General.Data.IS_PROGRESSIVE}": false
+                                        }
+                                    },
+                                    "components": [
+                                        "particlesMeter_Tier3",
+                                        "particleBetUpdate_Tier3"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "behaviors": [
+                "jackpotTweenT3Behavior"
+            ]
+        }
+    }
+]

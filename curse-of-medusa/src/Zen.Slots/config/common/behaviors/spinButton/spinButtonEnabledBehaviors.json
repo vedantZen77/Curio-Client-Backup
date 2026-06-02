@@ -1,0 +1,27 @@
+[
+    {
+        "name": "SetIsEnabled_SpinButton",
+        "type": "changePropertiesOnMessage",
+        "description": "Sets isEnabled property on owner when messages are received.  Used to hide the spin button in the hidden state.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "DISABLE_SPIN_BUTTON"
+                    ],
+                    "properties": {
+                        "isEnabled": false
+                    }
+                },
+                {
+                    "messages": [
+                        "ENABLE_SPIN_BUTTON"
+                    ],
+                    "properties": {
+                        "isEnabled": true
+                    }
+                }
+            ]
+        }
+    }
+]

@@ -1,0 +1,37 @@
+[
+    {
+        "name": "baseBG_SpriteSize",
+        "type": "changePropertiesOnMessage",
+        "description": "Controls the area that covers the game allowing the player to dismiss the summary",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED"
+                    ],
+                    "properties": {
+                        "assetName": "Base_BG.png"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "foregroundCoralScaleController",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED"
+                    ],
+                    "properties": {
+                        "assetName": "Base_FG.png",
+                        "transform.scale.x": 4,
+                        "transform.scale.y": 4
+                    }
+                }
+            ]
+        }
+    }
+]

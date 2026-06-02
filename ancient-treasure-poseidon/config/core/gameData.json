@@ -1,0 +1,57 @@
+{
+    "winPresentation": {
+        "symbolMatrixName": "symbolMatrix",
+        "bigWinMultiplier": 15
+    },
+    "consoleEnabledGameStates": [
+        "${Zen.Slots.GameStates.BASE_GAME}",
+        "${Zen.Slots.GameStates.FREE_SPINS_COMPLETE}",
+        "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}",
+        "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME}"
+    ],
+    "baseGameRoundGameStates": [
+        "${Zen.Slots.GameStates.BASE_GAME}",
+        "${Zen.Slots.GameStates.FREE_SPINS_COMPLETE}",
+        "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}",
+        "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME}"
+    ],
+    "newBetGameStates": [
+        "${Zen.Slots.GameStates.BASE_GAME}",
+        "${Zen.Slots.GameStates.FREE_SPINS_COMPLETE}",
+        "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}",
+        "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME}"
+    ],
+    "betBoundsCheckGameStates": [
+        "${Zen.Slots.GameStates.BASE_GAME}",
+        "${Zen.Slots.GameStates.FREE_SPINS_COMPLETE}",
+        "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}",
+        "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME}"
+    ],
+    "reelSetOverrides": "DummyReels",
+    "retriggerSymbolContainer": "bonusReelRetriggerContainer",
+    "timings": {
+        "freeGameOfferCompleteDelay": 1.5,
+        "winHoldTime": 1.0,
+        "bigWinHoldTime": 3.0,
+        "nonWinHoldTime": 0.5,
+        "freeSpinsWinHoldTime": 1.5,
+        "freeSpinsNonWinHoldTime": 0.75,
+        "spinTimePadding": 2.45,
+        "quickSpinTimePadding": 0.5,
+        "turboSpinTimePadding": 0.1,
+        "delayBeforeInitialWinPresentation": 0,
+        "delayBeforeCascadeWinPresentation": 0.5,
+        "delayBeforeFinalCascadeCountup": 0.5,
+        "triggerPresentationDuration": 2,
+        "delayBeforeRetrigger": 0.5,
+        "transitionToBaseDelay": 1,
+        "transitionFromPickBonusDelay": 1,
+        "summaryTextDelay": 2,
+        "delayBeforeJackpot": 0.5
+    },
+    "purchaseFeatureActionsByIndex": [
+        "FreeSpinsStandardBuy",
+        "FreeSpinsEnhancedBuy",
+        "JackpotPickBuy"
+    ]
+}

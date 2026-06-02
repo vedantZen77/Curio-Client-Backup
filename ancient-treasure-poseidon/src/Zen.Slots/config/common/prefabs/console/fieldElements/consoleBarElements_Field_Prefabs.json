@@ -1,0 +1,133 @@
+[
+    {
+        "name": "Console_Title_Value_Container",
+        "description": "Field Container used to make specific field elements such as bet, credits and win.",
+        "definition": {
+            "type": "uiPanel",
+            "size": {
+                "width": 148,
+                "height": 54
+            },
+            "margin": {
+                "top": 3,
+                "bottom": 5
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "width": 148,
+                            "height": 66
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "width": 168,
+                            "height": 66
+                        }
+                    }
+                }
+            },
+            "components": [],
+            "children": [
+                {
+                    "prefab": "Consolebar_Field_Title_Lable"
+                },
+                {
+                    "prefab": "Consolebar_Field_Value_Lable"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Title_Value_Clickable_Container",
+        "prefab": "Console_Title_Value_Container",
+        "description": "Clickable field container that acts as a button.",
+        "definition": {
+            "type": "uiButton"
+        }
+    },
+    {
+        "name": "Consolebar_Field_Title_Lable",
+        "prefab": "Console_Title_Label",
+        "description": "The title of a console bar field.",
+        "definition": {
+            "text": "ConsoleBar_Lbl_Credits",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#969696",
+                "fontSize": "21pt"
+            },
+            "size": {
+                "width": 148,
+                "height": 15
+            },
+            "margin": {
+                "top": 5
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "margin": {
+                            "top": 0
+                        },
+                        "size": {
+                            "width": 148,
+                            "height": 22
+                        }
+                    },
+                    "landscape": {
+                        "margin": {
+                            "top": 0
+                        },
+                        "size": {
+                            "width": 168,
+                            "height": 27
+                        }
+                    }
+                }
+            },
+            "components": []
+        }
+    },
+    {
+        "name": "Consolebar_Field_Value_Lable",
+        "prefab": "Console_Value_Label",
+        "description": "The value of a console bar field.",
+        "definition": {
+            "text": "0",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#e8e8e8",
+                "fontSize": "24pt"
+            },
+            "size": {
+                "width": 148,
+                "height": 26
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "margin": {
+                            "top": 0
+                        },
+                        "size": {
+                            "width": 148,
+                            "height": 28
+                        }
+                    },
+                    "landscape": {
+                        "margin": {
+                            "top": -3
+                        },
+                        "size": {
+                            "width": 168,
+                            "height": 38
+                        }
+                    }
+                }
+            },
+            "components": []
+        }
+    }
+]

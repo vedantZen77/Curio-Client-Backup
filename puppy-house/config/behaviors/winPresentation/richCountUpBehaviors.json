@@ -1,0 +1,721 @@
+[
+    {
+        // The countup controller for the feature summary screen.
+        "name": "summaryCountupBehavior",
+        "type": "richCountup",
+        "definition": {
+            "minCountupRate": 2,
+            "maxCountupRate": 50,
+            "maxRandomValueOffset": 10,
+            "holdDuration": 0.75,
+            "triggerCode": "${Game.Countup.Operations.DO_START_SUMMARY_COUNTUP}",
+            "tiers": [
+                {
+                    "multipleThreshold": 0
+                },
+                {
+                    "multipleThreshold": 500
+                }
+            ],
+            "startMessages": [
+                {
+                    "code": "Config.WinPresentation.Notifications.CountUpStarted",
+                    "postType": "postPriority"
+                }
+            ],
+            "endMessages": [
+                {
+                    "code": "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}",
+                    "postType": "postPriority"
+                }
+            ],
+            "lingerCompleteMessages": [
+                {
+                    "code": "${Game.Countup.Notifications.ON_LINGER_COMPLETED}",
+                    "postType": "postPriority"
+                }
+            ],
+            "interruptCodes": [
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_INTERRUPTED}",
+                "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                "${Zen.Slots.BetMessages.BET_UPDATED}"
+            ],
+            "tween": {
+                "ease": "linear"
+            },
+            "showCurrencySymbol": false,
+            "holdTime": 0.25,
+            "defaultLingerTime": 1.5,
+            "interruptLingerTime": 1.5,
+            "allowLingerInterrupt": false,
+            "earlyStartFactor": 0.5,
+            "lingerSkipMessageMap": {
+                "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}": 0.4,
+                "GAME_START_ROUND": 0.4
+            },
+            "textComponents": [
+                "featureSummaryWinValueFS"
+            ],
+            "componentTextScale": {
+                "featureSummaryWinValueFS": {
+                    "tween": {
+                        "ease": "linear"
+                    },
+                    "endBounceScaleMultiplier": 1.2,
+                    "endBounceDuration": 0.14,
+                    "bounceCount": 1,
+                    "interruptBounceCount": 1
+                }
+            }
+        }
+    },
+    {
+        // An override of the controller for the feature summary screen which controls the main game countup.
+        // This targets a different text component, uses a different trigger message, and includes standard countup tiers.
+        // This allows the summary countups to avoid all of the standard triggers associated with win countup tiers (e.g. big win).
+        "name": "mainWinCountUpBehavior",
+        "type": "richCountup",
+        "template": "summaryCountupBehavior",
+        "definition": {
+            "minCountupRate": 2,
+            "maxCountupRate": 3.5,
+            "holdDuration": 0,
+            "holdTime": 0,
+            "defaultLingerTime": 1.5,
+            "tiers": [
+                {
+                    "multipleThreshold": 0,
+                    "lingerCompleteMessages": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_GENERIC_BASIC_WIN_LINGER_COMPLETE",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "messagesOnStart": [
+                        {
+                            "code": "Config.Countup.Notifications.ON_COUNTUP_START_1x",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "messagesOnHit": [
+                        {
+                            "code": "Config.Countup.Notifications.ON_HIT_1x",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "lingerCompleteMessages": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_GENERIC_BASIC_WIN_LINGER_COMPLETE",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "multipleThreshold": 1.0001
+                },
+                {
+                    "messagesOnStart": [
+                        {
+                            "code": "Config.Countup.Notifications.ON_COUNTUP_START_3x",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "lingerCompleteMessages": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_GENERIC_BASIC_WIN_LINGER_COMPLETE",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "multipleThreshold": 3
+                },
+                {
+                    "isVirtual": true,
+                    "messagesOnHit": [
+                        {
+                            "code": "Config.Countup.Notifications.ON_HIT_5x",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "multipleThreshold": 5
+                },
+                {
+                    "messagesOnStart": [
+                        {
+                            "code": "Config.Countup.Notifications.ON_COUNTUP_START_7x",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "lingerCompleteMessages": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_GENERIC_BASIC_WIN_LINGER_COMPLETE",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "multipleThreshold": 7
+                },
+                {
+                    "isVirtual": true,
+                    "messagesOnHit": [
+                        {
+                            "code": "Config.Countup.Notifications.ON_HIT_10x",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "multipleThreshold": 10
+                },
+                {
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.BIG_WIN}",
+                        "${Game.AssetSetNames.PARTICLES}",
+                        "${Game.AssetSetNames.BASE_SECONDARY_PREREQ}"
+                    ],
+                    "earlyStartFactor": 0.75,
+                    "messagesOnStart": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "messagesOnHit": [
+                        {
+                            "code": "Config.Countup.Notifications.ON_HIT_15x",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "messagesOnHitViaInterrupt": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_BIG_WIN_INTERRUPT",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "countingCompleteMessages": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "multipleThreshold": 15
+                },
+                {
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.BIG_WIN}",
+                        "${Game.AssetSetNames.PARTICLES}",
+                        "${Game.AssetSetNames.BASE_SECONDARY_PREREQ}"
+                    ],
+                    "messagesOnStart": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "messagesOnHit": [
+                        {
+                            "code": "Config.Countup.Notifications.ON_HIT_30x",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "messagesOnHitViaInterrupt": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_SUPER_WIN_INTERRUPT",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "countingCompleteMessages": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "multipleThreshold": 30,
+                    "maxCountupRate": 6.25
+                },
+                {
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.BIG_WIN}",
+                        "${Game.AssetSetNames.PARTICLES}",
+                        "${Game.AssetSetNames.BASE_SECONDARY_PREREQ}"
+                    ],
+                    "messagesOnStart": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "messagesOnHit": [
+                        {
+                            "code": "Config.Countup.Notifications.ON_HIT_60x",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "messagesOnHitViaInterrupt": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_MASSIVE_WIN_INTERRUPT",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "countingCompleteMessages": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "multipleThreshold": 60,
+                    "maxCountupRate": 20
+                },
+                {
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.BIG_WIN}",
+                        "${Game.AssetSetNames.PARTICLES}",
+                        "${Game.AssetSetNames.BASE_SECONDARY_PREREQ}"
+                    ],
+                    "messagesOnStart": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "messagesOnHit": [
+                        {
+                            "code": "Config.Countup.Notifications.ON_HIT_90x",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "messagesOnHitViaInterrupt": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_EPIC_WIN_INTERRUPT",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "countingCompleteMessages": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE",
+                            "postType": "postPriority"
+                        }
+                    ],
+                    "multipleThreshold": 100,
+                    "maxCountupRate": 50
+                },
+                {
+                    "isVirtual": true,
+                    "multipleThreshold": 200,
+                    "maxCountupRate": 100
+                }
+            ],
+            "triggerCode": "${Zen.Slots.WinPresentationMessage.COUNT_UP_START}",
+            "textComponents": [
+                "winSummaryValue"
+            ],
+            "componentTextScale": {
+                "winSummaryValue": {
+                    "tween": {
+                        "ease": "linear"
+                    },
+                    "endBounceScaleMultiplier": 1.2,
+                    "endBounceDuration": 0.14,
+                    "bounceCount": 1,
+                    "interruptBounceCount": 1
+                }
+            }
+        }
+    },
+    {
+        // Notifies when a countup finishes lingers which didn't trigger big win effects
+        "name": "basicWinCountupCompleteConverter",
+        "type": "messageConverter",
+        "definition": {
+            "inputCodes": [
+                "${Game.Countup.Notifications.ON_LINGER_COMPLETED}"
+            ],
+            "messageStates": [
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "${Zen.Slots.WinPresentationMessage.COUNT_UP_START}"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.BigWin.Notifications.ON_GENERIC_BASIC_WIN_LINGER_COMPLETE",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "codes": [
+                        "Config.Countup.Notifications.ON_HIT_15x",
+                        "Config.BigWin.Notifications.ON_BIG_WIN_INTERRUPT",
+                        "Config.BigWin.Notifications.ON_SUPER_WIN_INTERRUPT",
+                        "Config.BigWin.Notifications.ON_MASSIVE_WIN_INTERRUPT",
+                        "Config.BigWin.Notifications.ON_EPIC_WIN_INTERRUPT"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        // Tweens for hiding and showing the countup over the reels.
+        "name": "winCountupTweens",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    // Always fade in when the count-up starts.
+                    "messages": {
+                        "start": [
+                            "${Zen.Slots.WinPresentationMessage.COUNT_UP_START}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "autoRun": false,
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1.0,
+                                "isVisible": true
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    // 1st message: fade out after the configured linger time if the highest tier wasn't a big win.
+                    // 2nd message: wait until we're told the big win should fade out to fade out the countup value.
+                    // Only fade out if countup is not active (to prevent hiding during tier transitions)
+                    "messages": {
+                        "start": [
+                            "FinancialMessage.BetChanged",
+                            "Config.BigWin.Notifications.ON_GENERIC_BASIC_WIN_LINGER_COMPLETE"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.WinPresentationData.COUNT_UP_ACTIVE}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.15,
+                            "options": {
+                                "delay": 0.25
+                            },
+                            "to": {
+                                "alpha": 0.0
+                            }
+                        }
+                    ]
+                },
+                {
+                    // Fade out when big win fades out, but only if countup is not active
+                    // This prevents hiding the countup during tier transitions (e.g., 15x to 30x)
+                    "messages": {
+                        "start": [
+                            "${Game.BigWin.Operations.DO_FADE_OUT}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.WinPresentationData.COUNT_UP_ACTIVE}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.15,
+                            "options": {
+                                "delay": 0.25
+                            },
+                            "to": {
+                                "alpha": 0.0
+                            }
+                        }
+                    ]
+                },
+                {
+                    // Show win value when interrupting during big win counting (quick stop)
+                    "messages": {
+                        "start": [
+                            "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1.0,
+                                "isVisible": true
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    // Hide win value when big win fades out immediately (user closes presentation after viewing summary)
+                    "messages": {
+                        "start": [
+                            "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.WinPresentationData.COUNT_UP_ACTIVE}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0.0,
+                                "isVisible": false
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    // Hide win value when win presentation is cleared (user closes the presentation)
+                    "messages": {
+                        "start": [
+                            "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.WinPresentationData.COUNT_UP_ACTIVE}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0.0,
+                                "isVisible": false
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "setFreeSpinsTotalWinTextOnMessage",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Zen.Slots.FinancialMessage.SET_FREE_SPINS_TOTAL_WIN_TEXT}"
+                    ],
+                    "getPropertiesFromParcel": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "tweenFreeSpinsTotalWinText",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        // Tween in the total win text when first entering free spins if there are winnings.
+                        "start": [
+                            "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS",
+                            "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.TOTAL_WIN_MULTIPLE}": ">0",
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.FREE_SPINS_STARTED}",
+                                "${Game.GameStates.FREE_SPINS}",
+                                "${Game.GameStates.FREE_SPINS_COMPLETE}",
+                                "${Game.GameStates.BONUS_STARTED_FREE_SPINS}",
+                                "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS}",
+                                "${Game.GameStates.SUPER_FREE_SPINS_STARTED}",
+                                "${Game.GameStates.SUPER_FREE_SPINS}",
+                                "${Game.GameStates.SUPER_FREE_SPINS_COMPLETE}",
+                                "${Game.GameStates.MAX_FREE_SPINS_STARTED}",
+                                "${Game.GameStates.MAX_FREE_SPINS}",
+                                "${Game.GameStates.MAX_FREE_SPINS_COMPLETE}"
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "autoRun": false,
+                            "ease": "linear",
+                            "duration": 0.5,
+                            "from": {
+                                "isVisible": true,
+                                "isActive": true,
+                                "alpha": 0
+                            },
+                            "to": {
+                                "isVisible": true,
+                                "isActive": true,
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        // Snap the total win text to visible when refreshing into free spins if there are winnings.
+                        "skip": [
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.TOTAL_WIN_MULTIPLE}": ">0",
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.FREE_SPINS_STARTED}",
+                                "${Game.GameStates.FREE_SPINS}",
+                                "${Game.GameStates.FREE_SPINS_COMPLETE}",
+                                "${Game.GameStates.BONUS_STARTED_FREE_SPINS}",
+                                "${Game.GameStates.SUPER_FREE_SPINS_STARTED}",
+                                "${Game.GameStates.SUPER_FREE_SPINS}",
+                                "${Game.GameStates.SUPER_FREE_SPINS_COMPLETE}",
+                                "${Game.GameStates.MAX_FREE_SPINS_STARTED}",
+                                "${Game.GameStates.MAX_FREE_SPINS}",
+                                "${Game.GameStates.MAX_FREE_SPINS_COMPLETE}"
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "autoRun": false,
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "isVisible": true,
+                                "isActive": true,
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    // Snap the total win text to visible when starting a countup in free spins.
+                    "messages": {
+                        "start": [
+                            "${Zen.Slots.FinancialMessage.SET_FREE_SPINS_TOTAL_WIN_TEXT}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.FREE_SPINS}",
+                                "${Game.GameStates.FREE_SPINS_COMPLETE}",
+                                "${Game.GameStates.BONUS_STARTED_FREE_SPINS}",
+                                "${Game.GameStates.SUPER_FREE_SPINS_STARTED}",
+                                "${Game.GameStates.SUPER_FREE_SPINS}",
+                                "${Game.GameStates.SUPER_FREE_SPINS_COMPLETE}",
+                                "${Game.GameStates.MAX_FREE_SPINS_STARTED}",
+                                "${Game.GameStates.MAX_FREE_SPINS}",
+                                "${Game.GameStates.MAX_FREE_SPINS_COMPLETE}"
+                            ]
+                        },
+                        "context": {
+                            "value": ">0"
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "autoRun": false,
+                            "ease": "linear",
+                            "duration": 0,
+                            "from": {
+                                "isVisible": true,
+                                "isActive": true,
+                                "alpha": 0
+                            },
+                            "to": {
+                                "isVisible": true,
+                                "isActive": true,
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    // Tween out the total win text when exiting free spins.
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "autoRun": false,
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "from": {
+                                "isVisible": true,
+                                "isActive": true,
+                                "alpha": 1
+                            },
+                            "to": {
+                                "isVisible": false,
+                                "isActive": false,
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        // Clears the win amount above the reels when win presentation should wipe.
+        "name": "clearWinAmountOnMessage",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Zen.Slots.BetMessages.BET_UPDATED}",
+                        "${Zen.Slots.FinancialMessage.BET_CHANGED}"
+                    ],
+                    "properties": {
+                        "text": ""
+                    }
+                }
+            ]
+        }
+    },
+    {
+        // Allows the win summary text to be explicitly snapped to a provided string
+        // (used by turbo/forced-turbo flows to guarantee a visible value before
+        // any big-win banners appear).
+        "name": "setWinSummaryTextOnMessage",
+        "type": "setTextOnMessage",
+        "definition": {
+            "messages": [
+                "Game.WinPresentation.Operations.SET_WIN_SUMMARY_TEXT"
+            ]
+        }
+    }
+]

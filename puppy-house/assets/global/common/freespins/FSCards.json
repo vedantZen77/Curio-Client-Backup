@@ -1,0 +1,233 @@
+{
+    "skeleton": {
+        "hash": "oeDjuGI9r0PhLCR54A5jVPJ3YBw",
+        "spine": "3.7.94",
+        "width": 186,
+        "height": 276.87,
+        "images": "",
+        "audio": "D:/ProjectData/003_5LinonMaxways/Spine/Buy_FREE_Card_Opt_v1/Spine"
+    },
+    "bones": [
+        {
+            "name": "root",
+            "scaleX": 0.3,
+            "scaleY": 0.33
+        },
+        {
+            "name": "MAIN",
+            "parent": "root"
+        }
+    ],
+    "slots": [
+        {
+            "name": "BK",
+            "bone": "MAIN",
+            "attachment": "BG"
+        },
+        {
+            "name": "BK_ADD",
+            "bone": "MAIN",
+            "attachment": "BG_ADD",
+            "blend": "screen"
+        },
+        {
+            "name": "BK_ADD_Unlock",
+            "bone": "MAIN",
+            "attachment": "BG_ADD_Unlock",
+            "blend": "screen"
+        },
+        {
+            "name": "Txt",
+            "bone": "MAIN",
+            "attachment": "Text"
+        },
+        {
+            "name": "Num",
+            "bone": "MAIN",
+            "attachment": "_empty"
+        },
+        {
+            "name": "Txt_ADD",
+            "bone": "MAIN",
+            "attachment": "Txt_ADD",
+            "blend": "screen"
+        },
+        {
+            "name": "Num_ADD",
+            "bone": "MAIN",
+            "attachment": "_empty",
+            "blend": "screen"
+        }
+    ],
+    "skins": {
+        "default": {
+            "Num": {
+                "_empty": {
+                    "y": -2,
+                    "width": 1,
+                    "height": 2
+                }
+            },
+            "Num_ADD": {
+                "_empty": {
+                    "y": -2,
+                    "width": 1,
+                    "height": 2
+                }
+            }
+        },
+        "activeMultiplierDisplay": {
+            "BK": {
+                "BG": {
+                    "name": "Btn_BuyFree_Wild_BK",
+                    "width": 620,
+                    "height": 839
+                }
+            },
+            "BK_ADD": {
+                "BG_ADD": {
+                    "name": "Btn_BuyFree_Wild_BK",
+                    "width": 620,
+                    "height": 839
+                }
+            },
+            "BK_ADD_Unlock": {
+                "BG_ADD_Unlock": {
+                    "name": "Btn_BuyFree_Wild_BK",
+                    "width": 620,
+                    "height": 839
+                }
+            },
+            "Txt": {
+                "Text": {
+                    "name": "Txt_Btn_Wild",
+                    "y": 180,
+                    "width": 620,
+                    "height": 260
+                }
+            },
+            "Txt_ADD": {
+                "Txt_ADD": {
+                    "name": "Txt_Btn_Wild",
+                    "y": 180,
+                    "width": 620,
+                    "height": 260
+                }
+            }
+        },
+        "fsLastSpin": {
+            "BK": {
+                "BG": {
+                    "name": "Btn_BuyFree_Wild_BK",
+                    "width": 620,
+                    "height": 839
+                }
+            },
+            "BK_ADD": {
+                "BG_ADD": {
+                    "name": "Btn_BuyFree_Wild_BK",
+                    "width": 620,
+                    "height": 839
+                }
+            },
+            "BK_ADD_Unlock": {
+                "BG_ADD_Unlock": {
+                    "name": "Btn_BuyFree_Wild_BK",
+                    "width": 620,
+                    "height": 839
+                }
+            },
+            "Txt": {
+                "Text": {
+                    "name": "Txt_Btn_BUYFree",
+                    "width": 620,
+                    "height": 464
+                }
+            },
+            "Txt_ADD": {
+                "Txt_ADD": {
+                    "name": "Txt_Btn_BUYFree",
+                    "width": 620,
+                    "height": 464
+                }
+            }
+        },
+        "fsSpinsLeft": {
+            "BK": {
+                "BG": {
+                    "name": "Btn_BuyFree_Wild_BK",
+                    "width": 620,
+                    "height": 839
+                }
+            },
+            "BK_ADD": {
+                "BG_ADD": {
+                    "name": "Btn_BuyFree_Wild_BK",
+                    "width": 620,
+                    "height": 839
+                }
+            },
+            "BK_ADD_Unlock": {
+                "BG_ADD_Unlock": {
+                    "name": "Btn_BuyFree_Wild_BK",
+                    "width": 620,
+                    "height": 839
+                }
+            },
+            "Txt": {
+                "Text": {
+                    "name": "Txt_Btn_Left",
+                    "y": 130,
+                    "width": 620,
+                    "height": 410
+                }
+            },
+            "Txt_ADD": {
+                "Txt_ADD": {
+                    "name": "Txt_Btn_Left",
+                    "y": 130,
+                    "width": 620,
+                    "height": 410
+                }
+            }
+        }
+    },
+    "animations": {
+        "Active": {
+            "slots": {
+                "BK_ADD": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "BK_ADD_Unlock": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Num_ADD": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Txt_ADD": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

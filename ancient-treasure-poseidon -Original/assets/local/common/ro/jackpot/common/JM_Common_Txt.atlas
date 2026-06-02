@@ -1,0 +1,33 @@
+JM_Common_Txt.png
+size: 615, 562
+format: png8
+filter: Linear, Linear
+repeat: none
+Tier1Text
+  rotate: false
+  xy: 2, 2
+  size: 611, 114
+  orig: 611, 114
+  offset: 0, 0
+  index: -1
+Tier2Text
+  rotate: false
+  xy: 2, 118
+  size: 611, 114
+  orig: 611, 114
+  offset: 0, 0
+  index: -1
+Tier3Text
+  rotate: false
+  xy: 2, 234
+  size: 611, 114
+  orig: 611, 114
+  offset: 0, 0
+  index: -1
+Hot
+  rotate: false
+  xy: 2, 350
+  size: 611, 210
+  orig: 611, 210
+  offset: 0, 0
+  index: -1

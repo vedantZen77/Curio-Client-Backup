@@ -1,0 +1,11 @@
+[
+    {
+        "name": "consoleKeyboardSpinController",
+        "type": "consoleKeyboardSpinController",
+        "definition": {
+            "holdThresholdSeconds": 0.2,
+            "skipThresholdSeconds": 0.6
+        }
+    }
+]
+

@@ -1,0 +1,94 @@
+[
+    {
+        "name": "Console_Button_Secondary",
+        "prefab": "Console_Generic_Button_2",
+        "definition": {
+            "size": {
+                "width": 300,
+                "height": 45
+            },
+            "transform": {
+                "position": {
+                    "x": 480,
+                    "y": 4
+                }
+            },
+            "children": [
+                {
+                    "size": {
+                        "width": 280,
+                        "height": 40
+                    },
+                    "text": "ConsoleBar_BtnLbl_BackGame",
+                    "style": {
+                        "fontSize": "24pt"
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 10
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_BackToGame_Button",
+        "prefab": "Console_Button_Secondary",
+        "definition": {
+            "children": [
+                {
+                    "name": "Console_BackToGame_Label",
+                    "text": "ConsoleBar_BtnLbl_BackGame"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Continue_Button",
+        "prefab": "Console_Button_Secondary",
+        "definition": {
+            "postMessages": [
+                "CLOSE_ALL_DIALOGS",
+                "HIDE_CONSOLE_MENU",
+                "CONTINUE_CLICKED"
+            ],
+            "behaviors": [
+                "SetIsVisible_ContinueButton",
+                "bindContinueButtonToSpaceKey",
+                "bindContinueButtonToEnterKey"
+            ],
+            "children": [
+                {
+                    "name": "Console_Continue_Label",
+                    "text": "ConsoleBar_BtnLbl_Continue",
+                    "deviceOverrides": {
+                        "desktop:hi": {
+                            "transform": {
+                                "position": {
+                                    "y": 8
+                                }
+                            }
+                        },
+                        "mobile:hi": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "y": 8
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "y": 8
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    }
+]

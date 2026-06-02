@@ -1,0 +1,585 @@
+{
+  "forceHTML5": false,
+  "masterVolume": 0.9,
+  "defaultClipVolume": 0.91,
+  "categories": {
+    "all": {
+      "isGlobal": true,
+      "dataKey": "System.SoundsAll",
+      "enabledMessages": "ALL_SOUNDS_ENABLED",
+      "disabledMessages": "ALL_SOUNDS_DISABLED"
+    },
+    "soundEffects": {
+      "dataKey": "System.SoundsGame",
+      "enabledMessages": "GAME_SOUNDS_ENABLED",
+      "disabledMessages": "GAME_SOUNDS_DISABLED",
+      "isDefault": true
+    },
+    "backgroundMusic": {
+      "dataKey": "System.SoundsBackground",
+      "enabledMessages": "BACKGROUND_SOUNDS_ENABLED",
+      "disabledMessages": "BACKGROUND_SOUNDS_DISABLED"
+    }
+  },
+  "spriteInfo": {
+    "baseTallyLoop": {
+      "source": "Base_Tally_Loop",
+      "clips": {
+        "baseTallyLoop": {
+          "start": 0,
+          "duration": 0.497
+        }
+      }
+    },
+    "pickBonusAudioSprite": {
+      "source": "Bonus_Pick_Sprite",
+      "clips": {
+        "potBlowOut": {
+          "start": 0,
+          "duration": 5
+        },
+        "bonusButton": {
+          "start": 5.25,
+          "duration": 5
+        },
+        "pickCometTrailTravel": {
+          "start": 10.5,
+          "duration": 5
+        },
+        "pickCometTrailLand": {
+          "start": 15.75,
+          "duration": 5
+        },
+        "bonusWin": {
+          "start": 21,
+          "duration": 7
+        },
+        "bonusCoinsRise": {
+          "start": 28.25,
+          "duration": 3.4
+        },
+        "bonusPotClose": {
+          "start": 31.75,
+          "duration": 3.5
+        }
+      }
+    },
+    "baseGameAudioSprite": {
+      "source": "Game_Sounds_Sprite_Base",
+      "clips": {
+        "spinButton": {
+          "start": 0,
+          "duration": 4
+        },
+        "spinButtonStop": {
+          "start": 4.25,
+          "duration": 0.5
+        },
+        "tokenCollectTrail": {
+          "start": 5.25,
+          "duration": 5
+        },
+        "tokenCollectLand": {
+          "start": 10.5,
+          "duration": 5
+        },
+        "reelAnticipation": {
+          "start": 15.75,
+          "duration": 10
+        },
+        "scatterLand1": {
+          "start": 26.5,
+          "duration": 1.75
+        },
+        "scatterLand2": {
+          "start": 28.5,
+          "duration": 1.75
+        },
+        "scatterLand3": {
+          "start": 30.5,
+          "duration": 1.75
+        },
+        "scatterLand4": {
+          "start": 32.5,
+          "duration": 1.75
+        },
+        "scatterLand5": {
+          "start": 34.5,
+          "duration": 1.75
+        },
+        "scatterLand6": {
+          "start": 36.5,
+          "duration": 1.75
+        },
+        "freeSpinsMultiplierHit": {
+          "start": 38.5,
+          "duration": 5
+        },
+        "retriggerHit": {
+          "start": 43.75,
+          "duration": 5
+        },
+        "freeSpinsStartSpinOut": {
+          "start": 50,
+          "duration": 5
+        },
+        "freeSpinsTransitionIn": {
+          "start": 55.25,
+          "duration": 6
+        },
+        "freeSpinsTransitionOut": {
+          "start": 61.6,
+          "duration": 6
+        },
+        "cascadeAnticipationImpact": {
+          "start": 67.75,
+          "duration": 5
+        },
+        "cascadeAnticipationFlash": {
+          "start": 73,
+          "duration": 5
+        },
+        "freeSpinsPillarsBuildUp": {
+          "start": 78.25,
+          "duration": 5
+        }
+      }
+    },
+    "consoleSprite": {
+      "source": "Game_Sounds_Sprite_Console",
+      "clips": {
+        "optionPanelSwipeIn": {
+          "start": 0,
+          "duration": 0.19
+        },
+        "optionPanelSwipeOut": {
+          "start": 0.29,
+          "duration": 0.185
+        },
+        "toggleOn": {
+          "start": 0.67,
+          "duration": 0.052
+        },
+        "toggleOff": {
+          "start": 0.986,
+          "duration": 0.042
+        },
+        "selectPlus": {
+          "start": 0.988,
+          "duration": 0.308
+        },
+        "deselectMinus": {
+          "start": 1.396,
+          "duration": 0.308
+        },
+        "optionPanelButtonSelect": {
+          "start": 1.804,
+          "duration": 0.139
+        },
+        "optionPanelButtonDeselect": {
+          "start": 2.043,
+          "duration": 0.472
+        },
+        "rotaryCenter": {
+          "start": 2.616,
+          "duration": 0.03
+        },
+        "rotaryEnd": {
+          "start": 2.745,
+          "duration": 0.101
+        },
+        "maxBetSound": {
+          "start": 2.946,
+          "duration": 0.834
+        }
+      }
+    },
+    "musicFreeSpinsLoop": {
+      "source": "Music_Free_Spins_Loop",
+      "clips": {
+        "freeSpinsMusic": {
+          "start": 0,
+          "duration": 75.372
+        }
+      }
+    },
+    "musicSpriteBaseLayers1": {
+      "source": "Music_Sprite_Base_Layers1",
+      "clips": {
+        "baseLayer1": {
+          "start": 0,
+          "duration": 41
+        }
+      }
+    },
+    "musicSpriteBaseLayers2": {
+      "source": "Music_Sprite_Base_Layers2",
+      "clips": {
+        "baseLayer2": {
+          "start": 0,
+          "duration": 41
+        }
+      }
+    },
+    "musicSpriteBaseLayers3": {
+      "source": "Music_Sprite_Base_Layers3",
+      "clips": {
+        "baseLayer3": {
+          "start": 0,
+          "duration": 41
+        }
+      }
+    },
+    "musicSpriteBaseLayers4": {
+      "source": "Music_Sprite_Base_Layers4",
+      "clips": {
+        "baseLayer4": {
+          "start": 0,
+          "duration": 41
+        }
+      }
+    },
+    "musicSpriteBaseLayers5": {
+      "source": "Music_Sprite_Base_Layers5",
+      "clips": {
+        "baseLayer5": {
+          "start": 0,
+          "duration": 41
+        }
+      }
+    },
+    "potShakeLoop": {
+      "source": "Pot_Shake_Loop",
+      "clips": {
+        "potShakeLoop": {
+          "start": 0,
+          "duration": 6.618
+        }
+      }
+    },
+    "reelLandsSprite": {
+      "source": "Reel_Lands_Sprite",
+      "clips": {
+        "topReelLand": {
+          "start": 0,
+          "duration": 2.25
+        },
+        "reelLand1": {
+          "start": 2.5,
+          "duration": 0.75
+        },
+        "reelLand2": {
+          "start": 3.5,
+          "duration": 0.75
+        },
+        "reelLand3": {
+          "start": 4.5,
+          "duration": 1.25
+        },
+        "reelLand4": {
+          "start": 6,
+          "duration": 1
+        },
+        "cascadeGroupDrop": {
+          "start": 7.25,
+          "duration": 5
+        },
+        "symbolShatter1": {
+          "start": 12.5,
+          "duration": 3.5
+        },
+        "symbolShatter2": {
+          "start": 16.25,
+          "duration": 4.5
+        },
+        "symbolShatter3": {
+          "start": 21.25,
+          "duration": 4.5
+        },
+        "symbolShatter4": {
+          "start": 26,
+          "duration": 4.5
+        },
+        "reelLand5": {
+          "start": 30.5,
+          "duration": 1
+        },
+        "reelLand6": {
+          "start": 31.75,
+          "duration": 0.5
+        },
+        "symbolPreShatter": {
+          "start": 32.5,
+          "duration": 5
+        }
+      }
+    },
+    "voiceOverSprite": {
+      "source": "VO_Sprite",
+      "clips": {
+        "voiceWelcome1": {
+          "start": 13.5,
+          "duration": 6.347755102040815
+        },
+        "voiceBigWinHit": {
+          "start": 0,
+          "duration": 1.3322448979591836
+        },
+        "voiceSuperWinHit": {
+          "start": 11.4,
+          "duration": 1.4889795918367347
+        },
+        "voiceMagmaWinHit": {
+          "start": 6.2,
+          "duration": 1.2800000000000002
+        },
+        "voicePickBonusTrigger1": {
+          "start": 8.3,
+          "duration": 2.768979591836734
+        },
+        "voiceFreeSpinsTrigger1": {
+          "start": 2.1,
+          "duration": 3.787755102040817
+        }
+      }
+    },
+    "winSoundsSprite": {
+      "source": "Win_Sounds_Sprite",
+      "clips": {
+        "tallyEndHit": {
+          "start": 0,
+          "duration": 3
+        },
+        "bigWinHit": {
+          "start": 3.25,
+          "duration": 7
+        },
+        "superWinHit": {
+          "start": 10.5,
+          "duration": 5
+        },
+        "magmaWinHit": {
+          "start": 15.75,
+          "duration": 5
+        }
+      }
+    }
+  },
+  "actions": {
+    "playSpinButtonStart": {
+      "clip": "spinButton",
+      "category": "soundEffects",
+      "action": "play",
+      "volume": 1
+      // "delay": 0.1
+    },
+
+    "playReelLand": {
+      "grabBag": "reelLands",
+      "category": "soundEffects",
+      "action": "play"
+    },
+    "playSymbolShatters": {
+      "grabBag": "symbolShatters",
+      "category": "soundEffects",
+      "action": "play"
+    },
+    "playCascadeGroupDrop": {
+      "clip": "cascadeGroupDrop",
+      "category": "soundEffects",
+      "action": "play",
+      "volume": 0.8,
+      "delay": 0.25
+    },
+    "fadeOutReelAnticipation": {
+      "clip": "reelAnticipation",
+      "category": "soundEffects",
+      "action": "fade",
+      "toVolume": 0,
+      "duration": 0.25
+    },
+    "playCascadeAnticipationImpactLow": {
+      "clip": "cascadeAnticipationImpact",
+      "category": "soundEffects",
+      "action": "play",
+      "volume": 0.4
+    },
+    "playCascadeAnticipationImpactHigh": {
+      "clip": "cascadeAnticipationImpact",
+      "category": "soundEffects",
+      "action": "play",
+      "volume": 1.0
+    },
+    "playFSCascadeAnticipationImpactLow": {
+      "clip": "cascadeAnticipationFlash",
+      "category": "soundEffects",
+      "action": "play",
+      "volume": 0.4
+    },
+    "playFSCascadeAnticipationImpactHigh": {
+      "clip": "cascadeAnticipationFlash",
+      "category": "soundEffects",
+      "action": "play",
+      "volume": 1.0
+    },
+
+    "playMusicSpriteBaseLayer1": {
+      "clip": "baseLayer1",
+      "category": "backgroundMusic",
+      "action": "play",
+      "volume": 0.14
+    },
+    "playMusicSpriteBaseLayer2": {
+      "clip": "baseLayer2",
+      "category": "backgroundMusic",
+      "action": "play",
+      "volume": 0.14
+    },
+    "playMusicSpriteBaseLayer3": {
+      "clip": "baseLayer3",
+      "category": "backgroundMusic",
+      "action": "play",
+      "volume": 0.14
+    },
+    "playMusicSpriteBaseLayer4": {
+      "clip": "baseLayer4",
+      "category": "backgroundMusic",
+      "action": "play",
+      "volume": 0.14
+    },
+    "playMusicSpriteBaseLayer5": {
+      "clip": "baseLayer5",
+      "category": "backgroundMusic",
+      "action": "play",
+      "volume": 0.14
+    },
+    "playVoiceWelcome": {
+      "grabBag": "voiceWelcome",
+      "category": "soundEffects",
+      "action": "play",
+      "conditions": {
+        "dataKeys": {
+          "${Zen.Slots.GameServiceData.GAME_STATE}": "BASE_GAME"
+        }
+      },
+      "delay": 0.5,
+      "volume": 0.85
+    },
+    "playVoicePickBonusTrigger": {
+      "grabBag": "voicePickBonusTrigger",
+      "category": "soundEffects",
+      "action": "play",
+      "conditions":{
+        "dataKeys": {
+          "${Zen.Slots.GameServiceData.GAME_STATE}": "BONUS_STARTED_BASE_GAME"
+        }
+      },
+      "delay": 0.5,
+      "volume": 1
+    },
+    "playVoiceFreeSpinsTrigger": {
+      "grabBag": "voiceFreeSpinsTrigger",
+      "category": "soundEffects",
+      "action": "play"
+    },
+    "playVoiceBigWinHit": {
+      "clip": "voiceBigWinHit",
+      "category": "soundEffects",
+      "action": "play",
+      "delay": 1.25
+    },
+    "playVoiceSuperWinHit": {
+      "clip": "voiceSuperWinHit",
+      "category": "soundEffects",
+      "action": "play",
+      "delay": 1.25
+    },
+    "playVoiceMagmaWinHit": {
+      "clip": "voiceMagmaWinHit",
+      "category": "soundEffects",
+      "action": "play",
+      "delay": 1.25
+    },
+    "playSuperWinHitSFX": {
+      "clip": "superWinHit",
+      "category": "soundEffects",
+      "action": "play",
+      "delay": 0.7
+    },
+    "playMagmaWinHitSFX": {
+      "clip": "magmaWinHit",
+      "category": "soundEffects",
+      "action": "play",
+      "delay": 0.5,
+      "volume": 0.5
+    },
+
+    "playBonusPotClose": {
+      "clip": "bonusPotClose",
+      "category": "soundEffects",
+      "action": "play",
+      "delay": 0.4
+    },
+    "playFreeSpinsPillarsBuildUp": {
+      "clip": "freeSpinsPillarsBuildUp",
+      "category": "soundEffects",
+      "action": "play",
+      "delay": 0.5
+    },
+    "playPickCometTrailLandImmediate": {
+      "clip": "pickCometTrailLand",
+      "category": "soundEffects",
+      "action": "play",
+      "delay": 1.25,
+      "conditions": {
+        "dataKeys": {
+          "${Zen.DeviceInformationData.IS_LOW_SPEC}": true
+        }
+      }
+    },
+
+    "playFreeSpinsMultiplierHitLow": {
+      "clip": "freeSpinsMultiplierHit",
+      "category": "soundEffects",
+      "action": "play",
+      "volume": 0.5
+    },
+    "playFreeSpinsMultiplierHitMid": {
+      "clip": "freeSpinsMultiplierHit",
+      "category": "soundEffects",
+      "action": "play",
+      "volume": 0.65
+    },
+    "playFreeSpinsMultiplierHitHigh": {
+      "clip": "freeSpinsMultiplierHit",
+      "category": "soundEffects",
+      "action": "play",
+      "volume": 0.8
+    }
+  },
+  "grabBags": {
+    "reelLands": [
+      "reelLand1",
+      "reelLand2",
+      "reelLand3",
+      "reelLand4",
+      "reelLand5",
+      "reelLand6"
+    ],
+    "symbolShatters": [
+      "symbolShatter1",
+      "symbolShatter2",
+      "symbolShatter3",
+      "symbolShatter4"
+    ],
+    "voiceWelcome": [
+      "voiceWelcome1"
+    ],
+    "voicePickBonusTrigger": [
+      "voicePickBonusTrigger1"
+    ],
+    "voiceFreeSpinsTrigger": [
+      "voiceFreeSpinsTrigger1"
+    ]
+  }
+}

@@ -1,0 +1,225 @@
+[
+    {
+        "name": "jackpotContainer",
+        "description": "--- Jackpot ---",
+        "definition": {
+            "assetDependencies": [],
+            "behaviors": [
+                "updateJackpotOnSecondaryLoad",
+                "fadeOutDuringPickBonus",
+                "fadeOutDuringFreeSpinsSummary",
+                "notifyInDesktop",
+                "moveJackpotInDesktop"
+            ],
+            "alpha": 1,
+            "isVisible": true,
+            "children": [
+                {
+                    "name": "jackpot",
+                    "description": "------------ Pot ------",
+                    "components": [
+                        "jackpotSpine",
+                        "jackpotLavaBase"
+                    ],
+                    "behaviors": []
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 193.5,
+                            "y": 616.5
+                        },
+                        "scale": {
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 178,
+                                "y": 573.5
+                            },
+                            "scale": {
+                                "x": 1.35,
+                                "y": 1.4
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 191,
+                                "y": 331
+                            },
+                            "scale": {
+                                "x": 1.3,
+                                "y": 1.3
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "jackpotCollectContainer",
+        "description": "---Jackpot Collect---",
+        "definition": {
+            "children": [
+                {
+                    "name": "HandlerContainer",
+                    "description": "The container for the handler and token trails.",
+                    "components": [
+                        "JackpotHandler",
+                        "jackpotAudioSource"
+                    ]
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 640,
+                            "y": 360
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 586,
+                                "y": 362
+                            },
+                            "scale": {
+                                "x": 0.9,
+                                "y": 0.9
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 229,
+                                "y": 688
+                            },
+                            "scale": {
+                                "x": 0.9075,
+                                "y": 0.9075
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "jackpotSplashFxBehindPrefab",
+        "description": "Jackpot Collect Lava Splash FXs",
+        "definition": {
+            "assetDependencies": [
+                "${Game.AssetSetNames.JACKPOT_SECONDARY}"
+            ],
+            "children": [
+                {
+                    "name": "CollectParticleSplash",
+                    "components": [
+                        "lavaSplashTriggerComponent"
+                    ]
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "alpha": 1,
+                        "position": {
+                            "x": 250,
+                            "y": 650
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "alpha": 1,
+                        "transform": {
+                            "position": {
+                                "x": 238,
+                                "y": 592
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "alpha": 0
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "jackpotSplashFxFrontPrefab",
+        "description": "Jackpot Collect Lava Splash FXs",
+        "definition": {
+            "assetDependencies": [
+                "${Game.AssetSetNames.JACKPOT_SECONDARY}"
+            ],
+            "children": [
+                {
+                    "name": "CollectParticleSplash",
+                    "components": [
+                        "lavaSplashTriggerComponent"
+                    ]
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "alpha": 1,
+                    "transform": {
+                        "position": {
+                            "x": 225,
+                            "y": 640
+                        },
+                        "scale": {
+                            "x": 0.5,
+                            "y": 0.5
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "alpha": 1,
+                        "transform": {
+                            "position": {
+                                "x": 210,
+                                "y": 620
+                            },
+                            "scale": {
+                                "x": 0.5,
+                                "y": 0.5
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "alpha": 0
+                    }
+                }
+            }
+        }
+    }
+]

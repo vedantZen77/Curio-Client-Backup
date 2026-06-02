@@ -1,0 +1,158 @@
+[
+    {
+        "name": "Console_Credits",
+        "prefab": "Console_Title_Value_Container",
+        "definition": {
+            "interactive": true,
+            "postMessagesOver": [
+                "SHOW_BONUS_BUBBLE"
+            ],
+            "postMessagesOut": [
+                "HIDE_BONUS_BUBBLE"
+            ],
+            "postMessages": [
+                "CREDITS_CLICKED",
+                "HIDE_BONUS_BUBBLE"
+            ],
+            "children": [
+                {
+                    "prefab": "Console_Game_Title_Label_Top"
+                },
+                {
+                    "prefab": "Console_Credits_Title_Label"
+                },
+                {
+                    "prefab": "Console_Credits_Value_Label"
+                },
+                {
+                    "prefab": "Console_Game_Title_Label_Bottom"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Credits_Title_Label",
+        "prefab": "Consolebar_Field_Title_Lable",
+        "description": "Credits field title.",
+        "definition": {
+            "text": "ConsoleBar_Lbl_Credits"
+        }
+    },
+    {
+        "name": "Console_Game_Title_Label_Top",
+        "prefab": "Console_Title_Label",
+        "description": "The title of the game.",
+        "definition": {
+            "text": "",
+            "vAlign": "bottom",
+            "hAlign": "center",
+            "style": {
+                "fill": "#ffffff",
+                "fontSize": "18pt"
+            },
+            "size": {
+                "width": 148,
+                "height": 30
+            },
+            "margin": {
+                "top": -15,
+                "bottom": 30
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "margin": {
+                            "left": -28
+                        },
+                        "size": {
+                            "width": 200,
+                            "height": 22
+                        }
+                    },
+                    "landscape": {
+                        "margin": {
+                            "left": -37
+                        },
+                        "size": {
+                            "width": 240,
+                            "height": 27
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Game_Title_Label_Bottom",
+        "prefab": "Console_Title_Label",
+        "description": "The title of the game.",
+        "definition": {
+            "text": "",
+            "vAlign": "top",
+            "hAlign": "center",
+            "style": {
+                "fill": "#ffffff",
+                "fontSize": "8pt"
+            },
+            "size": {
+                "width": 200,
+                "height": 30
+            },
+            "margin": {
+                "left": -25,
+                "top": 49,
+                "bottom": -15
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fill": "#ffffff",
+                            "fontSize": "18pt"
+                        },
+                        "margin": {
+                            "left": -25,
+                            "top": 55,
+                            "bottom": -25
+                        },
+                        "size": {
+                            "width": 200,
+                            "height": 30
+                        }
+                    },
+                    "landscape": {
+                        "style": {
+                            "fill": "#ffffff",
+                            "fontSize": "8pt"
+                        },
+                        "margin": {
+                            "left": -8,
+                            "top": 50,
+                            "bottom": -20
+                        },
+                        "size": {
+                            "width": 178,
+                            "height": 27
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Credits_Value_Label",
+        "prefab": "Consolebar_Field_Value_Lable",
+        "description": "Credits field value.",
+        "definition": {
+            "behaviors": [
+                "setUILabelText_Credits"
+            ]
+        }
+    }
+]

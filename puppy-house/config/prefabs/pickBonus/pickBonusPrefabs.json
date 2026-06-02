@@ -1,0 +1,58 @@
+[
+    {
+        "name": "pickBonusSummaryPrefab",
+        "description": "Pick Bonus Pick Summary",
+        "definition": {
+            "children": [
+                {
+                    "name": "match3TextPrefab",
+                    "description": "--------------   Text for the Pick Bonus   -------------------",
+                    "components": [
+                        "pickBonusSummary"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 721,
+                                    "y": 47
+                                },
+                                "scale": {
+                                    "x": 0.5,
+                                    "y": 0.5
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 721,
+                                        "y": 47
+                                    },
+                                    "scale": {
+                                        "x": 0.5,
+                                        "y": 0.5
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 363,
+                                        "y": 410
+                                    },
+                                    "scale": {
+                                        "x": 0.5,
+                                        "y": 0.5
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "behaviors": []
+        }
+    }
+]

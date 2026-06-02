@@ -1,0 +1,139 @@
+[
+    {
+        "name": "ConsoleRuleset_Autoplay",
+        "type": "destroyOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "messages": [
+                "${Zen.Slots.RuleSetMessages.AUTOPLAY_NOT_AVAILABLE}"
+            ]
+        }
+    },
+    {
+        "name": "ConsoleRuleset_AutoplayCustomAlways",
+        "type": "destroyOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "messages": [
+                "${Zen.Slots.RuleSetMessages.AUTOPLAY_CUSTOM_ALWAYS}"
+            ]
+        }
+    },
+    {
+        "name": "ConsoleRuleset_AutoplayCustom",
+        "type": "destroyOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "messages": [
+                "${Zen.Slots.RuleSetMessages.AUTOPLAY_CUSTOM_NOT_AVAILABLE}"
+            ]
+        }
+    },
+    {
+        "name": "ConsoleRuleset_AutoplayUntilStop",
+        "type": "destroyOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "messages": [
+                "${Zen.Slots.RuleSetMessages.AUTOPLAY_HAS_STOP_NOT_AVAILABLE}"
+            ]
+        }
+    },
+    {
+        "name": "ConsoleRuleset_QuickSpin",
+        "type": "destroyOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "messages": [
+                "${Zen.Slots.RuleSetMessages.QUICK_SPIN_NOT_AVAILABLE}"
+            ]
+        }
+    },
+    {
+        "name": "ConsoleRuleset_QuickStop",
+        "type": "destroyOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "messages": [
+                "${Zen.Slots.RuleSetMessages.QUICK_STOP_NOT_AVAILABLE}"
+            ]
+        }
+    },
+    {
+        "name": "ConsoleRuleset_SoundControls",
+        "type": "destroyOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "messages": [
+                "${Zen.Slots.RuleSetMessages.SOUND_CONTROLS_NOT_AVAILABLE}"
+            ]
+        }
+    },
+    {
+        "name": "ConsoleRuleset_SpacebarToSpin",
+        "type": "destroyOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "messages": [
+                "${Zen.Slots.RuleSetMessages.SPACEBAR_TO_SPIN_NOT_AVAILABLE}"
+            ]
+        }
+    },
+    {
+        "name": "ConsoleRuleSet_SettingsTabFront",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "states": [
+                {
+                    "messages": [
+                        "${Zen.Slots.RuleSetMessages.AUTOPLAY_NOT_AVAILABLE}",
+                        "${Zen.Slots.RuleSetMessages.AUTOPLAY_CUSTOM_ALWAYS}"
+                    ],
+                    "properties": {
+                        "transform.position.x": 139
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleRuleset_ReelBet",
+        "type": "destroyOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "messages": [
+                "${Zen.Slots.RuleSetMessages.REELBET_NOT_AVAILABLE}",
+                "REELBET_MODE:Respin",
+                "ReelBet.SuggestionsDisabled"
+            ]
+        }
+    },
+    {
+        "name": "ConsoleRuleSet_SettingsTabBack",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "states": [
+                {
+                    "messages": [
+                        "${Zen.Slots.RuleSetMessages.AUTOPLAY_NOT_AVAILABLE}"
+                    ],
+                    "properties": {
+                        "transform.position.x": 150
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleRuleset_TutorialDisable",
+        "type": "destroyOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "messages": [
+                "${Zen.Slots.RuleSetMessages.DISABLE_TUTORIAL}"
+            ]
+        }
+    }
+]

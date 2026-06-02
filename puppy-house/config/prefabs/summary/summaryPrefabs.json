@@ -1,0 +1,130 @@
+[
+    {
+        "name": "featureSummaryContainer",
+        "definition": {
+            "children": [
+                {
+                    "name": "featureSummaryWinValueContainer",
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    // "x": 0,
+                                    // "y": -12
+                                    "x":135.5,
+                                    "y":-158
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": -12
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": -12
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "components": [
+                        "featureSummaryWinValueTier0",
+                        "featureSummaryWinValueTiers123",
+                        "featureSummaryWinValueFS"
+                    ],
+                    "behaviors": [
+                        "demoMode_ProgressiveTextOff"
+                    ]
+                },
+                {
+                    "prefab": "demoModeWinLabel"
+                }
+            ],
+            "isVisible": false,
+            "alpha": 0,
+            "behaviors": [
+                "fadeInDuringSummary"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 640,
+                            "y": 422
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 640,
+                                "y": 431
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 360,
+                                "y": 640
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "demoModeWinLabel",
+        "type": "uiLabel",
+        "description": "The text that appears if the user won the progressive in DEMO MODE.",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.IS_PROGRESSIVE}": true
+                }
+            },
+            "text": "Window_Progressive_Lbl_RealPlay",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "isVisible": false,
+            "wordWrapWidth": 550,
+            "fitToSize": true,
+            "style": {
+                "fill": "#fff",
+                "fontSize": "34px",
+                "fontWeight": "bold",
+                "fontFamily": "Helvetica",
+                "align": "center",
+                "dropShadow": true,
+                "dropShadowAlpha": 0.4,
+                "dropShadowAngle": 0.5,
+                "dropShadowBlur": 8,
+                "dropShadowDistance": 4
+            },
+            "size": {
+                "width": 550,
+                "height": 100
+            },
+            "transform": {
+                "position": {
+                    "x": -275,
+                    "y": -40
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "demoMode_ProgressiveTextOn"
+            ]
+        }
+    }
+]

@@ -1,0 +1,82 @@
+Tertiary_Symbol_FX2.jpg
+size: 499, 399
+format: jpg
+filter: Linear, Linear
+repeat: none
+Sym3_Glow
+  rotate: false
+  xy: 2, 2
+  size: 145, 134
+  orig: 145, 134
+  offset: 0, 0
+  index: -1
+Sym4_Glow
+  rotate: false
+  xy: 2, 138
+  size: 145, 134
+  orig: 145, 134
+  offset: 0, 0
+  index: -1
+Sym5_Glow
+  rotate: false
+  xy: 2, 274
+  size: 122, 119
+  orig: 122, 119
+  offset: 0, 0
+  index: -1
+Sym6_Glow
+  rotate: false
+  xy: 126, 274
+  size: 114, 120
+  orig: 114, 120
+  offset: 0, 0
+  index: -1
+Sym1_Glow
+  rotate: false
+  xy: 149, 2
+  size: 138, 139
+  orig: 138, 139
+  offset: 0, 0
+  index: -1
+Sym0_Glow
+  rotate: false
+  xy: 149, 143
+  size: 126, 128
+  orig: 126, 128
+  offset: 0, 0
+  index: -1
+Sym8_Glow
+  rotate: false
+  xy: 242, 273
+  size: 120, 124
+  orig: 120, 124
+  offset: 0, 0
+  index: -1
+Sym7_Glow
+  rotate: false
+  xy: 277, 143
+  size: 112, 120
+  orig: 112, 120
+  offset: 0, 0
+  index: -1
+Sym9_Glow
+  rotate: false
+  xy: 364, 265
+  size: 119, 103
+  orig: 119, 103
+  offset: 0, 0
+  index: -1
+Sym2_Glow
+  rotate: false
+  xy: 289, 2
+  size: 139, 138
+  orig: 139, 138
+  offset: 0, 0
+  index: -1
+Sym10_Glow
+  rotate: false
+  xy: 391, 142
+  size: 106, 96
+  orig: 106, 96
+  offset: 0, 0
+  index: -1

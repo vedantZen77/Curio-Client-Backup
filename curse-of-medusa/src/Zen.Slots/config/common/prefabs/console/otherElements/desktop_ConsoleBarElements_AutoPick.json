@@ -1,0 +1,31 @@
+[
+    {
+        "name": "Console_AutoPick_Buttons_Container",
+        "description": "Replaces the spin button and the butterfly buttons in some levels.",
+        "type": "uiPanel",
+        "definition": {
+            "size": {
+                "width": 200,
+                "height": 45
+            },
+            "autoCenterPivot": true,
+            "children": [
+                {
+                    "prefab": "Console_AutoPick_Button",
+                    "margin": {
+                        "top": 27
+                    }
+                },
+                {
+                    "prefab": "Console_AutoPickStop_Button",
+                    "margin": {
+                        "top": 27
+                    }
+                }
+            ],
+            "behaviors": [
+                "ConsoleView_Visible_Picks_RealDemoFreeGames"
+            ]
+        }
+    }
+]

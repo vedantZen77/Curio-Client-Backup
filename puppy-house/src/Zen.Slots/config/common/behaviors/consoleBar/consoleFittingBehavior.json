@@ -1,0 +1,223 @@
+[
+    {
+        "name": "fitConsoleToScreen",
+        "type": "fitConsoleToScreen",
+        "definition": {
+            "rendererName": "ui",
+            "menuHeight": 100,
+            "menuHeightPortrait": 100,
+            "contentName": "Mobile_Content",
+            "menuName": "Mobile_Menu",
+            "consoleName": "Mobile_Console",
+            "consoleFreeGamesName": "Mobile_Console_FreeGames_Portrait",
+            "consoleBottomBarName": "Mobile_Bottom_Bar",
+            "consoleChildren": [
+                "Mobile_ConsoleBar_Left",
+                "Mobile_ConsoleBar_Right",
+                "Mobile_ConsoleBar_Center",
+                "Mobile_ConsoleBar_Left_Feature",
+                "Mobile_ConsoleBar_Right_Feature",
+                "Mobile_ConsoleBar_Center_Feature",
+                "Mobile_ConsoleBar_Left_Feature_Exit",
+                "Mobile_ConsoleBar_Right_Feature_Exit",
+                "Mobile_ConsoleBar_Center_Feature_Exit"
+            ],
+            "contentChildren": {
+                "Mobile_Panel_Settings": {
+                    "horizontalFit": "full",
+                    "verticalFit": "menu"
+                },
+                "Mobile_Panel_ReelBet": {
+                    "horizontalFit": "full",
+                    "verticalFit": "menu",
+                    "optional": true
+                },
+                "Landscape_Spin_Button_Container": {
+                    "horizontalFit": "full",
+                    "verticalFit": "full"
+                },
+                "Portrait_Spin_Button_Container": {
+                    "horizontalFit": "full",
+                    "verticalFit": "full"
+                },
+                "Mobile_Spin_Button_Config_Panel": {
+                    "horizontalFit": "full",
+                    "verticalFit": "full"
+                },
+                "Tutorial_Panel_Container_Portrait": {
+                    "horizontalFit": "full",
+                    "verticalFit": "full"
+                }
+            },
+            "messages": [
+                "CONSOLE_ON",
+                "CONSOLE_MODE_CHANGED",
+                "OrientationChanged"
+            ]
+        }
+    },
+    {
+        "name": "fitToParent",
+        "type": "fitToParent",
+        "definition": {
+            "fitToParentWidth": true,
+            "fitToParentHeight": true,
+            "messages": [
+                "UI_FITTED_PRIORITY",
+                "UI_FITTED"
+            ]
+        }
+    },
+    {
+        "name": "fitToParentWidth",
+        "type": "fitToParent",
+        "definition": {
+            "fitToParentWidth": true,
+            "fitToParentHeight": false,
+            "messages": [
+                "UI_FITTED_PRIORITY",
+                "UI_FITTED"
+            ]
+        }
+    },
+    {
+        "name": "fitToParentWidthAndCenter",
+        "type": "fitToParent",
+        "definition": {
+            "fitToParentWidth": true,
+            "fitToParentHeight": false,
+            "centerToParentHorizontally": true,
+            "messages": [
+                "UI_FITTED_PRIORITY",
+                "UI_FITTED"
+            ]
+        }
+    },
+    {
+        "name": "centerToParentHorizontally",
+        "type": "fitToParent",
+        "definition": {
+            "fitToParentWidth": false,
+            "fitToParentHeight": false,
+            "centerToParentHorizontally": true,
+            "messages": [
+                "UI_FITTED_PRIORITY",
+                "UI_FITTED",
+                "SHOW_CONSOLE_DIALOG"
+            ]
+        }
+    },
+    {
+        "name": "centerToParent",
+        "type": "fitToParent",
+        "definition": {
+            "fitToParentWidth": false,
+            "fitToParentHeight": false,
+            "centerToParentHorizontally": true,
+            "centerToParentVertically": true,
+            "messages": [
+                "UI_FITTED_PRIORITY",
+                "UI_FITTED",
+                "SHOW_CONSOLE_DIALOG"
+            ]
+        }
+    },
+    {
+        "name": "centerToParentAndGrowDown",
+        "type": "fitToParent",
+        "definition": {
+            "fitToParentWidth": false,
+            "fitToParentHeight": false,
+            "centerToParentHorizontally": true,
+            "growToParentBottom": true,
+            "messages": [
+                "UI_FITTED_PRIORITY",
+                "UI_FITTED"
+            ]
+        }
+    },
+    {
+        "name": "fitToScreen",
+        "type": "fitToScreen",
+        "definition": {
+            "useScale": false,
+            "messages": [
+                "WINDOW_SIZE_CHANGED"
+            ]
+        }
+    },
+    {
+        "name": "fitToScreenPortrait",
+        "type": "fitToScreen",
+        "definition": {
+            "useScale": true,
+            "centerVertically": true,
+            "centerHorizontally": true,
+            "fitOrientations": [
+                "portrait"
+            ],
+            "messages": [
+                "UI_FITTED",
+                "UI_FITTED_PRIORITY",
+                "SHOW_CONSOLE_DIALOG"
+            ]
+        }
+    },
+    {
+        "name": "consoleBarDistributor",
+        "type": "consoleBarDistributor",
+        "definition": {
+            "leftContainerName": "Mobile_ConsoleBar_Left",
+            "centerContainerName": "Mobile_ConsoleBar_Center",
+            "rightContainerName": "Mobile_ConsoleBar_Right",
+            "messages": [
+                "UI_FITTED",
+                "UI_FITTED_PRIORITY",
+                "SHOW_LEFT_HAND_SPIN_BUTTON",
+                "SHOW_RIGHT_HAND_SPIN_BUTTON",
+                "HIDE_LEFT_HAND_SPIN_BUTTON",
+                "HIDE_RIGHT_HAND_SPIN_BUTTON",
+                "HIDE_TUTORIAL_SCREEN",
+                "DRAGGABLE_SPIN_BUTTON_TARGET",
+                "DraggableSpinButton:SpinButtonPositionChanged:TutorialSpinButton_Portrait",
+                "DraggableSpinButton:SpinButtonPositionChanged:TutorialSpinButton_Landscape"
+            ]
+        }
+    },
+    {
+        "name": "positionUpperRightParent_Portrait",
+        "type": "positionRelativeToParent",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.ORIENTATION}": "portrait"
+                }
+            },
+            "normalizedPosition": {
+                "x": 0.93,
+                "y": 0.08
+            }
+        }
+    },
+    {
+        "name": "positionUpperRightParent_Landscape",
+        "type": "positionRelativeToParent",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.ORIENTATION}": "landscape"
+                }
+            },
+            "normalizedPosition": {
+                "x": 0.93,
+                "y": 0.20
+            }
+        }
+    }
+]

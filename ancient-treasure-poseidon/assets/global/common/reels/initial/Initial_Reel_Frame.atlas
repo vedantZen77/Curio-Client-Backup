@@ -1,0 +1,61 @@
+Initial_Reel_Frame.png
+size: 56, 181
+format: png
+filter: Linear, Linear
+repeat: none
+Ways
+  rotate: true
+  xy: 1, 1
+  size: 109, 16
+  orig: 109, 16
+  offset: 0, 0
+  index: -1
+top gold bar
+  rotate: true
+  xy: 19, 1
+  size: 95, 9
+  orig: 95, 9
+  offset: 0, 0
+  index: -1
+TopColumn_Base
+  rotate: false
+  xy: 30, 1
+  size: 25, 46
+  orig: 25, 46
+  offset: 0, 0
+  index: -1
+top gold bar2
+  rotate: true
+  xy: 1, 112
+  size: 66, 8
+  orig: 66, 8
+  offset: 0, 0
+  index: -1
+Pillar
+  rotate: false
+  xy: 30, 49
+  size: 24, 40
+  orig: 24, 40
+  offset: 0, 0
+  index: -1
+BaseColumn_Base
+  rotate: false
+  xy: 11, 112
+  size: 31, 42
+  orig: 31, 42
+  offset: 0, 0
+  index: -1
+MidColumn_Base
+  rotate: true
+  xy: 11, 156
+  size: 23, 31
+  orig: 23, 31
+  offset: 0, 0
+  index: -1
+BottomBaseReels_Base
+  rotate: true
+  xy: 44, 91
+  size: 89, 7
+  orig: 89, 7
+  offset: 0, 0
+  index: -1

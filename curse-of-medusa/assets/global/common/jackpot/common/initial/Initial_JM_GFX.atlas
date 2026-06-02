@@ -1,0 +1,75 @@
+Initial_JM_GFX.png
+size: 432, 128
+format: png
+filter: Linear, Linear
+repeat: none
+JP_Progressive_Top
+  rotate: false
+  xy: 1, 1
+  size: 149, 126
+  orig: 149, 126
+  offset: 0, 0
+  index: -1
+BaseMeter
+  rotate: false
+  xy: 152, 1
+  size: 115, 92
+  orig: 115, 92
+  offset: 0, 0
+  index: -1
+BaseMeterUpLight
+  rotate: false
+  xy: 152, 95
+  size: 2, 1
+  orig: 2, 1
+  offset: 0, 0
+  index: -1
+BlueGlow_10
+  rotate: false
+  xy: 152, 98
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+FrameGlow_00
+  rotate: false
+  xy: 152, 98
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Empty
+  rotate: false
+  xy: 152, 98
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+JM_Title
+  rotate: false
+  xy: 152, 98
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Lighting_24
+  rotate: false
+  xy: 152, 98
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+InnerTexture
+  rotate: false
+  xy: 269, 1
+  size: 162, 59
+  orig: 162, 59
+  offset: 0, 0
+  index: -1
+Sparkle
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

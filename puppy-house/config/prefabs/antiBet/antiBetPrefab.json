@@ -1,0 +1,139 @@
+[
+    {
+        "name": "antiBetContainer",
+        "definition": {
+            "alpha":0.7,
+            "behaviors": [
+                "anteBetFadeTweenDuringFs",
+                "antiBetToggleAlphaController",
+                "disableAntiBetOnIntroScreen"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": -17,
+                            "y": 457
+                        },
+                        "scale":{
+                            "x":0.81,
+                            "y":0.8
+                        }    
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": -70,
+                                "y": 408
+                            },
+                            "scale": {
+                                "x": 1.05,
+                                "y": 0.9
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 496,
+                                "y": 806
+                            },
+                            "scale": {
+                                "x": 0.97,
+                                "y": 1.03
+                            }
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "prefab": "antiBetToggleMainButton"
+                }
+            ]
+        }
+    },
+    {
+        "name": "antiBetToggleMainButton",
+        "type": "uiButton",
+        "definition": {
+            "hitSourceDisplayComponent": "antiBetToggleHitArea",
+            "postMessages": [
+                "Config.AntiBet.Notifications.ON_ANTIBET_TOGGLE"
+            ],
+            "displayComponents": {
+                "hitSourceDisplayComponent": "antiBetToggleHitArea",
+                "button": "antiBetToggle"
+            },
+            "behaviors": [
+                "antiBet_Button_EnabilityController",
+                "antiBetToggleStateMachine",
+                "antiBetModeData",
+                "disableAntiBetOnIntroScreen"
+            ],
+            "children":[
+                // {
+                //     "name": "antiBetTxtHeadeContainer",
+                //     "type": "uiPanel",
+                //     "definition": {},
+                //     "components": [
+                //         "antiBetHeader"
+                //     ]
+                // },
+                {
+                    "name": "antiBetTxtParaContainer",
+                    "type": "uiPanel",
+                    "definition": {},
+                    "components": [
+                        "antiBetPara"
+                    ]
+                },
+                {
+                    "name": "antiBetValueContainer",
+                    "type": "uiPanel",
+                    "definition": {
+                        "isVisible": true
+                    },
+                    "components": [
+                        "antiBetValue"
+                    ],
+                    "behaviors":[
+                        "antiBetValueVisibility",
+                        "antiBetValueFontSizeBehavior"
+                    ],
+                    "deviceOverrides": {
+                        "desktop:vi": {
+                            "transform": {
+                                "position": {
+                                    "y": 7
+                                }
+                            }
+                        },
+                        "mobile:vi": {
+                            "transform": {
+                                "position": {
+                                    "y": 7
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "antiBetFreeGamesContainer",
+                    "type": "uiPanel",
+                    "definition": {
+                        "isVisible": false
+                    },
+                    "components": [
+                        "antiBetFreeGames"
+                    ],
+                    "behaviors":[
+                        "antiBetFreeGamesVisibility"
+                    ]
+                }
+            ]
+        }
+    }
+]

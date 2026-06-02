@@ -1,0 +1,491 @@
+[
+    {
+        "name": "reelContainerPrefab",
+        "description": "The prefab containing the reel container and related elements",
+        "definition": {
+            "children": [
+                {
+                    "prefab": "reelScrimPrefab",
+                    "description": "--------------   Anticipation Light Rays   -------------------",
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "scale": {
+                                    "x": 1,
+                                    "y": 1
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 0
+                                    },
+                                    "scale": {
+                                        "x": 1,
+                                        "y": 1
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -70,
+                                        "y": 33
+                                    },
+                                    "scale": {
+                                        "x": 0.825,
+                                        "y": 0.825
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "prefab": "anticipationRaysPrefab",
+                    "description": "--------------   Anticipation Light Rays   -------------------",
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 100,
+                                    "y": 38
+                                },
+                                "scale": {
+                                    "x": 1,
+                                    "y": 1
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 100,
+                                        "y": 38
+                                    },
+                                    "scale": {
+                                        "x": 1,
+                                        "y": 1
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 10,
+                                        "y": 64
+                                    },
+                                    "scale": {
+                                        "x": 0.825,
+                                        "y": 0.825
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "reelFrameBG",
+                    "description": "--------------   Reel Frame   -------------------",
+                    "components": [
+                        "reelFrame"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 82,
+                                    "y": -39
+                                },
+                                "scale": {
+                                    "x": 0.99,
+                                    "y": 1
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 82,
+                                        "y": -39
+                                    },
+                                    "scale": {
+                                        "x": 0.99,
+                                        "y": 1
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 0
+                                    },
+                                    "scale": {
+                                        "x": 0.82,
+                                        "y": 0.82
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "prefab": "reelContainerContents"
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 700,
+                            "y": 377
+                        },
+                        "scale": {
+                            "x": 0.98,
+                            "y": 0.98
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 640,
+                                "y": 370
+                            },
+                            "scale": {
+                                "x": 0.9,
+                                "y": 0.9
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 360,
+                                "y": 661
+                            },
+                            "scale": {
+                                "x": 1.1,
+                                "y": 1.1
+                            }
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "transitionToFreeSpinsTimeline",
+                "transitionToBaseFromFreeSpinsTimeline",
+                "transitionToPickBonusTimeline",
+                "transitionFromPickBonusTimeline",
+                "fadeOutDuringPickBonus",
+                "fadeOutDuringFreeSpinsSummary"
+            ]
+        }
+    },
+    {
+        "name": "reelContainerContents",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 100,
+                            "y": 38
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 100,
+                                "y": 38
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 15,
+                                "y": 63
+                            },
+                            "scale": {
+                                "x": 0.825,
+                                "y": 0.825
+                            }
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "prefab": "reelAnticipationContainerBack",
+                    "description": "--------------   Spinning Reel Anticipation   -------------------",
+                },
+                {
+                    // This name is referenced by several elements and should not change
+                    "name": "symbolMatrix",
+                    "type": "symbolMatrix",
+                    "prefab": "symbolMatrixPrefab"
+                },
+                {
+                    // This name is referenced by several elements and should not change
+                    "name": "bonusSymbolMatrix",
+                    "prefab": "bonusSymbolMatrixPrefab"
+                },
+                {
+                    "prefab": "baseSymbolMatrixPositioned",
+                    "name": "explodingSymbolsContainer"
+                },
+                {
+                    "prefab": "anticipationBubblesPrefab",
+                    "description": "--------------   Anticipation Bubbles on Cascade  -------------------"
+                },
+                {
+                    // Do not add or remove anything from this container. In regulated markets without quickspin, this entire container gets destroyed.
+                    "name": "clickReelContainer",
+                    "components": [
+                        "clickReelViz"
+                    ]
+                },
+                {
+                    "prefab": "freeSpinsSpinCountMeter",
+                    "description": "--------------   Free Spins Meter   -------------------"
+                },
+                {
+                    "prefab": "megawaysDisplayExternalContainer",
+                    "description": "Mega ways Display"
+                },
+                {
+                    "prefab": "reelContainerFgElementsPrefab",
+                    "description": "--------------   Reel FG Elements   -------------------"
+                },
+                {
+                    "prefab": "reelOverlayPrefab",
+                    "description": "--------------   Elements in front of the reels   -------------------"
+                },
+                {
+                    "prefab": "freeSpinsMultiplierMeter"
+                },
+                {
+                    "name": "bonusReelRetriggerContainer",
+                    "transform": {
+                        "position": {
+                            "x": -209,
+                            "y": -342
+                        }
+                    }
+                },
+                {
+                    "prefab": "welcomeSequencePrefab"
+                }
+            ]
+        }
+    },
+    {
+        "name": "reelOverlayPrefab",
+        "description": "The prefab to contain elements that lie over the reels",
+        "definition": {
+            "children": [
+                {
+                    "name": "reelFlashContainer",
+                    "description": "--------------   Reel Flash Effects   -------------------",
+                    "components": [
+                        "whiteQuickStopScrim",
+                        "whiteQuickStopScrimTop",
+                        "anticipationFlashScrim",
+                        "anticipationFlashScrimTop"
+                    ]
+                },
+                {
+                    "prefab": "winSymbolContainer",
+                    "description": "--------------   Winning Symbol Presentation   -------------------"
+                },
+                {
+                    "prefab": "reelAnticipationContainer",
+                    "description": "--------------   Spinning Reel Anticipation   -------------------"
+                },
+                {
+                    "prefab": "cascadingAnticipationContainer",
+                    "description": "--------------   Cascading Anticipation   -------------------"
+                },
+                {
+                    "prefab": "winPresentationContainer",
+                    "description": "--------------   Win Presentation - Countup    -------------------"
+                }
+            ]
+        }
+    },
+    {
+        "name": "reelContainerFgElementsPrefab",
+        "description": "The prefab containing the reel container and related elements",
+        "definition": {
+            "children": [
+                {
+                    "name": "reelFrameFG",
+                    "description": "--------------   Reel Frame   -------------------",
+                    "components": [
+                        "reelTopRowColumn"
+                    ],
+                    "children": [
+                        {
+                            "name": "lightiningFXContainer",
+                            "description": "----- Container for the frame lightning effects -----",
+                            "components": [
+                                "tierLightning"
+                            ],
+                            "assetDependencies": [
+                                "${Game.AssetSetNames.BASE_SECONDARY}"
+                            ],
+                            "creationConditions": {
+                                "dataKeys": {
+                                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                                }
+                            }
+                        }
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": -18,
+                                    "y": -78
+                                },
+                                "scale": {
+                                    "x": 0.99,
+                                    "y": 1
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": -18,
+                                        "y": -78
+                                    },
+                                    "scale": {
+                                        "x": 0.99,
+                                        "y": 1
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -18,
+                                        "y": -76
+                                    },
+                                    "scale": {
+                                        "x": 0.99,
+                                        "y": 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "reelScrimPrefab",
+        "description": "Scrim behind reels and top row",
+        "definition": {
+            "children": [
+                {
+                    "name": "reelScrimMain",
+                    "description": "--------------   scrim behind reels   -------------------",
+                    "components": [
+                        "reelScrimComponent"
+                    ],
+                    "behaviors": [
+                        "reelScrimAlphaController"
+                    ],
+                    "alpha": 0.15,
+                    "transform": {
+                        "position": {
+                            "x": 82,
+                            "y": 36
+                        },
+                        "scale": {
+                            "x": 6.4,
+                            "y": 4.28
+                        }
+                    }
+                },
+                {
+                    "name": "reelScrimTop1",
+                    "description": "--------------   scrim behind top row   -------------------",
+                    "components": [
+                        "reelScrimComponent"
+                    ],
+                    "alpha": 1,
+                    "transform": {
+                        "position": {
+                            "x": -105,
+                            "y": -252
+                        }
+                    }
+                },
+                {
+                    "name": "reelScrimTop2",
+                    "description": "--------------   scrim behind top row   -------------------",
+                    "components": [
+                        "reelScrimComponent"
+                    ],
+                    "alpha": 1,
+                    "transform": {
+                        "position": {
+                            "x": 20,
+                            "y": -252
+                        }
+                    }
+                },
+                {
+                    "name": "reelScrimTop3",
+                    "description": "--------------   scrim behind top row   -------------------",
+                    "components": [
+                        "reelScrimComponent"
+                    ],
+                    "alpha": 1,
+                    "transform": {
+                        "position": {
+                            "x": 145,
+                            "y": -252
+                        }
+                    }
+                },
+                {
+                    "name": "reelScrimTop4",
+                    "description": "--------------   scrim behind top row   -------------------",
+                    "components": [
+                        "reelScrimComponent"
+                    ],
+                    "alpha": 1,
+                    "transform": {
+                        "position": {
+                            "x": 270,
+                            "y": -252
+                        }
+                    }
+                }
+            ]
+        }
+    }
+]

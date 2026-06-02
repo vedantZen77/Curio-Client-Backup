@@ -1,0 +1,109 @@
+[
+    {
+        "name": "winHistoryFontStyle",
+        "type": "systemText",
+        "definition": {
+            "text": "",
+            "font": "bold 16px Helvetica",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "fill": "#ffc547",
+            "alpha": 0.0
+        }
+    },
+    {
+        "name": "winHistoryFontStyle_Tier0",
+        "template": "winHistoryFontStyle",
+        "definition": {
+            "behaviors": [
+                "winHistoryMarquee_Tier0"
+            ]
+        }
+    },
+    {
+        "name": "winHistoryFontStyle_Tier1",
+        "template": "winHistoryFontStyle",
+        "definition": {
+            "behaviors": [
+                "winHistoryMarquee_Tier1"
+            ]
+        }
+    },
+    {
+        "name": "winHistoryFontStyle_Tier2",
+        "template": "winHistoryFontStyle",
+        "definition": {
+            "behaviors": [
+                "winHistoryMarquee_Tier2"
+            ]
+        }
+    },
+    {
+        "name": "winHistoryFontStyle_Tier3",
+        "template": "winHistoryFontStyle",
+        "definition": {
+            "behaviors": [
+                "winHistoryMarquee_Tier3"
+            ]
+        }
+    },
+    {
+        "name": "winHistoryClipping_Tier0",
+        "type": "clippingArea",
+        "definition": {
+            "mask": {
+                "shapeType": "rectangle",
+                "position": {
+                    "x": -140,
+                    "y": -11
+                },
+                "size": {
+                    "width": 280,
+                    "height": 22
+                }
+            }
+        }
+    },
+    {
+        "name": "winHistoryClipping_Tier1",
+        "template": "winHistoryClipping_Tier0",
+        "definition": {
+            "mask": {
+                "position": {
+                    "x": -140
+                },
+                "size": {
+                    "width": 280
+                }
+            }
+        }
+    },
+    {
+        "name": "winHistoryClipping_Tier2",
+        "template": "winHistoryClipping_Tier0",
+        "definition": {
+            "mask": {
+                "position": {
+                    "x": -140
+                },
+                "size": {
+                    "width": 280
+                }
+            }
+        }
+    },
+    {
+        "name": "winHistoryClipping_Tier3",
+        "template": "winHistoryClipping_Tier0",
+        "definition": {
+            "mask": {
+                "position": {
+                    "x": -138
+                },
+                "size": {
+                    "width": 276
+                }
+            }
+        }
+    }
+]

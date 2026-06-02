@@ -1,0 +1,65 @@
+[
+    {
+        "name": "Console_Spin_Button",
+        "prefab": "Console_Button",
+        "description": "A button that changes appearance and function based on messages.",
+        "definition": {
+            "type": "uiSpinButton",
+            "autoCenterPivot": false,
+            "hitAreaCornerRadius": 44,
+            "size": {
+                "width": 88,
+                "height": 88
+            },
+            "displayComponents": {
+                "enabled": "SpinButton_Spine_Desktop"
+            },
+            "postMessages": [
+                "SPIN_CLICKED"
+            ],
+            "behaviors": [
+                "consoleSpinButtonDynamicStateMachine",
+                "SetIsVisible_SpinButton",
+                "SetIsEnabled_SpinButton",
+                "SetDataOnMessage_SpinMethod_ReelTap",
+                "SetDataOnMessage_SpinMethod_SpaceToSpin",
+                "bindSpinButtonToSpaceKey",
+                "bindSpinButtonToMessages"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Spin_Button",
+        "prefab": "Console_Button",
+        "description": "A button that changes appearance based on messages. ",
+        "definition": {
+            "type": "uiSpinButton",
+            "autoCenterPivot": false,
+            "updateQuickSpinListener": "GameControllerBehavior:QuickSpinChanged",
+            "size": {
+                "width": 135,
+                "height": 135
+            },
+            "margin": {
+                "top": 17,
+                "bottom": 17,
+                "right": 17,
+                "left": 17
+            },
+            "hitAreaCornerRadius": 65,
+            "displayComponents": {
+                "enabled": "SpinButton_Spine_Mobile"
+            },
+            "postMessages": [
+                "SPIN_CLICKED"
+            ],
+            "longPressThreshold": 1,
+            "behaviors": [
+                "consoleSpinButtonDynamicStateMachine",
+                "SetIsVisible_SpinButton",
+                "SetIsEnabled_SpinButton",
+                "moveSpinButtonToTarget"
+            ]
+        }
+    }
+]

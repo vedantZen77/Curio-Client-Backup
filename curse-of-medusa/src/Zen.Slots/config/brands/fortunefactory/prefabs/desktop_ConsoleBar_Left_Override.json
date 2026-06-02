@@ -1,0 +1,238 @@
+[
+    {
+        "name": "Console_Credits",
+        "prefab": "Console_Title_Value_Container",
+        "type": "uiPanel",
+        "override": "replace",
+        "interactive": true,
+        "size": {
+            "width": 200,
+            "height": 54
+        },
+        "postMessagesOver": [
+            "SHOW_BONUS_BUBBLE"
+        ],
+        "postMessagesOut": [
+            "HIDE_BONUS_BUBBLE"
+        ],
+        "postMessages": [
+            "CREDITS_CLICKED",
+            "HIDE_BONUS_BUBBLE"
+        ],
+        "deviceOverrides": {
+            "desktop": {
+                "margin": {
+                    "top": -1
+                }
+            },
+            "mobile": {
+                "landscape": {
+                    "size": {
+                        "width": 200,
+                        "height": 62
+                    }
+                },
+                "portrait": {
+                    "size": {
+                        "width": 200,
+                        "height": 62
+                    }
+                }
+            }
+        },
+        "children": [
+            {
+                "prefab": "Console_Game_Title_Label_Top"
+            },
+            {
+                "prefab": "Console_Credits_Title_Label"
+            },
+            {
+                "prefab": "Console_Credits_Value_Label",
+                "deviceOverrides": {
+                    "desktop": {
+                        "margin": {
+                            "top": -13,
+                            "bottom": -10
+                        }
+                    }
+                }
+            },
+            {
+                "prefab": "Console_Game_Title_Label_Bottom"
+            }
+        ]
+    },
+    {
+        "name": "Console_Bet",
+        "prefab": "Console_Title_Value_Clickable_Container",
+        "description": "Contains the title and value for the bet field during normal gameplay, includes a hit area.",
+        "type": "uiButton",
+        "override": "replace",
+        "interactive": true,
+        "autoCenterPivot": true,
+        "stopPropagation": true,
+        "postMessages": [
+            "BetProxy.BetClicked"
+        ],
+        "deviceOverrides": {
+            "desktop": {
+                "margin": {
+                    "top": -2,
+                    "bottom": 0
+                },
+                "size": {
+                    "width": 120,
+                    "height": 40
+                }
+            },
+            "mobile": {
+                "landscape": {
+                    "size": {
+                        "width": 200,
+                        "height": 62
+                    }
+                },
+                "portrait": {
+                    "size": {
+                        "width": 200,
+                        "height": 62
+                    }
+                }
+            }
+        },
+        "children": [
+            {
+                "prefab": "Console_Bet_Title_Label"
+            },
+            {
+                "prefab": "Console_Bet_Value_Label",
+                "deviceOverrides": {
+                    "desktop": {
+                        "margin": {
+                            "top": -13,
+                            "bottom": -10
+                        }
+                    }
+                }
+            }
+        ],
+        "components": [],
+        "behaviors": [
+            "consoleNoAlphaButtonTransitionBehavior",
+            "ConsoleView_Visible_BaseFreeSpinsPicks_RealDemo",
+            "ConsoleView_Enabled_Base_RealDemo"
+        ]
+    },
+    {
+        "name": "Console_Bet_FreeGames",
+        "override": "merge",
+        "size": {
+            "width": 148,
+            "height": 54
+        },
+        "layout": {
+            "layoutMode": "flow",
+            "flowPriority": "vertical"
+        },
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "right": 0
+                    },
+                    "size": {
+                        "width": 200,
+                        "height": 54
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "right": -40
+                    },
+                    "size": {
+                        "width": 200,
+                        "height": 62
+                    }
+                }
+            }
+        },
+        "children":[
+            {},
+            {
+                "deviceOverrides": {
+                    "desktop": {
+                        "margin": {
+                        "top": -4
+                        }
+                    },
+                    "mobile": {
+                        "portrait": {
+                        "margin": {
+                            "top": 0
+                        },
+                        "size": {
+                            "width": 200,
+                            "height": 28
+                        }
+                        },
+                        "landscape": {
+                        "margin": {
+                            "top": -5,
+                            "left": 10
+                        },
+                        "size": {
+                            "width": 180,
+                            "height": 30
+                        }
+                        }
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "name": "Mobile_Console_Bet_Demo_Container",
+        "override": "merge",
+        "size": {
+            "width": 148,
+            "height": 90
+        },
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "right": 0
+                    },
+                    "size": {
+                        "width": 200,
+                        "height": 90
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "right": -80
+                    },
+                    "size": {
+                        "width": 200,
+                        "height": 62
+                    }
+                }
+            }
+        },
+        "children": [
+            {
+                "size": {
+                    "width": 200,
+                    "height": 90
+                }
+            },
+            {
+                "size": {
+                    "width": 200,
+                    "height": 90
+                }
+            }
+        ]
+    }
+]

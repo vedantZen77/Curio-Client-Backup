@@ -1,0 +1,76 @@
+[
+  {
+    "name": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_SPIN_ANIMATION}",
+    "type": "buttonState",
+    "description": "Snaps directly into the disabled spin button look and forwards to 'Zen.Console.SpinButtonStates.STATE_DISABLED' state. Set as needed in the change map of true states to call the proper animation for the transition.",
+    "definition": {
+      "stateName": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_SPIN_ANIMATION}",
+      "changeMap": {
+        "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+        "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}": "${Zen.Console.SpinButtonStates.TRANSITION_DISABLED_SPIN_TO_READY_TO_SPIN_ANIMATION}"
+      },
+      "enterMessages": [
+        {
+          "postType": "postPriority",
+          "code": "spinButton_spin_idle"
+        },
+        {
+          "postType": "postPriority",
+          "code": "SPIN_BUTTON_CHANGE_STATE",
+          "parcel": {
+            "newState": "${Zen.Console.SpinButtonStates.STATE_DISABLED}"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_STOP_ANIMATION}",
+    "type": "buttonState",
+    "description": "Snaps directly into the disabled stop button look and forwards to 'Zen.Console.SpinButtonStates.STATE_DISABLED_STOP' state. Set as needed in the change map of true states to call the proper animation for the transition.",
+    "definition": {
+      "stateName": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_STOP_ANIMATION}",
+      "changeMap": {
+        "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}"
+      },
+      "enterMessages": [
+        {
+          "postType": "postPriority",
+          "code": "spinButton_spin_idle"
+        },
+        {
+          "postType": "postPriority",
+          "code": "SPIN_BUTTON_CHANGE_STATE",
+          "parcel": {
+            "newState": "${Zen.Console.SpinButtonStates.STATE_DISABLED_STOP}"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "${Zen.Console.SpinButtonStates.TRANSITION_SPIN_INTO_DISABLED_ANIMATION}",
+    "type": "buttonState",
+    "description": "Animates from ReadyToSpin to visullay greyed out via a 'spin the button' animation and forwards to 'Zen.Console.SpinButtonStates.STATE_DISABLED' state.  Call to make the button look like it has been activated in base game when there is no quick stop.",
+    "definition": {
+      "stateName": "${Zen.Console.SpinButtonStates.TRANSITION_SPIN_INTO_DISABLED_ANIMATION}",
+      "changeMap": {
+        "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+        "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}": "${Zen.Console.SpinButtonStates.TRANSITION_DISABLED_SPIN_TO_READY_TO_SPIN_ANIMATION}"
+      },
+      "enterMessages": [
+        {
+          "postType": "postPriority",
+          "code": "spinButton_spin_to_disabledSpin"
+        },
+        {
+          "postType": "postPriority",
+          "code": "SPIN_BUTTON_CHANGE_STATE",
+          "parcel": {
+            "newState": "${Zen.Console.SpinButtonStates.STATE_DISABLED}"
+          }
+        }
+      ]
+    }
+  }
+]

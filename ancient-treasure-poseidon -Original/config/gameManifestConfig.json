@@ -1,0 +1,34 @@
+{
+    "outputFormat": "gameManifest",
+    "exclusionList": [
+        "Thumbs.db",
+        "*.ts",
+        "*.obj",
+        "*.js.map"
+    ],
+    "files": {
+        "ios-native-manifest.json": [
+            "config/levels/mobile/levels.json",
+            "config/C_Config_21013.json",
+            "config/C_Config_18709.json",
+            "config/C_Config_18710.json",
+            "config/C_Config_22453.json",
+            "config/C_Config_21717.json",
+            "config/C_Config_18829.json",
+            "config/C_Config_18830.json",
+            "config/C_Config_18833.json",
+            "config/C_Config_18766.json",
+            "config/C_Config_18767.json",
+            "assets/global/common",
+            "assets/global/mobile",
+            "assets/local",
+            "css",
+            "images",
+            "lib",
+            "paytable",
+            "gamesettings.json",
+            "RuleSet.json",
+            "Game.html"
+        ]
+    }
+}

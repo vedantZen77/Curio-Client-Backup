@@ -1,0 +1,96 @@
+[
+    {
+        "name": "odometer_Tier_0",
+        "type": "simpleOdometer",
+        // Zen.Message.post("SET_ODOMETER_VALUE:odometer_Tier_0", 999999999999999);
+        // Zen.Message.post("SET_ODOMETER_VALUE:odometer_Tier_0", 999999999999);
+        "definition": {
+            "textComponentName": "jackpotMeter_Progressive_Value_Tier_0",
+            "components": [
+                "odometerMaskTier0"
+            ],
+            "digitChangeDuration": 0.6,
+            "digitChangeEaseType": "EASE_IN_OUT",
+            "clientAreaWidth": 300,
+            "clientAreaHeight": 60,
+            "hAlign": "center",
+            "useDynamicAlignment": true,
+            "spinDirection": "UP",
+            "digitCellSize": {
+                "x": 30,
+                "y": 30
+            },
+            "digitCellMargin": {
+                "top": 45,
+                "bottom": 45
+            },
+            "punctuationCellSize": {
+                "x": 5,
+                "y": 30
+            },
+            "punctuationCellPadding": {
+                "left": 15,
+                "right": -5
+            },
+            "transform": {
+                "position": {
+                    "x": -165,
+                    "y": -12
+                }
+            },
+            "doPauseMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_TIER_0"
+            ],
+            "doResumeMessages": [
+                "${Game.Transition.Operations.DO_TRANSITION_FROM_PICK_BONUS}"
+            ],
+            "creationConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.IS_PROGRESSIVE}": true
+                }
+            }
+        }
+    },
+    {
+        "name": "odometer_Tier_1",
+        // Zen.Message.post("SET_ODOMETER_VALUE:odometer_Tier_1", 999999999999);
+        "prefab": "odometer_Tier_0",
+        "definition": {
+            "textComponentName": "jackpotMeter_Progressive_Value_Tier_1",
+            "components": [
+                "odometerMask"
+            ],
+            "doPauseMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_TIER_1"
+            ],
+            "transform": {
+                "position": {
+                    "x": -165,
+                    "y": -13
+                }
+            }
+        }
+    },
+    {
+        "name": "odometer_Tier_2",
+        //  Zen.Message.post("SET_ODOMETER_VALUE:odometer_Tier_2", 999999999999);
+        //  Zen.Message.post("SET_ODOMETER_VALUE:odometer_Tier_2", 999999999);
+        "prefab": "odometer_Tier_1",
+        "definition": {
+            "doPauseMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_TIER_2"
+            ]
+        }
+    },
+    {
+        "name": "odometer_Tier_3",
+        //  Zen.Message.post("SET_ODOMETER_VALUE:odometer_Tier_3", 999999999999);
+        //  Zen.Message.post("SET_ODOMETER_VALUE:odometer_Tier_3", 999999999);
+        "prefab": "odometer_Tier_1",
+        "definition": {
+            "doPauseMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_TIER_3"
+            ]
+        }
+    }
+]

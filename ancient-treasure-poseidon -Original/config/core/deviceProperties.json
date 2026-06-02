@@ -1,0 +1,63 @@
+﻿{
+    "lowSpecDevices": [
+        "Samsung S5",
+        "Samsung Tab A",
+        "iPhone 3G",
+        "iPhone 4",
+        "iPhone 4S",
+        "iPhone 5",
+        "iPhone 5S",
+        "iPhone 5C",
+        "Oppo",
+        "iPhone SE (1st Gen)"
+    ],
+    "deviceMatch": {
+        "Samsung Tab A": [
+            "SM-T350",
+            "SM-T550",
+            "SM-P550"
+        ],
+        "Samsung S5": [
+            "SM-G900F",
+            "SM-G900H",
+            "SM-G900FD",
+            "SM-G900I",
+            "SM-G900M",
+            "SM-G900MD",
+            "SM-G900W8",
+            "SM-G9009W",
+            "SM-9008V",
+            "SM-G9006V",
+            "SM-G9009D",
+            "SM-G9006W",
+            "SM-9008W",
+            "SM-G900J",
+            "SCL23",
+            "SC-04F",
+            "SM-G900K",
+            "SM-G900L",
+            "SM-G900S",
+            "SM-G900FQ",
+            "SM-G900R4",
+            "SM-G900AZ",
+            "SM-G900P",
+            "SM-G900T",
+            "SM-G900T1",
+            "SM-G900T3",
+            "SM-G900R6",
+            "SM-G900R7",
+            "SC-04F",
+            "SAMSUNG-SM-G900A"
+        ],
+        "iPhone 5": [
+            "iPhone 5S",
+            "iPhone 5C"
+        ],
+        "Oppo": [
+            "Oppo",
+            "!Find 5 Build/KTU84Q",
+            "!R813T Build/IMM76D",
+            "!X909 Build/JRO03L"
+        ]
+    }
+}

@@ -1,0 +1,189 @@
+[
+    {
+        "name": "Console_Dialog_ExitToLobby",
+        "prefab": "Console_Dialog",
+        "definition": {
+            "displayComponents": {},
+            "deviceOverrides": {
+                "mobile": {
+                    "displayComponents": {
+                        "enabled": "Panel_Black_Backing"
+                    },
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 35,
+                                "y": 140
+                            },
+                            "scale": {
+                                "x": 2.2,
+                                "y": 2.2
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 35,
+                                "y": 70
+                            },
+                            "scale": {
+                                "x": 2.2,
+                                "y": 2.2
+                            }
+                        }
+                    }
+                },
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 365,
+                            "y": 260
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "name": "Lobby_Title_Label",
+                    "prefab": "Console_Dialog_Title",
+                    "text": "Window_Lobby_Lbl_TitleExitLobby"
+                },
+                {
+                    "name": "Lobby_ExitLobby_Label",
+                    "prefab": "Console_Dialog_Label",
+                    "text": "Window_Lobby_Lbl_ExitLobby",
+                    "deviceOverrides": {
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 22,
+                                        "y": 63
+                                    }
+                                },
+                                "size": {
+                                    "width": 506,
+                                    "height": 62
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 22,
+                                        "y": 103
+                                    }
+                                },
+                                "size": {
+                                    "width": 506,
+                                    "height": 62
+                                }
+                            }
+                        },
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 22,
+                                    "y": 63
+                                }
+                            },
+                            "size": {
+                                "width": 506,
+                                "height": 62
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "Console_Dialog_ExitToLobby_Button_Container",
+                    "type": "uiPanel",
+                    "layout": {
+                        "layoutMode": "flow",
+                        "horizontalOrigin": "center",
+                        "verticalOrigin": "middle"
+                    },
+                    "deviceOverrides": {
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "y": 146
+                                    }
+                                },
+                                "size": {
+                                    "width": 550,
+                                    "height": 38
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "y": 216
+                                    }
+                                },
+                                "size": {
+                                    "width": 550,
+                                    "height": 38
+                                }
+                            }
+                        },
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "y": 146
+                                }
+                            },
+                            "size": {
+                                "width": 550,
+                                "height": 38
+                            }
+                        }
+                    },
+                    "children": [
+                        {
+                            "name": "Lobby_No_Button",
+                            "prefab": "Console_Generic_Button_2",
+                            "description": "Pressing sends a message to Console_Select_Setting_Proxy_Mobile which changes behavior if intro screen is open or closed.",
+                            "margin": {
+                                "left": 10,
+                                "right": 10
+                            },
+                            "postMessages": [
+                                "CLOSED_EXIT_TO_LOBBY"
+                            ],
+                            "children": [
+                                {
+                                    "name": "Lobby_No_Label",
+                                    "text": "Window_Lobby_BtnLbl_No"
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Lobby_Yes_Button",
+                            "prefab": "Console_Generic_Button_2",
+                            "margin": {
+                                "left": 10,
+                                "right": 10
+                            },
+                            "postMessages": [
+                                "CLOSE_ALL_DIALOGS",
+                                "Client.ExitToLobby"
+                            ],
+                            "children": [
+                                {
+                                    "name": "Lobby_Yes_Label",
+                                    "text": "Window_Lobby_BtnLbl_Yes"
+                                }
+                            ]
+                        }
+                    ],
+                    "components": []
+                }
+            ]
+        }
+    }
+]

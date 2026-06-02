@@ -1,0 +1,245 @@
+[
+    {
+        "name": "levelMeterCoin",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_LVLMeterCoin.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_LVLMeterCoin.json",
+                    "messages": [
+                        "${Zen.AssetManager.Messages.AssetSetLoaded}:${Game.AssetSetNames.FREE_SPINS_SECONDARY}"
+                    ]
+                }
+            ],
+            "transform": {
+                "scale": {
+                    "x": 2.1,
+                    "y": 3
+                }
+            },
+            "skin": "Deactive",
+            "animationId": "Deactive",
+            "loop": true,
+            "autoPlay": true,
+            "isVisible": true,
+            "animationSequences": [
+                {
+                    "name": "activateCoinSequence",
+                    "loop": false,
+                    "playMessages": [],
+                    "sequenceEntries": [
+                        // {
+                        //     "type": "animation",
+                        //     "trackIndex": 0,
+                        //     "animationName": "deactiveToActive",
+                        //     "loop": false
+                        // },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Active",
+                            "skin": "Active",
+                            "loop": true
+                        }
+                    ]
+                },
+                {
+                    "name": "deactivateCoinSequence",
+                    "loop": false,
+                    "playMessages": [],
+                    "sequenceEntries": [
+                        // {
+                        //     "type": "animation",
+                        //     "trackIndex": 0,
+                        //     "animationName": "activeToDeactive",
+                        //     "loop": false
+                        // },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Deactive",
+                            "skin": "Deactive",
+                            "loop": true
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "levelMeterCoinText3",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "setCoinSlot3TextOnMessage"
+            ],
+            "text": "",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 100,
+                "fontWeight": "normal",
+                "dropShadow": true,
+                "dropShadowColor": "#000000",
+                "dropShadowDistance": 12,
+                "dropShadowAngle": 0.905,
+                "dropShadowAlpha": 0.5,
+                "stroke": "#880007",
+                "strokeThickness": 8,
+                "align": "center",
+                "wordWrap": true,
+                "wordWrapWidth": 520
+            },
+            "clientAreaWidth": 620,
+            "clientAreaHeight": 246
+        }
+    },
+    {
+        "name": "levelMeterCoinText6",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "setCoinSlot6TextOnMessage"
+            ],
+            "text": "",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 100,
+                "fontWeight": "normal",
+                "dropShadow": true,
+                "dropShadowColor": "#000000",
+                "dropShadowDistance": 12,
+                "dropShadowAngle": 0.905,
+                "dropShadowAlpha": 0.5,
+                "stroke": "#880007",
+                "strokeThickness": 8,
+                "align": "center",
+                "wordWrap": true,
+                "wordWrapWidth": 520
+            },
+            "clientAreaWidth": 620,
+            "clientAreaHeight": 246
+        }
+    },
+    {
+        "name": "levelMeterCoinText9",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "setCoinSlot9TextOnMessage"
+            ],
+            "text": "",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 100,
+                "fontWeight": "normal",
+                "dropShadow": true,
+                "dropShadowColor": "#000000",
+                "dropShadowDistance": 12,
+                "dropShadowAngle": 0.905,
+                "dropShadowAlpha": 0.5,
+                "stroke": "#880007",
+                "strokeThickness": 8,
+                "align": "center",
+                "wordWrap": true,
+                "wordWrapWidth": 520
+            },
+            "clientAreaWidth": 620,
+            "clientAreaHeight": 246
+        }
+    },
+    {
+        "name": "levelMeterCoinSpinsText3",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "setCoinSlot3SpinsTextOnMessage",
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 30,
+                "fontWeight": "normal",
+                "dropShadow": true,
+                "dropShadowColor": "#000000",
+                "dropShadowDistance": 5,
+                "dropShadowAngle": 1.085,
+                "dropShadowAlpha": 0.5,
+                "stroke": "#880007",
+                "strokeThickness": 2
+            },
+            "clientAreaWidth": 620,
+            "clientAreaHeight": 246
+        }
+    },
+    {
+        "name": "levelMeterCoinSpinsText6",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "setCoinSlot6SpinsTextOnMessage",
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 30,
+                "fontWeight": "normal",
+                "dropShadow": true,
+                "dropShadowColor": "#000000",
+                "dropShadowDistance": 5,
+                "dropShadowAngle": 1.085,
+                "dropShadowAlpha": 0.5,
+                "stroke": "#880007",
+                "strokeThickness": 2
+            },
+            "clientAreaWidth": 620,
+            "clientAreaHeight": 246
+        }
+    },
+    {
+        "name": "levelMeterCoinSpinsText9",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "setCoinSlot9SpinsTextOnMessage",
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 30,
+                "fontWeight": "normal",
+                "dropShadow": true,
+                "dropShadowColor": "#000000",
+                "dropShadowDistance": 5,
+                "dropShadowAngle": 1.085,
+                "dropShadowAlpha": 0.5,
+                "stroke": "#880007",
+                "strokeThickness": 2
+            },
+            "clientAreaWidth": 620,
+            "clientAreaHeight": 246
+        }
+    }
+]

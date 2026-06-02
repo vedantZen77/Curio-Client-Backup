@@ -1,0 +1,94 @@
+[
+    {
+        "name": "winHistoryBKT0",
+        "type": "sprite",
+        "description": "Scrim for Win History",
+        "definition": {
+            "assetName": "WinHistoryScrimT0.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0.90,
+            "transform": {
+                "position": {
+                    "x": 1,
+                    "y": 17
+                },
+                "scale": {
+                    "x": "20",
+                    "y": "2.5"
+                }
+            }
+        }
+    },
+    {
+        "name": "winHistoryBKT1",
+        "type": "sprite",
+        "description": "Scrim for Win History",
+        "definition": {
+            "assetName": "WinHistoryScrimT1.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0.90,
+            "transform": {
+                "position": {
+                    "x": 1,
+                    "y": 17
+                },
+                "scale": {
+                    "x": "20",
+                    "y": "2.5"
+                }
+            }
+        }
+    },
+    {
+        "name": "winHistoryBKT2",
+        "type": "sprite",
+        "description": "Scrim for Win History",
+        "definition": {
+            "assetName": "WinHistoryScrimT2.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0.90,
+            "transform": {
+                "position": {
+                    "x": 1,
+                    "y": 17
+                },
+                "scale": {
+                    "x": "20",
+                    "y": "2.5"
+                }
+            }
+        }
+    },
+    {
+        "name": "winHistoryBKT3",
+        "type": "sprite",
+        "description": "Scrim for Win History",
+        "definition": {
+            "assetName": "WinHistoryScrimT3.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0.90,
+            "transform": {
+                "position": {
+                    "x": 1,
+                    "y": 17
+                },
+                "scale": {
+                    "x": "20",
+                    "y": "2.5"
+                }
+            }
+        }
+    }
+]

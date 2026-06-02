@@ -1,0 +1,163 @@
+[
+    {
+        "name": "fadeInDuringPickBonusSummary",
+        "template": "fadeInDuringSummary",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_REFRESH}"
+                        ]
+                    }
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+                        ]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "fadeOutDuringPickBonusSummary",
+        "template": "fadeInDuringPickBonusSummary",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "tweens": [
+                        {
+                            "to": {
+                                "isVisible": false,
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "tweens": [
+                        {
+                            "to": {
+                                "isVisible": true,
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "summaryValueController",
+        "type": "changePropertiesOnMessage",
+        "description": "Sets the value of the summary award.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_SET_SUMMARY_AWARD_TEXT}"
+                    ],
+                    "getPropertiesFromParcel": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "summaryValueTextShowTier0",
+        "type": "changePropertiesOnMessage",
+        "description": "",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_0"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_1",
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_2",
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_3",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "summaryValueTextShowTiers123",
+        "type": "changePropertiesOnMessage",
+        "description": "",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_1",
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_2",
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_3"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_0",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "summaryValueTextShowFS",
+        "type": "changePropertiesOnMessage",
+        "description": "",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_0",
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_1",
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_2",
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_3"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    }
+]

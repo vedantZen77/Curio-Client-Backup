@@ -1,0 +1,42 @@
+[
+    {
+        "name": "ConsoleView_Visible_Feature_FreeGames",
+        "type": "changePropertiesOnState",
+        "description": "TODO: This behavior should have the false messge be the base game but CONSOLE_STATE is not fully implemented.",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS",
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "falseMessages": []
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "mode"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    }
+]

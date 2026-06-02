@@ -1,0 +1,483 @@
+[
+    {
+        "name": "Console_Dialog_FreeGamesRemaining",
+        "prefab": "Console_Dialog_FreeGames",
+        "definition": {
+            "children": [
+                {
+                    "name": "Console_Dialog_FreeGamesRemaining_Container",
+                    "children": [
+                        {
+                            "name": "Console_Dialog_FreeGamesRemaining_TextContainer",
+                            "layout": {
+                                "layoutMode": "flow",
+                                "horizontalOrigin": "center",
+                                "hAlign": "center"
+                            },
+                            "children": [
+                                {
+                                    "prefab": "Console_Dialog_FreeGames_Subtitle",
+                                    "name": "Console_Dialog_FreeGamesRemaining_Lbl_YouHaveNumFreeGame",
+                                    "text": "FreeGames_Lbl_YouHaveNumFreeGame",
+                                    "size": {
+                                        "height": 42
+                                    },
+                                    "behaviors": [
+                                        "singularShowFreeGameCount",
+                                        "pluralHideFreeGameCount",
+                                        "zeroHideFreeGameCount",
+                                        "freeGamesReplaceAndLocalizeTextBehavior"
+                                    ]
+                                },
+                                {
+                                    "prefab": "Console_Dialog_FreeGames_Subtitle",
+                                    "name": "Console_Dialog_FreeGamesRemaining_Lbl_YouHaveNumFreeGames",
+                                    "text": "FreeGames_Lbl_YouHaveNumFreeGames",
+                                    "size": {
+                                        "height": 42
+                                    },
+                                    "behaviors": [
+                                        "singularHideFreeGameCount",
+                                        "pluralShowFreeGameCount",
+                                        "zeroHideFreeGameCount",
+                                        "freeGamesReplaceAndLocalizeTextBehavior"
+                                    ]
+                                },
+                                {
+                                    "prefab": "Console_Dialog_FreeGames_Subtitle",
+                                    "name": "Console_Dialog_FreeGamesRemaining_Lbl_YouHaveNumFreeGamesRemaining",
+                                    "text": "FreeGames_Lbl_FreeGamesRemaining",
+                                    "size": {
+                                        "height": 42
+                                    },
+                                    "behaviors": [
+                                        "singularHideFreeGameCount",
+                                        "pluralHideFreeGameCount",
+                                        "zeroShowFreeGameCount",
+                                        "freeGamesReplaceAndLocalizeTextBehavior"
+                                    ]
+                                },
+                                {
+                                    "name": "Console_Dialog_FreeGamesRemaining_DetailsContainer",
+                                    "type": "uiPanel",
+                                    "margin": {
+                                        "top": 10
+                                    },
+                                    "size": {
+                                        "width": 850,
+                                        "height": 140
+                                    },
+                                    "children": [
+                                        {
+                                            "prefab": "Console_Dialog_FreeGames_Body",
+                                            "name": "Console_Dialog_FreeGamesRemaining_Lbl_Expiry",
+                                            "text": "FreeGames_Lbl_Expiry",
+                                            "margin": {
+                                                "top": 10
+                                            },
+                                            "behaviors": [
+                                                "freeGameExpiryShow",
+                                                "freeGameExpiryHide",
+                                                "freeGamesReplaceAndLocalizeTextBehavior",
+                                                "freeGames_DestroyExpiration"
+                                            ],
+                                            "deviceOverrides": {
+                                                "mobile": {
+                                                    "landscape": {
+                                                        "transform": {
+                                                            "position": {
+                                                                "x": 0,
+                                                                "y": 0
+                                                            },
+                                                            "scale": {
+                                                                "x": 1.0,
+                                                                "y": 1.0
+                                                            }
+                                                        }
+                                                    },
+                                                    "portrait": {
+                                                        "transform": {
+                                                            "position": {
+                                                                "x": -212,
+                                                                "y": -10
+                                                            },
+                                                            "scale": {
+                                                                "x": 1.5,
+                                                                "y": 1.5
+                                                            }
+                                                        }
+                                                    }
+                                                },
+                                                "desktop": {
+                                                    "transform": {
+                                                        "position": {
+                                                            "x": 0,
+                                                            "y": 0
+                                                        },
+                                                        "scale": {
+                                                            "x": 1.0,
+                                                            "y": 1.0
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "prefab": "Console_Dialog_FreeGames_Body",
+                                            "name": "Console_Dialog_FreeGamesRemaining_Lbl_BetInfo",
+                                            "text": "${FreeGames_Lbl_BetInfo} ${Replace_FreeGames_Lines} ${Replace_FreeGames_Lines_Label} \n ${FreeGames_Lbl_TotalBet} ${CURRENCY:${Replace_FreeGames_BetSize}}",
+                                            "margin": {
+                                                "top": 10,
+                                                "bottom": 10
+                                            },
+                                            "size": {
+                                                "height": 44
+                                            },
+                                            "components": [],
+                                            "behaviors": [
+                                                "freeGamesBetInfoShow",
+                                                "freeGamesBetInfoHide",
+                                                "freeGamesReplaceAndLocalizeTextBehavior"
+                                            ],
+                                            "deviceOverrides": {
+                                                "mobile": {
+                                                    "landscape": {
+                                                        "transform": {
+                                                            "position": {
+                                                                "x": 0,
+                                                                "y": 32
+                                                            },
+                                                            "scale": {
+                                                                "x": 1.0,
+                                                                "y": 1.0
+                                                            }
+                                                        }
+                                                    },
+                                                    "portrait": {
+                                                        "transform": {
+                                                            "position": {
+                                                                "x": -212,
+                                                                "y": 45
+                                                            },
+                                                            "scale": {
+                                                                "x": 1.5,
+                                                                "y": 1.5
+                                                            }
+                                                        }
+                                                    }
+                                                },
+                                                "desktop": {
+                                                    "transform": {
+                                                        "position": {
+                                                            "x": 0,
+                                                            "y": 32
+                                                        },
+                                                        "scale": {
+                                                            "x": 1.0,
+                                                            "y": 1.0
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        // {
+                                        //     "prefab": "Console_Dialog_FreeGames_Body",
+                                        //     "name": "Console_Dialog_FreeGamesRemaining_Lbl_WinsAddedCash",
+                                        //     "text": "FreeGames_Lbl_WinsAddedCash",
+                                        //     "behaviors": [
+                                        //         "cashBalanceHide",
+                                        //         "cashBalanceShow",
+                                        //         "freeGamesReplaceAndLocalizeTextBehavior"
+                                        //     ],
+                                        //     "deviceOverrides": {
+                                        //         "mobile": {
+                                        //             "landscape": {
+                                        //                 "transform": {
+                                        //                     "position": {
+                                        //                         "x": 0,
+                                        //                         "y": 100
+                                        //                     },
+                                        //                     "scale": {
+                                        //                         "x": 1.0,
+                                        //                         "y": 1.0
+                                        //                     }
+                                        //                 }
+                                        //             },
+                                        //             "portrait": {
+                                        //                 "transform": {
+                                        //                     "position": {
+                                        //                         "x": -212,
+                                        //                         "y": 180
+                                        //                     },
+                                        //                     "scale": {
+                                        //                         "x": 1.5,
+                                        //                         "y": 1.5
+                                        //                     }
+                                        //                 }
+                                        //             }
+                                        //         },
+                                        //         "desktop": {
+                                        //             "transform": {
+                                        //                 "position": {
+                                        //                     "x": 0,
+                                        //                     "y": 100
+                                        //                 },
+                                        //                 "scale": {
+                                        //                     "x": 1.0,
+                                        //                     "y": 1.0
+                                        //                 }
+                                        //             }
+                                        //         }
+                                        //     }
+                                        // },
+                                        {
+                                            "prefab": "Console_Dialog_FreeGames_Body",
+                                            "name": "Console_Dialog_FreeGamesRemaining_Lbl_WinsAddedBonus",
+                                            "text": "FreeGames_Lbl_WinsAddedBonus",
+                                            "behaviors": [
+                                                "bonusBalanceShow",
+                                                "bonusBalanceHide",
+                                                "freeGamesReplaceAndLocalizeTextBehavior"
+                                            ],
+                                            "deviceOverrides": {
+                                                "mobile": {
+                                                    "landscape": {
+                                                        "transform": {
+                                                            "position": {
+                                                                "x": 0,
+                                                                "y": 100
+                                                            },
+                                                            "scale": {
+                                                                "x": 1.0,
+                                                                "y": 1.0
+                                                            }
+                                                        }
+                                                    },
+                                                    "portrait": {
+                                                        "transform": {
+                                                            "position": {
+                                                                "x": -212,
+                                                                "y": 180
+                                                            },
+                                                            "scale": {
+                                                                "x": 1.5,
+                                                                "y": 1.5
+                                                            }
+                                                        }
+                                                    }
+                                                },
+                                                "desktop": {
+                                                    "transform": {
+                                                        "position": {
+                                                            "x": 0,
+                                                            "y": 100
+                                                        },
+                                                        "scale": {
+                                                            "x": 1.0,
+                                                            "y": 1.0
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "name": "Console_Dialog_FreeGamesRemaining_Lbl_ProgWinsAddedCash",
+                                            "prefab": "Console_Dialog_FreeGames_Body",
+                                            "text": "FreeGames_Lbl_ProgressiveCash",
+                                            "behaviors": [
+                                                "progressiveBalanceShow",
+                                                "progressiveBalanceHide",
+                                                "freeGamesReplaceAndLocalizeTextBehavior"
+                                            ],
+                                            "deviceOverrides": {
+                                                "mobile": {
+                                                    "landscape": {
+                                                        "transform": {
+                                                            "position": {
+                                                                "x": 0,
+                                                                "y": 137
+                                                            },
+                                                            "scale": {
+                                                                "x": 1.0,
+                                                                "y": 1.0
+                                                            }
+                                                        }
+                                                    },
+                                                    "portrait": {
+                                                        "transform": {
+                                                            "position": {
+                                                                "x": -212,
+                                                                "y": 236
+                                                            },
+                                                            "scale": {
+                                                                "x": 1.5,
+                                                                "y": 1.5
+                                                            }
+                                                        }
+                                                    }
+                                                },
+                                                "desktop": {
+                                                    "transform": {
+                                                        "position": {
+                                                            "x": 0,
+                                                            "y": 137
+                                                        },
+                                                        "scale": {
+                                                            "x": 1.0,
+                                                            "y": 1.0
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGamesRemaining_ButtonContainer",
+                            "layout": {
+                                "layoutMode": "flow",
+                                "horizontalOrigin": "center",
+                                "hAlign": "center"
+                            },
+                            "children": [
+                                {
+                                    "prefab": "Console_Generic_Button_3",
+                                    "name": "Console_Dialog_FreeGamesRemaining_ResumePlayButton",
+                                    "postMessages": [
+                                        "CLOSE_ALL_DIALOGS",
+                                        "FREE_GAMES_ACTIVATE_OFFER",
+                                        "HIDE_CONSOLE_MENU"
+                                    ],
+                                    "children": [
+                                        {
+                                            "prefab": "Console_Dialog_FreeGames_Lbl_Button",
+                                            "name": "Console_Dialog_FreeGamesRemaining_Lbl_ResumePlay",
+                                            "text": "FreeGames_BtnLbl_ResumePlay"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGamesRemaining_FooterContainer",
+                            "children": [
+                                {
+                                    "prefab": "Console_Dialog_FreeGames_Footer",
+                                    "name": "Console_Dialog_FreeGamesRemaining_Lbl_FreeGameID",
+                                    "text": "ID ${FreeGames_ID}",
+                                    "deviceOverrides": {
+                                        "mobile": {
+                                            "landscape": {
+                                                "transform": {
+                                                    "position": {
+                                                        "x": 0,
+                                                        "y": 0
+                                                    }
+                                                }
+                                            },
+                                            "portrait": {
+                                                "transform": {
+                                                    "position": {
+                                                        "x": 0,
+                                                        "y": -15
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        "desktop": {
+                                            "transform": {
+                                                "position": {
+                                                    "x": 0,
+                                                    "y": 0
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGamesRemaining_Trash_Button",
+                            "prefab": "Console_Button",
+                            "type": "uiButton",
+                            "isActive": true,
+                            "isVisible": true,
+                            "autoCenterPivot": true,
+                            "displayComponents": {
+                                "enabled": "Console_Dialog_FreeGames_Trash_ButtonSprite",
+                                "over": "Console_Dialog_FreeGames_Trash_Over_ButtonSprite",
+                                "down": "Console_Dialog_FreeGames_Trash_ButtonSprite"
+                            },
+                            "size": {
+                                "width": 34,
+                                "height": 41
+                            },
+                            "postMessages": [
+                                "CLOSE_ALL_DIALOGS",
+                                "DIALOG_FREEGAMES_DISCARD",
+                                "HIDE_CONSOLE_MENU"
+                            ],
+                            "behaviors": [
+                                "consoleButtonTransitionBehavior",
+                                "FGRubbishShow",
+                                "FGRubbishHide",
+                                "freeGames_DestroyDiscard"
+                            ],
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 990,
+                                                "y": 600
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0
+                                            }
+                                        },
+                                        "size": {
+                                            "width": 70,
+                                            "height": 80
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 810,
+                                                "y": 830
+                                            },
+                                            "scale": {
+                                                "x": 1.75,
+                                                "y": 1.75
+                                            }
+                                        },
+                                        "size": {
+                                            "width": 70,
+                                            "height": 80
+                                        }
+                                    }
+                                },
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 990,
+                                            "y": 600
+                                        },
+                                        "scale": {
+                                            "x": 1.0,
+                                            "y": 1.0
+                                        }
+                                    }
+                                }
+                            },
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

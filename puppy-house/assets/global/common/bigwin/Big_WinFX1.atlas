@@ -1,0 +1,48 @@
+Big_WinFX1.png
+size: 1649, 471
+format: png
+filter: Linear, Linear
+repeat: none
+Light_Burst
+  rotate: false
+  xy: 1, 1
+  size: 483, 469
+  orig: 500, 469
+  offset: 17, 0
+  index: -1
+BigWinFrame
+  rotate: false
+  xy: 486, 1
+  size: 580, 141
+  orig: 580, 141
+  offset: 0, 0
+  index: -1
+EpicWinFrame
+  rotate: false
+  xy: 1068, 1
+  size: 580, 141
+  orig: 580, 141
+  offset: 0, 0
+  index: -1
+MassiveWinFrame
+  rotate: false
+  xy: 486, 144
+  size: 580, 141
+  orig: 580, 141
+  offset: 0, 0
+  index: -1
+SuperWinFrame
+  rotate: false
+  xy: 1068, 144
+  size: 580, 141
+  orig: 580, 141
+  offset: 0, 0
+  index: -1
+_Empty
+  rotate: false
+  xy: 486, 287
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+

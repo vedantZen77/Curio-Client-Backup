@@ -1,0 +1,51 @@
+[
+    {
+        "name": "fadeInDuringSummary",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Notifications.ON_PLAY_SUMMARY}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Notifications.ON_PLAY_SUMMARY_REFRESH}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "ease_in",
+                            "duration": 1.0,
+                            "to": {
+                                "isVisible": true,
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Notifications.ON_PLAY_SUMMARY_OUTRO}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "ease_in",
+                            "duration": 1.0,
+                            "to": {
+                                "isVisible": false,
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureSummaryCountupSkip",
+        "type": "featureSummaryCountupSkip"
+    }
+]

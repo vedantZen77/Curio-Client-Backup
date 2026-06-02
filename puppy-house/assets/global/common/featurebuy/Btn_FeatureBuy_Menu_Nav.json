@@ -1,0 +1,301 @@
+{
+	"skeleton": {
+		"hash": "yrez9y2hUdE0211DZ6fO+WBMiFM",
+		"spine": "3.7.94",
+		"width": 215,
+		"height": 215,
+		"images": "./images/",
+		"audio": ""
+	},
+	"bones": [
+		{
+			"name": "root"
+		},
+		{
+			"name": "MAIN",
+			"parent": "root"
+		},
+		{
+			"name": "Btn_Echo",
+			"parent": "MAIN"
+		}
+	],
+	"slots": [
+		{
+			"name": "Btn",
+			"bone": "MAIN",
+			"attachment": "Btn"
+		},
+		{
+			"name": "Btn_Add",
+			"bone": "MAIN",
+			"attachment": "Btn_Add",
+			"blend": "screen"
+		},
+		{
+			"name": "Btn_Add2",
+			"bone": "Btn_Echo",
+			"attachment": "Btn_Add",
+			"blend": "screen"
+		}
+	],
+	"skins": {
+		"default": {},
+		"Buy": {
+			"Btn": {
+				"Btn": {
+					"name": "Btn_Buy",
+					"width": 215,
+					"height": 215
+				}
+			},
+			"Btn_Add": {
+				"Btn_Add": {
+					"name": "Btn_Buy",
+					"width": 215,
+					"height": 215
+				}
+			},
+			"Btn_Add2": {
+				"Btn_Add": {
+					"name": "Btn_Buy",
+					"width": 215,
+					"height": 215
+				}
+			}
+		},
+		"Cancel": {
+			"Btn": {
+				"Btn": {
+					"name": "Btn_Cancel",
+					"x": 0.5,
+					"y": 0.5,
+					"width": 215,
+					"height": 215
+				}
+			},
+			"Btn_Add": {
+				"Btn_Add": {
+					"name": "Btn_Cancel",
+					"x": 0.5,
+					"y": 0.5,
+					"width": 215,
+					"height": 215
+				}
+			},
+			"Btn_Add2": {
+				"Btn_Add": {
+					"name": "Btn_Cancel",
+					"x": 0.5,
+					"y": 0.5,
+					"width": 215,
+					"height": 215
+				}
+			}
+		}
+	},
+	"animations": {
+		"Active": {
+			"slots": {
+				"Btn_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.6667,
+							"color": "ffffffd6",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Btn_Add2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				}
+			}
+		},
+		"Dep": {
+			"slots": {
+				"Btn": {
+					"color": [
+						{
+							"time": 0,
+							"color": "abababff"
+						}
+					]
+				},
+				"Btn_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Btn_Add2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				}
+			},
+			"bones": {
+				"MAIN": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 0.977,
+							"y": 0.977
+						}
+					]
+				}
+			}
+		},
+		"Disabled": {
+			"slots": {
+				"Btn_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Btn_Add2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				}
+			}
+		},
+		"Over": {
+			"slots": {
+				"Btn_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "f3ff00ff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.1667,
+							"color": "ffde00a9",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.4,
+							"color": "ffffff9b"
+						}
+					]
+				},
+				"Btn_Add2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffb9",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.4667,
+							"color": "ffffff00"
+						}
+					]
+				}
+			},
+			"bones": {
+				"MAIN": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.1667,
+							"x": 1.2,
+							"y": 1.2,
+							"curve": [
+								0.18,
+								0.11,
+								0.52,
+								1
+							]
+						},
+						{
+							"time": 0.4,
+							"x": 1,
+							"y": 1
+						}
+					]
+				},
+				"Btn_Echo": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1,
+							"curve": [
+								0.18,
+								0.11,
+								0.52,
+								1
+							]
+						},
+						{
+							"time": 0.4667,
+							"x": 1.3,
+							"y": 1.3
+						}
+					]
+				}
+			}
+		}
+	}
+}

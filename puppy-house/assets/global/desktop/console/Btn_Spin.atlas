@@ -1,0 +1,27 @@
+
+Btn_Spin.png
+size: 518,354
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Main_Circle
+  rotate: false
+  xy: 2, 32
+  size: 320, 320
+  orig: 324, 324
+  offset: 2, 2
+  index: -1
+Spin
+  rotate: false
+  xy: 324, 160
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+Stop
+  rotate: false
+  xy: 324, 2
+  size: 156, 156
+  orig: 156, 156
+  offset: 0, 0
+  index: -1

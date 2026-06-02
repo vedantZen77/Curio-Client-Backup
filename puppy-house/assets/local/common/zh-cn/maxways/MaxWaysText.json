@@ -1,0 +1,76 @@
+{
+	"skeleton": {
+		"hash": "qh3tgZxwvHLNdXn0CjdNNvHTU/U",
+		"spine": "3.7.94",
+		"width": 1080,
+		"height": 230.75,
+		"images": "",
+		"audio": ""
+	},
+	"bones": [
+		{
+			"name": "root",
+			"scaleX": 0.5,
+			"scaleY": 0.5
+		},
+		{
+			"name": "Main",
+			"parent": "root",
+			"scaleX": 0.5,
+			"scaleY": 0.5
+		},
+		{
+			"name": "Ref",
+			"parent": "root",
+			"y": 67.47,
+			"scaleX": 0.5,
+			"scaleY": 0.5
+		},
+		{
+			"name": "MaxWaysTXT",
+			"parent": "Main",
+			"y": 200
+		},
+		{
+			"name": "MaxWaysTXT2",
+			"parent": "Main",
+			"y": 200
+		}
+	],
+	"slots": [
+		{
+			"name": "BaseGameUI_Desktop_4",
+			"bone": "Ref"
+		},
+		{
+			"name": "Ultimate_MaxWays_TEXT",
+			"bone": "MaxWaysTXT",
+			"attachment": "Ultimate_MaxWays_TEXT"
+		},
+		{
+			"name": "Ultimate_MaxWays_TEXT2",
+			"bone": "MaxWaysTXT2",
+			"attachment": "Ultimate_MaxWays_TEXT_Glow",
+			"blend": "screen"
+		}
+	],
+	"skins": {
+		"default": {
+			"Ultimate_MaxWays_TEXT": {
+				"Ultimate_MaxWays_TEXT": {
+					"x": 138.78,
+					"y": -147.65,
+					"width": 4320,
+					"height": 923
+				}
+			}
+		}
+	},
+	"animations": {
+		"animation": {
+			"slots": {
+				"Ultimate_MaxWays_TEXT": {}
+			}
+		}
+	}
+}

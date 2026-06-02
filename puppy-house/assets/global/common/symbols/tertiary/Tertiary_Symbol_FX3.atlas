@@ -1,0 +1,146 @@
+Tertiary_Symbol_FX3-0.png
+size: 1546, 1932
+format: png
+filter: Linear, Linear
+repeat: none
+Sym14
+  rotate: false
+  xy: 2, 2
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_00
+  rotate: false
+  xy: 2, 388
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_03
+  rotate: false
+  xy: 2, 774
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_06
+  rotate: false
+  xy: 2, 1160
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_09
+  rotate: false
+  xy: 2, 1546
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_12
+  rotate: false
+  xy: 388, 2
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_15
+  rotate: false
+  xy: 388, 388
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_18
+  rotate: false
+  xy: 388, 774
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_21
+  rotate: false
+  xy: 388, 1160
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_24
+  rotate: false
+  xy: 388, 1546
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_27
+  rotate: false
+  xy: 774, 2
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_30
+  rotate: false
+  xy: 774, 388
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_33
+  rotate: false
+  xy: 774, 774
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_36
+  rotate: false
+  xy: 774, 1160
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_39
+  rotate: false
+  xy: 774, 1546
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_42
+  rotate: false
+  xy: 1160, 2
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_45
+  rotate: false
+  xy: 1160, 388
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_48
+  rotate: false
+  xy: 1160, 774
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_49
+  rotate: false
+  xy: 1160, 1160
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym14_Blur
+  rotate: false
+  xy: 1160, 1546
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+

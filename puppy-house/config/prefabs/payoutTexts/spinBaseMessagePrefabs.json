@@ -1,0 +1,184 @@
+[
+    {
+        "name": "spinBaseMessageContainer",
+        "description": "Displays rotating base game spin guidance messages",
+        "definition": {
+            "alpha": 1,
+            "isVisible": true,
+            "children": [
+                {
+                    "name": "spinBaseMessageLabel_GoodLuck",
+                    "alpha": 1,
+                    "isVisible": false,
+                    "transform": {
+                        "scale": {
+                            "x": 0.8,
+                            "y": 0.8
+                        }
+                    },
+                    "components": [
+                        "spinBaseMessageText_GoodLuck"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "scale": {
+                                    "x": 0.8,
+                                    "y": 0.8
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "spinBaseMessageLabel_HoldSpace",
+                    "alpha": 1,
+                    "isVisible": false,
+                    "transform": {
+                        "scale": {
+                            "x": 0.8,
+                            "y": 0.8
+                        }
+                    },
+                    "components": [
+                        "spinBaseMessageText_HoldSpace"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "scale": {
+                                    "x": 0.8,
+                                    "y": 0.8
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": -28.5,
+                                        "y": 20.5
+                                    },
+                                    "scale": {
+                                        "x": 0.4,
+                                        "y": 0.4
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 400,
+                                        "y": 14.5
+                                    },
+                                    "scale": {
+                                        "x": 0.4,
+                                        "y": 0.4
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "spinBaseMessageLabel_PlaceYourBets",
+                    "alpha": 1,
+                    "isVisible": false,
+                    "transform": {
+                        "scale": {
+                            "x": 0.8,
+                            "y": 0.8
+                        }
+                    },
+                    "components": [
+                        "spinBaseMessageText_PlaceYourBets"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "scale": {
+                                    "x": 0.8,
+                                    "y": 0.8
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "spinBaseMessageLabel_SpinToWin",
+                    "alpha": 1,
+                    "isVisible": false,
+                    "transform": {
+                        "scale": {
+                            "x": 0.8,
+                            "y": 0.8
+                        }
+                    },
+                    "components": [
+                        "spinBaseMessageText_SpinToWin"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "scale": {
+                                    "x": 0.8,
+                                    "y": 0.8
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "style": {
+                        "fontSize": 95
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 880,
+                            "y": 640
+                        }
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fontSize": 18
+                        },
+                        "clientAreaWidth": 260,
+                        "transform": {
+                            "position": {
+                                "x": 314,
+                                "y": 676
+                            },
+                            "scale":{
+                                "x":0.7,
+                                "y":0.7
+                            }
+                        }
+                    },
+                    "landscape": {
+                        "style": {
+                            "fontSize": 20
+                        },
+                        "transform": {
+                            "position": {
+                                "x":1050,
+                                "y":590
+                                
+                            },
+                            "scale":{
+                                "x":0.6,
+                                "y":0.6
+                            }
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "spinBaseMessageController"
+            ]
+        }
+    }
+]

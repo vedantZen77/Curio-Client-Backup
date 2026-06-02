@@ -1,0 +1,37 @@
+[
+  {
+    "name": "waysDisplayTitle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Txt_Ways.png",
+      "transform": {
+        "position": {
+          "x": 2,
+          "y": -23
+        }
+      },
+      "behaviors": ["showMaxwaysLogo"]
+    }
+  },
+  {
+    "name": "waysDisplayValue",
+    "description": "Value Showing how many ways",
+    "type": "bitmapText",
+    "definition": {
+      "font": "15 Fnt_Ways_Num",
+      "behaviors": ["maxwaysNumberDisplay"],
+      "text": "",
+      "wordWrap": false,
+      "hAlign": "right",
+      "vAlign": "middle",
+      "clientAreaWidth": 225,
+      "clientAreaHeight": 40,
+      "transform": {
+        "position": {
+          "x": -10,
+          "y": 2
+        }
+      }
+    }
+  }
+]

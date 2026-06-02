@@ -1,0 +1,209 @@
+Tertiary_Symbol_Blur.png
+size: 1910, 1418
+format: png
+filter: Linear, Linear
+repeat: none
+Block_Low_Height2
+  rotate: false
+  xy: 1, 1
+  size: 330, 541
+  orig: 330, 541
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height2
+  rotate: false
+  xy: 1, 544
+  size: 330, 541
+  orig: 330, 541
+  offset: 0, 0
+  index: -1
+Block_Low_Height3
+  rotate: false
+  xy: 1, 1087
+  size: 361, 330
+  orig: 330, 361
+  offset: 0, 0
+  index: -1
+Sym11_1_Blur
+  rotate: false
+  xy: 333, 1
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym11_2_Blur
+  rotate: false
+  xy: 333, 387
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Block_Low_Height5
+  rotate: false
+  xy: 333, 773
+  size: 330, 217
+  orig: 330, 217
+  offset: 0, 0
+  index: -1
+Sym11_3_Blur
+  rotate: false
+  xy: 364, 992
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height5
+  rotate: false
+  xy: 665, 773
+  size: 330, 217
+  orig: 330, 217
+  offset: 0, 0
+  index: -1
+Sym11_4_Blur
+  rotate: false
+  xy: 750, 992
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym11_5_Blur
+  rotate: false
+  xy: 719, 1
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym11_FS_Blur
+  rotate: false
+  xy: 719, 387
+  size: 384, 384
+  orig: 384, 384
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Blur
+  rotate: false
+  xy: 997, 773
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height3
+  rotate: false
+  xy: 1136, 967
+  size: 330, 361
+  orig: 330, 361
+  offset: 0, 0
+  index: -1
+Block_Low_Height4
+  rotate: false
+  xy: 1468, 1
+  size: 330, 314
+  orig: 330, 314
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height4
+  rotate: false
+  xy: 1105, 1
+  size: 330, 314
+  orig: 330, 314
+  offset: 0, 0
+  index: -1
+Block_Low_Height6
+  rotate: false
+  xy: 1468, 317
+  size: 330, 180
+  orig: 330, 180
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height6
+  rotate: false
+  xy: 1105, 317
+  size: 330, 180
+  orig: 330, 180
+  offset: 0, 0
+  index: -1
+Sym01_Blur
+  rotate: false
+  xy: 1105, 499
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+Sym02_Blur
+  rotate: false
+  xy: 1191, 693
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+Sym03_Blur
+  rotate: false
+  xy: 1299, 499
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+Sym04_Blur
+  rotate: false
+  xy: 1385, 693
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+Sym05_Blur
+  rotate: false
+  xy: 1493, 499
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+Block_Low_Height7
+  rotate: false
+  xy: 1579, 693
+  size: 330, 155
+  orig: 330, 155
+  offset: 0, 0
+  index: -1
+Sym06_Blur
+  rotate: false
+  xy: 1687, 499
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height7
+  rotate: false
+  xy: 1579, 850
+  size: 330, 155
+  orig: 330, 155
+  offset: 0, 0
+  index: -1
+Sym07_Blur
+  rotate: false
+  xy: 1468, 1007
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+Sym08_Blur
+  rotate: false
+  xy: 1468, 1201
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+Sym09_Blur
+  rotate: false
+  xy: 1662, 1007
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+Sym10_Blur
+  rotate: false
+  xy: 1662, 1201
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+

@@ -1,0 +1,367 @@
+[
+    {
+        "name": "Mobile_Panel_Settings",
+        "prefab": "Mobile_Panel",
+        "definition": {
+            "interactive": true,
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "alpha": 1
+                    },
+                    "landscape": {
+                        "alpha": 1,
+                        "size": {
+                            "width": 3840
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "text": "Console_Settings_Lbl_TitleSettings"
+                },
+                {
+                    "children": [
+                        {
+                            "name": "Settings_Panel_Show_Tutorial_Panel",
+                            "prefab": "Mobile_Panel_Settings_Item",
+                            "children": [
+                                {
+                                    "name": "Settings_Panel_Show_Tutorial_Toggle",
+                                    "postMessagesToggle": [
+                                        "SHOW_TUTORIAL_ENABLED"
+                                    ],
+                                    "postMessagesUntoggle": [
+                                        "SHOW_TUTORIAL_DISABLED"
+                                    ],
+                                    "toggleOnMessages": [
+                                        "SHOW_TUTORIAL_TOGGLE"
+                                    ],
+                                    "behaviors": [
+                                        "consoleSimpleToggleButtonTransitionBehavior",
+                                        "settingsToggleButton_ShowTutorial"
+                                    ]
+                                },
+                                {
+                                    "name": "Settings_Panel_Show_Tutorial_Label",
+                                    "text": "Console_Settings_Tog_Tutorial",
+                                    "interactive": true,
+                                    "dynamicHitArea": true,
+                                    "postMessages": [
+                                        "SHOW_TUTORIAL_TOGGLE"
+                                    ]
+                                }
+                            ],
+                            "behaviors": [
+                                "ConsoleRuleset_TutorialDisable"
+                            ]
+                        },
+                        {
+                            "name": "Settings_Panel_Quick_Spin_Panel",
+                            "prefab": "Mobile_Panel_Settings_Item",
+                            "children": [
+                                {
+                                    "name": "Settings_Panel_Quick_Spin_Toggle",
+                                    "postMessages": [
+                                        "Analytics:QuickspinLastFromMenu"
+                                    ],
+                                    "postMessagesToggle": [
+                                        "QUICK_SPIN_ENABLED"
+                                    ],
+                                    "postMessagesUntoggle": [
+                                        "QUICK_SPIN_DISABLED"
+                                    ],
+                                    "toggleOnMessages": [
+                                        "QUICK_SPIN_TOGGLE"
+                                    ],
+                                    "behaviors": [
+                                        "consoleSimpleToggleButtonTransitionBehavior",
+                                        "settingsToggleButton_QuickSpin"
+                                    ]
+                                },
+                                {
+                                    "name": "Settings_Panel_Quick_Spin_Label",
+                                    "text": "Console_Settings_Tog_QuickSpin",
+                                    "interactive": true,
+                                    "dynamicHitArea": true,
+                                    "postMessages": [
+                                        "QUICK_SPIN_TOGGLE"
+                                    ]
+                                }
+                            ],
+                            "behaviors": [
+                                "ConsoleRuleset_QuickSpin"
+                            ]
+                        },
+                        {
+                            "name": "Settings_Panel_Turbo_Spin_Panel",
+                            "prefab": "Mobile_Panel_Settings_Item",
+                            "children": [
+                                {
+                                    "name": "Settings_Panel_Turbo_Spin_Toggle",
+                                    "postMessagesToggle": [
+                                        "TURBO_SPIN_ENABLED"
+                                    ],
+                                    "postMessagesUntoggle": [
+                                        "TURBO_SPIN_DISABLED"
+                                    ],
+                                    "toggleOnMessages": [
+                                        "TURBO_SPIN_TOGGLE"
+                                    ],
+                                    "behaviors": [
+                                        "consoleSimpleToggleButtonTransitionBehavior",
+                                        "settingsToggleButton_TurboSpin"
+                                    ]
+                                },
+                                {
+                                    "name": "Settings_Panel_Turbo_Spin_Label",
+                                    "text": "Console_Settings_Tog_TurboSpin",
+                                    "interactive": true,
+                                    "dynamicHitArea": true,
+                                    "postMessages": [
+                                        "TURBO_SPIN_TOGGLE"
+                                    ]
+                                }
+                            ],
+                            "behaviors": [
+                                "ConsoleRuleset_QuickSpin"
+                            ]
+                        },
+                        {
+                            "name": "Settings_Panel_All_Sounds_Panel",
+                            "prefab": "Mobile_Panel_Settings_Item",
+                            "children": [
+                                {
+                                    "name": "Settings_Panel_All_Sounds_Toggle",
+                                    "postMessagesToggle": [
+                                        "ALL_SOUNDS_ENABLED"
+                                    ],
+                                    "postMessagesUntoggle": [
+                                        "ALL_SOUNDS_DISABLED"
+                                    ],
+                                    "toggleOnMessages": [
+                                        "ALL_SOUNDS_TOGGLE"
+                                    ],
+                                    "behaviors": [
+                                        "consoleSimpleToggleButtonTransitionBehavior",
+                                        "settingsToggleButton_EnableAllSounds"
+                                    ]
+                                },
+                                {
+                                    "name": "Settings_Panel_All_Sounds_Label",
+                                    "text": "Console_Settings_Tog_AllSounds",
+                                    "interactive": true,
+                                    "dynamicHitArea": true,
+                                    "postMessages": [
+                                        "ALL_SOUNDS_TOGGLE"
+                                    ]
+                                }
+                            ],
+                            "behaviors": [
+                                "ConsoleRuleset_SoundControls"
+                            ]
+                        },
+                        {
+                            "name": "Settings_Panel_Game_Sounds_Panel",
+                            "prefab": "Mobile_Panel_Settings_Item",
+                            "children": [
+                                {
+                                    "name": "Settings_Panel_Game_Sounds_Toggle",
+                                    "postMessagesToggle": [
+                                        "GAME_SOUNDS_ENABLED"
+                                    ],
+                                    "postMessagesUntoggle": [
+                                        "GAME_SOUNDS_DISABLED"
+                                    ],
+                                    "toggleOnMessages": [
+                                        "GAME_SOUNDS_TOGGLE"
+                                    ],
+                                    "behaviors": [
+                                        "consoleSimpleToggleButtonTransitionBehavior",
+                                        "settingsToggleButton_EnableGameSounds",
+                                        "Sound_Toggle_Enability"
+                                    ]
+                                },
+                                {
+                                    "name": "Settings_Panel_Game_Sounds_Label",
+                                    "text": "Console_Settings_Tog_GameSounds",
+                                    "interactive": true,
+                                    "dynamicHitArea": true,
+                                    "postMessages": [
+                                        "GAME_SOUNDS_TOGGLE"
+                                    ],
+                                    "behaviors": [
+                                        "simpleLocalizeTextBehavior",
+                                        "Sound_Toggle_Enability"
+                                    ]
+                                }
+                            ],
+                            "behaviors": [
+                                "ConsoleRuleset_SoundControls"
+                            ]
+                        },
+                        {
+                            "name": "Settings_Panel_Background_Music_Panel",
+                            "prefab": "Mobile_Panel_Settings_Item",
+                            "children": [
+                                {
+                                    "name": "Settings_Panel_Background_Music_Toggle",
+                                    "postMessagesToggle": [
+                                        "BACKGROUND_SOUNDS_ENABLED"
+                                    ],
+                                    "postMessagesUntoggle": [
+                                        "BACKGROUND_SOUNDS_DISABLED"
+                                    ],
+                                    "toggleOnMessages": [
+                                        "BACKGROUND_SOUNDS_TOGGLE"
+                                    ],
+                                    "behaviors": [
+                                        "consoleSimpleToggleButtonTransitionBehavior",
+                                        "settingsToggleButton_EnableBackgroundSounds",
+                                        "Sound_Toggle_Enability"
+                                    ]
+                                },
+                                {
+                                    "name": "Settings_Panel_Background_Music_Label",
+                                    "text": "Console_Settings_Tog_BackgroundMusic",
+                                    "interactive": true,
+                                    "dynamicHitArea": true,
+                                    "postMessages": [
+                                        "BACKGROUND_SOUNDS_TOGGLE"
+                                    ],
+                                    "behaviors": [
+                                        "simpleLocalizeTextBehavior",
+                                        "Sound_Toggle_Enability"
+                                    ]
+                                }
+                            ],
+                            "behaviors": [
+                                "ConsoleRuleset_SoundControls"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "behaviors": [
+                "consoleSettingsPanelVisibilityOn_Mobile",
+                "consoleSettingsPanelVisibilityOff_Mobile"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Panel_Settings_Item",
+        "definition": {
+            "type": "uiPanel",
+            "size": {
+                "width": 600,
+                "height": 77
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "margin": {
+                            "left": 0
+                        }
+                    },
+                    "landscape": {
+                        "margin": {
+                            "left": 110
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "prefab": "Mobile_Panel_Settings_Item_Toggle"
+                },
+                {
+                    "prefab": "Mobile_Panel_Settings_Item_Label"
+                }
+            ],
+            "behaviors": [
+                "fitToParentWidth"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Panel_Settings_Item_Label",
+        "definition": {
+            "type": "uiLabel",
+            "text": "TEXT",
+            "fitToSize": true,
+            "hAlign": "left",
+            "vAlign": "middle",
+            "margin": {
+                "bottom": 15
+            },
+            "style": {
+                "fontFamily": "Helvetica",
+                "fontWeight": "bold",
+                "fontSize": "22pt",
+                "fill": "#ffffff",
+                "align": "left"
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "width": 420,
+                            "height": 80
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "width": 900,
+                            "height": 80
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Panel_Settings_Item_Toggle",
+        "prefab": "Console_Button",
+        "definition": {
+            "type": "uiToggleButton",
+            "size": {
+                "width": 100,
+                "height": 54
+            },
+            "hitSourceDisplayComponent": "spriteConsoleSettingsToggle_enabled",
+            "displayComponents": {
+                "enabled": "spriteConsoleSettingsToggle_enabled",
+                "over": "spriteConsoleSettingsToggle_over",
+                "enabledToggle": "spriteConsoleSettingsToggle_enabledToggle",
+                "overToggle": "spriteConsoleSettingsToggle_overToggle"
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 490,
+                                "y": 30
+                            }
+                        }
+                    },
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 864,
+                                "y": 30
+                            }
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "consoleSimpleToggleButtonTransitionBehavior"
+            ]
+        }
+    }
+]

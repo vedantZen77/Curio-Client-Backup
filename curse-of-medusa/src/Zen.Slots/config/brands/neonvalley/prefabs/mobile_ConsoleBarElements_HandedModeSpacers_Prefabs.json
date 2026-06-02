@@ -1,0 +1,36 @@
+[
+    {
+        "name": "ConsoleSpinButton_LeftHand_Panel_Center",
+        "override": "merge",
+        "description": "Pushes over the content of the console when the spin button would overlap it.",
+        "definition": {
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "size": {
+                            "width": 25,
+                            "height": 66
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "ConsoleSpinButton_RightHand_Panel_Center",
+        "override": "merge",
+        "description": "Pushes over the content of the console when the spin button would overlap it.",
+        "definition": {
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "size": {
+                            "width": 25,
+                            "height": 66
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

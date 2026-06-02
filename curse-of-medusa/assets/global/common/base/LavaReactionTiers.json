@@ -1,0 +1,1984 @@
+{
+"skeleton": { "hash": "IdA+B0Q9GcLOVi1hYsdeLr9U2nc", "spine": "3.7.94", "width": 2013.85, "height": 1259.94, "images": "./images/", "audio": "D:/Project Data/Studio/Glory Of Poseidon/Spine/BG/CoinePiles" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "main", "parent": "root" },
+	{ "name": "LavaTiers", "parent": "main" },
+	{ "name": "Lava3", "parent": "LavaTiers" },
+	{ "name": "LavaFull", "parent": "Lava3", "y": -1186.87 },
+	{ "name": "LavaGlow1", "parent": "main" },
+	{ "name": "sparkle_White_01", "parent": "LavaGlow1", "x": 538.49, "y": -895.09 },
+	{ "name": "sparkle_Gold_01", "parent": "LavaGlow1", "x": -784.53, "y": -504.9 },
+	{ "name": "LavaGlow2", "parent": "main" },
+	{
+		"name": "sparkle_Gold_02",
+		"parent": "LavaGlow2",
+		"rotation": 65.57,
+		"x": -264.16,
+		"y": -749.95,
+		"scaleX": 0.3,
+		"scaleY": 0.3
+	},
+	{ "name": "LavaGlow3", "parent": "main" },
+	{
+		"name": "sparkle_Gold_03",
+		"parent": "LavaGlow3",
+		"rotation": -67.72,
+		"x": 1084.82,
+		"y": -828.66,
+		"scaleX": 0.4,
+		"scaleY": 0.4
+	},
+	{ "name": "sparkle_White_02", "parent": "LavaGlow2", "x": -397.56, "y": -600.1 },
+	{ "name": "sparkle_White_03", "parent": "LavaGlow3", "x": 1352.75, "y": -589.64 },
+	{ "name": "LavaGlow4", "parent": "main" },
+	{ "name": "sparkle_White_04", "parent": "LavaGlow4", "x": 925.93, "y": -613.11, "scaleX": 0.8, "scaleY": 0.8 },
+	{
+		"name": "sparkle_Gold_04",
+		"parent": "LavaGlow4",
+		"rotation": -67.72,
+		"x": 1084.82,
+		"y": -828.66,
+		"scaleX": 0.4,
+		"scaleY": 0.4
+	},
+	{ "name": "LavaGlow5", "parent": "main" },
+	{
+		"name": "sparkle_Gold_05",
+		"parent": "LavaGlow5",
+		"rotation": -67.72,
+		"x": 805.02,
+		"y": -806.42,
+		"scaleX": 0.2,
+		"scaleY": 0.2
+	},
+	{
+		"name": "sparkle_Gold_06",
+		"parent": "Lava3",
+		"rotation": -67.72,
+		"x": 145.35,
+		"y": -769.36,
+		"scaleX": 0.2,
+		"scaleY": 0.2
+	},
+	{ "name": "sparkle_White_05", "parent": "LavaGlow5", "x": -640.09, "y": -783.84, "scaleX": 0.4, "scaleY": 0.4 },
+	{ "name": "ReelGlow", "parent": "Lava3" },
+	{ "name": "TravelGlow_00", "parent": "main" },
+	{ "name": "LaveGlow", "parent": "LavaTiers" },
+	{ "name": "Glow", "parent": "LavaTiers" },
+	{ "name": "Steam", "parent": "main" }
+],
+"slots": [
+	{ "name": "Ref", "bone": "root" },
+	{ "name": "LavaFull", "bone": "LavaFull", "attachment": "LavaFull" },
+	{ "name": "sparkle_White_01", "bone": "sparkle_White_01", "color": "ffffffe5", "attachment": "sparkle_White_01", "blend": "screen" },
+	{ "name": "sparkle_White_02", "bone": "sparkle_White_02", "color": "ffffffdf", "attachment": "sparkle_White_01", "blend": "screen" },
+	{ "name": "sparkle_White_03", "bone": "sparkle_White_03", "color": "ffffffb4", "attachment": "sparkle_White_01", "blend": "screen" },
+	{ "name": "sparkle_White_04", "bone": "sparkle_White_04", "color": "ffffffe3", "attachment": "sparkle_White_01", "blend": "screen" },
+	{ "name": "sparkle_White_05", "bone": "sparkle_White_05", "attachment": "sparkle_White_01", "blend": "screen" },
+	{ "name": "sparkle_Gold_01", "bone": "sparkle_Gold_01", "attachment": "sparkle_Gold_01", "blend": "additive" },
+	{ "name": "sparkle_Gold_02", "bone": "sparkle_Gold_02", "attachment": "sparkle_Gold_01", "blend": "additive" },
+	{ "name": "sparkle_Gold_03", "bone": "sparkle_Gold_03", "attachment": "sparkle_Gold_01", "blend": "additive" },
+	{ "name": "sparkle_Gold_04", "bone": "sparkle_Gold_04", "attachment": "sparkle_Gold_01", "blend": "additive" },
+	{ "name": "sparkle_Gold_05", "bone": "sparkle_Gold_05", "attachment": "sparkle_Gold_01", "blend": "additive" },
+	{ "name": "sparkle_Gold_06", "bone": "sparkle_Gold_06", "attachment": "sparkle_Gold_01", "blend": "additive" },
+	{ "name": "ReelGlow", "bone": "ReelGlow", "color": "ffffff00", "attachment": "ReelGlow" },
+	{ "name": "TravelGlow_00", "bone": "TravelGlow_00", "attachment": "TravelGlow_00" }
+],
+"skins": {
+	"default": {
+		"LavaFull": {
+			"LavaFull": { "x": 95.61, "y": 460.85, "width": 1966, "height": 801 }
+		},
+		"ReelGlow": {
+			"ReelGlow": { "x": -206.55, "y": 131.91, "width": 4, "height": 3 }
+		},
+		"TravelGlow_00": {
+			"TravelGlow_00": { "width": 4, "height": 3 }
+		},
+		"sparkle_Gold_01": {
+			"sparkle_Gold_01": { "path": "sparkle_Gold", "x": -1.11, "y": 0.17, "width": 160, "height": 160 }
+		},
+		"sparkle_Gold_02": {
+			"sparkle_Gold_01": { "path": "sparkle_Gold", "x": -1.11, "y": 0.17, "width": 160, "height": 160 }
+		},
+		"sparkle_Gold_03": {
+			"sparkle_Gold_01": { "path": "sparkle_Gold", "x": -1.11, "y": 0.17, "width": 160, "height": 160 }
+		},
+		"sparkle_Gold_04": {
+			"sparkle_Gold_01": { "path": "sparkle_Gold", "x": -1.11, "y": 0.17, "width": 160, "height": 160 }
+		},
+		"sparkle_Gold_05": {
+			"sparkle_Gold_01": { "path": "sparkle_Gold", "x": -1.11, "y": 0.17, "width": 160, "height": 160 }
+		},
+		"sparkle_Gold_06": {
+			"sparkle_Gold_01": { "path": "sparkle_Gold", "x": -1.11, "y": 0.17, "width": 160, "height": 160 }
+		},
+		"sparkle_White_01": {
+			"sparkle_White_01": { "path": "sparkle_White", "x": 3.95, "y": 0.34, "width": 156, "height": 150 }
+		},
+		"sparkle_White_02": {
+			"sparkle_White_01": { "path": "sparkle_White", "x": 3.95, "y": 0.34, "width": 156, "height": 150 }
+		},
+		"sparkle_White_03": {
+			"sparkle_White_01": { "path": "sparkle_White", "x": -711.21, "y": 115.79, "width": 156, "height": 150 }
+		},
+		"sparkle_White_04": {
+			"sparkle_White_01": { "path": "sparkle_White", "x": 3.95, "y": 0.34, "width": 156, "height": 150 }
+		},
+		"sparkle_White_05": {
+			"sparkle_White_01": { "path": "sparkle_White", "x": 3.95, "y": 0.34, "width": 156, "height": 150 }
+		}
+	}
+},
+"animations": {
+	"LavaT1": {
+		"slots": {
+			"sparkle_Gold_01": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.7667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.5, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_02": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 2.4,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.1667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_03": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 2.1,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.8667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.8, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_04": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_05": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_06": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_01": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 0.3667,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.1333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.8667, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_02": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 2.9333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.7,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4.4333, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_03": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 0.8,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.3, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_04": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_05": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"sparkle_Gold_01": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.7667, "angle": -149.19 },
+					{ "time": 1.5, "angle": 175.66 }
+				],
+				"scale": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.7667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.5, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_02": {
+				"rotate": [
+					{ "time": 2.4, "angle": 0 },
+					{ "time": 3.1667, "angle": -149.19 },
+					{ "time": 3.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 2.4,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.1667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_03": {
+				"rotate": [
+					{ "time": 2.1, "angle": 0 },
+					{ "time": 2.8667, "angle": -149.19 },
+					{ "time": 3.8, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 2.1,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.8667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.8, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_01": {
+				"rotate": [
+					{ "time": 0.3667, "angle": 0 },
+					{ "time": 1.1333, "angle": -149.19 },
+					{ "time": 1.8667, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 0.3667,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.1333,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.8667, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_02": {
+				"rotate": [
+					{ "time": 2.9333, "angle": 0 },
+					{ "time": 3.7, "angle": -149.19 },
+					{ "time": 4.4333, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 2.9333,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.7,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4.4333, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_03": {
+				"rotate": [
+					{ "time": 0.8, "angle": 0 },
+					{ "time": 1.5667, "angle": -149.19 },
+					{ "time": 2.3, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 0.8,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.3, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_04": {
+				"rotate": [
+					{ "time": 1.2667, "angle": 0 },
+					{ "time": 2.0333, "angle": -149.19 },
+					{ "time": 2.7667, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_04": {
+				"rotate": [
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.9667, "angle": -149.19 },
+					{ "time": 2.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_05": {
+				"rotate": [
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.9667, "angle": -149.19 },
+					{ "time": 2.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_06": {
+				"rotate": [
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.9667, "angle": -149.19 },
+					{ "time": 2.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_05": {
+				"rotate": [
+					{ "time": 1.2667, "angle": 0 },
+					{ "time": 2.0333, "angle": -149.19 },
+					{ "time": 2.7667, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"LavaT2": {
+		"slots": {
+			"sparkle_Gold_01": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.7667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.5, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_02": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 2.4,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.1667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_03": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 2.1,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.8667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.8, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_04": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_05": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_06": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_01": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 0.3667,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.1333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.8667, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_02": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 2.9333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.7,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4.4333, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_03": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 0.8,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.3, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_04": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_05": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"sparkle_Gold_01": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.7667, "angle": -149.19 },
+					{ "time": 1.5, "angle": 175.66 }
+				],
+				"scale": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.7667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.5, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_02": {
+				"rotate": [
+					{ "time": 2.4, "angle": 0 },
+					{ "time": 3.1667, "angle": -149.19 },
+					{ "time": 3.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 2.4,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.1667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_03": {
+				"rotate": [
+					{ "time": 2.1, "angle": 0 },
+					{ "time": 2.8667, "angle": -149.19 },
+					{ "time": 3.8, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 2.1,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.8667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.8, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_01": {
+				"rotate": [
+					{ "time": 0.3667, "angle": 0 },
+					{ "time": 1.1333, "angle": -149.19 },
+					{ "time": 1.8667, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 0.3667,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.1333,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.8667, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_02": {
+				"rotate": [
+					{ "time": 2.9333, "angle": 0 },
+					{ "time": 3.7, "angle": -149.19 },
+					{ "time": 4.4333, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 2.9333,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.7,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4.4333, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_03": {
+				"rotate": [
+					{ "time": 0.8, "angle": 0 },
+					{ "time": 1.5667, "angle": -149.19 },
+					{ "time": 2.3, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 0.8,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.3, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_04": {
+				"rotate": [
+					{ "time": 1.2667, "angle": 0 },
+					{ "time": 2.0333, "angle": -149.19 },
+					{ "time": 2.7667, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_04": {
+				"rotate": [
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.9667, "angle": -149.19 },
+					{ "time": 2.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_05": {
+				"rotate": [
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.9667, "angle": -149.19 },
+					{ "time": 2.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_06": {
+				"rotate": [
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.9667, "angle": -149.19 },
+					{ "time": 2.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_05": {
+				"rotate": [
+					{ "time": 1.2667, "angle": 0 },
+					{ "time": 2.0333, "angle": -149.19 },
+					{ "time": 2.7667, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"LavaT3": {
+		"slots": {
+			"sparkle_Gold_01": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.7667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.5, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_02": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 2.4,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.1667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_03": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 2.1,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.8667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.8, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_04": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_05": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_06": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_01": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 0.3667,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.1333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.8667, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_02": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 2.9333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.7,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4.4333, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_03": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 0.8,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.3, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_04": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_05": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"sparkle_Gold_01": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.7667, "angle": -149.19 },
+					{ "time": 1.5, "angle": 175.66 }
+				],
+				"scale": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.7667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.5, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_02": {
+				"rotate": [
+					{ "time": 2.4, "angle": 0 },
+					{ "time": 3.1667, "angle": -149.19 },
+					{ "time": 3.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 2.4,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.1667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_03": {
+				"rotate": [
+					{ "time": 2.1, "angle": 0 },
+					{ "time": 2.8667, "angle": -149.19 },
+					{ "time": 3.8, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 2.1,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.8667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.8, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_01": {
+				"rotate": [
+					{ "time": 0.3667, "angle": 0 },
+					{ "time": 1.1333, "angle": -149.19 },
+					{ "time": 1.8667, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 0.3667,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.1333,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.8667, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_02": {
+				"rotate": [
+					{ "time": 2.9333, "angle": 0 },
+					{ "time": 3.7, "angle": -149.19 },
+					{ "time": 4.4333, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 2.9333,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.7,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4.4333, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_03": {
+				"rotate": [
+					{ "time": 0.8, "angle": 0 },
+					{ "time": 1.5667, "angle": -149.19 },
+					{ "time": 2.3, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 0.8,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.3, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_04": {
+				"rotate": [
+					{ "time": 1.2667, "angle": 0 },
+					{ "time": 2.0333, "angle": -149.19 },
+					{ "time": 2.7667, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_04": {
+				"rotate": [
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.9667, "angle": -149.19 },
+					{ "time": 2.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_05": {
+				"rotate": [
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.9667, "angle": -149.19 },
+					{ "time": 2.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_06": {
+				"rotate": [
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.9667, "angle": -149.19 },
+					{ "time": 2.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_05": {
+				"rotate": [
+					{ "time": 1.2667, "angle": 0 },
+					{ "time": 2.0333, "angle": -149.19 },
+					{ "time": 2.7667, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"PickLava": {
+		"slots": {
+			"sparkle_Gold_01": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.7667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.5, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_02": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 2.4,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.1667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_03": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 2.1,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.8667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.8, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_04": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_05": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_06": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_01": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 0.3667,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.1333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.8667, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_02": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 2.9333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.7,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4.4333, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_03": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 0.8,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5667,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.3, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_04": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_05": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"color": "ffffffff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"sparkle_Gold_01": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.7667, "angle": -149.19 },
+					{ "time": 1.5, "angle": 175.66 }
+				],
+				"scale": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.7667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.5, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_02": {
+				"rotate": [
+					{ "time": 2.4, "angle": 0 },
+					{ "time": 3.1667, "angle": -149.19 },
+					{ "time": 3.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 2.4,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.1667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_03": {
+				"rotate": [
+					{ "time": 2.1, "angle": 0 },
+					{ "time": 2.8667, "angle": -149.19 },
+					{ "time": 3.8, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 2.1,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.8667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.8, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_01": {
+				"rotate": [
+					{ "time": 0.3667, "angle": 0 },
+					{ "time": 1.1333, "angle": -149.19 },
+					{ "time": 1.8667, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 0.3667,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.1333,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.8667, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_02": {
+				"rotate": [
+					{ "time": 2.9333, "angle": 0 },
+					{ "time": 3.7, "angle": -149.19 },
+					{ "time": 4.4333, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 2.9333,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.7,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4.4333, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_03": {
+				"rotate": [
+					{ "time": 0.8, "angle": 0 },
+					{ "time": 1.5667, "angle": -149.19 },
+					{ "time": 2.3, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 0.8,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.5667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.3, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_04": {
+				"rotate": [
+					{ "time": 1.2667, "angle": 0 },
+					{ "time": 2.0333, "angle": -149.19 },
+					{ "time": 2.7667, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_04": {
+				"rotate": [
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.9667, "angle": -149.19 },
+					{ "time": 2.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_05": {
+				"rotate": [
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.9667, "angle": -149.19 },
+					{ "time": 2.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_06": {
+				"rotate": [
+					{ "time": 1.2, "angle": 0 },
+					{ "time": 1.9667, "angle": -149.19 },
+					{ "time": 2.9, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.9667,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.9, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_05": {
+				"rotate": [
+					{ "time": 1.2667, "angle": 0 },
+					{ "time": 2.0333, "angle": -149.19 },
+					{ "time": 2.7667, "angle": 175.66 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{
+						"time": 1.2667,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.0333,
+						"x": 0.35,
+						"y": 0.35,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.7667, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"Static": {
+		"slots": {
+			"sparkle_Gold_01": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_02": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_03": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_04": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_05": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"sparkle_Gold_06": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_01": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_02": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_03": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_04": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"sparkle_White_05": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"sparkle_Gold_01": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_02": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_03": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_01": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_02": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_03": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_04": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_04": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_05": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_Gold_06": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			},
+			"sparkle_White_05": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		}
+	}
+}
+}

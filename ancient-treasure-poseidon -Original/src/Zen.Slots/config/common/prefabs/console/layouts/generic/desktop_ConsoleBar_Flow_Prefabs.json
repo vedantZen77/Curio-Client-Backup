@@ -1,0 +1,41 @@
+[
+    {
+        "name": "ConsoleBar_Center",
+        "prefab": "Desktop_Console_Flow_Container",
+        "description": "Flows content relative to the center of the console bar. Use to produce a custom layout.",
+        "definition": {
+            "layout": {
+                "horizontalOrigin": "center",
+                "verticalOrigin": "middle"
+            }
+        }
+    },
+    {
+        "name": "ConsoleBar_CenterOverRight",
+        "prefab": "Desktop_Console_Flow_Container",
+        "description": "Flows content relative to the center of the rightmost third of the console bar. Use to produce a custom layout.",
+        "definition": {
+            "layout": {
+                "horizontalOrigin": "center"
+            },
+            "size": {
+                "width": 384
+            },
+            "transform": {
+                "position": {
+                    "x": 770
+                }
+            }
+        }
+    },
+    {
+        "name": "ConsoleBar_Right",
+        "prefab": "Desktop_Console_Flow_Container",
+        "description": "Flows content relative to the right most edge of the console bar. Use to produce a custom layout.",
+        "definition": {
+            "layout": {
+                "horizontalOrigin": "right"
+            }
+        }
+    }
+]

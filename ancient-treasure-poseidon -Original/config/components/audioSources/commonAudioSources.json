@@ -1,0 +1,135 @@
+[
+    {
+        "name": "winsAudioSource",
+        "type": "audioSource",
+        "description": "Audio source which listens for win messages to play win tier sounds.",
+        "definition": {
+            "messageActions": {
+                "Config.WinPresentation.Notifications.CountUpStarted": [
+                    "baseTallyLoop:playLoop"
+                ],
+                "Config.Countup.Notifications.ON_HIT_15x": "bigWinHit:play",
+                "Config.Countup.Notifications.ON_HIT_30x": [
+                    "playSuperWinHitSFX"
+                ],
+                "Config.Countup.Notifications.ON_HIT_60x": [
+                    "playMagmaWinHitSFX"
+                ],
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}": [
+                    "baseTallyLoop:stop",
+                    "tallyEndHit:play"
+                ]
+            }
+        }
+    },
+    {
+        // Plays audio related to the token jackpot.
+        "name": "jackpotAudioSource",
+        "type": "audioSource",
+        "definition": {
+            "messageActions": {
+                "Config.Jackpot.Operations.DO_TOKEN_COLLECT_SOUND": [
+                    "tokenCollectTrail:play"
+                ],
+                "Config.Jackpot.Operations.DO_TOKEN_COLLECT_COMPLETE_SOUND": [
+                    "tokenCollectLand:play"
+                ]
+            }
+        }
+    },
+    {
+        "name": "reelAudioSource",
+        "type": "audioSource",
+        "description": "Audio source which plays sounds related to the reel spinning.",
+        "definition": {
+            "messageActions": {
+                "${Game.Anticipation.Notifications.ON_ANY_REEL_STARTED}": [
+                    "reelAnticipation:play"
+                ],
+                "${Game.Anticipation.Notifications.ON_ANTICIPATION_COMPLETED}": [
+                    "fadeOutReelAnticipation"
+                ],
+                "${Zen.Slots.ReelMessage.SIGNAL_QUICK_STOP}": [
+                    "fadeOutReelAnticipation",
+                    "spinButtonStop:play"
+                ],
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.INSERT_ENDED}": [
+                    "topReelLand:play"
+                ],
+                "${Zen.Slots.SymbolMessages.ON_SYMBOL_GROUP_BOUNCE_STARTED}": [
+                    "playReelLand"
+                ],
+                "${Game.WinPresentation.Notifications.ON_SUMMARY_STARTED}": [
+                    "symbolPreShatter:play"
+                ],
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.REMOVE_STARTED}": [
+                    "playSymbolShatters"
+                ],
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.CASCADE_STARTED}": [
+                    "playCascadeGroupDrop"
+                ],
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.CASCADE_ENDED}": [
+                    "playReelLand"
+                ],
+                "Config.Anticipation.Notifications.ON_SCATTER_SYMBOL_LANDED": [
+                    "scatterLand${Context:symbolCount}:play"
+                ],
+                "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_IMPACT_LOW": [
+                    "playCascadeAnticipationImpactLow"
+                ],
+                "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_IMPACT_HIGH": [
+                    "playCascadeAnticipationImpactHigh"
+                ],
+                "Config.Anticipation.Operations.DO_CASCADE_TOP_ANTICIPATION_IMPACT_LOW": [
+                    "playFSCascadeAnticipationImpactLow"
+                ],
+                "Config.Anticipation.Operations.DO_CASCADE_TOP_ANTICIPATION_IMPACT_HIGH": [
+                    "playFSCascadeAnticipationImpactHigh"
+                ]
+            }
+        }
+    },
+    {
+        "name": "voiceOverAudioSource",
+        "type": "audioSource",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.VOICE_OVERS_ENABLED}": true
+                }
+            },
+            "maxConcurrentSounds": 1,
+            "messageActions": {
+                "Config.Countup.Notifications.ON_HIT_30x": [
+                    "playVoiceSuperWinHit"
+                ],
+                "Config.Countup.Notifications.ON_HIT_60x": [
+                    "playVoiceMagmaWinHit"
+                ],
+                "Config.Generic.Operations.PLAY_MULTIPLIER_HIT_EFFECTS": "playMultiplierReactionVO",
+                "${Game.Transition.Operations.DO_FREE_SPINS_RETRIGGER}": [
+                    "playVoiceRetrigger3x",
+                    "playVoiceRetrigger4x"
+                ],
+                "Config.Audio.Notifications.PLAY_GAME_ENTRY_VO": "playVoiceWelcome",
+                // Standard wins
+                "Config.Countup.Notifications.ON_COUNTUP_START_1x": "playVoiceSmallWin",
+                "Config.Countup.Notifications.ON_COUNTUP_START_3x": "playVoiceMediumWin",
+                "Config.Countup.Notifications.ON_COUNTUP_START_7x": "playVoiceLargeWin",
+                // Big wins
+                "Config.Countup.Notifications.ON_HIT_15x": "voiceBigWinHit:play",
+                // Feature transitions
+                "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}": "playVoicePickBonusTrigger",
+                "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY}": "playVoicePickBonusSummary",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}": "playVoiceFreeSpinsTrigger",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}": "playVoiceFreeSpinsSummary",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}": "playVoiceFreeSpinsSummary"
+            },
+            "behaviors": [
+                "voSpriteLoadedProxy",
+                "gameEntryVOConverter",
+                "gameEntryVOProxy"
+            ]
+        }
+    }
+]

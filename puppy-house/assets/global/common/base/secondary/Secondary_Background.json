@@ -1,0 +1,972 @@
+{
+    "skeleton": {
+        "hash": "uh3zD2Pj/oBt1XsE7WjTLLNNIuw",
+        "spine": "3.7.94",
+        "width": 400,
+        "height": 281.25,
+        "fps": 25,
+        "images": "./images/",
+        "audio": "D:/Test/Background_Opt_v2/Spine_v2"
+    },
+    "bones": [
+        {
+            "name": "root",
+            "scaleX": 0.25,
+            "scaleY": 0.25
+        },
+        {
+            "name": "Main_Background",
+            "parent": "root"
+        },
+        {
+            "name": "Background",
+            "parent": "Main_Background",
+            "x": -400
+        },
+        {
+            "name": "Left",
+            "parent": "Background",
+            "x": 400
+        },
+        {
+            "name": "BG_Left",
+            "parent": "Left"
+        },
+        {
+            "name": "BG_Overlay_Left",
+            "parent": "Left"
+        },
+        {
+            "name": "F01_Left",
+            "parent": "Left",
+            "x": -214.82,
+            "y": -422.22
+        },
+        {
+            "name": "F02_Left",
+            "parent": "Left",
+            "x": -706.22,
+            "y": -149.63
+        },
+        {
+            "name": "Right",
+            "parent": "Background",
+            "x": 400,
+            "scaleX": -1
+        },
+        {
+            "name": "BG_Right",
+            "parent": "Right"
+        },
+        {
+            "name": "BG_Overlay_Right",
+            "parent": "Right"
+        },
+        {
+            "name": "F01_Right",
+            "parent": "Right",
+            "x": -214.82,
+            "y": -422.22
+        },
+        {
+            "name": "F02_Left2",
+            "parent": "Right",
+            "x": -706.22,
+            "y": -149.63
+        }
+    ],
+    "slots": [
+        {
+            "name": "Base_BG",
+            "bone": "BG_Left",
+            "attachment": "Base_BG"
+        },
+        {
+            "name": "Base_BG2",
+            "bone": "BG_Right",
+            "attachment": "Base_BG"
+        },
+        {
+            "name": "BG_Overlay_Left",
+            "bone": "BG_Overlay_Left",
+            "attachment": "BaseBG_GLOW",
+            "blend": "multiply"
+        },
+        {
+            "name": "BG_Overlay_Right",
+            "bone": "BG_Overlay_Right",
+            "attachment": "BaseBG_GLOW",
+            "blend": "multiply"
+        },
+        {
+            "name": "F01_Left",
+            "bone": "F01_Left",
+            "attachment": "F01"
+        },
+        {
+            "name": "F01_Right",
+            "bone": "F01_Right",
+            "attachment": "F01"
+        },
+        {
+            "name": "F02_Left",
+            "bone": "F02_Left",
+            "attachment": "F02"
+        },
+        {
+            "name": "F02_Right",
+            "bone": "F02_Left2",
+            "attachment": "F02"
+        }
+    ],
+    "skins": {
+        "default": {
+            "F01_Left": {
+                "F01": {
+                    "width": 195,
+                    "height": 118
+                }
+            },
+            "F01_Right": {
+                "F01": {
+                    "width": 195,
+                    "height": 118
+                }
+            },
+            "F02_Left": {
+                "F02": {
+                    "width": 148,
+                    "height": 72
+                }
+            },
+            "F02_Right": {
+                "F02": {
+                    "width": 148,
+                    "height": 72
+                }
+            }
+        },
+        "BaseBG": {
+            "BG_Overlay_Left": {
+                "BaseBG_GLOW": {
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "BG_Overlay_Right": {
+                "BaseBG_GLOW": {
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG": {
+                "Base_BG": {
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG2": {
+                "Base_BG": {
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            }
+        },
+        "FSBG": {
+            "BG_Overlay_Left": {
+                "BaseBG_GLOW": {
+                    "name": "BaseFS_GLOW",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "BG_Overlay_Right": {
+                "BaseBG_GLOW": {
+                    "name": "BaseFS_GLOW",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG": {
+                "Base_BG": {
+                    "name": "Base_BG_FS",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG2": {
+                "Base_BG": {
+                    "name": "Base_BG_FS",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            }
+        },
+        "MaxFSAnim": {
+            "BG_Overlay_Left": {
+                "BaseBG_GLOW": {
+                    "name": "BaseMaxFS_GLOW",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "BG_Overlay_Right": {
+                "BaseBG_GLOW": {
+                    "name": "BaseMaxFS_GLOW",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG": {
+                "Base_BG": {
+                    "name": "Base_BG_MaxFS",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG2": {
+                "Base_BG": {
+                    "name": "Base_BG_MaxFS",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            }
+        },
+        "SuperFS": {
+            "BG_Overlay_Left": {
+                "BaseBG_GLOW": {
+                    "name": "BaseSuperFS_GLOW",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "BG_Overlay_Right": {
+                "BaseBG_GLOW": {
+                    "name": "BaseSuperFS_GLOW",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG": {
+                "Base_BG": {
+                    "name": "Base_BG_SuperFS",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG2": {
+                "Base_BG": {
+                    "name": "Base_BG_SuperFS",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            }
+        }
+    },
+    "animations": {
+        "BaseAnim": {
+            "slots": {
+                "BG_Overlay_Left": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "BG_Overlay_Right": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "F01_Left": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "F01_Right": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "F02_Left": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "F02_Right": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            }
+        },
+        "FSAnim": {
+            "slots": {
+                "BG_Overlay_Left": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "BG_Overlay_Right": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "F01_Left": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "F01_Right": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "F02_Left": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "F02_Right": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            }
+        },
+        "MaxFSAnim": {
+            "slots": {
+                "BG_Overlay_Left": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "BG_Overlay_Right": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "F01_Left": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "F01_Right": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "F02_Left": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "F02_Right": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            }
+        },
+        "SuperFSAnim": {
+            "slots": {
+                "BG_Overlay_Left": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "BG_Overlay_Right": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "F01_Left": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "F01_Right": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "F02_Left": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "F02_Right": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.52,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

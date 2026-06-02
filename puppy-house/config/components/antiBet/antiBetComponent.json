@@ -1,0 +1,329 @@
+[
+    {
+        "name": "antiBetToggleHitArea",
+        "type": "graphics",
+        "definition": {
+            "shapeType": "rectangle",
+            "alpha": 0,
+            "color": "0x000000",
+            "transform": {
+                "position": {
+                    "x": 26,
+                    "y": -40
+                }
+            },
+            "width": 151,
+            "height": 256
+        }
+    },
+    {
+        "name": "antiBetToggle",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_antiBet.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_antiBet.json",
+                    "messages": [
+                        "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "Off",
+            "animationId": "Off",
+            "loop": false,
+            "autoPlay": true,
+            "isVisible": true,
+            "animationAliases": [
+                {
+                    "aliasName": "toOnAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+                    ],
+                    "animationName": [
+                        "OffToOn"
+                    ],
+                    "skinName": "On"
+                },
+                {
+                    "aliasName": "toOffAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_OFF"
+                    ],
+                    "animationName": [
+                        "OnToOff"
+                    ],
+                    "skinName": "Off"
+                }
+            ]
+        }
+    },
+    {
+        "name": "antiBetPara",
+        "description": "Anti Bet Para SystemText",
+        "type": "systemText",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 103,
+                    "y": 112.5
+                }
+            },
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:en_ss": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 25,
+                        "wordWrap": true,
+                        "wordWrapWidth": 200,
+                        "breakWords": true
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        // "fontSize": 12,
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:th": {
+                    "style": {
+                        "fontSize": 21
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        // "fontSize": 17.5
+                        "fontSize": 22.5,
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    },
+                    "transform": {
+                        "position": {
+                            "y": 120
+                        }
+                    }
+                },
+                "desktop:ru": {
+                    "style": {
+                        // "fontSize": 17.5
+                        "fontSize": 14,
+                        "wordWrap": false
+                    }
+                },
+                "desktop:vi": {
+                    "style": {
+                        "fontSize": 14.5,
+                        "wordWrap": false,
+                        "fontWeight": "normal",
+                        "fontFamily": "Helvetica"
+                    }
+                },
+                "mobile:en": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:en_ss": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false
+                    }
+                },
+                "mobile:ru": {
+                    "style": {
+                        "fontSize": 25,
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.55,
+                            "y": 0.55
+                        }
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.8,
+                            "y": 0.8
+                        }
+                    }
+                },
+                "mobile:vi": {
+                    "style": {
+                        "fontWeight": "bolder",
+                        "fontFamily": "Helvetica"
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "AntiBet_Para_Txt",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffc000ff",
+                "fontFamily": "Abolition",
+                "fontSize": 25,
+                "align": "center",
+                // "fontWeight": "normal",
+                "fontWeight": "bolder",
+                "dropShadow": false,
+                "stroke": "#880007",
+                "strokeThickness": 0.5,
+                "wordWrap": true,
+                "wordWrapWidth": 125,
+                "letterSpacing": 0.8,
+                "breakWords": true
+            }
+        }
+    },
+    {
+        "name": "antiBetValue",
+        "description": "Anti Bet Value SystemText",
+        "type": "systemText",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 103.5,
+                    "y": 53
+                }
+            },
+            "behaviors": [
+                "setAntiBetValueText",
+                "antiBetValueUpdater"
+            ],
+            "text": "00.00",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 35,
+                "align": "center",
+                "fontWeight": "normal",
+                "dropShadow": false,
+                "stroke": "#E4080A",
+                "strokeThickness": 2.5,
+                "wordWrap": true,
+                "wordWrapWidth": 125
+            }
+        }
+    },
+    {
+        "name": "antiBetFreeGames",
+        "description": "Anti Bet Disable SystemText",
+        "type": "systemText",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 103,
+                    "y": 55.5
+                }
+            },
+            "deviceOverrides": {
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 16,
+                        "wordWrap": true,
+                        "wordWrapWidth": 125,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180,
+                },
+                "desktop:id": {
+                    "style": {
+                        "fontSize": 12
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "fontSize": 20
+                    }
+                },
+                "mobile:id": {
+                    // "landscape":{
+                    //     "style":{
+                    //         "fontSize":14
+                    //     }
+                    // },
+                    // "portrait":{
+                    //     "style":{
+                    //         "fontSize":14
+                    //     }
+                    // }
+                    "style": {
+                        "fontSize": 14
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FreeGamesText",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 35,
+                "align": "center",
+                "fontWeight": "normal",
+                "dropShadow": false,
+                "stroke": "#E4080A",
+                "strokeThickness": 2.5,
+                "wordWrap": true,
+                "wordWrapWidth": 125,
+                "breakWords": true
+            }
+        }
+    }
+]

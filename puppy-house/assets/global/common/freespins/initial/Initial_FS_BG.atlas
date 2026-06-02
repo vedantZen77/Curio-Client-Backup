@@ -1,0 +1,27 @@
+FS_BG-0.png
+size: 449, 663
+format: png
+filter: Linear, Linear
+repeat: none
+BG
+  rotate: false
+  xy: 4, 4
+  size: 441, 508
+  orig: 441, 508
+  offset: 0, 0
+  index: -1
+Num_BG
+  rotate: false
+  xy: 4, 518
+  size: 290, 141
+  orig: 290, 141
+  offset: 0, 0
+  index: -1
+BG_GLow
+  rotate: false
+  xy: 300, 518
+  size: 108, 122
+  orig: 108, 122
+  offset: 0, 0
+  index: -1
+

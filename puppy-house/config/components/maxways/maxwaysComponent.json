@@ -1,0 +1,76 @@
+[
+    {
+        "name": "ultimateMaxwaysAnimComponent",
+        "type": "spineAnimation",
+        "description": "Ultimate Maxways animation (262144 ways)",
+        "definition": {
+            "assetDependencies": [
+                "${Game.AssetSetNames.FREE_SPINS}"
+            ],
+            "assetName": "MaxWaysAnim.json",
+            "skin": "default",
+            "animationId": "animation",
+            "loop": false,
+            "autoPlay": false,
+            "isVisible": false,
+            "setVisibleOnPlay": true,
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "animationAliases": [
+                {
+                    "aliasName": "playAnimationAlias",
+                    "trackIndex": 0,
+                    "loop": false,
+                    "playMessages": [
+                        "Game.Maxways.Operations.DO_PLAY_ULTIMATE_MAXWAYS_ANIMATION"
+                    ],
+                    "completeMessages": [
+                        "Game.Maxways.Operations.DO_ULTIMATE_MAXWAYS_ANIMATION_COMPLETE"
+                    ],
+                    "animationName": [
+                        "animation"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "ultimateMaxwaysTextComponent",
+        "type": "spineAnimation",
+        "description": "Ultimate Maxways text animation",
+        "definition": {
+            "assetDependencies": [
+                "${Game.AssetSetNames.FREE_SPINS}"
+            ],
+            "assetName": "MaxWaysText.json",
+            "skin": "default",
+            "animationId": "animation",
+            "loop": false,
+            "autoPlay": false,
+            "isVisible": false,
+            "setVisibleOnPlay": true,
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "animationAliases": [
+                {
+                    "aliasName": "playAnimationAlias",
+                    "trackIndex": 0,
+                    "loop": false,
+                    "playMessages": [
+                        "Game.Maxways.Operations.DO_PLAY_ULTIMATE_MAXWAYS_ANIMATION"
+                    ],
+                    "completeMessages": [
+                        "Game.Maxways.Operations.DO_ULTIMATE_MAXWAYS_ANIMATION_COMPLETE"
+                    ],
+                    "animationName": [
+                        "animation"
+                    ]
+                }
+            ]
+        }
+    }
+]

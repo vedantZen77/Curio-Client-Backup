@@ -1,0 +1,27 @@
+Initial_antiBet.png
+size: 398, 443
+format: png
+filter: Linear, Linear
+repeat: none
+OnBg
+  rotate: false
+  xy: 0, 0
+  size: 310, 443
+  orig: 310, 443
+  offset: 0, 0
+  index: -1
+ToggleButton
+  rotate: false
+  xy: 310, 0
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+ToggleButtonBg
+  rotate: false
+  xy: 333, 0
+  size: 65, 37
+  orig: 65, 37
+  offset: 0, 0
+  index: -1
+

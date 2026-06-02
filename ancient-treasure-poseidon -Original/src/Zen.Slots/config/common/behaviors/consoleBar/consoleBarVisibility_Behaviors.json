@@ -1,0 +1,109 @@
+[
+    {
+        "name": "SetIsVisible_ContinueButton",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONTINUE_CLICKED"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "HIDE_CONTINUE_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 0
+                    }
+                },
+                {
+                    "messages": [
+                        "SHOW_CONTINUE_BUTTON"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "SetIsVisible_Consolebar_BaseGame",
+        "type": "changePropertiesOnMessage",
+        "description": "Sets isVisible property on owner when messages are received.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "HIDE_BASE_GAME_CONSOLE"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "SHOW_BASE_GAME_CONSOLE"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "SetIsVisible_Consolebar_Feature",
+        "type": "changePropertiesOnMessage",
+        "description": "Sets isVisible property on owner when messages are received.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "HIDE_FEATURE_CONSOLE"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "SHOW_FEATURE_CONSOLE"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "SetIsVisible_Consolebar_Feature_Exit",
+        "type": "changePropertiesOnMessage",
+        "description": "Sets isVisible property on owner when messages are received.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "HIDE_FEATURE_CONSOLE_EXIT"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "SHOW_FEATURE_CONSOLE_EXIT"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    }
+]

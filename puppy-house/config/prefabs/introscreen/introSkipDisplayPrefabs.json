@@ -1,0 +1,125 @@
+[
+  {
+    "name": "Intro_Skip_Display",
+    "definition": {
+      "type": "uiPanel",
+      "autoCenterPivot": false,
+      "interactive": false,
+      "isVisible": true,
+      "alpha": 1,
+      "size": {
+        "width": 88,
+        "height": 88
+      },
+      "behaviors": [
+        "bindIntroSkipToEnterKey",
+        "introSkipButtonShowOnIntro",
+        "introSkipButtonState",
+        "introSkipButtonDisableState",
+        "introSkipButtonEnableStateData"
+      ],
+      "children": [
+        {
+          "name": "confirmBG",
+          "type": "uiPanel",
+          "interactive": false,
+          "isVisible": true,
+          "alpha": 0.5,
+          "components": [
+            "introSkipConfirmBG"
+          ],
+          "transform": {
+            "position": {
+              "x": 44,
+              "y": 44
+            }
+          }
+        },
+        {
+          "name": "loadingIcon",
+          "type": "uiPanel",
+          "interactive": false,
+          "isVisible": true,
+          "alpha": 1,
+          "components": [
+            "introSkipLoadingIcon"
+          ],
+          "behaviors": [
+            "introSkipLoadingIconRotate"
+          ],
+          "transform": {
+            "position": {
+              "x": 44,
+              "y": 16
+            }
+          }
+        },
+        {
+          "name": "triangleIcon",
+          "type": "uiPanel",
+          "interactive": false,
+          "isVisible": false,
+          "alpha": 0,
+          "components": [
+            "introSkipTriangle"
+          ],
+          "transform": {
+            "position": {
+              "x": 44,
+              "y": 16
+            }
+          }
+        },
+        {
+          "name": "introSkipClickArea",
+          "type": "uiPanel",
+          "interactive": false,
+          "isVisible": true,
+          "alpha": 1,
+          "components": [
+            "introScreenClickArea"
+          ],
+          "behaviors": [
+            "postIntroScreenClicked"
+          ],
+          "postMessages": [
+            "Config.IntroScreen.Operations.DO_CONTINUE",
+            "PLAY_CONSOLE_CLICK_SOUND"
+          ],
+          "size": {
+            "width": 88,
+            "height": 88
+          },
+          "deviceOverrides": {
+            "desktop": {
+              "transform": {
+                "position": {
+                  "x": -412,
+                  "y": -152
+                }
+              }
+            },
+            "mobile": {
+              "landscape": {
+                "transform": {
+                  "position": {
+                    "x": -400.5,
+                    "y": -150.5
+                  }
+                }
+              },
+              "portrait": {
+                "transform": {
+                  "position": {
+                    "x": -406,
+                    "y": -153.5
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+]

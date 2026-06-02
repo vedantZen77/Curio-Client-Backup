@@ -1,0 +1,55 @@
+Secondary_FeatureBuy_Local.png
+size: 954, 1200
+format: png
+filter: Linear, Linear
+repeat: none
+Txt_FeatureBuy_Menu_FREEGAMES
+  rotate: false
+  xy: 1, 1
+  size: 844, 144
+  orig: 844, 144
+  offset: 0, 0
+  index: -1
+Text_FreeSpin_ENH
+  rotate: false
+  xy: 1, 147
+  size: 720, 320
+  orig: 720, 320
+  offset: 0, 0
+  index: -1
+Text_FreeSpin_STD
+  rotate: false
+  xy: 1, 147
+  size: 720, 320
+  orig: 720, 320
+  offset: 0, 0
+  index: -1
+Txt_Btn_BUYFree
+  rotate: false
+  xy: 723, 147
+  size: 230, 204
+  orig: 230, 204
+  offset: 0, 0
+  index: -1
+Text_FreeSpin_Jackpot
+  rotate: false
+  xy: 1, 469
+  size: 720, 320
+  orig: 720, 320
+  offset: 0, 0
+  index: -1
+Num_Btn_BUYFree
+  rotate: false
+  xy: 1, 791
+  size: 460, 408
+  orig: 460, 408
+  offset: 0, 0
+  index: -1
+Txt_Btn_BONUSBUY
+  rotate: false
+  xy: 463, 791
+  size: 400, 368
+  orig: 400, 368
+  offset: 0, 0
+  index: -1
+

@@ -1,0 +1,459 @@
+Secondary_Symbol_FX-0.png
+size: 2039, 2036
+format: png
+filter: Linear, Linear
+repeat: none
+Sym12
+  rotate: false
+  xy: 4, 4
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+H1_00
+  rotate: false
+  xy: 440, 4
+  size: 358, 516
+  orig: 358, 516
+  offset: 0, 0
+  index: -1
+Sym01
+  rotate: false
+  xy: 440, 4
+  size: 358, 516
+  orig: 358, 516
+  offset: 0, 0
+  index: -1
+H1_03
+  rotate: false
+  xy: 4, 440
+  size: 358, 516
+  orig: 358, 516
+  offset: 0, 0
+  index: -1
+Sym12_06
+  rotate: false
+  xy: 368, 526
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym0_Shine
+  rotate: false
+  xy: 368, 440
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+H1_09
+  rotate: false
+  xy: 804, 4
+  size: 358, 516
+  orig: 358, 516
+  offset: 0, 0
+  index: -1
+H1_15
+  rotate: false
+  xy: 804, 526
+  size: 358, 516
+  orig: 358, 516
+  offset: 0, 0
+  index: -1
+H1_21
+  rotate: false
+  xy: 4, 962
+  size: 358, 516
+  orig: 358, 516
+  offset: 0, 0
+  index: -1
+H1_27
+  rotate: false
+  xy: 368, 962
+  size: 358, 516
+  orig: 358, 516
+  offset: 0, 0
+  index: -1
+Sym12_09
+  rotate: false
+  xy: 732, 1048
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+H1_33
+  rotate: false
+  xy: 1168, 4
+  size: 358, 516
+  orig: 358, 516
+  offset: 0, 0
+  index: -1
+H1_39
+  rotate: false
+  xy: 1168, 526
+  size: 358, 516
+  orig: 358, 516
+  offset: 0, 0
+  index: -1
+H1_45
+  rotate: false
+  xy: 1168, 1048
+  size: 358, 516
+  orig: 358, 516
+  offset: 0, 0
+  index: -1
+Sym12_11
+  rotate: false
+  xy: 4, 1484
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_13
+  rotate: false
+  xy: 440, 1484
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_15
+  rotate: false
+  xy: 876, 1570
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_17
+  rotate: false
+  xy: 1312, 1570
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym0_Wild
+  rotate: false
+  xy: 4, 1920
+  size: 287, 112
+  orig: 287, 112
+  offset: 0, 0
+  index: -1
+Sym0_Wild_03
+  rotate: false
+  xy: 4, 1920
+  size: 287, 112
+  orig: 287, 112
+  offset: 0, 0
+  index: -1
+Sym0_Wild_09
+  rotate: false
+  xy: 4, 1920
+  size: 287, 112
+  orig: 287, 112
+  offset: 0, 0
+  index: -1
+Sym0_Wild_15
+  rotate: false
+  xy: 4, 1920
+  size: 287, 112
+  orig: 287, 112
+  offset: 0, 0
+  index: -1
+Sym0_Wild_18
+  rotate: false
+  xy: 4, 1920
+  size: 287, 112
+  orig: 287, 112
+  offset: 0, 0
+  index: -1
+Sym0_Wild_45
+  rotate: false
+  xy: 4, 1920
+  size: 287, 112
+  orig: 287, 112
+  offset: 0, 0
+  index: -1
+Sym0_Wild_51
+  rotate: false
+  xy: 4, 1920
+  size: 287, 112
+  orig: 287, 112
+  offset: 0, 0
+  index: -1
+Sym0_Wild_57
+  rotate: false
+  xy: 4, 1920
+  size: 287, 112
+  orig: 287, 112
+  offset: 0, 0
+  index: -1
+Sym0_Wild_60
+  rotate: false
+  xy: 4, 1920
+  size: 287, 112
+  orig: 287, 112
+  offset: 0, 0
+  index: -1
+Sym0_Wild_21
+  rotate: false
+  xy: 297, 1920
+  size: 287, 112
+  orig: 287, 112
+  offset: 0, 0
+  index: -1
+H1_51
+  rotate: false
+  xy: 1532, 4
+  size: 358, 516
+  orig: 358, 516
+  offset: 0, 0
+  index: -1
+H1_57
+  rotate: false
+  xy: 1532, 526
+  size: 358, 516
+  orig: 358, 516
+  offset: 0, 0
+  index: -1
+Sym12_19
+  rotate: false
+  xy: 1532, 1048
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym0_Wild_27
+  rotate: false
+  xy: 1748, 1484
+  size: 287, 112
+  orig: 287, 112
+  offset: 0, 0
+  index: -1
+Sym0_Wild_33
+  rotate: false
+  xy: 1748, 1602
+  size: 287, 112
+  orig: 287, 112
+  offset: 0, 0
+  index: -1
+Sym0_Wild_39
+  rotate: false
+  xy: 1748, 1720
+  size: 287, 112
+  orig: 287, 112
+  offset: 0, 0
+  index: -1
+
+Secondary_Symbol_FX-1.png
+size: 1746, 1832
+format: png
+filter: Linear, Linear
+repeat: none
+H1_60
+  rotate: false
+  xy: 4, 4
+  size: 358, 516
+  orig: 358, 516
+  offset: 0, 0
+  index: -1
+Sym12_21
+  rotate: false
+  xy: 4, 526
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_23
+  rotate: false
+  xy: 368, 4
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_25
+  rotate: false
+  xy: 4, 962
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_27
+  rotate: false
+  xy: 4, 1398
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_29
+  rotate: false
+  xy: 804, 4
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_31
+  rotate: false
+  xy: 1240, 4
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_33
+  rotate: false
+  xy: 440, 440
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_35
+  rotate: false
+  xy: 440, 876
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_37
+  rotate: false
+  xy: 440, 1312
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_39
+  rotate: false
+  xy: 876, 440
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_41
+  rotate: false
+  xy: 1312, 440
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_43
+  rotate: false
+  xy: 876, 876
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_45
+  rotate: false
+  xy: 876, 1312
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_47
+  rotate: false
+  xy: 1312, 876
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym12_49
+  rotate: false
+  xy: 1312, 1312
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+
+Secondary_Symbol_FX-2.png
+size: 1992, 1310
+format: png
+filter: Linear, Linear
+repeat: none
+Sym12_51
+  rotate: false
+  xy: 4, 4
+  size: 430, 430
+  orig: 430, 430
+  offset: 0, 0
+  index: -1
+Sym0_Coin
+  rotate: false
+  xy: 4, 440
+  size: 392, 430
+  orig: 392, 430
+  offset: 0, 0
+  index: -1
+Sym0_Coin_03
+  rotate: false
+  xy: 4, 876
+  size: 392, 430
+  orig: 392, 430
+  offset: 0, 0
+  index: -1
+Sym0_Coin_09
+  rotate: false
+  xy: 402, 440
+  size: 392, 430
+  orig: 392, 430
+  offset: 0, 0
+  index: -1
+Sym0_Coin_15
+  rotate: false
+  xy: 440, 4
+  size: 392, 430
+  orig: 392, 430
+  offset: 0, 0
+  index: -1
+Sym0_Coin_21
+  rotate: false
+  xy: 402, 876
+  size: 392, 430
+  orig: 392, 430
+  offset: 0, 0
+  index: -1
+Sym0_Coin_27
+  rotate: false
+  xy: 800, 440
+  size: 392, 430
+  orig: 392, 430
+  offset: 0, 0
+  index: -1
+Sym0_Coin_33
+  rotate: false
+  xy: 838, 4
+  size: 392, 430
+  orig: 392, 430
+  offset: 0, 0
+  index: -1
+Sym0_Coin_39
+  rotate: false
+  xy: 800, 876
+  size: 392, 430
+  orig: 392, 430
+  offset: 0, 0
+  index: -1
+Sym0_Coin_45
+  rotate: false
+  xy: 1236, 4
+  size: 392, 430
+  orig: 392, 430
+  offset: 0, 0
+  index: -1
+Sym0_Coin_51
+  rotate: false
+  xy: 1198, 440
+  size: 392, 430
+  orig: 392, 430
+  offset: 0, 0
+  index: -1
+Sym0_Coin_57
+  rotate: false
+  xy: 1198, 876
+  size: 392, 430
+  orig: 392, 430
+  offset: 0, 0
+  index: -1
+Sym0_Coin_60
+  rotate: false
+  xy: 1596, 440
+  size: 392, 430
+  orig: 392, 430
+  offset: 0, 0
+  index: -1
+

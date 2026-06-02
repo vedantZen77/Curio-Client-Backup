@@ -1,0 +1,307 @@
+[
+    {
+        "name": "freeGamesReplaceAndLocalizeTextBehavior",
+        "type": "replaceTextOnMessage",
+        "description": "Tells anything it is attached to perform replacements and then to localize the text in parameter 'text' ",
+        "definition": {
+            "messages": [
+                "UPDATE_FREEGAMES_PANEL"
+            ],
+            "triggeredBehaviors": [
+                "nonImmediateSimpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "setFreeGamesWinAmountText",
+        "type": "setTextOnMessage",
+        "description": "Sets the free games total win text to display when 'UPDATE_FREEGAMES_PANEL_WIN_AMOUNT' message is posted. The text will be the string in the parcel of the message.",
+        "definition": {
+            "messages": [
+                "UPDATE_FREEGAMES_PANEL_WIN_AMOUNT"
+            ]
+        }
+    },
+    {
+        "name": "singularShowFreeGameCount",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=true when UPDATE_FREEGAMES_COUNT_SINGULAR is sent.",
+        "definition": {
+            "visibility": true,
+            "messages": [
+                "UPDATE_FREEGAMES_COUNT_SINGULAR"
+            ]
+        }
+    },
+    {
+        "name": "singularHideFreeGameCount",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=false when UPDATE_FREEGAMES_COUNT_SINGULAR is sent.",
+        "definition": {
+            "visibility": false,
+            "messages": [
+                "UPDATE_FREEGAMES_COUNT_SINGULAR"
+            ]
+        }
+    },
+    {
+        "name": "pluralShowFreeGameCount",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=true when UPDATE_FREEGAMES_COUNT_PLURAL is sent.",
+        "definition": {
+            "visibility": true,
+            "messages": [
+                "UPDATE_FREEGAMES_COUNT_PLURAL"
+            ]
+        }
+    },
+    {
+        "name": "pluralHideFreeGameCount",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=false when UPDATE_FREEGAMES_COUNT_PLURAL is sent.",
+        "definition": {
+            "visibility": false,
+            "messages": [
+                "UPDATE_FREEGAMES_COUNT_PLURAL"
+            ]
+        }
+    },
+    {
+        "name": "zeroShowFreeGameCount",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=true when UPDATE_FREEGAMES_COUNT_ZERO is sent.",
+        "definition": {
+            "visibility": true,
+            "messages": [
+                "UPDATE_FREEGAMES_COUNT_ZERO"
+            ]
+        }
+    },
+    {
+        "name": "zeroHideFreeGameCount",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=false when UPDATE_FREEGAMES_COUNT_ZERO is sent.",
+        "definition": {
+            "visibility": false,
+            "messages": [
+                "UPDATE_FREEGAMES_COUNT_ZERO"
+            ]
+        }
+    },
+    {
+        "name": "freeGameExpiryShow",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=true when SHOW_FREEGAMES_EXPIRY is sent.",
+        "definition": {
+            "visibility": true,
+            "messages": [
+                "SHOW_FREEGAMES_EXPIRY"
+            ]
+        }
+    },
+    {
+        "name": "freeGameExpiryHide",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=false when HIDE_FREEGAMES_EXPIRY is sent.",
+        "definition": {
+            "visibility": false,
+            "messages": [
+                "HIDE_FREEGAMES_EXPIRY"
+            ]
+        }
+    },
+    {
+        "name": "freeGamesPlayLaterButtonShow",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=true when the play-later show message is sent.",
+        "definition": {
+            "visibility": true,
+            "messages": [
+                "FG_PLAY_LATER_BUTTON_SHOW"
+            ]
+        }
+    },
+    {
+        "name": "freeGamesPlayLaterButtonHide",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=false when the play-later hide message is sent.",
+        "definition": {
+            "visibility": false,
+            "messages": [
+                "FG_PLAY_LATER_BUTTON_HIDE"
+            ]
+        }
+    },
+    {
+        "name": "bonusAmountShow",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=true when SHOW_FREEGAMES_AMOUNT_BONUS is sent, which is based on existence of FG bonus win.",
+        "definition": {
+            "visibility": true,
+            "messages": [
+                "SHOW_FREEGAMES_AMOUNT_BONUS"
+            ]
+        }
+    },
+    {
+        "name": "bonusAmountHide",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=false when HIDE_FREEGAMES_AMOUNT_BONUS is sent, which is based on existence of FG bonus win.",
+        "definition": {
+            "visibility": false,
+            "messages": [
+                "HIDE_FREEGAMES_AMOUNT_BONUS"
+            ]
+        }
+    },
+    {
+        "name": "bonusBalanceShow",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=true when SHOW_FREEGAMES_BALANCE_BONUS is sent, which is based on FG offer credit type.",
+        "definition": {
+            "visibility": true,
+            "messages": [
+                "SHOW_FREEGAMES_BALANCE_BONUS"
+            ]
+        }
+    },
+    {
+        "name": "bonusBalanceHide",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=false when HIDE_FREEGAMES_BALANCE_BONUS is sent, which is based on FG offer credit type.",
+        "definition": {
+            "visibility": false,
+            "messages": [
+                "HIDE_FREEGAMES_BALANCE_BONUS"
+            ]
+        }
+    },
+    {
+        "name": "cashAmountShow",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=true when SHOW_FREEGAMES_AMOUNT_CASH is sent, which is based on existence of FG cash win.",
+        "definition": {
+            "visibility": true,
+            "messages": [
+                "SHOW_FREEGAMES_AMOUNT_CASH"
+            ]
+        }
+    },
+    {
+        "name": "cashAmountHide",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=false when HIDE_FREEGAMES_AMOUNT_CASH is sent, which is based on existence of FG cash win.",
+        "definition": {
+            "visibility": false,
+            "messages": [
+                "HIDE_FREEGAMES_AMOUNT_CASH"
+            ]
+        }
+    },
+    {
+        "name": "cashBalanceShow",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=true when SHOW_FREEGAMES_BALANCE_CASH is sent, which is based on FG offer credit type.",
+        "definition": {
+            "visibility": true,
+            "messages": [
+                "SHOW_FREEGAMES_BALANCE_CASH"
+            ]
+        }
+    },
+    {
+        "name": "cashBalanceHide",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=false when HIDE_FREEGAMES_BALANCE_CASH is sent, which is based on FG offer credit type.",
+        "definition": {
+            "visibility": false,
+            "messages": [
+                "HIDE_FREEGAMES_BALANCE_CASH"
+            ]
+        }
+    },
+    {
+        "name": "progressiveBalanceShow",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=true when SHOW_FREEGAMES_BALANCE_PROGRESSIVE is sent, which is based on presence of progressives.",
+        "definition": {
+            "visibility": true,
+            "messages": [
+                "SHOW_FREEGAMES_BALANCE_PROGRESSIVE"
+            ]
+        }
+    },
+    {
+        "name": "progressiveBalanceHide",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=false when HIDE_FREEGAMES_BALANCE_PROGRESSIVE is sent, which is based on presence of progressives.",
+        "definition": {
+            "visibility": false,
+            "messages": [
+                "HIDE_FREEGAMES_BALANCE_PROGRESSIVE"
+            ]
+        }
+    },
+    {
+        "name": "freeGamesBetInfoShow",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=true when SHOW_FREEGAMES_BET_INFO is sent.",
+        "definition": {
+            "visibility": true,
+            "messages": [
+                "SHOW_FREEGAMES_BET_INFO"
+            ]
+        }
+    },
+    {
+        "name": "freeGamesBetInfoHide",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=false when HIDE_FREEGAMES_BET_INFO is sent.",
+        "definition": {
+            "visibility": false,
+            "messages": [
+                "HIDE_FREEGAMES_BET_INFO"
+            ]
+        }
+    },
+    {
+        "name": "freeGamesIdShow",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=true when SHOW_FREEGAMES_COMPLETE_ID is sent.",
+        "definition": {
+            "visibility": true,
+            "messages": [
+                "SHOW_FREEGAMES_COMPLETE_ID"
+            ]
+        }
+    },
+    {
+        "name": "freeGamesIdHide",
+        "type": "visibilityOnMessage",
+        "description": "Sets visibility=false when HIDE_FREEGAMES_COMPLETE_ID is sent.",
+        "definition": {
+            "visibility": false,
+            "messages": [
+                "HIDE_FREEGAMES_COMPLETE_ID"
+            ]
+        }
+    },
+    {
+        "name": "freeGames_DestroyDiscard",
+        "type": "destroyOnMessage",
+        "definition": {
+            "messages": [
+                "${Zen.Slots.FreeGamesMessage.REMOVE_DISCARD}"
+            ]
+        }
+    },
+    {
+        "name": "freeGames_DestroyExpiration",
+        "type": "destroyOnMessage",
+        "definition": {
+            "messages": [
+                "${Zen.Slots.FreeGamesMessage.REMOVE_EXPIRATION}"
+            ]
+        }
+    }
+]

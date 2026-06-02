@@ -1,0 +1,22 @@
+{
+  "outputFormat": "gameManifest",
+  "exclusionList": ["Thumbs.db", "*.ts", "*.obj", "*.js.map"],
+  "files": {
+    "ios-native-manifest.json": [
+      "config/levels/mobile/levels.json",
+      "config/C_Config_104462.json",
+      "config/C_Config_104463.json",
+      "config/C_Config_104464.json",
+      "assets/global/common",
+      "assets/global/mobile",
+      "assets/local",
+      "css",
+      "images",
+      "lib",
+      "paytable",
+      "gamesettings.json",
+      "RuleSet.json",
+      "Game.html"
+    ]
+  }
+}

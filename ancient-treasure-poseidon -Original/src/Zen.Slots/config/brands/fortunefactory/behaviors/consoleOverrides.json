@@ -1,0 +1,52 @@
+[
+    {
+        "name": "Mobile_Screen_Overlay_Visibility",
+        "override": "merge",
+        "type": "changePropertiesOnMessage",
+        "states": [
+            {
+                "messages": [
+                    "SHOW_BET_PANEL",
+                    "SHOW_AUTOPLAY_PANEL"
+                ],
+                "properties": {
+                    "isVisible": true,
+                    "interactive": true
+                }
+            },
+            {
+                "messages": [
+                    "HIDE_CONSOLE_MENU"
+                ],
+                "properties": {
+                    "isVisible": false,
+                    "interactive": false
+                }
+            }
+        ]
+    },
+    {
+        "name": "Bet_Container_LabelFill_On_Hover",
+        "type": "changePropertiesOnMessage",
+        "override": "replace",
+        "states": [
+            {
+                "messages": [
+                    "DISABLE_CONSOLE_CONTROLS",
+                    "UIControl:onOut:Console_Bet"
+                ],
+                "properties": {
+                    "fill": "#cdcdcd"
+                }
+            },
+            {
+                "messages": [
+                    "UIControl:onOver:Console_Bet"
+                ],
+                "properties": {
+                    "fill": "#cdcdcd"
+                }
+            }
+        ]
+    },
+]

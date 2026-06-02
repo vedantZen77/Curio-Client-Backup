@@ -1,0 +1,13 @@
+Btn_Spin_FX.jpg
+size: 5, 5
+format: jpg
+filter: Linear, Linear
+repeat: none
+blank
+  rotate: false
+  xy: 1, 1
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+

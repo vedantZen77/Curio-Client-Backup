@@ -1,0 +1,39 @@
+{
+    "reelGroups": {
+        "general": [
+            {
+                "id": "${Game.Anticipation.Types.SCATTER}",
+                "symbols": [
+                    "Scatter",
+                    "SuperScatter"
+                ],
+                "anticipationType": "scatter",
+                "isLeftToRight": false,
+                "minSymbols": 3,
+                "maxSymbols": 7
+            }
+        ],
+        "bonusReel": [
+            {
+                "id": "retriggerAnticipation",
+                "symbols": [
+                    "Scatter"
+                ],
+                "anticipationType": "scatter",
+                "isLeftToRight": false,
+                "minSymbols": 3,
+                "maxSymbols": 4,
+                // this could be game state limited in the CascadeAnticipationSetupActionBuilder also
+                "conditions": {
+                    "dataKeys": {
+                        "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                            "${Game.GameStates.FREE_SPINS}",
+                            "${Game.GameStates.FREE_SPINS_COMPLETE}",
+                            "${Game.GameStates.BONUS_STARTED_FREE_SPINS}"
+                        ]
+                    }
+                }
+            }
+        ]
+    }
+}

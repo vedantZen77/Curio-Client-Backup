@@ -1,0 +1,113 @@
+[
+    {
+        "name": "freeSpinsIntroScreenBehavior",
+        "type": "freeSpinsIntroScreenBehavior",
+        "definition": {}
+    },
+    {
+        "name": "freeSpinsTextRefreshStateBehavior",
+        "type": "freeSpinsTextRefreshStateBehavior",
+        "definition": {}
+    },
+    {
+        "name": "showIntroElementBehavior",
+        "type": "showIntroElementBehavior",
+        "definition": {}
+    },
+    {
+        "name": "showSummaryElementBehavior",
+        "type": "showSummaryElementBehavior",
+        "definition": {}
+    },
+    {
+        "name": "showIntroAndSummaryElementBehavior",
+        "type": "showIntroAndSummaryElementBehavior",
+        "definition": {}
+    },
+    {
+        "name": "showSummaryNoWinElementBehavior",
+        "type": "showSummaryNoWinElementBehavior",
+        "definition": {}
+    },
+    {
+        "name": "hideSummaryNumBgOnNoWinBehavior",
+        "type": "hideSummaryNumBgOnNoWinBehavior",
+        "definition": {}
+    },
+    {
+        "name": "showSummaryNoWinTextBehavior",
+        "type": "changePropertiesOnMessage",
+        "description": "Shows FSOutroNoWinText when win is 0, hides when win > 0 or during intro/gameplay",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                        "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_NO_WIN"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS",
+                        "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH",
+                        "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                    ],
+                    "properties": {
+                        "alpha": 0,
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "relativeScaleAnimationBehavior",
+        "type": "relativeScaleAnimationBehavior",
+        "definition": {
+            "scaleMultiplier": 1.05,
+            "duration": 2.5
+        }
+    },
+    {
+        "name": "relativeScaleAnimationBehaviorIntro",
+        "type": "relativeScaleAnimationBehavior",
+        "definition": {
+            "scaleMultiplier": 1.05,
+            "duration": 2.5,
+            "startMessages": [
+                "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS"
+            ],
+            "stopMessages": [
+                "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+                "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+            ]
+        }
+    },
+    {
+        "name": "relativeScaleAnimationBehaviorSummary",
+        "type": "relativeScaleAnimationBehavior",
+        "definition": {
+            "scaleMultiplier": 1.05,
+            "duration": 2.5,
+            "startMessages": [
+                "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+            ],
+            "stopMessages": [
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+            ]
+        }
+    }
+]

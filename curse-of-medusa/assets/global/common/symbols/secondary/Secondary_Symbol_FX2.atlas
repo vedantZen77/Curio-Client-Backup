@@ -1,0 +1,264 @@
+Secondary_Symbol_FX2.png
+size: 1884, 1882
+format: png
+filter: Linear, Linear
+repeat: none
+Bubbles_10
+  rotate: false
+  xy: 1, 1
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Bubbles_11
+  rotate: false
+  xy: 329, 1
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Bubbles_12
+  rotate: false
+  xy: 657, 1
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Bubbles_13
+  rotate: false
+  xy: 985, 1
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Bubbles_14
+  rotate: false
+  xy: 985, 1
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Burst_06
+  rotate: false
+  xy: 1313, 1
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_07
+  rotate: false
+  xy: 1, 313
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_08
+  rotate: false
+  xy: 315, 313
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_09
+  rotate: false
+  xy: 629, 313
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_10
+  rotate: false
+  xy: 943, 313
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_11
+  rotate: false
+  xy: 1257, 315
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_12
+  rotate: false
+  xy: 1571, 315
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_13
+  rotate: false
+  xy: 1, 627
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_14
+  rotate: false
+  xy: 315, 627
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_15
+  rotate: false
+  xy: 629, 627
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_16
+  rotate: false
+  xy: 943, 627
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_17
+  rotate: false
+  xy: 1257, 629
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_18
+  rotate: false
+  xy: 1571, 629
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_19
+  rotate: false
+  xy: 1571, 629
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_00
+  rotate: false
+  xy: 1, 941
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_01
+  rotate: false
+  xy: 315, 941
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_02
+  rotate: false
+  xy: 629, 941
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_03
+  rotate: false
+  xy: 943, 941
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_04
+  rotate: false
+  xy: 1257, 943
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_05
+  rotate: false
+  xy: 1571, 943
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_06
+  rotate: false
+  xy: 1, 1255
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_07
+  rotate: false
+  xy: 1, 1569
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_08
+  rotate: false
+  xy: 315, 1255
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_09
+  rotate: false
+  xy: 629, 1255
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_10
+  rotate: false
+  xy: 943, 1255
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_11
+  rotate: false
+  xy: 1257, 1257
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_12
+  rotate: false
+  xy: 1571, 1257
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_13
+  rotate: false
+  xy: 315, 1569
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_14
+  rotate: false
+  xy: 629, 1569
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height5_02
+  rotate: false
+  xy: 943, 1569
+  size: 300, 216
+  orig: 300, 216
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height5_03
+  rotate: false
+  xy: 1245, 1571
+  size: 300, 216
+  orig: 300, 216
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height5_04
+  rotate: false
+  xy: 1547, 1571
+  size: 300, 216
+  orig: 300, 216
+  offset: 0, 0
+  index: -1

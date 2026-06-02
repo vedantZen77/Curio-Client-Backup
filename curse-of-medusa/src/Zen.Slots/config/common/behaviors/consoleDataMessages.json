@@ -1,0 +1,85 @@
+[
+    {
+        "name": "Console_Data_Messages",
+        "type": "setDataOnMessage",
+        "definition": {
+            "dataOnMessages": [
+                {
+                    "message": "SHOW_CONSOLE_BALANCE",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "balance"
+                },
+                {
+                    "message": "SHOW_BET_PANEL",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "bet"
+                },
+                {
+                    "message": "SHOW_REELBET_PANEL",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "reelbet"
+                },
+                {
+                    "message": "SHOW_AUTOPLAY_PANEL",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "autoplay"
+                },
+                {
+                    "message": "SHOW_SETTINGS_PANEL",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "settings"
+                },
+                {
+                    "message": "DIALOG_EXIT_TO_LOBBY",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "home"
+                },
+                {
+                    "message": "CLOSED_EXIT_TO_LOBBY",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "none"
+                },
+                {
+                    "message": "HIDE_CONSOLE_MENU",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "none"
+                },
+                {
+                    "message": "CONSOLE_MODE_REAL",
+                    "dataKey": "Console:CurrentMode",
+                    "value": "real"
+                },
+                {
+                    "message": "CONSOLE_MODE_DEMO",
+                    "dataKey": "Console:CurrentMode",
+                    "value": "demo"
+                },
+                {
+                    "message": "CONSOLE_MODE_FREEGAMES",
+                    "dataKey": "Console:CurrentMode",
+                    "value": "free"
+                },
+                {
+                    "message": "SHOW_CONSOLE_MENU",
+                    "dataKey": "Console:IsShowingMenu",
+                    "value": true
+                },
+                {
+                    "message": "HIDE_CONSOLE_MENU",
+                    "dataKey": "Console:IsShowingMenu",
+                    "value": false
+                },
+                {
+                    "message": "SimplifiedPaytableManager.Open",
+                    "dataKey": "Console:PayTableOpen",
+                    "value": true
+                },
+                {
+                    "message": "SimplifiedPaytableManager.Close",
+                    "dataKey": "Console:PayTableOpen",
+                    "value": false
+                }
+            ]
+        }
+    }
+]

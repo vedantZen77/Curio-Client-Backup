@@ -1,0 +1,65 @@
+[
+    {
+        "name": "settingsToggleButton_QuickSpin",
+        "type": "settingsToggleButton",
+        "definition": {
+            "dataKey": "System.QuickSpin",
+            "selectedMessage": "QUICK_SPIN_ENABLED",
+            "deselectedMessage": "QUICK_SPIN_DISABLED"
+        }
+    },
+    {
+        "name": "settingsToggleButton_TurboSpin",
+        "type": "settingsToggleButton",
+        "definition": {
+            "dataKey": "System.TurboSpin",
+            "selectedMessage": "TURBO_SPIN_ENABLED",
+            "deselectedMessage": "TURBO_SPIN_DISABLED"
+        }
+    },
+    {
+        "name": "settingsToggleButton_SpaceToSpin",
+        "type": "settingsToggleButton",
+        "definition": {
+            "dataKey": "System.SpaceToSpin",
+            "selectedMessage": "SPACE_TO_SPIN_ENABLED",
+            "deselectedMessage": "SPACE_TO_SPIN_DISABLED"
+        }
+    },
+    {
+        "name": "settingsToggleButton_EnableAllSounds",
+        "type": "settingsToggleButton",
+        "definition": {
+            "dataKey": "System.SoundsAll",
+            "selectedMessage": "ALL_SOUNDS_ENABLED",
+            "deselectedMessage": "ALL_SOUNDS_DISABLED"
+        }
+    },
+    {
+        "name": "settingsToggleButton_EnableGameSounds",
+        "type": "settingsToggleButton",
+        "definition": {
+            "dataKey": "System.SoundsGame",
+            "selectedMessage": "GAME_SOUNDS_ENABLED",
+            "deselectedMessage": "GAME_SOUNDS_DISABLED"
+        }
+    },
+    {
+        "name": "settingsToggleButton_EnableBackgroundSounds",
+        "type": "settingsToggleButton",
+        "definition": {
+            "dataKey": "System.SoundsBackground",
+            "selectedMessage": "BACKGROUND_SOUNDS_ENABLED",
+            "deselectedMessage": "BACKGROUND_SOUNDS_DISABLED"
+        }
+    },
+    {
+        "name": "settingsToggleButton_ShowTutorial",
+        "type": "settingsToggleButton",
+        "definition": {
+            "dataKey": "System.Tutorial",
+            "selectedMessage": "SHOW_TUTORIAL_ENABLED",
+            "deselectedMessage": "SHOW_TUTORIAL_DISABLED"
+        }
+    }
+]

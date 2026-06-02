@@ -1,0 +1,186 @@
+[
+    {
+        "name": "Console_Bet",
+        "prefab": "Console_Title_Value_Clickable_Container",
+        "description": "Contains the title and value for the bet field during normal gameplay, includes a hit area.",
+        "definition": {
+            "interactive": true,
+            "autoCenterPivot": true,
+            "stopPropagation": true,
+            "postMessages": [
+                "BetProxy.BetClicked"
+            ],
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "size": {
+                            "width": 220,
+                            "height": 40
+                        }
+                    },
+                    "portrait": {
+                        "size": {
+                            "width": 220
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "prefab": "Console_Bet_Title_Label"
+                },
+                {
+                    "prefab": "Console_Bet_Value_Label"
+                }
+            ],
+            "components": [],
+            "behaviors": [
+                "consoleNoAlphaButtonTransitionBehavior",
+                "Console_Bet_Container_Enability",
+                "ConsoleView_Visible_BaseFreeSpinsPicks_RealDemo",
+                "ConsoleView_Enabled_Base_RealDemo"
+            ]
+        }
+    },
+    {
+        "name": "Console_Bet_FreeGames",
+        "prefab": "Console_Title_Value_Container",
+        "description": "Contains the title and value for the bet field during free games.",
+        "definition": {
+            "children": [
+                {
+                    "prefab": "Console_FreeGames_Bet_Label"
+                },
+                {
+                    "prefab": "Console_FreeGames_Free_Label"
+                }
+            ],
+            "behaviors": [
+                "ConsoleView_Visible_BaseFreeSpins_FreeGames"
+            ]
+        }
+    },
+    {
+        "name": "Console_Bet_Down_Button",
+        "prefab": "Console_Button",
+        "description": "Clicking this lowers the current bet by one step.",
+        "definition": {
+            "type": "uiButton",
+            "size": {
+                "width": 26,
+                "height": 26
+            },
+            "hitSourceDisplayComponent": "spriteConsoleBetDown_enabled",
+            "displayComponents": {
+                "enabled": "spriteConsoleBetDown_enabled",
+                "over": "spriteConsoleBetDown_over",
+                "down": "spriteConsoleBetDown_down"
+            },
+            "postMessages": [
+                "BetProxy.DecreaseBet"
+            ],
+            "behaviors": [
+                "consoleButtonTransitionBehavior",
+                "Console_BetDown_Enability",
+                "ConsoleView_Visible_Base_RealDemo"
+            ]
+        }
+    },
+    {
+        "name": "Console_Bet_Up_Button",
+        "prefab": "Console_Button",
+        "description": "Clicking this increases the current bet by one step.",
+        "definition": {
+            "type": "uiButton",
+            "size": {
+                "width": 26,
+                "height": 26
+            },
+            "hitSourceDisplayComponent": "spriteConsoleBetUp_enabled",
+            "displayComponents": {
+                "enabled": "spriteConsoleBetUp_enabled",
+                "over": "spriteConsoleBetUp_over",
+                "down": "spriteConsoleBetUp_down"
+            },
+            "postMessages": [
+                "BetProxy.IncreaseBet"
+            ],
+            "behaviors": [
+                "consoleButtonTransitionBehavior",
+                "Console_BetUp_Enability",
+                "ConsoleView_Visible_Base_RealDemo"
+            ]
+        }
+    },
+    {
+        "name": "Console_Bet_Title_Label",
+        "prefab": "Consolebar_Field_Title_Lable",
+        "description": "Bet field title.",
+        "definition": {
+            "text": "ConsoleBar_Lbl_Bet",
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "Bet_Container_LabelFill_On_Hover"
+            ]
+        }
+    },
+    {
+        "name": "Console_Bet_Value_Label",
+        "prefab": "Consolebar_Field_Value_Lable",
+        "description": "Bet field label.",
+        "definition": {
+            "autoCenterPivot": true,
+            "behaviors": [
+                "setBetText",
+                "betAmountPulseOnMessage"
+            ]
+        }
+    },
+    {
+        "name": "Console_FreeGames_Bet_Label",
+        "prefab": "Consolebar_Field_Title_Lable",
+        "description": "Free games bet field for title.",
+        "definition": {
+            "text": "ConsoleBar_Lbl_Bet"
+        }
+    },
+    {
+        "name": "Console_FreeGames_Free_Label",
+        "prefab": "Consolebar_Field_Value_Lable",
+        "description": "Free games bet field for title.",
+        "definition": {
+            "format": "none",
+            "text": "FreeGames_Lbl_Free",
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "deviceOverrides": {
+                "desktop:hi": {
+                    "margin": {
+                        "top": 5
+                    }
+                },
+                "mobile:hi": {
+                    "landscape": {
+                        "margin": {
+                            "top": 1
+                        },
+                        "size": {
+                            "width": 168,
+                            "height": 34
+                        }
+                    },
+                    "portrait": {
+                        "margin": {
+                            "top": 0
+                        },
+                        "size": {
+                            "width": 148,
+                            "height": 28
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

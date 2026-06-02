@@ -1,0 +1,438 @@
+Secondary_Symbol_FX2-0.png
+size: 2012, 2003
+format: png
+filter: Linear, Linear
+repeat: none
+H4_03
+  rotate: false
+  xy: 4, 4
+  size: 228, 357
+  orig: 228, 357
+  offset: 0, 0
+  index: -1
+H4_09
+  rotate: false
+  xy: 238, 4
+  size: 228, 357
+  orig: 228, 357
+  offset: 0, 0
+  index: -1
+H4_15
+  rotate: false
+  xy: 472, 4
+  size: 228, 357
+  orig: 228, 357
+  offset: 0, 0
+  index: -1
+H4_21
+  rotate: false
+  xy: 706, 4
+  size: 228, 357
+  orig: 228, 357
+  offset: 0, 0
+  index: -1
+H4_27
+  rotate: false
+  xy: 940, 4
+  size: 228, 357
+  orig: 228, 357
+  offset: 0, 0
+  index: -1
+Burst_00
+  rotate: false
+  xy: 1174, 4
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_24
+  rotate: false
+  xy: 1174, 4
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+FX1_00
+  rotate: false
+  xy: 1174, 4
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_01
+  rotate: false
+  xy: 1549, 4
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_02
+  rotate: false
+  xy: 4, 367
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_03
+  rotate: false
+  xy: 379, 367
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_04
+  rotate: false
+  xy: 754, 367
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_05
+  rotate: false
+  xy: 1129, 379
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_06
+  rotate: false
+  xy: 1504, 379
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_07
+  rotate: false
+  xy: 4, 742
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_08
+  rotate: false
+  xy: 379, 742
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_09
+  rotate: false
+  xy: 754, 742
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_10
+  rotate: false
+  xy: 1129, 754
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+H5_03
+  rotate: false
+  xy: 1504, 754
+  size: 329, 432
+  orig: 329, 432
+  offset: 0, 0
+  index: -1
+H5_09
+  rotate: false
+  xy: 4, 1117
+  size: 329, 432
+  orig: 329, 432
+  offset: 0, 0
+  index: -1
+H5_15
+  rotate: false
+  xy: 339, 1117
+  size: 329, 432
+  orig: 329, 432
+  offset: 0, 0
+  index: -1
+H5_21
+  rotate: false
+  xy: 674, 1117
+  size: 329, 432
+  orig: 329, 432
+  offset: 0, 0
+  index: -1
+H5_27
+  rotate: false
+  xy: 1009, 1129
+  size: 329, 432
+  orig: 329, 432
+  offset: 0, 0
+  index: -1
+H5_33
+  rotate: false
+  xy: 1344, 1192
+  size: 329, 432
+  orig: 329, 432
+  offset: 0, 0
+  index: -1
+H5_39
+  rotate: false
+  xy: 1679, 1192
+  size: 329, 432
+  orig: 329, 432
+  offset: 0, 0
+  index: -1
+H5_45
+  rotate: false
+  xy: 4, 1555
+  size: 329, 432
+  orig: 329, 432
+  offset: 0, 0
+  index: -1
+H5_51
+  rotate: false
+  xy: 339, 1555
+  size: 329, 432
+  orig: 329, 432
+  offset: 0, 0
+  index: -1
+H5_57
+  rotate: false
+  xy: 674, 1555
+  size: 329, 432
+  orig: 329, 432
+  offset: 0, 0
+  index: -1
+H5_60
+  rotate: false
+  xy: 674, 1555
+  size: 329, 432
+  orig: 329, 432
+  offset: 0, 0
+  index: -1
+Sym05
+  rotate: false
+  xy: 1009, 1567
+  size: 329, 432
+  orig: 329, 432
+  offset: 0, 0
+  index: -1
+
+Secondary_Symbol_FX2-1.png
+size: 1970, 1877
+format: png
+filter: Linear, Linear
+repeat: none
+Burst_11
+  rotate: false
+  xy: 4, 4
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_12
+  rotate: false
+  xy: 4, 379
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_13
+  rotate: false
+  xy: 4, 754
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_14
+  rotate: false
+  xy: 4, 1129
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_15
+  rotate: false
+  xy: 4, 1504
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_16
+  rotate: false
+  xy: 379, 4
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_17
+  rotate: false
+  xy: 754, 4
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_18
+  rotate: false
+  xy: 1129, 4
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_19
+  rotate: false
+  xy: 1504, 4
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_20
+  rotate: false
+  xy: 379, 379
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_21
+  rotate: false
+  xy: 379, 754
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_22
+  rotate: false
+  xy: 379, 1129
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+Burst_23
+  rotate: false
+  xy: 379, 1504
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+FX1_01
+  rotate: false
+  xy: 754, 379
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+FX1_02
+  rotate: false
+  xy: 1129, 379
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+FX1_03
+  rotate: false
+  xy: 1504, 379
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+FX1_04
+  rotate: false
+  xy: 754, 754
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+FX1_05
+  rotate: false
+  xy: 754, 1129
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+FX1_06
+  rotate: false
+  xy: 754, 1504
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+FX1_07
+  rotate: false
+  xy: 1129, 754
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+FX1_08
+  rotate: false
+  xy: 1504, 754
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+FX1_09
+  rotate: false
+  xy: 1129, 1129
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+FX1_10
+  rotate: false
+  xy: 1129, 1504
+  size: 369, 369
+  orig: 369, 369
+  offset: 0, 0
+  index: -1
+H4_33
+  rotate: false
+  xy: 1504, 1129
+  size: 228, 357
+  orig: 228, 357
+  offset: 0, 0
+  index: -1
+H4_39
+  rotate: false
+  xy: 1738, 1129
+  size: 228, 357
+  orig: 228, 357
+  offset: 0, 0
+  index: -1
+H4_45
+  rotate: false
+  xy: 1504, 1492
+  size: 228, 357
+  orig: 228, 357
+  offset: 0, 0
+  index: -1
+H4_51
+  rotate: false
+  xy: 1738, 1492
+  size: 228, 357
+  orig: 228, 357
+  offset: 0, 0
+  index: -1
+
+Secondary_Symbol_FX2-2.png
+size: 704, 365
+format: png
+filter: Linear, Linear
+repeat: none
+H4_57
+  rotate: false
+  xy: 4, 4
+  size: 228, 357
+  orig: 228, 357
+  offset: 0, 0
+  index: -1
+H4_60
+  rotate: false
+  xy: 238, 4
+  size: 228, 357
+  orig: 228, 357
+  offset: 0, 0
+  index: -1
+Sym04
+  rotate: false
+  xy: 472, 4
+  size: 228, 357
+  orig: 228, 357
+  offset: 0, 0
+  index: -1
+

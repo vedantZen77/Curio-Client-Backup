@@ -1,0 +1,258 @@
+Secondary_FeatureBuy.png
+size: 963, 1437
+format: png
+filter: Linear, Linear
+repeat: none
+BonusBuy_BK
+  rotate: false
+  xy: 1, 1
+  size: 961, 653
+  orig: 961, 653
+  offset: 0, 0
+  index: -1
+Btn_BonusBuy_BK
+  rotate: false
+  xy: 1, 656
+  size: 425, 390
+  orig: 425, 390
+  offset: 0, 0
+  index: -1
+Btn_BuyFree_BK
+  rotate: false
+  xy: 1, 1048
+  size: 230, 204
+  orig: 230, 204
+  offset: 0, 0
+  index: -1
+Btn_Buy
+  rotate: false
+  xy: 1, 1254
+  size: 251, 100
+  orig: 251, 100
+  offset: 0, 0
+  index: -1
+Selection_BK_0
+  rotate: false
+  xy: 428, 656
+  size: 260, 389
+  orig: 260, 389
+  offset: 0, 0
+  index: -1
+Selection_BK_1
+  rotate: false
+  xy: 435, 1047
+  size: 260, 389
+  orig: 260, 389
+  offset: 0, 0
+  index: -1
+Selection_BK_2
+  rotate: false
+  xy: 690, 656
+  size: 260, 389
+  orig: 260, 389
+  offset: 0, 0
+  index: -1
+BK1
+  rotate: false
+  xy: 952, 656
+  size: 4, 2
+  orig: 4, 2
+  offset: 0, 0
+  index: -1
+Btn
+  rotate: false
+  xy: 958, 656
+  size: 3, 1
+  orig: 3, 1
+  offset: 0, 0
+  index: -1
+Btn_Add
+  rotate: false
+  xy: 958, 656
+  size: 3, 1
+  orig: 3, 1
+  offset: 0, 0
+  index: -1
+Selection_BK
+  rotate: false
+  xy: 958, 659
+  size: 2, 6
+  orig: 2, 6
+  offset: 0, 0
+  index: -1
+Selection
+  rotate: false
+  xy: 952, 660
+  size: 2, 5
+  orig: 2, 5
+  offset: 0, 0
+  index: -1
+Neon_Glow
+  rotate: false
+  xy: 952, 667
+  size: 2, 4
+  orig: 2, 4
+  offset: 0, 0
+  index: -1
+Txt2
+  rotate: false
+  xy: 956, 667
+  size: 2, 1
+  orig: 2, 1
+  offset: 0, 0
+  index: -1
+Num_4
+  rotate: false
+  xy: 960, 667
+  size: 1, 5
+  orig: 1, 5
+  offset: 0, 0
+  index: -1
+_empty
+  rotate: false
+  xy: 956, 670
+  size: 1, 2
+  orig: 1, 2
+  offset: 0, 0
+  index: -1
+Num
+  rotate: false
+  xy: 956, 670
+  size: 1, 2
+  orig: 1, 2
+  offset: 0, 0
+  index: -1
+Price_BK_Disabled
+  rotate: false
+  xy: 956, 670
+  size: 1, 2
+  orig: 1, 2
+  offset: 0, 0
+  index: -1
+Num_3
+  rotate: false
+  xy: 952, 673
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Num_5
+  rotate: false
+  xy: 952, 673
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Num_6
+  rotate: false
+  xy: 952, 673
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK
+  rotate: false
+  xy: 952, 673
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_0
+  rotate: false
+  xy: 952, 673
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_1
+  rotate: false
+  xy: 952, 673
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_2
+  rotate: false
+  xy: 952, 673
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_3
+  rotate: false
+  xy: 952, 673
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Scatter_Background
+  rotate: false
+  xy: 952, 673
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Scatter_TXT
+  rotate: false
+  xy: 952, 673
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+scatterFX
+  rotate: false
+  xy: 952, 673
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Sparkle_Grey_1
+  rotate: false
+  xy: 952, 673
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Txt
+  rotate: false
+  xy: 952, 673
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+ReduceBet
+  rotate: false
+  xy: 955, 674
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Selection_BK_3
+  rotate: false
+  xy: 955, 674
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Selection_Neon
+  rotate: false
+  xy: 955, 674
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Title
+  rotate: false
+  xy: 955, 674
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Btn_Cancel
+  rotate: false
+  xy: 697, 1047
+  size: 251, 100
+  orig: 251, 100
+  offset: 0, 0
+  index: -1
+

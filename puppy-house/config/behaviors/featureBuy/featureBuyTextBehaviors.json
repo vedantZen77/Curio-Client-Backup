@@ -1,0 +1,184 @@
+[
+    {
+        "name": "changeFeatureBuy_Selection0_Price_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION0_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 0
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION0_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 1
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "changeFeatureBuy_Selection1_Price_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION1_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 0
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION1_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 1
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "changeFeatureBuy_Selection2_Price_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION2_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 0
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION2_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 1
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_Selection0_DisableText_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION0_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 1
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION0_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_Selection1_DisableText_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION1_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 1
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION1_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_Selection2_DisableText_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION2_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 1
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION2_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyTextSetterTemplate",
+        "type": "featureBuyTextSetter",
+        "definition": {
+            "messages": [
+                "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+            ],
+            "useBetInCoins": true,
+            "useCurrencySymbols": false
+        }
+    },
+    {
+        "name": "featureBuy_Selection0_TextSetter",
+        "template": "featureBuyTextSetterTemplate",
+        "definition": {
+            "multiplier": {
+                "dataKey": "${Game.General.Data.FEATURE0_BUY_MULTIPLIER}"
+               }
+            }
+    },
+    {
+        "name": "featureBuy_Selection1_TextSetter",
+        "template": "featureBuyTextSetterTemplate",
+        "definition": {
+            "multiplier": {
+                "dataKey": "${Game.General.Data.FEATURE1_BUY_MULTIPLIER}"
+            }
+        }
+    },
+    {
+        "name": "featureBuy_Selection2_TextSetter",
+        "template": "featureBuyTextSetterTemplate",
+        "definition": {
+            "multiplier": {
+                "dataKey": "${Game.General.Data.FEATURE2_BUY_MULTIPLIER}"
+            }
+        }
+    }
+]

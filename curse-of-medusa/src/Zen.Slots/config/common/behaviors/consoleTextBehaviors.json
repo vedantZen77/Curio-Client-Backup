@@ -1,0 +1,102 @@
+[
+    {
+        "name": "setUILabelText_Credits",
+        "type": "setUILabelText",
+        "description": "Sets the console's credits label text",
+        "definition": {
+            "interpolateSkipMessages": [
+                "SKIP_CONSOLE_CREDITS_TEXT_INTERPOLATION"
+            ],
+            "messages": [
+                "SET_CONSOLE_CREDITS_TEXT"
+            ]
+        }
+    },
+    {
+        "name": "setUILabelText_Win",
+        "type": "setUILabelText",
+        "description": "Counts up the console's win label text to the parcel provided value",
+        "definition": {
+            "interpolateSkipMessages": [
+                "SKIP_CONSOLE_WIN_TEXT_INTERPOLATION"
+            ],
+            "messages": [
+                "${Zen.Slots.FinancialMessage.SET_CONSOLE_WIN_TEXT}"
+            ]
+        }
+    },
+    {
+        "name": "setUILabelTitle_Win",
+        "type": "setUILabelLocalizedText",
+        "definition": {
+            "messages": [
+                "${Zen.Slots.FinancialMessage.SET_CONSOLE_WIN_TITLE}"
+            ]
+        }
+    },
+    {
+        "name": "setUILabelTitleProxy_Win",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.FinancialMessage.SET_CONSOLE_WIN_TITLE_TO_WIN}"
+            ],
+            "outputs": [
+                {
+                    "code": "${Zen.Slots.FinancialMessage.SET_CONSOLE_WIN_TITLE}",
+                    "postType": "postPriority",
+                    "parcel": "ConsoleBar_Lbl_Win"
+                }
+            ]
+        }
+    },
+    {
+        "name": "setUILabelTitleProxy_TotalWin",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.FinancialMessage.SET_CONSOLE_WIN_TITLE_TO_TOTAL_WIN}"
+            ],
+            "outputs": [
+                {
+                    "code": "${Zen.Slots.FinancialMessage.SET_CONSOLE_WIN_TITLE}",
+                    "postType": "postPriority",
+                    "parcel": "ConsoleBar_Lbl_TotalWin"
+                }
+            ]
+        }
+    },
+    {
+        "name": "setUILabelText_FreeGamesCounts",
+        "type": "changePropertiesOnMessage",
+        "description": "Sets the console's free games count text",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SET_CONSOLE_FREE_GAMES_COUNT_TEXT"
+                    ],
+                    "isDefault": false,
+                    "getPropertiesFromParcel": true
+                },
+                {
+                    "messages": [],
+                    "isDefault": true,
+                    "properties": {
+                        "text": "0/0"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "turboSpinEarlyWinDisplay",
+        "type": "turboSpinEarlyWinDisplay",
+        "description": "Shows win value early before symbol animations start when turbo spin is enabled",
+        "definition": {
+            "messages": [
+                "${Zen.Slots.WinPresentationMessage.SHOW_WAYS_PAY_INFO}"
+            ]
+        }
+    }
+]

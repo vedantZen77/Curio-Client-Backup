@@ -1,0 +1,63 @@
+{
+	"skeleton": {
+		"hash": "yrKIp6gMYr6hslos1lMsKdG9c2A",
+		"spine": "3.7.94",
+		"width": 2000,
+		"height": 1153,
+		"images": "./images/",
+		"audio": ""
+	},
+	"bones": [
+		{
+			"name": "root"
+		},
+		{
+			"name": "MAIN",
+			"parent": "root"
+		},
+		{
+			"name": "BK_L",
+			"parent": "MAIN"
+		},
+		{
+			"name": "BK_R",
+			"parent": "MAIN"
+		}
+	],
+	"slots": [
+		{
+			"name": "BK_L",
+			"bone": "BK_L",
+			"attachment": "BonusBuy_BK"
+		},
+		{
+			"name": "BK_R",
+			"bone": "BK_R",
+			"attachment": "BonusBuy_BK"
+		}
+	],
+	"skins": {
+		"default": {
+			"BK_L": {
+				"BonusBuy_BK": {
+					"x": -500,
+					"width": 1000,
+					"height": 1153
+				}
+			},
+			"BK_R": {
+				"BonusBuy_BK": {
+					"x": 500,
+					"scaleX": -1,
+					"width": 1000,
+					"height": 1153
+				}
+			}
+		},
+		"FreeGames": {},
+		"Selection": {}
+	},
+	"animations": {
+		"Static": {}
+	}
+}

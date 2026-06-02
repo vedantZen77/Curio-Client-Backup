@@ -1,0 +1,259 @@
+[
+    {
+        "name": "featureBuyMenu_ConfirmationDialog",
+        "definition": {
+            "alpha": 0,
+            "isEnabled": false,
+            "isActive": true,
+            "isVisible": false,
+            "children": [
+                {
+                    "name": "menuBKConfirmationContainer",
+                    "components": [
+                        "featureBuy_ConfirmationModal_BK"
+                    ],
+                    "deviceOverrides": {
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "scale": {
+                                        "y": 1
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "scale": {
+                                        "y": 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "confirmationPriceContainer",
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 0
+                        }
+                    },
+                    "children": [
+                        {
+                            "name": "confirmationPrice_0",
+                            "isVisible": false,
+                            "alpha": 0,
+                            "components": [
+                                "selection0_Price"
+                            ],
+                            "deviceOverrides":{
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 0,
+                                            "y": -30
+                                        },
+                                        "scale": {
+                                            "x": 2.2,
+                                            "y": 2.2
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 0,
+                                                "y": -30
+                                            },
+                                            "scale": {
+                                                "x": 2.2,
+                                                "y": 2.2
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 0,
+                                                "y": -30
+                                            },
+                                            "scale": {
+                                                "x": 2.2,
+                                                "y": 2.2
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "behaviors": [
+                                "changeFeatureBuy_Selection0_Price_Visibility",
+                                "featureBuyConfirmationPrice0_Visibility"
+                            ]
+                        },
+                        {
+                            "name": "confirmationPrice_1",
+                            "isVisible": false,
+                            "alpha": 0,
+                            "components": [
+                                "selection1_Price"
+                            ],
+                            "deviceOverrides":{
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 0,
+                                            "y": -30
+                                        },
+                                        "scale": {
+                                            "x": 2.2,
+                                            "y": 2.2
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 0,
+                                                "y": -30
+                                            },
+                                            "scale": {
+                                                "x": 2.2,
+                                                "y": 2.2
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 0,
+                                                "y": -30
+                                            },
+                                            "scale": {
+                                                "x": 2.2,
+                                                "y": 2.2
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "behaviors": [
+                                "changeFeatureBuy_Selection1_Price_Visibility",
+                                "featureBuyConfirmationPrice1_Visibility"
+                            ]
+                        },
+                        {
+                            "name": "confirmationPrice_2",
+                            "isVisible": false,
+                            "alpha": 0,
+                            "components": [
+                                "selection2_Price"
+                            ],
+                            "deviceOverrides":{
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 0,
+                                            "y": -30
+                                        },
+                                        "scale": {
+                                            "x": 2.2,
+                                            "y": 2.2
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 0,
+                                                "y": -30
+                                            },
+                                            "scale": {
+                                                "x": 2.2,
+                                                "y": 2.2
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 0,
+                                                "y": -30
+                                            },
+                                            "scale": {
+                                                "x": 2.2,
+                                                "y": 2.2
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "behaviors": [
+                                "changeFeatureBuy_Selection2_Price_Visibility",
+                                "featureBuyConfirmationPrice2_Visibility"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "confirmationButtonsContainer",
+                    "transform": {
+                        "position": {
+                            "y": 300
+                        }
+                    },
+                    "children": [
+                        {
+                            "name": "confirmationBtnContainer_Cancel",
+                            "transform": {
+                                "position": {
+                                    "x": -160,
+                                    "y": 0
+                                },
+                                "scale": {
+                                    "x": 1.1,
+                                    "y": 1.1
+                                }
+                            },
+                            "children": [
+                                {
+                                    "prefab": "featureBuyMenu_ConfirmationCancelBtn_UI"
+                                }
+                            ]
+                        },
+                        {
+                            "name": "confirmationBtnContainer_Buy",
+                            "transform": {
+                                "position": {
+                                    "x": 160,
+                                    "y": 0
+                                },
+                                "scale": {
+                                    "x": 1.1,
+                                    "y": 1.1
+                                }
+                            },
+                            "children": [
+                                {
+                                    "prefab": "featureBuyMenu_ConfirmationBuyBtn_UI"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "behaviors": [
+                "featureBuyConfirmationMenuStates",
+                "featureBuy_ConfirmationButton_MessageProxy",
+                "featureBuyConfirmationBuyButton_MessageRouter",
+                "buyFeature_BetControlDisableProxy",
+                "buyFeature_AttemptBetControlEnableProxy",
+                "buyFeature_BetControlEnableConverter"
+            ]
+        }
+    }
+]
+

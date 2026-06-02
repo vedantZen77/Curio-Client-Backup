@@ -1,0 +1,211 @@
+[
+    {
+        "name": "logoStatic",
+        "description": "--------------   Game Logo - Static Jackpot  -------------------",
+        "definition": {
+            "assetDependencies": [
+                "C_BaseInitial_Prereq_Local.json"
+            ],
+            "components": [
+                "logoSpriteComponent"
+            ],
+            "behaviors": [
+                "fadeTweenLogo",
+                "pokerStarsLogoPositionController"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 395,
+                            "y": 104
+                        },
+                        "scale": {
+                            "x": 0.4,
+                            "y": 0.4
+                        }
+                    }
+                },
+                "desktop:ko": {
+                    "transform": {
+                        "position": {
+                            "x": 395,
+                            "y": 104
+                        },
+                        "scale": {
+                            "x": 0.35,
+                            "y": 0.35
+                        }
+                    }
+                },
+                "desktop:th": {
+                    "transform": {
+                        "position": {
+                            "x": 395,
+                            "y": 104
+                        },
+                        "scale": {
+                            "x": 0.35,
+                            "y": 0.35
+                        }
+                    }
+                },
+                "desktop:vi": {
+                    "transform": {
+                        "position": {
+                            "x": 395,
+                            "y": 104
+                        },
+                        "scale": {
+                            "x": 0.35,
+                            "y": 0.35
+                        }
+                    }
+                },
+                "desktop:zh-cn": {
+                    "transform": {
+                        "position": {
+                            "x": 395,
+                            "y": 104
+                        },
+                        "scale": {
+                            "x": 0.35,
+                            "y": 0.35
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 366,
+                                "y": 130
+                            },
+                            "scale": {
+                                "x": 0.3,
+                                "y": 0.3
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 169,
+                                "y": 131
+                            },
+                            "scale": {
+                                "x": 0.5,
+                                "y": 0.5
+                            }
+                        }
+                    }
+                },
+                "mobile:ko": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 366,
+                                "y": 130
+                            },
+                            "scale": {
+                                "x": 0.3,
+                                "y": 0.3
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 169,
+                                "y": 131
+                            },
+                            "scale": {
+                                "x": 0.5,
+                                "y": 0.5
+                            }
+                        }
+                    }
+                },
+                "mobile:th": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 366,
+                                "y": 130
+                            },
+                            "scale": {
+                                "x": 0.3,
+                                "y": 0.3
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 169,
+                                "y": 131
+                            },
+                            "scale": {
+                                "x": 0.5,
+                                "y": 0.5
+                            }
+                        }
+                    }
+                },
+                "mobile:vi": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 366,
+                                "y": 130
+                            },
+                            "scale": {
+                                "x": 0.3,
+                                "y": 0.3
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 169,
+                                "y": 131
+                            },
+                            "scale": {
+                                "x": 0.5,
+                                "y": 0.5
+                            }
+                        }
+                    }
+                },
+                
+                "mobile:zh-cn": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 366,
+                                "y": 130
+                            },
+                            "scale": {
+                                "x": 0.3,
+                                "y": 0.3
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 169,
+                                "y": 131
+                            },
+                            "scale": {
+                                "x": 0.5,
+                                "y": 0.5
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

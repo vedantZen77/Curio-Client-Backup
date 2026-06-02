@@ -1,0 +1,2286 @@
+{
+	"skeleton": {
+		"hash": "m/v2f9mpkXJ48ylAbYcnEO/FkMI",
+		"spine": "3.7.94",
+		"width": 143.1,
+		"height": 143.1,
+		"images": "./images/",
+		"audio": ""
+	},
+	"bones": [
+		{
+			"name": "root",
+			"scaleX": 0.5,
+			"scaleY": 0.5
+		},
+		{
+			"name": "MAIN",
+			"parent": "root",
+			"scaleX": 0.9,
+			"scaleY": 0.9
+		},
+		{
+			"name": "CoinMain",
+			"parent": "MAIN"
+		},
+		{
+			"name": "SkinSwap",
+			"parent": "MAIN"
+		},
+		{
+			"name": "MegaHighlightRing",
+			"parent": "MAIN"
+		},
+		{
+			"name": "PressedFX",
+			"parent": "CoinMain"
+		},
+		{
+			"name": "GlowFlip",
+			"parent": "MAIN"
+		},
+		{
+			"name": "RingGlow",
+			"parent": "MegaHighlightRing"
+		},
+		{
+			"name": "SkinSwapGlow",
+			"parent": "MAIN"
+		},
+		{
+			"name": "IdleGlow",
+			"parent": "MAIN"
+		},
+		{
+			"name": "IdleGlow3",
+			"parent": "MAIN"
+		},
+		{
+			"name": "SkinSwap2",
+			"parent": "MAIN"
+		},
+		{
+			"name": "GlowDepressedState",
+			"parent": "MAIN"
+		}
+	],
+	"slots": [
+		{
+			"name": "Ring",
+			"bone": "MegaHighlightRing"
+		},
+		{
+			"name": "Ring2",
+			"bone": "RingGlow"
+		},
+		{
+			"name": "CoinSlot",
+			"bone": "CoinMain"
+		},
+		{
+			"name": "Skins2",
+			"bone": "SkinSwap",
+			"attachment": "Skins"
+		},
+		{
+			"name": "Skins4",
+			"bone": "SkinSwap2",
+			"attachment": "Skins"
+		},
+		{
+			"name": "Skins3",
+			"bone": "SkinSwapGlow",
+			"attachment": "Skins"
+		},
+		{
+			"name": "FX",
+			"bone": "PressedFX"
+		},
+		{
+			"name": "CoinGlow",
+			"bone": "CoinMain"
+		},
+		{
+			"name": "CoinGlow2",
+			"bone": "GlowDepressedState"
+		},
+		{
+			"name": "TravelFX_BlueGlow_0",
+			"bone": "GlowFlip"
+		},
+		{
+			"name": "IdleMask",
+			"bone": "CoinMain"
+		},
+		{
+			"name": "IdleMaskArt",
+			"bone": "CoinMain"
+		},
+		{
+			"name": "CoinIdle00",
+			"bone": "IdleGlow"
+		},
+		{
+			"name": "CoinIdle1",
+			"bone": "IdleGlow3"
+		},
+		{
+			"name": "FX2",
+			"bone": "PressedFX",
+			"attachment": "FX1_29"
+		}
+	],
+	"skins": {
+		"default": {
+			"CoinGlow": {
+				"Coin_Rotation_00": {
+					"y": 3.95,
+					"width": 318,
+					"height": 318
+				}
+			},
+			"CoinGlow2": {
+				"Coin_Rotation_00": {
+					"x": -12.75,
+					"y": 2.55,
+					"rotation": 0.04,
+					"width": 318,
+					"height": 318
+				}
+			},
+			"CoinIdle00": {
+				"CoinIdle00": {
+					"width": 318,
+					"height": 318
+				},
+				"CoinIdle01": {
+					"width": 318,
+					"height": 318
+				}
+			},
+			"CoinIdle1": {
+				"CoinIdle00": {
+					"width": 318,
+					"height": 318
+				},
+				"CoinIdle01": {
+					"width": 318,
+					"height": 318
+				}
+			},
+			"CoinSlot": {
+				"Coin_Rotation_00": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_01": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_02": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_03": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_04": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_05": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_06": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_07": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_08": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_09": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_10": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_11": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_12": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_13": {
+					"width": 318,
+					"height": 318
+				},
+				"Coin_Rotation_14": {
+					"width": 318,
+					"height": 318
+				}
+			},
+			"FX": {
+				"Pressed_FX_00": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_01": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_02": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_03": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_04": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_05": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_06": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_07": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_08": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_09": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_10": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_11": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_12": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_13": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_14": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_15": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_16": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_17": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_18": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_19": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_20": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_21": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_22": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_23": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_24": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_25": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_26": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_27": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_28": {
+					"width": 334,
+					"height": 298
+				},
+				"Pressed_FX_29": {
+					"width": 334,
+					"height": 298
+				}
+			},
+			"FX2": {
+				"FX1_00": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_01": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_02": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_03": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_04": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_05": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_06": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_07": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_08": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_09": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_10": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_11": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_12": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_13": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_14": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_15": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_16": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_17": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_18": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_19": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_20": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_21": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_22": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_23": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_24": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_25": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_26": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_27": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_28": {
+					"width": 310,
+					"height": 310
+				},
+				"FX1_29": {
+					"width": 310,
+					"height": 310
+				}
+			},
+			"IdleMask": {
+				"IdleMask": {
+					"type": "clipping",
+					"end": "IdleMaskArt",
+					"vertexCount": 4,
+					"vertices": [
+						-7.66,
+						233.19,
+						-208.85,
+						-45.57,
+						-252.48,
+						-12.85,
+						-42.81,
+						265.91
+					],
+					"color": "3a3acdff"
+				}
+			},
+			"IdleMaskArt": {
+				"Coin_Rotation_00": {
+					"width": 318,
+					"height": 318
+				}
+			},
+			"TravelFX_BlueGlow_0": {
+				"Coin_Rotation_00": {
+					"scaleX": 12.889,
+					"scaleY": 12.889,
+					"width": 318,
+					"height": 318
+				}
+			}
+		},
+		"Coin": {
+			"Ring": {
+				"Ring": {
+					"name": "Empty",
+					"x": 0.5,
+					"y": 0.5,
+					"width": 2,
+					"height": 2
+				}
+			},
+			"Ring2": {
+				"Ring": {
+					"name": "Empty",
+					"x": 0.48,
+					"y": 0.48,
+					"width": 2,
+					"height": 2
+				}
+			},
+			"Skins2": {
+				"Skins": {
+					"name": "Coin_Rotation_00",
+					"x": -0.48,
+					"y": 3.01,
+					"width": 318,
+					"height": 318
+				}
+			},
+			"Skins3": {
+				"Skins": {
+					"name": "Coin_Rotation_00",
+					"x": -0.48,
+					"y": 3.01,
+					"width": 318,
+					"height": 318
+				}
+			},
+			"Skins4": {
+				"Skins": {
+					"name": "Coin_Rotation_00",
+					"x": -0.48,
+					"y": 3.01,
+					"width": 318,
+					"height": 318
+				}
+			}
+		},
+		"T0": {
+			"Ring": {
+				"Ring": {
+					"scaleX": 1.046,
+					"scaleY": 1.046,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Ring2": {
+				"Ring": {
+					"name": "Ring2",
+					"path": "Ring",
+					"scaleX": 1.046,
+					"scaleY": 1.046,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Skins2": {
+				"Skins": {
+					"name": "Mega",
+					"x": -0.48,
+					"y": 3.01,
+					"scaleX": 1.1,
+					"scaleY": 1.1,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Skins3": {
+				"Skins": {
+					"name": "Mega",
+					"x": -0.48,
+					"y": 3.01,
+					"scaleX": 1.1,
+					"scaleY": 1.1,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Skins4": {
+				"Skins": {
+					"name": "Mega",
+					"x": -0.48,
+					"y": 3.01,
+					"scaleX": 1.1,
+					"scaleY": 1.1,
+					"width": 300,
+					"height": 300
+				}
+			}
+		},
+		"T1": {
+			"Ring": {
+				"Ring": {
+					"name": "Empty",
+					"x": 0.5,
+					"y": 0.5,
+					"width": 2,
+					"height": 2
+				}
+			},
+			"Ring2": {
+				"Ring": {
+					"name": "Empty",
+					"x": 0.48,
+					"y": 0.48,
+					"width": 2,
+					"height": 2
+				}
+			},
+			"Skins2": {
+				"Skins": {
+					"name": "Major",
+					"x": -0.48,
+					"y": 3.01,
+					"scaleX": 1.023,
+					"scaleY": 1.023,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Skins3": {
+				"Skins": {
+					"name": "Major",
+					"x": -0.48,
+					"y": 3.01,
+					"scaleX": 1.023,
+					"scaleY": 1.023,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Skins4": {
+				"Skins": {
+					"name": "Major",
+					"x": -0.48,
+					"y": 3.01,
+					"scaleX": 1.023,
+					"scaleY": 1.023,
+					"width": 300,
+					"height": 300
+				}
+			}
+		},
+		"T2": {
+			"Ring": {
+				"Ring": {
+					"name": "Empty",
+					"x": 0.48,
+					"y": 0.48,
+					"width": 2,
+					"height": 2
+				}
+			},
+			"Ring2": {
+				"Ring": {
+					"name": "Empty",
+					"x": 0.48,
+					"y": 0.48,
+					"width": 2,
+					"height": 2
+				}
+			},
+			"Skins2": {
+				"Skins": {
+					"name": "Minor",
+					"x": -0.48,
+					"y": 3.01,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Skins3": {
+				"Skins": {
+					"name": "Minor",
+					"x": -0.48,
+					"y": 3.01,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Skins4": {
+				"Skins": {
+					"name": "Minor",
+					"x": -0.48,
+					"y": 3.01,
+					"width": 300,
+					"height": 300
+				}
+			}
+		},
+		"T3": {
+			"Ring": {
+				"Ring": {
+					"name": "Empty",
+					"x": 0.48,
+					"y": 0.48,
+					"width": 2,
+					"height": 2
+				}
+			},
+			"Ring2": {
+				"Ring": {
+					"name": "Empty",
+					"x": 0.48,
+					"y": 0.48,
+					"width": 2,
+					"height": 2
+				}
+			},
+			"Skins2": {
+				"Skins": {
+					"name": "Mini",
+					"x": -0.48,
+					"y": 3.01,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Skins3": {
+				"Skins": {
+					"name": "Mini",
+					"x": -0.48,
+					"y": 3.01,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Skins4": {
+				"Skins": {
+					"name": "Mini",
+					"x": -0.48,
+					"y": 3.01,
+					"width": 300,
+					"height": 300
+				}
+			}
+		}
+	},
+	"animations": {
+		"Depressed": {
+			"slots": {
+				"CoinGlow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff67"
+						}
+					]
+				},
+				"FX2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"TravelFX_BlueGlow_0": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffd60000"
+						}
+					]
+				}
+			},
+			"bones": {
+				"CoinMain": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 0.883,
+							"y": 0.883
+						}
+					]
+				}
+			}
+		},
+		"DepressedSecondaryAction": {
+			"slots": {
+				"CoinGlow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff67"
+						}
+					]
+				},
+				"CoinGlow2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.1,
+							"color": "ffffffcb"
+						},
+						{
+							"time": 0.5,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"FX2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"TravelFX_BlueGlow_0": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffd60000"
+						}
+					]
+				}
+			},
+			"bones": {
+				"CoinMain": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 0.883,
+							"y": 0.883
+						}
+					]
+				},
+				"GlowDepressedState": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 0.842,
+							"y": 0.842
+						},
+						{
+							"time": 0.5,
+							"x": 1.223,
+							"y": 1.223
+						}
+					]
+				}
+			}
+		},
+		"Dimmed": {
+			"slots": {
+				"CoinSlot": {
+					"color": [
+						{
+							"time": 0,
+							"color": "686161ff"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Coin_Rotation_00"
+						}
+					]
+				},
+				"FX2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				}
+			}
+		},
+		"Idle": {
+			"slots": {
+				"CoinGlow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.4667,
+							"color": "ffffff5f",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								0.4
+							]
+						},
+						{
+							"time": 1,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"CoinGlow2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.4667,
+							"color": "ffffff5f",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								0.4
+							]
+						},
+						{
+							"time": 1,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"CoinIdle00": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.0667,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.7,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.8667,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.0333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.1,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.1333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.2,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.2333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.3,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.3333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.4,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.4333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.5,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.5333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.6,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.6333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.7,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.7333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.8,
+							"name": "CoinIdle00"
+						}
+					]
+				},
+				"CoinIdle1": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.0667,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.7,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.8667,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.0333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.1,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.1333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.2,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.2333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.3,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.3333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.4,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.4333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.5,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.5333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.6,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.6333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.7,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.7333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.8,
+							"name": "CoinIdle00"
+						},
+						{
+							"time": 0.8333,
+							"name": "CoinIdle01"
+						},
+						{
+							"time": 0.8667,
+							"name": "CoinIdle00"
+						}
+					]
+				},
+				"FX2": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": "FX1_00"
+						},
+						{
+							"time": 0.0333,
+							"name": "FX1_01"
+						},
+						{
+							"time": 0.0667,
+							"name": "FX1_02"
+						},
+						{
+							"time": 0.1,
+							"name": "FX1_03"
+						},
+						{
+							"time": 0.1333,
+							"name": "FX1_04"
+						},
+						{
+							"time": 0.1667,
+							"name": "FX1_05"
+						},
+						{
+							"time": 0.2,
+							"name": "FX1_06"
+						},
+						{
+							"time": 0.2333,
+							"name": "FX1_07"
+						},
+						{
+							"time": 0.2667,
+							"name": "FX1_08"
+						},
+						{
+							"time": 0.3,
+							"name": "FX1_09"
+						},
+						{
+							"time": 0.3333,
+							"name": "FX1_10"
+						},
+						{
+							"time": 0.3667,
+							"name": "FX1_11"
+						},
+						{
+							"time": 0.4,
+							"name": "FX1_12"
+						},
+						{
+							"time": 0.4333,
+							"name": "FX1_13"
+						},
+						{
+							"time": 0.4667,
+							"name": "FX1_14"
+						},
+						{
+							"time": 0.5,
+							"name": "FX1_15"
+						},
+						{
+							"time": 0.5333,
+							"name": "FX1_16"
+						},
+						{
+							"time": 0.5667,
+							"name": "FX1_17"
+						},
+						{
+							"time": 0.6,
+							"name": "FX1_18"
+						},
+						{
+							"time": 0.6333,
+							"name": "FX1_19"
+						},
+						{
+							"time": 0.6667,
+							"name": "FX1_20"
+						},
+						{
+							"time": 0.7,
+							"name": "FX1_21"
+						},
+						{
+							"time": 0.7333,
+							"name": "FX1_22"
+						},
+						{
+							"time": 0.7667,
+							"name": "FX1_23"
+						},
+						{
+							"time": 0.8,
+							"name": "FX1_24"
+						},
+						{
+							"time": 0.8333,
+							"name": "FX1_25"
+						},
+						{
+							"time": 0.8667,
+							"name": "FX1_27"
+						},
+						{
+							"time": 0.9,
+							"name": "FX1_28"
+						},
+						{
+							"time": 0.9333,
+							"name": "FX1_29"
+						}
+					]
+				},
+				"Skins2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.0333,
+							"color": "ffffff00",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.7,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.8667,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Skins3": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"Skins4": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				}
+			},
+			"bones": {
+				"CoinMain": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1.044,
+							"y": 1.044
+						}
+					]
+				},
+				"IdleGlow": {
+					"rotate": [
+						{
+							"time": 0,
+							"angle": 0,
+							"curve": [
+								0.256,
+								0,
+								0.62,
+								0.46
+							]
+						},
+						{
+							"time": 0.3667,
+							"angle": -45,
+							"curve": [
+								0.366,
+								0.46,
+								0.754,
+								1
+							]
+						},
+						{
+							"time": 0.8667,
+							"angle": 0
+						}
+					],
+					"scale": [
+						{
+							"time": 0,
+							"x": 1.039,
+							"y": 1.039,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.3667,
+							"x": 1.067,
+							"y": 1.067,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.8667,
+							"x": 1.039,
+							"y": 1.039
+						}
+					]
+				},
+				"IdleGlow3": {
+					"rotate": [
+						{
+							"time": 0,
+							"angle": 0,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.3667,
+							"angle": -45,
+							"curve": [
+								0.366,
+								0.46,
+								0.754,
+								1
+							]
+						},
+						{
+							"time": 0.8667,
+							"angle": 0
+						}
+					],
+					"scale": [
+						{
+							"time": 0,
+							"x": 1.039,
+							"y": 1.039,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.3667,
+							"x": 1.067,
+							"y": 1.067,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.8667,
+							"x": 1.039,
+							"y": 1.039
+						}
+					]
+				}
+			},
+			"deform": {
+				"default": {
+					"IdleMask": {
+						"IdleMask": [
+							{
+								"time": 0,
+								"curve": [
+									0.271,
+									0.05,
+									0.575,
+									0
+								]
+							},
+							{
+								"time": 1,
+								"vertices": [
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192
+								]
+							}
+						]
+					}
+				}
+			}
+		},
+		"MegaGlowLoop": {
+			"slots": {
+				"FX2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Ring2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1,
+							"color": "ffffff00"
+						}
+					]
+				}
+			},
+			"bones": {
+				"MegaHighlightRing": {
+					"rotate": [
+						{
+							"time": 0,
+							"angle": 0
+						},
+						{
+							"time": 1,
+							"angle": 20.29
+						}
+					]
+				},
+				"RingGlow": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1
+						},
+						{
+							"time": 1,
+							"x": 1.077,
+							"y": 1.077
+						}
+					]
+				}
+			}
+		},
+		"Over": {},
+		"Select": {
+			"slots": {
+				"CoinGlow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.5,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"CoinGlow2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.5,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"CoinSlot": {
+					"color": [
+						{
+							"time": 0.7667,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.8333,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Coin_Rotation_00"
+						},
+						{
+							"time": 0.5333,
+							"name": "Coin_Rotation_02"
+						},
+						{
+							"time": 0.6,
+							"name": "Coin_Rotation_04"
+						},
+						{
+							"time": 0.6333,
+							"name": "Coin_Rotation_06"
+						},
+						{
+							"time": 0.6667,
+							"name": "Coin_Rotation_08"
+						},
+						{
+							"time": 0.7,
+							"name": "Coin_Rotation_09"
+						},
+						{
+							"time": 0.7333,
+							"name": "Coin_Rotation_11"
+						},
+						{
+							"time": 0.8,
+							"name": "Coin_Rotation_13"
+						},
+						{
+							"time": 0.8333,
+							"name": "Coin_Rotation_14"
+						}
+					]
+				},
+				"FX": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Pressed_FX_00"
+						},
+						{
+							"time": 0.0333,
+							"name": "Pressed_FX_02"
+						},
+						{
+							"time": 0.1,
+							"name": "Pressed_FX_04"
+						},
+						{
+							"time": 0.1333,
+							"name": "Pressed_FX_06"
+						},
+						{
+							"time": 0.1667,
+							"name": "Pressed_FX_07"
+						},
+						{
+							"time": 0.2,
+							"name": "Pressed_FX_09"
+						},
+						{
+							"time": 0.2667,
+							"name": "Pressed_FX_11"
+						},
+						{
+							"time": 0.3,
+							"name": "Pressed_FX_15"
+						},
+						{
+							"time": 0.3333,
+							"name": "Pressed_FX_16"
+						},
+						{
+							"time": 0.3667,
+							"name": "Pressed_FX_18"
+						},
+						{
+							"time": 0.4333,
+							"name": "Pressed_FX_20"
+						},
+						{
+							"time": 0.4667,
+							"name": "Pressed_FX_22"
+						},
+						{
+							"time": 0.5,
+							"name": "Pressed_FX_23"
+						},
+						{
+							"time": 0.5333,
+							"name": "Pressed_FX_25"
+						},
+						{
+							"time": 0.6,
+							"name": "Pressed_FX_27"
+						},
+						{
+							"time": 0.6333,
+							"name": "Pressed_FX_29"
+						},
+						{
+							"time": 0.6667,
+							"name": null
+						}
+					]
+				},
+				"FX2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"IdleMaskArt": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.1,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.7667,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.8333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Skins2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.8,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.8333,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Skins3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.8,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.8333,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.9333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Skins4": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": "stepped"
+						},
+						{
+							"time": 1.3,
+							"color": "ffffff00"
+						},
+						{
+							"time": 1.4333,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 1.6667,
+							"color": "ffffffff"
+						},
+						{
+							"time": 2,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"TravelFX_BlueGlow_0": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffd10400",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.6667,
+							"color": "ffd10400"
+						},
+						{
+							"time": 0.7333,
+							"color": "ffd003ff",
+							"curve": [
+								0.25,
+								0,
+								0.742,
+								0.37
+							]
+						},
+						{
+							"time": 0.9333,
+							"color": "ffd00200"
+						}
+					]
+				}
+			},
+			"bones": {
+				"CoinMain": {
+					"translate": [
+						{
+							"time": 0,
+							"x": 0,
+							"y": 0
+						},
+						{
+							"time": 0.0333,
+							"x": 6.83,
+							"y": 2.28
+						},
+						{
+							"time": 0.0667,
+							"x": 0,
+							"y": -11.38
+						},
+						{
+							"time": 0.1,
+							"x": -6.83,
+							"y": 1.14
+						},
+						{
+							"time": 0.1333,
+							"x": 0,
+							"y": 0,
+							"curve": "stepped"
+						},
+						{
+							"time": 0.1667,
+							"x": 0,
+							"y": 0
+						},
+						{
+							"time": 0.2,
+							"x": 6.83,
+							"y": 2.28
+						},
+						{
+							"time": 0.2333,
+							"x": 0,
+							"y": -11.38
+						},
+						{
+							"time": 0.2667,
+							"x": -6.83,
+							"y": 1.14
+						},
+						{
+							"time": 0.3,
+							"x": 0,
+							"y": 0
+						}
+					],
+					"scale": [
+						{
+							"time": 0,
+							"x": 0.883,
+							"y": 0.883
+						},
+						{
+							"time": 0.3,
+							"x": 1,
+							"y": 1,
+							"curve": [
+								0.25,
+								0,
+								0.787,
+								0.31
+							]
+						},
+						{
+							"time": 0.3667,
+							"x": 0.712,
+							"y": 0.712,
+							"curve": "stepped"
+						},
+						{
+							"time": 0.5,
+							"x": 0.712,
+							"y": 0.712
+						},
+						{
+							"time": 0.5667,
+							"x": 1.087,
+							"y": 1.087,
+							"curve": [
+								0.25,
+								0,
+								0.787,
+								0.31
+							]
+						},
+						{
+							"time": 0.6333,
+							"x": 1,
+							"y": 1
+						}
+					]
+				},
+				"PressedFX": {
+					"translate": [
+						{
+							"time": 0,
+							"x": 3.08,
+							"y": -2.42
+						}
+					]
+				},
+				"SkinSwap": {
+					"scale": [
+						{
+							"time": 0.8,
+							"x": 1,
+							"y": 1,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.8333,
+							"x": 1.044,
+							"y": 1.044,
+							"curve": [
+								0.25,
+								0,
+								0.766,
+								0.2
+							]
+						},
+						{
+							"time": 0.9,
+							"x": 1.124,
+							"y": 1.124,
+							"curve": "stepped"
+						},
+						{
+							"time": 1.1667,
+							"x": 1.124,
+							"y": 1.124,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.4333,
+							"x": 0.829,
+							"y": 0.829,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.5667,
+							"x": 1,
+							"y": 1
+						}
+					]
+				},
+				"SkinSwapGlow": {
+					"scale": [
+						{
+							"time": 0.8,
+							"x": 1,
+							"y": 1
+						},
+						{
+							"time": 0.8333,
+							"x": 1.044,
+							"y": 1.044,
+							"curve": [
+								0.25,
+								0,
+								0.766,
+								0.2
+							]
+						},
+						{
+							"time": 0.9,
+							"x": 1,
+							"y": 1
+						}
+					]
+				},
+				"SkinSwap2": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 0.891,
+							"y": 0.891,
+							"curve": "stepped"
+						},
+						{
+							"time": 1.4333,
+							"x": 0.891,
+							"y": 0.891
+						},
+						{
+							"time": 2,
+							"x": 1.252,
+							"y": 1.252
+						}
+					]
+				},
+				"GlowFlip": {
+					"translate": [
+						{
+							"time": 0,
+							"x": 0,
+							"y": 6.23
+						}
+					],
+					"scale": [
+						{
+							"time": 0,
+							"x": 0,
+							"y": 0,
+							"curve": "stepped"
+						},
+						{
+							"time": 0.6667,
+							"x": 0,
+							"y": 0
+						},
+						{
+							"time": 0.7333,
+							"x": 0.336,
+							"y": 1.02
+						},
+						{
+							"time": 0.7667,
+							"x": 0.622,
+							"y": 1.02
+						},
+						{
+							"time": 0.8333,
+							"x": 1.036,
+							"y": 1.041
+						},
+						{
+							"time": 0.9333,
+							"x": 1.21,
+							"y": 1.215
+						}
+					]
+				}
+			}
+		},
+		"Static": {
+			"slots": {
+				"FX2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Skins3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				}
+			}
+		},
+		"Waiting_for_Packet_Intro": {
+			"slots": {
+				"CoinGlow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.7333,
+							"color": "ffffff5f",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								0.4
+							]
+						},
+						{
+							"time": 1.5,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"CoinGlow2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.7333,
+							"color": "ffffff5f",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								0.4
+							]
+						},
+						{
+							"time": 1.5,
+							"color": "ffffff00"
+						}
+					]
+				}
+			},
+			"deform": {
+				"default": {
+					"IdleMask": {
+						"IdleMask": [
+							{
+								"time": 0,
+								"curve": [
+									0.271,
+									0.05,
+									0.575,
+									0
+								]
+							},
+							{
+								"time": 1.5,
+								"vertices": [
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192
+								],
+								"curve": "stepped"
+							},
+							{
+								"time": 2,
+								"vertices": [
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192
+								]
+							}
+						]
+					}
+				}
+			}
+		},
+		"Waiting_for_Packet_Loop": {
+			"slots": {
+				"CoinGlow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.7333,
+							"color": "ffffff5f",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								0.4
+							]
+						},
+						{
+							"time": 1.5,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"CoinGlow2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.7333,
+							"color": "ffffff5f",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								0.4
+							]
+						},
+						{
+							"time": 1.5,
+							"color": "ffffff00"
+						}
+					]
+				}
+			},
+			"deform": {
+				"default": {
+					"IdleMask": {
+						"IdleMask": [
+							{
+								"time": 0,
+								"curve": [
+									0.271,
+									0.05,
+									0.575,
+									0
+								]
+							},
+							{
+								"time": 1.5,
+								"vertices": [
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192
+								],
+								"curve": "stepped"
+							},
+							{
+								"time": 2,
+								"vertices": [
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192,
+									272.69995,
+									-213.31192
+								]
+							}
+						]
+					}
+				}
+			}
+		},
+		"Win": {
+			"slots": {
+				"FX2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Skins3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.3333,
+							"color": "ffffff75"
+						},
+						{
+							"time": 1,
+							"color": "ffffff00"
+						}
+					]
+				}
+			},
+			"bones": {
+				"SkinSwapGlow": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1
+						},
+						{
+							"time": 1,
+							"x": 1.106,
+							"y": 1.106
+						}
+					]
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,86 @@
+{
+"skeleton": { "hash": "mSU2qyp++U3Iw8GkGhAyBqIyqhw", "spine": "3.7.94", "width": 5120, "height": 5120, "images": "", "audio": "D:/Project Data/Studio/Glory Of Poseidon/Spine/PSDS/Transition/input" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "Main", "parent": "root" },
+	{ "name": "Funnel1", "parent": "Main", "scaleX": 4, "scaleY": 4 },
+	{ "name": "Funnel2", "parent": "Main", "scaleX": -3, "scaleY": -3 },
+	{ "name": "Funnel3", "parent": "Main", "scaleX": 2, "scaleY": 2 },
+	{ "name": "Center", "parent": "Main", "scaleX": 8 },
+	{ "name": "Rotation_Control", "parent": "Main", "color": "aae322ff" }
+],
+"slots": [
+	{ "name": "BG", "bone": "root", "attachment": "Gradient" },
+	{ "name": "Funnel1", "bone": "Funnel1", "color": "ffffff40", "attachment": "Funnel" },
+	{ "name": "Funnel2", "bone": "Funnel2", "color": "ffffff7d" },
+	{ "name": "Funnel3", "bone": "Funnel3", "color": "ffffffd0", "attachment": "Funnel" },
+	{ "name": "Center", "bone": "Center" }
+],
+"transform": [
+	{
+		"name": "Rotation",
+		"order": 0,
+		"bones": [ "Center", "Funnel1", "Funnel2", "Funnel3" ],
+		"target": "Rotation_Control",
+		"rotateMix": 360,
+		"translateMix": 0,
+		"scaleMix": 0,
+		"shearMix": 0
+	}
+],
+"skins": {
+	"default": {
+		"BG": {
+			"Gradient": { "scaleX": 15, "scaleY": 15, "width": 165, "height": 165 }
+		},
+		"Center": {
+			"Center": { "width": 120, "height": 120 }
+		},
+		"Funnel1": {
+			"Funnel": { "width": 1280, "height": 1280 }
+		},
+		"Funnel2": {
+			"Funnel": { "width": 1280, "height": 1280 }
+		},
+		"Funnel3": {
+			"Funnel": { "width": 1280, "height": 1280 }
+		}
+	}
+},
+"animations": {
+	"Transition": {
+		"bones": {
+			"Funnel1": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 2.3333, "angle": 0.5 }
+				]
+			},
+			"Funnel2": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 2.3333, "angle": 0.75 }
+				]
+			},
+			"Funnel3": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 2.3333, "angle": 1.5 }
+				]
+			},
+			"Center": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 2.3333, "angle": 2 }
+				]
+			},
+			"Main": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 2.3333, "x": 0.8, "y": 0.8 }
+				]
+			}
+		}
+	}
+}
+}

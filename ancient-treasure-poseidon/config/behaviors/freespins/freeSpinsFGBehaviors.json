@@ -1,0 +1,145 @@
+[
+    {
+        "name": "FS_FG_RefreshIntoFreeSpins_TurnOn",
+        "type": "changePropertiesOnMessage",
+        "description": "Turns on FS FG components when refreshing into FS",
+        "definition": {
+            "states": [
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.FREE_SPINS_STARTED}",
+                                "${Game.GameStates.FREE_SPINS}",
+                                "${Game.GameStates.FREE_SPINS_COMPLETE}"
+                            ]
+                        }
+                    },
+                    "messages": [
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true,
+                        "isActive": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "poseidonVisibilityController",
+        "type": "changePropertiesOnMessage",
+        "description": "Controls visibility of summary Medusa - shows during summary, hides during gameplay",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                    ],
+                    "properties": {
+                        "alpha": 0,
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsPoseidonCharacterFadeIn",
+        "type": "tweenOnMessage",
+        "description": "Fades in the Summary Medusa character",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ],
+                        "reverse": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "Config.Transition.Notifications.ON_ORIENTATION_CHANGE_DURING_SUMMARY"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "EASE_OUT",
+                            "duration": 1,
+                            "from": {
+                                "transform.position.x": 68,
+                                "transform.position.y": -50,
+                                "transform.scale.x": 0.55,
+                                "transform.scale.y": 0.55,
+                                "alpha": 0
+                            },
+                            "to": {
+                                "transform.position.x": 68,
+                                "transform.position.y": 75,
+                                "transform.scale.x": 0.85,
+                                "transform.scale.y": 0.85,
+                                "alpha": 1
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "from": {
+                                            "transform.position.x": 62,
+                                            "transform.position.y": -170,
+                                            "transform.scale.x": 0.55,
+                                            "transform.scale.y": 0.55,
+                                            "alpha": 0
+                                        },
+                                        "to": {
+                                            "transform.position.x": 62,
+                                            "transform.position.y": 18,
+                                            "transform.scale.x": 0.8,
+                                            "transform.scale.y": 0.8,
+                                            "alpha": 1
+                                        }
+                                    },
+                                    "portrait": {
+                                        "from": {
+                                            "transform.position.x": 205,
+                                            "transform.position.y": -180,
+                                            "transform.scale.x": 0.6,
+                                            "transform.scale.y": 0.6,
+                                            "alpha": 0
+                                        },
+                                        "to": {
+                                            "transform.position.x": -18,
+                                            "transform.position.y": 14,
+                                            "transform.scale.x": 0.75,
+                                            "transform.scale.y": 0.75,
+                                            "alpha": 1
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+]

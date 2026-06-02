@@ -1,0 +1,17 @@
+/config/**/debugExclude
+dist/
+doc/
+VeyronBridge
+mockRequestResponses
+CLAUDE.md
+tools/
+node_modules/
+Thumbs.db
+.DS_Store
+/.vs
+upload/client/
+
+# testing scripts
+scripts
+.cursor
+docs/

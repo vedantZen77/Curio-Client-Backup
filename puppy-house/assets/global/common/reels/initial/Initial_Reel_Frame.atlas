@@ -1,0 +1,41 @@
+Initial_Reel_Frame.png
+size: 284, 390
+format: png
+filter: Linear, Linear
+repeat: none
+Paw_Frame_Bottom
+  rotate: false
+  xy: 6, 6
+  size: 55, 53
+  orig: 55, 53
+  offset: 0, 0
+  index: -1
+Vertical_Bar
+  rotate: false
+  xy: 70, 6
+  size: 33, 294
+  orig: 33, 294
+  offset: 0, 0
+  index: -1
+BaseFrame_HB
+  rotate: false
+  xy: 6, 309
+  size: 272, 33
+  orig: 272, 33
+  offset: 0, 0
+  index: -1
+Paw_Frame_Top
+  rotate: false
+  xy: 6, 68
+  size: 47, 59
+  orig: 47, 59
+  offset: 0, 0
+  index: -1
+Horzontal_Bar
+  rotate: false
+  xy: 6, 351
+  size: 272, 33
+  orig: 272, 33
+  offset: 0, 0
+  index: -1
+

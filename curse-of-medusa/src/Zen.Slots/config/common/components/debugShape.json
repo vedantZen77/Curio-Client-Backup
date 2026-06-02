@@ -1,0 +1,16 @@
+[
+  {
+    "name": "debugShape",
+    "description": "A debug shape that attaches to a UI element and constrains to its bounds.",
+    "type": "debugShape",
+    "definition": {
+      "name": "debugShape",
+      "shapeType": "rectangle",
+      "color": "random",
+      "width": 64,
+      "height": 64,
+      "alpha": 0.7,
+      "isVisible": false
+    }
+  }
+]

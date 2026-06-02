@@ -1,0 +1,155 @@
+[
+    {
+        "name": "desktop_ui",
+        "type": "uiPanel",
+        "description": "All children will have coords based on the game area which is held in the center of the screen.",
+        "definition": {
+            "size": {
+                "width": 1280,
+                "height": 720
+            },
+            "components": [
+                "consoleAudioSource"
+            ],
+            "behaviors": [
+                "xpandexCompatibility_console",
+                "hideConsoleWhenIntroscreenActive"
+            ],
+            "children": [
+                {
+                    "name": "Screen_Overlay",
+                    "type": "uiPanel",
+                    "isVisible": false,
+                    "interactive": true,
+                    "alpha": 0.5,
+                    "invalidateParent": false,
+                    "size": {
+                        "width": 2560,
+                        "height": 2560
+                    },
+                    "transform": {
+                        "position": {
+                            "x": -640,
+                            "y": -920
+                        }
+                    },
+                    "displayComponents": [
+                        "Panel_Black_Backing"
+                    ],
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "CLOSE_ALL_DIALOGS"
+                    ],
+                    "behaviors": [
+                        "Screen_Overlay_Visibility",
+                        "Dialog_Scrim_Visibility_Lobby"
+                    ]
+                },
+                {
+                    "prefab": "Console_SummaryScreens"
+                },
+                {
+                    "prefab": "Console"
+                },
+                {
+                    "prefab": "Bet_Panel",
+                    "isVisible": false,
+                    "transform": {
+                        "position": {
+                            "x": 365,
+                            "y": 50
+                        }
+                    }
+                },
+                {
+                    "prefab": "Autoplay_Panel",
+                    "isVisible": false,
+                    "transform": {
+                        "position": {
+                            "x": 365,
+                            "y": 150
+                        }
+                    }
+                },
+                {
+                    "prefab": "Settings_Panel",
+                    "isVisible": false,
+                    "transform": {
+                        "position": {
+                            "x": 365,
+                            "y": 150
+                        }
+                    }
+                },
+                {
+                    "prefab": "Desktop_Console_Menu",
+                    "transform": {
+                        "position": {
+                            "x": 35,
+                            "y": 657
+                        }
+                    }
+                },
+                {
+                    "name": "Desktop_Dialog_Scrim_Black_Shadow",
+                    "type": "uiPanel",
+                    "isVisible": false,
+                    "interactive": true,
+                    "alpha": 0.7,
+                    "invalidateParent": false,
+                    "size": {
+                        "width": 2560,
+                        "height": 2560
+                    },
+                    "transform": {
+                        "position": {
+                            "x": -640,
+                            "y": -920
+                        }
+                    },
+                    "displayComponents": [
+                        "Panel_Black_Backing"
+                    ],
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "CLOSE_ALL_DIALOGS"
+                    ],
+                    "behaviors": [
+                        "Dialog_Scrim_Visibility"
+                    ]
+                },
+                {
+                    "name": "Desktop_Dialog_Scrim_Black_Solid",
+                    "type": "uiPanel",
+                    "isVisible": false,
+                    "interactive": true,
+                    "alpha": 1.0,
+                    "invalidateParent": false,
+                    "size": {
+                        "width": 2560,
+                        "height": 2560
+                    },
+                    "transform": {
+                        "position": {
+                            "x": -640,
+                            "y": -920
+                        }
+                    },
+                    "displayComponents": [
+                        "Panel_Black_Backing"
+                    ],
+                    "behaviors": [
+                        "consoleDialogBackgroundShow",
+                        "consoleDialogBackgroundHide"
+                    ]
+                },
+                {
+                    "prefab": "Console_Dialogs"
+                },
+                {
+                    "prefab": "daisyWheel"
+                }
+            ]
+        }
+    }
+]

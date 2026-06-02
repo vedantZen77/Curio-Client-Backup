@@ -1,0 +1,46 @@
+[
+    {
+        "name": "Mobile_Spin_Button",
+        "prefab": "Console_Button",
+        "description": "A button that changes appearance based on messages.",
+        "override": "replace",
+        "type": "uiSpinButton",
+        "autoCenterPivot": false,
+        "updateQuickSpinListener": "GameControllerBehavior:QuickSpinChanged",
+        "size": {
+            "width": 135,
+            "height": 135
+        },
+        "margin": {
+            "top": 17,
+            "bottom": 17,
+            "right": 17,
+            "left": 17
+        },
+        "hitAreaCornerRadius": 65,
+        "displayComponents": {
+            "enabled": "SpinButton_Spine_Mobile"
+        },
+        "postMessages": [
+            "SPIN_CLICKED"
+        ],
+        "longPressThreshold": 1,
+        "behaviors": [
+            "consoleSpinButtonDynamicStateMachine",
+            "SetIsVisible_SpinButton",
+            "SetIsEnabled_SpinButton",
+            "moveSpinButtonToTarget"
+        ]
+    },
+    {
+        "name": "TutorialSpinButton_Landscape",
+        "override":"merge",
+        "prefab": "DraggableSpinButton",
+        "behaviors": [
+            "moveSpinButtonToTarget",
+            "tutorialBackgroundShow",
+            "tutorialBackgroundHide",
+            "changeSpinButtonRotation"
+        ]
+    }
+]

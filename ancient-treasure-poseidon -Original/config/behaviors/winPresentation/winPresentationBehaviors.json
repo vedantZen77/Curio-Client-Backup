@@ -1,0 +1,172 @@
+[
+    {
+        "name": "winPresentationManager",
+        "type": "winPresentationManager",
+        "definition": {
+            "defaultPostType": "postPriority",
+            "doStartMessages": [
+                "${Game.WinPresentation.Operations.DO_START_PRESENTATION}"
+            ],
+            "doCountupCompleteMessages": [
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}"
+            ],
+            "doInterruptMessages": [
+                "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                "${Zen.Slots.AutoPlayMessage.START}",
+                "${Zen.Slots.BetMessages.BET_UPDATED}",
+                "${Zen.Slots.FinancialMessage.BET_CHANGED}"
+            ],
+            "onFinishedMessages": [
+                {
+                    "code": "${Game.WinPresentation.Notifications.ON_PRESENTATION_COMPLETED}"
+                }
+            ],
+            "driverConfigs": [
+                {
+                    "name": "${Game.WinPresentation.Driver.REFRESH_LINE_CYCLE}",
+                    "type": "loopingWinCycleWinPresentationDriver"
+                },
+                {
+                    "name": "${Game.WinPresentation.Driver.BASE_NO_TRIGGER}",
+                    "type": "winSummaryWinPresentationDriver",
+                    "timers": {
+                        "${Game.GameFeature.FREE_SPINS}": {
+                            "duration": 2
+                        }
+                    },
+                    "includeTriggers": false
+                },
+                {
+                    "name": "${Game.WinPresentation.Driver.CASCADES_COMPLETE}",
+                    "type": "winCountupWinPresentationDriver",
+                    "doCountupCondition": {
+                        // Do the countup if the current feature isn't base game OR if the multiple >= 1x bet
+                        "requireAllMatches": false,
+                        "dataKeys": {
+                            "${Game.General.Data.CURRENT_FEATURE}": "!${Game.GameFeature.BASE_GAME}"
+                        },
+                        "context": {
+                            "winMultiple": ">=1"
+                        }
+                    },
+                    "awaitCountupCondition": {
+                        "dataKeys": [
+                            {
+                                "${Zen.Slots.AutoPlayData.IS_ACTIVE}": true
+                            },
+                            {
+                                "${Zen.Slots.GameServiceData.GAME_STATE}": "!${Game.GameStates.BASE_GAME}"
+                            }
+                        ]
+                    },
+                    "startCountupFromRunningWin": false,
+                    "endCountupOnRunningTotal": false
+                },
+                {
+                    "name": "${Game.WinPresentation.Driver.FEATURE_TRIGGER}",
+                    "type": "triggerCycleWinPresentationDriver",
+                    "allowInterruption": true
+                },
+                {
+                    "name": "${Game.WinPresentation.Driver.FEATURE_ACCUMULATION}",
+                    "type": "winSummaryWinPresentationDriver",
+                    "includeTriggers": false
+                }
+            ]
+        }
+    },
+    {
+        "name": "waysWinPresentation",
+        "type": "waysWinPresentation",
+        "definition": {
+            "showWinningSymbol": false,
+            "localizationKey": "Modal_WaysValue",
+            "localizationKeySingular":"Modal_WaysValue_2",
+            "textComponentName": "waysWinText",
+            "presentationDuration": 2.5,
+            "clearMessages": [
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.REMOVE_ENDED}"
+            ],
+            "displayMessage": "${Zen.Slots.WinPresentationMessage.SHOW_WAYS_PAY_INFO}"
+        }
+    },
+    {
+        "name": "winPresentationSequencer",
+        "type": "winPresentationSequencer",
+        "description": "Win Presentation sequences",
+        "definition": {
+            "symbolMatrixName": "symbolMatrix",
+            "winCycleContainerName": "winSymbolContainer",
+            "winningSymbolsContainer": "explodingSymbolsContainer"
+        }
+    },
+    {
+        "name": "bonusMatrixWinPresentationSequencer",
+        "type": "winPresentationSequencer",
+        "description": "Win Presentation sequences",
+        "definition": {
+            "symbolMatrixName": "bonusSymbolMatrix",
+            "winCycleContainerName": "winSymbolContainer"
+        }
+    },
+    {
+        "name": "winPresentationClearProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.BetMessages.BET_UPDATED}",
+                "${Zen.Slots.FinancialMessage.BET_CHANGED}"
+            ],
+            "outputs": [
+                "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                {
+                    "code": "${Zen.Slots.FinancialMessage.SET_CONSOLE_WIN_TEXT}",
+                    "parcel": {
+                        "text": 0,
+                        "delay": 0.0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "winAmountPulseOnMessage",
+        "type": "tweenOnMessage",
+        "description": "Pulses the win amount when triggered.",
+        "definition": {
+            "messages": {
+                "start": [
+                    "PulseWinAmount"
+                ]
+            },
+            "tweens": [
+                {
+                    "duration": 0.15,
+                    "from": {
+                        "transform.scale.x": 1,
+                        "transform.scale.y": 1
+                    },
+                    "to": {
+                        "transform.scale.x": 1.3,
+                        "transform.scale.y": 1.3
+                    },
+                    "options": {
+                        "bounce": true,
+                        "ease": "EASE_IN_OUT"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "destroyOnQuickStopDisabled",
+        "type": "destroyOnMessage",
+        "definition": {
+            "doComplexParsing": true,
+            "messages": [
+                "${Zen.Slots.RuleSetMessages.QUICK_STOP_NOT_AVAILABLE}"
+            ]
+        }
+    }
+]

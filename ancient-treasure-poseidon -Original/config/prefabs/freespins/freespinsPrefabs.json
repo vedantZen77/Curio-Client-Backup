@@ -1,0 +1,233 @@
+[
+    {
+        "name": "freeSpinsBackground",
+        "description": "Free spins game background",
+        "definition": {
+            "children": [
+                {
+                    "name": "freeSpinsBackgroundDependency",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "freeSpinsBackgroundSprite",
+                        "freeSpinsBackgroundPoseidonSprite",
+                        "lava_FS_BG_GlowComponent"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 69
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -60
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "isVisible": false,
+            "alpha": 0,
+            "behaviors": [
+                "freespinTransition_Tweens",
+                "RefreshIntoFreeSpins_TurnOn",
+                "freeSpinsBackgroundCenterTweenBehavior",
+                "orientationChangeDuringSummaryConverter"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsSpinCountMeter",
+        "description": "Free spins spin count meter and value.",
+        "definition": {
+            "isVisible": false,
+            "isActive": false,
+            "alpha": 0,
+            "children": [
+                {
+                    "name": "meterBox",
+                    "components": [
+                        "freeSpinsSpinCountMeterScrim"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -75,
+                            "y": -225
+                        },
+                        "scale": {
+                            "x": 0.85,
+                            "y": 0.85
+                        }
+                    }
+                },
+                {
+                    "name": "bubbleParticleMeterFx",
+                    "creationConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    },
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "bubbleRetriggerinMeter"
+                    ]
+                },
+                {
+                    "name": "freeSpinsSpinCountMeterDependency",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "retriggerMeterGlowSprite",
+                        "freeSpinsText",
+                        "freeSpinsSpinCountText"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -485,
+                            "y": -337
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                }
+            ],
+            "behaviors": [
+                "freespinTransition_Tweens",
+                "RefreshIntoFreeSpins_TurnOn",
+                "bonusCompleteFreeSpinsMessageProxy"
+            ]
+        }
+    },
+    {
+        "name": "coinPileContainer",
+        "description": "Free Spins Coin Foreground",
+        "definition": {
+            "isVisible": false,
+            "isActive": false,
+            "alpha": 0,
+            "assetDependencies": [
+                "${Game.AssetSetNames.FREE_SPINS}"
+            ],
+            "components": [
+                "reactionTierCoinPilesComponent"
+            ],
+            "behaviors": [
+                "freespinTransition_Tweens",
+                "freeSpinsCoinPileTweenBehavior",
+                "FS_FG_RefreshIntoFreeSpins_TurnOn"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 677,
+                            "y": 300
+                        },
+                        "scale": {
+                            "x": 0.8,
+                            "y": 0.8
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 698,
+                                "y": 280
+                            },
+                            "scale": {
+                                "x": 0.8,
+                                "y": 0.8
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 185,
+                                "y": 601
+                            },
+                            "scale": {
+                                "x": 0.8,
+                                "y": 0.8
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "freeSpinsMultiplierMeter",
+        "definition": {
+            "alpha": 0,
+            "transform": {
+                "position": {
+                    "x": 365,
+                    "y": -315
+                },
+                "scale": {
+                    "x": 2,
+                    "y": 2
+                }
+            },
+            "behaviors": [
+                "freespinTransition_Tweens",
+                "RefreshIntoFreeSpins_TurnOn"
+            ],
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 358,
+                                "y": -322
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 331,
+                                "y": -310
+                            }
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "name": "freeSpinsMultiplierMeterDependencyContainer",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "multiplierMeterGlowSprite",
+                        "freeSpinsMultiplierMeterValue"
+                    ]
+                }
+            ]
+        }
+    }
+]

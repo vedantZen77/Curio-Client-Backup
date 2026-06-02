@@ -1,0 +1,102 @@
+[
+    {
+        "name": "Console_Menu_Show_Button",
+        "prefab": "Console_Button",
+        "definition": {
+            "type": "uiButton",
+            "stopPropagation": true,
+            "postMessages": [
+                "resetConsoleMenuRadioGroup",
+                "SHOW_CONSOLE_MENU",
+                "ClientManager.MenuOpened"
+            ],
+            "size": {
+                "width": 36,
+                "height": 54
+            },
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "hitSourceDisplayComponent": "spriteConsoleButtonMenu_enabled",
+            "displayComponents": {
+                "enabled": "spriteConsoleButtonMenu_enabled",
+                "over": "spriteConsoleButtonMenu_over",
+                "down": "spriteConsoleButtonMenu_down"
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "width": 52,
+                            "height": 66
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "width": 52,
+                            "height": 66
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "consoleButtonTransitionBehavior",
+                "showConsoleMenuVisibilityOn",
+                "showConsoleMenuVisibilityOff"
+            ]
+        }
+    },
+    {
+        "name": "Console_Menu_Hide_Button",
+        "prefab": "Console_Button",
+        "definition": {
+            "type": "uiButton",
+            "postMessages": [
+                "HIDE_CONSOLE_MENU",
+                "CLOSE_ALL_DIALOGS",
+                "ClientManager.MenuClosed"
+            ],
+            "isVisible": false,
+            "size": {
+                "width": 36,
+                "height": 54
+            },
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "hitSourceDisplayComponent": "spriteConsoleButtonMenu_enabledToggle",
+            "displayComponents": {
+                "enabled": "spriteConsoleButtonMenu_enabledToggle",
+                "over": "spriteConsoleButtonMenu_overToggle",
+                "down": "spriteConsoleButtonMenu_downToggle"
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "width": 52,
+                            "height": 66
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "width": 52,
+                            "height": 66
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "consoleButtonTransitionBehavior",
+                "hideConsoleMenuVisibilityOn",
+                "hideConsoleMenuVisibilityOff"
+            ]
+        }
+    }
+]

@@ -1,0 +1,1200 @@
+{
+    "name": "base",
+    "renderer": "game",
+    "description": "base",
+    "scene": {
+        "objects": [
+            {
+                "name": "rootBase",
+                "prefab": "xpandexArea",
+                "children": [
+                    {
+                        "name": "gameAreaClickReceiver",
+                        "components": [
+                            "clickGameAreaZone",
+                            "winsAudioSource",
+                            "reelAudioSource",
+                            "voiceOverAudioSource",
+                            "pickBonusAudioSource",
+                            "freeSpinsAudioSource",
+                            "featureBuyAudioSource"
+                        ],
+                        "behaviors": [
+                            "orientationBroadcaster",
+                            "symbolSecondaryDynamicLoader",
+                            "symbolTertiaryDynamicLoader",
+                            "baseSecondaryDynamicLoader",
+                            "gameTitleMIDProxy_Static",
+                            "gameTitleMIDProxy_Progressive",
+                            "featureBuy_OpenMenuIfNotFreeGames_Proxy", // attached proxy to open the modal on button click
+                            "featureBuy_MainButton_AttractTimer"
+                        ]
+                    },
+                    {
+                        "name": "gameArea",
+                        "behaviors": [
+                            "mobileLandscapeSpinPositionConverter",
+                            "anticipationZoomTweens"
+                        ],
+                        "children": [
+                            {
+                                "name": "shakeContainer",
+                                "behaviors": [
+                                    "retriggerShake",
+                                    "multiplierShakeTier3",
+                                    "anticipationShake",
+                                    "anticipationCascadeShakePulse"
+                                ],
+                                "children": [
+                                    {
+                                        "name": "slidingContainerLower",
+                                        "behaviors": [
+                                            "mobileLandscapePositionController"
+                                        ],
+                                        "children": [
+                                            {
+                                                "prefab": "jackpotSplashFxBehindPrefab",
+                                                "description": "--------------------------------- Jackpot Chest FX ------------------------------------------"
+                                            },
+                                            {
+                                                "prefab": "reelContainerPrefab",
+                                                "description": "--------------------- Reel Container  -------------------------"
+                                            },
+                                            {
+                                                "prefab": "jackpotMeterExternalContainer",
+                                                "description": "----------------- Jackpot Meters - BOTH --------------------------"
+                                            },
+                                            {
+                                                "prefab": "foregroundLava",
+                                                "description": "--------------------- Lava FG Container  -------------------------"
+                                            },
+                                            {
+                                                "prefab": "jackpotContainer",
+                                                "description": "--------------------------------- Jackpot Chest ------------------------------------------"
+                                            },
+                                            {
+                                                "prefab": "coinPileContainer",
+                                                "description": "--------------------- Coin Pile FG Container  -------------------------"
+                                            },
+                                            {
+                                                "prefab": "jackpotSplashFxFrontPrefab",
+                                                "description": "--------------------------------- Jackpot Chest FX ------------------------------------------"
+                                            },
+                                            {
+                                                "prefab": "waysWinTextContainer",
+                                                "description": "--------------   Ways info message during ways cycle   ------------"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "prefab": "baseForegroundContainer",
+                                        "description": "-------------------- Base Foreground Container  ------------------------"
+                                    },
+                                    {
+                                        "prefab": "fsForegroundContainer",
+                                        "description": "------------------- Free Spins Foreground Container  -----------------------"
+                                    },
+                                    {
+                                        "name": "slidingContainerUpper",
+                                        "behaviors": [
+                                            "mobileLandscapePositionController"
+                                        ],
+                                        "children": [
+                                            {
+                                                "prefab": "jackpotCollectContainer",
+                                                "description": "--------------   Jackpot Handler   -------------------"
+                                            },
+                                            {
+                                                "prefab": "pickBonusSlidingContainer"
+                                            },
+                                            {
+                                                "prefab": "autoPickButtonContainer"
+                                            },
+                                            {
+                                                "prefab": "freeSpinsTotalWinContainer",
+                                                "description": "-------------------------------------- FS Total Win  ------------------------------------------"
+                                            },
+                                            {
+                                                "prefab": "featureSummaryContainer",
+                                                "description": "-------------------------------------- FS Summary  ------------------------------------------"
+                                            },
+                                            {
+                                                "prefab": "logoStatic",
+                                                "description": "--------------------- Logo - STATIC JACKPOT -------------------------"
+                                            },
+                                            {
+                                                "description": "-------------------------------------- Feature Buy Button ------------------------------------------",
+                                                "prefab": "featureBuyButtonContainer"
+                                            },
+                                            {
+                                                "prefab":"featureBuyButtonOuter"
+                                            },
+                                            {
+                                                "prefab": "featureBuyMenuContainer",
+                                                "description": "-------------------------------------- Feature Buy Menus ------------------------------------------"
+                                            },
+                                            {
+                                                "prefab": "featureBuyMenuScrimPrefab",
+                                                "description": "-------------------------------------- Feature Buy Menu Scrim ------------------------------------------"
+                                            },
+                    
+                                
+                                            {
+                                                "prefab": "bigWinScrimContainer",
+                                                "description": "-------------------------------------- BigWin Scrim ------------------------------------------"
+                                            },
+                                            {
+                                                "prefab": "freeSpinsMultiplierScrimContainer",
+                                                "description": "-------------------------------------- FS Multiplier Scrim ------------------------------------------"
+                                            },
+                                            {
+                                                "prefab": "bigWinContainer"
+                                            },
+                                            {
+                                                "prefab": "winSummaryValueContainer"
+                                            },
+                                            {
+                                                "prefab": "FSMessagePrefab",
+                                                "description": "-------------------- Free Spins Message ------------------------"
+                                            },
+                                            {
+                                                "prefab": "baseToFSPrefab",
+                                                "description": "----------------------- Base To Free Spins Transition ---------------------------"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "prefab": "debugHookPrefab",
+                        "description": "-------------------------------------- Debug Hooks ------------------------------------------"
+                    }
+                ]
+            }
+        ],
+        "objectPools": [
+            {
+                "name": "WildPool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol0",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": { "Sym0": "StaticAlias" },
+                        "idle": { "Sym0": "Idle_HighsAlias" },
+                        "vblur": { "Sym0": "StaticAlias" },
+                        "land": { "Sym0": "LandAlias" },
+                        "remove": {},
+                        "summary": {
+                            "Sym0": "WinAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_WinAlias"
+                        },
+                        "win": {
+                            "Sym0": "StaticAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_WinAlias"
+                        },
+                        "trigger": { "Sym0": "StaticAlias" },
+                        "nonwin": { "Sym0": "StaticAlias" },
+                        "Height2": { "Sym0": "Height2Alias" },
+                        "Height3": { "Sym0": "Height3Alias" },
+                        "Height4": { "Sym0": "Height4Alias" },
+                        "Height5": { "Sym0": "Height5Alias" },
+                        "Height6": { "Sym0": "Height6Alias" },
+                        "Height7": { "Sym0": "Height7Alias" }
+                    },
+                    "components": [ "Sym0" ],
+                    "behaviors": []
+                }
+            },
+            {
+                "name": "High1Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol1",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym1": "StaticAlias"
+                        },
+                        "idle": {
+                            "Sym1": "Idle_HighsAlias"
+                        },
+                        "vblur": {
+                            "Sym1": "StaticAlias"
+                        },
+                        "land": {
+                            "Sym1": "LandAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym1": "WinAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_WinAlias"
+                        },
+                        "win": {
+                            "Sym1": "StaticAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_WinAlias"
+                        },
+                        "trigger": {
+                            "Sym1": "StaticAlias"
+                        },
+                        "nonwin": {
+                            "Sym1": "StaticAlias"
+                        },
+                        "Height2": {
+                            "Sym1": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym1": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym1": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym1": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym1": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym1": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym1"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                "name": "High2Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol2",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym2": "StaticAlias"
+                        },
+                        "idle": {
+                            "Sym2": "Idle_HighsAlias"
+                        },
+                        "vblur": {
+                            "Sym2": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym2": "LandAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym2": "WinAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_WinAlias"
+                        },
+                        "win": {
+                            "Sym2": "StaticAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_WinAlias"
+                        },
+                        "trigger": {
+                            "Sym2": "StaticAlias"
+                        },
+                        "nonwin": {
+                            "Sym2": "StaticAlias"
+                        },
+                        "Height2": {
+                            "Sym2": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym2": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym2": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym2": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym2": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym2": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym2"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                "name": "High3Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol3",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym3": "StaticAlias"
+                        },
+                        "idle": {
+                            "Sym3": "Idle_HighsAlias"
+                        },
+                        "vblur": {
+                            "Sym3": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym3": "LandAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym3": "WinAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_WinAlias"
+                        },
+                        "win": {
+                            "Sym3": "StaticAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_WinAlias"
+                        },
+                        "trigger": {
+                            "Sym3": "StaticAlias"
+                        },
+                        "nonwin": {
+                            "Sym3": "StaticAlias"
+                        },
+                        "Height2": {
+                            "Sym3": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym3": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym3": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym3": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym3": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym3": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym3"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                "name": "High4Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol4",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym4": "StaticAlias"
+                        },
+                        "idle": {
+                            "Sym4": "Idle_HighsAlias"
+                        },
+                        "vblur": {
+                            "Sym4": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym4": "LandAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym4": "WinAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_WinAlias"
+                        },
+                        "win": {
+                            "Sym4": "StaticAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_WinAlias"
+                        },
+                        "trigger": {
+                            "Sym4": "StaticAlias"
+                        },
+                        "nonwin": {
+                            "Sym4": "StaticAlias"
+                        },
+                        "Height2": {
+                            "Sym4": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym4": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym4": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym4": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym4": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym4": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym4"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                "name": "Low1Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol5",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym5": "StaticAlias"
+                        },
+                        "idle": {
+                            "Sym5": "StaticAlias"
+                        },
+                        "vblur": {
+                            "Sym5": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym5": "LandAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym5": "Win_LowsAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_Win_LowsAlias"
+                        },
+                        "win": {
+                            "Sym5": "StaticAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_Win_LowsAlias"
+                        },
+                        "trigger": {
+                            "Sym5": "StaticAlias"
+                        },
+                        "nonwin": {
+                            "Sym5": "StaticAlias"
+                        },
+                        "Height2": {
+                            "Sym5": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym5": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym5": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym5": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym5": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym5": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym5"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                "name": "Low2Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol6",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym6": "StaticAlias"
+                        },
+                        "idle": {
+                            "Sym6": "StaticAlias"
+                        },
+                        "vblur": {
+                            "Sym6": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym6": "LandAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym6": "Win_LowsAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_Win_LowsAlias"
+                        },
+                        "win": {
+                            "Sym6": "StaticAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_Win_LowsAlias"
+                        },
+                        "trigger": {
+                            "Sym6": "StaticAlias"
+                        },
+                        "nonwin": {
+                            "Sym6": "StaticAlias"
+                        },
+                        "Height2": {
+                            "Sym6": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym6": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym6": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym6": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym6": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym6": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym6"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                "name": "Low3Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol7",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym7": "StaticAlias"
+                        },
+                        "idle": {
+                            "Sym7": "StaticAlias"
+                        },
+                        "vblur": {
+                            "Sym7": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym7": "LandAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym7": "Win_LowsAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_Win_LowsAlias"
+                        },
+                        "win": {
+                            "Sym7": "StaticAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_Win_LowsAlias"
+                        },
+                        "trigger": {
+                            "Sym7": "StaticAlias"
+                        },
+                        "nonwin": {
+                            "Sym7": "StaticAlias"
+                        },
+                        "Height2": {
+                            "Sym7": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym7": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym7": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym7": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym7": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym7": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym7"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                "name": "Low4Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol8",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym8": "StaticAlias"
+                        },
+                        "idle": {
+                            "Sym8": "StaticAlias"
+                        },
+                        "vblur": {
+                            "Sym8": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym8": "LandAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym8": "Win_LowsAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_Win_LowsAlias"
+                        },
+                        "win": {
+                            "Sym8": "StaticAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_Win_LowsAlias"
+                        },
+                        "trigger": {
+                            "Sym8": "StaticAlias"
+                        },
+                        "nonwin": {
+                            "Sym8": "StaticAlias"
+                        },
+                        "Height2": {
+                            "Sym8": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym8": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym8": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym8": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym8": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym8": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym8"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                "name": "Low5Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol9",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym9": "StaticAlias"
+                        },
+                        "idle": {
+                            "Sym9": "StaticAlias"
+                        },
+                        "vblur": {
+                            "Sym9": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym9": "LandAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym9": "Win_LowsAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_Win_LowsAlias"
+                        },
+                        "win": {
+                            "Sym9": "StaticAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_Win_LowsAlias"
+                        },
+                        "trigger": {
+                            "Sym9": "StaticAlias"
+                        },
+                        "nonwin": {
+                            "Sym9": "StaticAlias"
+                        },
+                        "Height2": {
+                            "Sym9": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym9": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym9": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym9": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym9": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym9": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym9"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                "name": "Low6Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol10",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym10": "StaticAlias"
+                        },
+                        "idle": {
+                            "Sym10": "StaticAlias"
+                        },
+                        "vblur": {
+                            "Sym10": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym10": "LandAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym10": "Win_LowsAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_Win_LowsAlias"
+                        },
+                        "win": {
+                            "Sym10": "StaticAlias",
+                            "${Zen.Slots.SystemSettingData.TURBO_SPIN}": "Turbo_Win_LowsAlias"
+                        },
+                        "trigger": {
+                            "Sym10": "StaticAlias"
+                        },
+                        "nonwin": {
+                            "Sym10": "StaticAlias"
+                        },
+                        "Height2": {
+                            "Sym10": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym10": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym10": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym10": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym10": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym10": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym10"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                // Scatter Volcano (Free Spins)
+                "name": "ScatterPool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol11_FS",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym11": "StaticSequence"
+                        },
+                        "idle": {},
+                        "vblur": {
+                            "Sym11": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym11": "LandSequence"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym11": "WinAlias"
+                        },
+                        "win": {
+                            "Sym11": "AnticipationAlias"
+                        },
+                        "retrigger": {
+                            "Sym11": "Idle_ScatterAlias"
+                        },
+                        "trigger": {
+                            "Sym11": "TriggerAlias"
+                        },
+                        "nonwin": {
+                            "Sym11": "StaticAlias"
+                        },
+                        "anticipate": {
+                            "Sym11": "AnticipationAlias"
+                        },
+                        "Height2": {
+                            "Sym11": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym11": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym11": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym11": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym11": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym11": "Height7Alias"
+                        },
+                        "${Game.Anticipation.Types.BONUS}": {
+                            "Sym11": "AnticipationAlias"
+                        }
+                    },
+                    "components": [
+                        "Sym11"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                // Scatter "G"
+                "name": "Scatter1Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol11",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym11_1": "StaticSequence"
+                        },
+                        "idle": {
+                            "Sym11_1": "Idle_ScatterAlias"
+                        },
+                        "vblur": {
+                            "Sym11_1": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym11_1": "Land_ScatterAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym11_1": "WinAlias"
+                        },
+                        "win": {
+                            "Sym11_1": "StaticAlias"
+                        },
+                        "trigger": {
+                            "Sym11_1": "TriggerAlias"
+                        },
+                        "nonwin": {
+                            "Sym11_1": "StaticAlias"
+                        },
+                        "anticipate": {
+                            "Sym11_1": "AnticipationAlias"
+                        },
+                        "Height2": {
+                            "Sym11_1": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym11_1": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym11_1": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym11_1": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym11_1": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym11_1": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym11_1"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                // Scatter "O"
+                "name": "Scatter2Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol11_1",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym11_2": "StaticSequence"
+                        },
+                        "idle": {
+                            "Sym11_2": "Idle_ScatterAlias"
+                        },
+                        "vblur": {
+                            "Sym11_2": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym11_2": "Land_ScatterAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym11_2": "WinAlias"
+                        },
+                        "win": {
+                            "Sym11_2": "StaticAlias"
+                        },
+                        "trigger": {
+                            "Sym11_2": "TriggerAlias"
+                        },
+                        "nonwin": {
+                            "Sym11_2": "StaticAlias"
+                        },
+                        "anticipate": {
+                            "Sym11_2": "AnticipationAlias"
+                        },
+                        "Height2": {
+                            "Sym11_2": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym11_2": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym11_2": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym11_2": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym11_2": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym11_2": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym11_2"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                // Scatter "L"
+                "name": "Scatter3Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol11_3",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym11_3": "StaticSequence"
+                        },
+                        "idle": {
+                            "Sym11_3": "Idle_ScatterAlias"
+                        },
+                        "vblur": {
+                            "Sym11_3": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym11_3": "Land_ScatterAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym11_3": "WinAlias"
+                        },
+                        "win": {
+                            "Sym11_3": "StaticAlias"
+                        },
+                        "trigger": {
+                            "Sym11_3": "TriggerAlias"
+                        },
+                        "nonwin": {
+                            "Sym11_3": "StaticAlias"
+                        },
+                        "anticipate": {
+                            "Sym11_3": "AnticipationAlias"
+                        },
+                        "Height2": {
+                            "Sym11_3": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym11_3": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym11_3": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym11_3": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym11_3": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym11_3": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym11_3"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                // Scatter "D"
+                "name": "Scatter4Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol11_4",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym11_4": "StaticSequence"
+                        },
+                        "idle": {
+                            "Sym11_4": "Idle_ScatterAlias"
+                        },
+                        "vblur": {
+                            "Sym11_4": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym11_4": "Land_ScatterAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym11_4": "WinAlias"
+                        },
+                        "win": {
+                            "Sym11_4": "StaticAlias"
+                        },
+                        "trigger": {
+                            "Sym11_4": "TriggerAlias"
+                        },
+                        "nonwin": {
+                            "Sym11_4": "StaticAlias"
+                        },
+                        "anticipate": {
+                            "Sym11_4": "AnticipationAlias"
+                        },
+                        "Height2": {
+                            "Sym11_4": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym11_4": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym11_4": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym11_4": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym11_4": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym11_4": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym11_4"
+                    ],
+                    "behaviors": []
+                }
+            },
+            {
+                // Scatter "+5"
+                "name": "Scatter5Pool",
+                "initialCount": 1,
+                "allowsGrowth": true,
+                "object": {
+                    "name": "symbol11_5",
+                    "type": "displaySymbolContent",
+                    "animationStates": {
+                        "static": {
+                            "Sym11_5": "StaticSequence"
+                        },
+                        "idle": {
+                            "Sym11_5": "Idle_ScatterAlias"
+                        },
+                        "vblur": {
+                            "Sym11_5": "BlurAlias"
+                        },
+                        "land": {
+                            "Sym11_5": "Land_ScatterAlias"
+                        },
+                        "remove": {},
+                        "summary": {
+                            "Sym11_5": "WinAlias"
+                        },
+                        "win": {
+                            "Sym11_5": "StaticAlias"
+                        },
+                        "trigger": {
+                            "Sym11_5": "TriggerAlias"
+                        },
+                        "nonwin": {
+                            "Sym11_5": "StaticAlias"
+                        },
+                        "anticipate": {
+                            "Sym11_5": "AnticipationAlias"
+                        },
+                        "Height2": {
+                            "Sym11_5": "Height2Alias"
+                        },
+                        "Height3": {
+                            "Sym11_5": "Height3Alias"
+                        },
+                        "Height4": {
+                            "Sym11_5": "Height4Alias"
+                        },
+                        "Height5": {
+                            "Sym11_5": "Height5Alias"
+                        },
+                        "Height6": {
+                            "Sym11_5": "Height6Alias"
+                        },
+                        "Height7": {
+                            "Sym11_5": "Height7Alias"
+                        }
+                    },
+                    "components": [
+                        "Sym11_5"
+                    ],
+                    "behaviors": []
+                }
+            }
+        ]
+    },
+    "components": {},
+    "assetSets": [
+        "${Zen.Slots.AssetSetNames.COMMON}",
+        "${Game.AssetSetNames.BASE_INITIAL_PREREQ}",
+        "${Game.AssetSetNames.BASE_INITIAL}",
+        "${Game.AssetSetNames.SYMBOLS_INITIAL}",
+        "${Game.AssetSetNames.JACKPOT_INITIAL}",
+        "${Game.AssetSetNames.FEATUREBUY_INITIAL}",
+        "${Zen.Slots.AssetSetNames.PAYTABLE}"
+    ]
+}

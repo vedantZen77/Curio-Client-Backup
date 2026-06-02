@@ -1,0 +1,60 @@
+[
+  {
+    "name": "Console",
+    "description": "Appears after the game has fully loaded and the intro screen is closed. Create custom prefabs off of this for custom UI's.",
+    "definition": {
+      "isVisible": false,
+      "invalidateParent": false,
+      "type": "uiPanel",
+      "size": {
+        "width": 1260,
+        "height": 54
+      },
+      "transform": {
+        "position": {
+          "x": 10,
+          "y": 656
+        }
+      },
+      "displayComponents": ["Console_Background"],
+      "behaviors": [
+        "ConsoleVisibility",
+        "Console_Data_Messages",
+        "Credits_Panel_ClickProxy",
+        "Settings_Panel_ClickProxy",
+        "Menu_Bet_Panel_ClickProxy",
+        "Menu_ReelBet_Panel_ClickProxy",
+        "Console_Select_Setting_Proxy",
+        "Bet_Panel_ClickProxy",
+        "Lobby_Dialog_ClickProxy",
+        "Console_HidePanels_Proxy",
+        "Console_Enable_Proxy",
+        "Console_Disable_Proxy",
+        "FreeGames_AlwaysCustom_Proxy",
+        "handleMenuAutoplayClick",
+        "handleAutoplayClick",
+        "Console_Bet_Max_Proxy",
+        "Console_Proxy_HideBonusBubble",
+        "updateBetSize",
+        "toggleConsoleBarDuringFreeSpinsOptionMenu"
+      ],
+      "children": [
+        {
+          "prefab": "ConsoleBar_MenuContainer",
+          "description": "Anchor the menu on the left for all active game modes (intro screen has its own menu)."
+        },
+        {
+          "prefab": "ConsoleBar_BaseGameContainer"
+        },
+        {
+          "name": "ConsoleBar_FeatureContainer",
+          "prefab": "ConsoleBar_FeatureContainer_Active"
+        },
+        {
+          "name": "ConsoleBar_FeatureContainer_Exit",
+          "prefab": "ConsoleBar_FeatureContainer_Exit"
+        }
+      ]
+    }
+  }
+]

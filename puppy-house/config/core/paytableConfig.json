@@ -1,0 +1,295 @@
+﻿{
+    "cssFile": "zenPaytable.{LANGUAGE}.css",
+    "htmlFile": "zenPaytable.{LANGUAGE}.html",
+    "assetSet": "${Zen.Slots.AssetSetNames.PAYTABLE}",
+    "paytableContainer": "paytableContainer",
+    "backButtonId": "Paytable_Back_Button",
+    "responsibleGamingId": "Paytable_Responsible_Gaming",
+    "paytableRootId": "Paytable_Root",
+    "bottomMinimumSpacing": 8,
+    "openPaytableMessages": [
+        "${Zen.Slots.CasinoAdapterMessage.SCROLL_ENABLE}",
+        "${Zen.Slots.CasinoAdapterMessage.PAYTABLE_OPENED}",
+        "${Zen.Slots.CasinoAdapterMessage.HIDE_OVERLAYS}"
+    ],
+    "closePaytableMessages": [
+        "${Zen.Slots.CasinoAdapterMessage.SCROLL_DISABLE}",
+        "${Zen.Slots.CasinoAdapterMessage.PAYTABLE_CLOSED}",
+        "${Zen.Slots.CasinoAdapterMessage.SHOW_OVERLAYS}"
+    ],
+    "progressiveSeeds": [
+        {
+            "progressiveId": 128,
+            "defaultSeedValue": 200000000
+        },
+        {
+            "progressiveId": 129,
+            "defaultSeedValue": 5000000
+        },
+        {
+            "progressiveId": 130,
+            "defaultSeedValue": 10000
+        },
+        {
+            "progressiveId": 131,
+            "defaultSeedValue": 1000
+        },
+        {
+            "progressiveId": 136,
+            "defaultSeedValue": 100000000
+        },
+        {
+            "progressiveId": 137,
+            "defaultSeedValue": 1000000
+        },
+        {
+            "progressiveId": 138,
+            "defaultSeedValue": 5000
+        },
+        {
+            "progressiveId": 139,
+            "defaultSeedValue": 1000
+        }
+    ],
+    "conditionalSections": {
+        "ENGINE_BADGE": {
+            "dataKeys": [
+                {
+                    "${Zen.Slots.ClientData.STUDIO_DETAIL_ALLOWED}": true
+                }
+            ]
+        },
+        "RESPONSIBLE_GAMING": {
+            "dataKeys": [
+                {
+                    "${Zen.Slots.ClientData.HAS_RESPONSIBLE_GAMING}": true
+                }
+            ]
+        },
+        "ALLOW_JACKPOT_WORDING": {
+            "dataKeys": [
+                {
+                    "${Zen.Slots.RegulatoryData.ALLOW_JACKPOT_REFERENCE}": true
+                }
+            ]
+        },
+        "DENY_JACKPOT_WORDING": {
+            "dataKeys": [
+                {
+                    "${Zen.Slots.RegulatoryData.ALLOW_JACKPOT_REFERENCE}": false
+                }
+            ]
+        },
+        "JACKPOT_STATIC": {
+            "dataKeys": {
+                "${Game.General.Data.IS_PROGRESSIVE}": false
+            }
+        },
+        "JACKPOT_PROGRESSIVE": {
+            "dataKeys": {
+                "${Game.General.Data.IS_PROGRESSIVE}": true
+            }
+        },
+        "SHOW_PROGRESSIVE_SEED_VALUES": {
+            "dataKeys": [
+                {
+                    "${Zen.Slots.RegulatoryData.SHOW_PROGRESSIVE_SEED_VALUES}": true
+                }
+            ]
+        },
+        "PROGRESSIVE_MAPLE_MOOLAH": {
+            "dataKeys": [
+                {
+                    "${Game.General.Data.PROGRESSIVE_TYPE}": "${Game.Progressive.Types.MAPLE_MOOLAH}"
+                }
+            ]
+        }
+    },
+    "payouts": {
+        "Jackpot": {
+            "Mini": {
+                "bet": 15
+            },
+            "Minor": {
+                "bet": 50
+            },
+            "Major": {
+                "bet": 100
+            },
+            "Mega": {
+                "bet": 5000
+            }
+        },
+        "High1": {
+            "2": {
+                "line": 0
+            },
+            "3": {
+                "line": 10
+            },
+            "4": {
+                "line": 20
+            },
+            "5": {
+                "line": 40
+            },
+            "6": {
+                "line": 250
+            }
+        },
+        "High2": {
+            "3": {
+                "line": 7.5
+            },
+            "4": {
+                "line": 13.5
+            },
+            "5": {
+                "line": 25
+            },
+            "6": {
+                "line": 50
+            }
+        },
+        "High3": {
+            "3": {
+                "line": 5
+            },
+            "4": {
+                "line": 7.5
+            },
+            "5": {
+                "line": 15
+            },
+            "6": {
+                "line": 50
+            }
+        },
+        "High4": {
+            "3": {
+                "line": 3
+            },
+            "4": {
+                "line": 5
+            },
+            "5": {
+                "line": 12.5
+            },
+            "6": {
+                "line": 25
+            }
+        },
+        "High5": {
+            "3": {
+                "line": 3
+            },
+            "4": {
+                "line": 5
+            },
+            "5": {
+                "line": 10
+            },
+            "6": {
+                "line": 25
+            }
+        },
+        "Low1": {
+            "3": {
+                "line": 2
+            },
+            "4": {
+                "line": 3
+            },
+            "5": {
+                "line": 5
+            },
+            "6": {
+                "line": 12.5
+            }
+        },
+        "Low2": {
+            "3": {
+                "line": 2
+            },
+            "4": {
+                "line": 3
+            },
+            "5": {
+                "line": 5
+            },
+            "6": {
+                "line": 12.5
+            }
+        },
+        "Low3": {
+            "3": {
+                "line": 1
+            },
+            "4": {
+                "line": 2
+            },
+            "5": {
+                "line": 4
+            },
+            "6": {
+                "line": 10
+            }
+        },
+        "Low4": {
+            "3": {
+                "line": 1
+            },
+            "4": {
+                "line": 2
+            },
+            "5": {
+                "line": 4
+            },
+            "6": {
+                "line": 10
+            }
+        },
+        "Low5": {
+            "3": {
+                "line": 1
+            },
+            "4": {
+                "line": 2
+            },
+            "5": {
+                "line": 4
+            },
+            "6": {
+                "line": 10
+            }
+        },
+        "Low6": {
+            "3": {
+                "line": 1
+            },
+            "4": {
+                "line": 2
+            },
+            "5": {
+                "line": 4
+            },
+            "6": {
+                "line": 10
+            }
+        },
+        "ScatterPay": {
+            "6": {
+                "bet": 100
+            },
+            "5": {
+                "bet": 25
+            },
+            "4": {
+                "bet": 10
+            },
+            "3": {
+                "bet": 5
+            }
+        }
+    }
+}

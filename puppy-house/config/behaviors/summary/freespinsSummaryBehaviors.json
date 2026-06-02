@@ -1,0 +1,1215 @@
+[
+    {
+        "name": "fadeInDuringFreeSpinsSummary",
+        "template": "fadeInDuringSummary",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ]
+                    }
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}"
+                        ]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "fadeOutDuringFreeSpinsSummary",
+        "template": "fadeInDuringFreeSpinsSummary",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "tweens": [
+                        {
+                            "to": {
+                                "isVisible": false,
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "tweens": [
+                        {
+                            "to": {
+                                "isVisible": true,
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "orientationChangeDuringSummaryConverter",
+        "type": "messageConverter",
+        "definition": {
+            "inputCodes": [
+                "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.PORTRAIT}",
+                "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.LANDSCAPE}"
+            ],
+            "messageStates": [
+                {
+                    "codes": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.Transition.Notifications.ON_ORIENTATION_CHANGE_DURING_SUMMARY"
+                        }
+                    ]
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsBackgroundCenterTweenBehavior",
+        "type": "tweenOnMessage",
+        "description": "No-op during free spins summary to keep background in place.",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}"
+                        ],
+                        "reverse": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "Config.Transition.Notifications.ON_ORIENTATION_CHANGE_DURING_SUMMARY"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "ease_out",
+                            "duration": 0.01,
+                            "from": {
+                                "transform.position.x": 0,
+                                "transform.position.y": 0,
+                                "transform.scale.x": 1,
+                                "transform.scale.y": 1
+                            },
+                            "to": {
+                                "transform.position.x": 0,
+                                "transform.position.y": 0,
+                                "transform.scale.x": 1,
+                                "transform.scale.y": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsAwardedVisibleDuringSummary",
+        "type": "tweenOnMessage",
+        "description": "Show the 'free spins awarded' text again during free spins summary, after countup completes. Also respond to refresh/play messages so text stays visible on refresh.",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}",
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_SUMMARY_REFRESH"
+                        ],
+                        "skip": [
+                            "Config.Transition.Notifications.ON_ORIENTATION_CHANGE_DURING_SUMMARY"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.333,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.333,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "setFreeSpinsSummaryTotalTextOnMessage",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.FreeSpin.Operations.DO_SET_SPINS_SUMMARY_TEXT}"
+                    ],
+                    "getPropertiesFromParcel": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsCoinPileTweenBehavior",
+        "type": "tweenOnMessage",
+        "description": "No-op during free spins summary to keep coin pile in place.",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}"
+                        ],
+                        "reverse": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "Config.Transition.Notifications.ON_ORIENTATION_CHANGE_DURING_SUMMARY"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "ease_out",
+                            "duration": 0.01,
+                            "from": {
+                                "transform.position.x": 677,
+                                "transform.position.y": 300,
+                                "transform.scale.x": 0.8,
+                                "transform.scale.y": 0.8
+                            },
+                            "to": {
+                                "transform.position.x": 677,
+                                "transform.position.y": 300,
+                                "transform.scale.x": 0.8,
+                                "transform.scale.y": 0.8
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "showFreeSpinsSummaryScrim",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.2,
+                            "to": {
+                                "alpha": 0.7,
+                                "isVisible": true
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ],
+                        "skip": [
+                            "Config.Transition.Notifications.ON_ORIENTATION_CHANGE_DURING_SUMMARY"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.2,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "reparentFreeSpinsSummaryScrimToUpperLayer",
+        "type": "changeParentingOnMessage",
+        "definition": {
+            "entries": [
+                {
+                    "triggerMessages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                    ],
+                    "parent": "slidingContainerUpper",
+                    "index": 2000
+                }
+            ]
+        }
+    },
+    {
+        "name": "reparentFsSummaryTemplateToUpperLayer",
+        "type": "changeParentingOnMessage",
+        "definition": {
+            "entries": [
+                {
+                    "triggerMessages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                    ],
+                    "parent": "slidingContainerUpper",
+                    "index": 3000
+                }
+            ]
+        }
+    },
+    {
+        "name": "hideWinSummaryDuringFreeSpinsSummary",
+        "type": "changePropertiesOnMessage",
+        "description": "Hide the generic win summary value when the Free Spins summary modal is shown.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                    ],
+                    "properties": {
+                        "alpha": 0,
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+                        "${Game.Transition.Notifications.ON_TRANSITION_TO_BASE_COMPLETED}",
+                        "${Zen.Slots.WinPresentationMessage.COUNT_UP_START}",
+                        "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                        "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                        "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                        "${Zen.Slots.BetMessages.BET_UPDATED}",
+                        "GAME_START_ROUND"
+                    ],
+                    "properties": {
+                        "alpha": 0,
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "showFSIntroScrim",
+        "type": "tweenOnMessage",
+        "description": "Shows/hides black scrim behind FS intro - only shows during intro screen",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS",
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.2,
+                            "to": {
+                                "alpha": 1.2,
+                                "isVisible": true
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+                            "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.2,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "showFSSummaryScrim",
+        "type": "tweenOnMessage",
+        "description": "Shows/hides black scrim behind FS summary",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.2,
+                            "to": {
+                                "alpha": 1.2,
+                                "isVisible": true
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.2,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "hiddenDuringSummary",
+        "type": "tweenOnMessage",
+        "description": "Hide element during free spins summary modal (visible only during intro). Also hidden on summary refresh to prevent showing in base game.",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_SUMMARY_REFRESH"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.2,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.333,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "showFSSummaryContent",
+        "type": "tweenOnMessage",
+        "description": "Shows/hides the summary content container (glow particles, BG, Num_BG)",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.333,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO",
+                            "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS",
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.333,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "showOnlyDuringIntro",
+        "type": "tweenOnMessage",
+        "description": "Shows element only during free spins intro screen, hides during summary and transitions",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.2,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.2,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "showOnlyDuringSummary",
+        "type": "tweenOnMessage",
+        "description": "Shows element only during free spins summary screen, hides during intro and transitions",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.333,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.333,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "showOnBothIntroAndSummary",
+        "type": "tweenOnMessage",
+        "description": "Shows element on both intro and summary screens, hides during gameplay and transitions",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS",
+                            "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.2,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.2,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "forceShowDuringSummary",
+        "type": "changePropertiesOnMessage",
+        "description": "Force component visible during free spins summary modal and hide on intro/outro/transition to base.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL",
+                        "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_NO_WIN",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS",
+                        "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+                    ],
+                    "properties": {
+                        "alpha": 0,
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsAwardedTextScaleAnimation",
+        "type": "tweenOnMessage",
+        "description": "Smooth pulsing scale animation for FSAwardedBitmapFont text - scales relative to deviceOverrides (desktop: 1/2.65 to 1.05/2.7, mobile: 1/1 to 1.05/1.05)",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS"
+                        ],
+                        "stop": [
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+                            "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "to": {
+                                "transform.scale.x": "+0.05",
+                                "transform.scale.y": "+0.05"
+                            },
+                            "duration": 1,
+                            "ease": "ease_in_out",
+                            "options": {
+                                "bounce": true,
+                                "loop": true
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsTextScaleAnimation",
+        "type": "tweenOnMessage",
+        "description": "Smooth pulsing scale animation for FSAwardedBitmapFont text - scales relative to deviceOverrides (desktop: 1/2.65 to 1.05/2.7, mobile: 1/1 to 1.05/1.05)",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS"
+                        ],
+                        "stop": [
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+                            "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "to": {
+                                "transform.scale.x": "+0.007",
+                                "transform.scale.y": "+0.007"
+                            },
+                            "duration": 1,
+                            "ease": "ease_in_out",
+                            "options": {
+                                "bounce": true,
+                                "loop": true
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsSummaryAwardTextScaleAnimation",
+        "type": "tweenOnMessage",
+        "description": "Smooth pulsing scale animation for FSSummaryAwardBitmapFont text - scales relative to deviceOverrides (desktop: 1/2.65 to 1.05/2.7, mobile: 1/1 to 1.05/1.05)",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ],
+                        "stop": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "to": {
+                                "transform.scale.x": "+0.05",
+                                "transform.scale.y": "+0.05"
+                            },
+                            "duration": 1,
+                            "ease": "ease_in_out",
+                            "options": {
+                                "bounce": true,
+                                "loop": true
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsSummaryTextScaleAnimation",
+        "type": "tweenOnMessage",
+        "description": "Smooth pulsing scale animation for FSSummaryAwardBitmapFont text - scales relative to deviceOverrides (desktop: 1/2.65 to 1.05/2.7, mobile: 1/1 to 1.05/1.05)",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ],
+                        "stop": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "to": {
+                                "transform.scale.x": "+0.007",
+                                "transform.scale.y": "+0.007"
+                            },
+                            "duration": 1,
+                            "ease": "ease_in_out",
+                            "options": {
+                                "bounce": true,
+                                "loop": true
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "unifiedFreeSpinsScaleAnimation",
+        "type": "tweenOnMessage",
+        "description": "Unified smooth pulsing scale animation for all FS message elements - scales up and down together synchronously with smooth easing",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS",
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH",
+                            "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_SUMMARY_REFRESH"
+                        ],
+                        "stop": [
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "to": {
+                                "transform.scale.x": "+0.05",
+                                "transform.scale.y": "+0.05"
+                            },
+                            "ease": "ease_in_out",
+                            "duration": 1.125,
+                            "options": {
+                                "bounce": true,
+                                "loop": true
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsTotalWinTextScaleAnimation",
+        "type": "tweenOnMessage",
+        "description": "Smooth pulsing scale animation for FSSummaryTotalWinValue text - uses proportional scaling for smaller base scale",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS",
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH",
+                            "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_SUMMARY_REFRESH"
+                        ],
+                        "stop": [
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "smoothScaleLoop",
+                            "autoRun": true,
+                            "ease": "BEZIER",
+                            "duration": 3,
+                            "delay": 0,
+                            "to": {
+                                "transform.scale.x": "+0.05",
+                                "transform.scale.y": "+0.05"
+                            },
+                            "options": {
+                                "bounce": false,
+                                "loop": true,
+                                "yoyo": true,
+                                "maximumLoops": 0,
+                                "bezierControls": "easeInOut"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsSummaryTotalWinTextScaleAnimation",
+        "type": "tweenOnMessage",
+        "description": "Smooth pulsing scale animation for FSSummaryTotalWinValue text - uses proportional scaling for smaller base scale (0.4)",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "Config.FreeSpins.Notifications.ON_FREE_SPINS_SUMMARY_REFRESH"
+                        ],
+                        "stop": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "smoothScaleLoop",
+                            "autoRun": true,
+                            "ease": "BEZIER",
+                            "duration": 5.0,
+                            "delay": 0,
+                            "to": {
+                                "transform.scale.x": "+0.006",
+                                "transform.scale.y": "+0.006"
+                            },
+                            "options": {
+                                "bounce": false,
+                                "loop": true,
+                                "yoyo": true,
+                                "maximumLoops": 0,
+                                "bezierControls": "easeInOut"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "showSummaryButton",
+        "type": "messageConverter",
+        "description": "Show continue button during free spins summary (was previously controlled by removed freeSpinsSummaryScrimPrefab)",
+        "definition": {
+            "inputCodes": [
+                "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL",
+                "Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO"
+            ],
+            "messageStates": [
+                {
+                    "codes": [
+                        "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "SHOW_CONTINUE_BUTTON"
+                        }
+                    ]
+                },
+                {
+                    "codes": [
+                        "Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "HIDE_CONTINUE_BUTTON"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "hideSummaryWinElementsOnNoWin",
+        "type": "changePropertiesOnMessage",
+        "description": "Hides win amount and spin count elements when there's no win",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                        "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_NO_WIN}"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "alpha": 1
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "fsSummaryAwardTransformByValue",
+        "type": "dynamicRepositionText",
+        "description": "Scales FS summary award by display string length so long formatted values (e.g. 3.100.000,00) stay in container. Centered; short text gets larger scale, long text gets reduced scale.",
+        "definition": {
+            "textComponentName": "freeSpinsSummaryAwardValue",
+            "useTextLengthForTiers": true,
+            "shortTextLength": 6,
+            "longTextLength": 10,
+            "smallValueThreshold": 100,
+            "valueThreshold": 1000,
+            "messageCodeForValueUpdate": "${Game.Transition.Operations.DO_SET_SUMMARY_AWARD_TEXT}",
+            "orientationChangeMessageCode": "Config.Transition.Notifications.ON_ORIENTATION_CHANGE_DURING_SUMMARY",
+            "defaultTransform": {
+                // Medium values (e.g. 100 - 999)
+                "desktop": {
+                    "positionX": -180,
+                    "positionY": -31,
+                    "scaleX": 0.65,
+                    "scaleY": 0.65
+                },
+                "mobileLandscape": {
+                    "positionX": -380,
+                    "positionY": -185,
+                    "scaleX": 0.5,
+                    "scaleY": 0.5
+                },
+                "mobilePortrait": {
+                    "positionX": -370,
+                    "positionY": -320,
+                    "scaleX": 0.45,
+                    "scaleY": 0.45
+                }
+            },
+            "smallValueTransform": {
+                // Very small values (< 100) can use a slightly larger scale
+                "desktop": {
+                    "positionX": -135,
+                    "positionY": -37,
+                    "scaleX": 0.75,
+                    "scaleY": 0.75
+                },
+                "mobileLandscape": {
+                    "positionX": -325,
+                    "positionY": -190,
+                    "scaleX": 0.6,
+                    "scaleY": 0.6
+                },
+                "mobilePortrait": {
+                    "positionX": -320,
+                    "positionY": -323,
+                    "scaleX": 0.5,
+                    "scaleY": 0.5
+                }
+            },
+            "longValueTransform": {
+                // Long display strings (e.g. 3.100.000,00): reduced scale so text fits without overflow
+                "desktop": {
+                    "positionX": -175,
+                    "positionY": -22,
+                    "scaleX": 0.55,
+                    "scaleY": 0.55
+                },
+                "mobileLandscape": {
+                    "positionX": -375,
+                    "positionY": -180,
+                    "scaleX": 0.5,
+                    "scaleY": 0.5
+                },
+                "mobilePortrait": {
+                    "positionX": -369,
+                    "positionY": -316,
+                    "scaleX": 0.45,
+                    "scaleY": 0.45
+                }
+            }
+        }
+    },
+    {
+        "name": "freeSpinActiveMultipliersDynamicReposition",
+        "type": "dynamicRepositionText",
+        "description": "Dynamically repositions multiplier display based on count of visible multipliers (1, 2, or 4+). Adjusts position and scale to center content appropriately for single multiplier (scaled up), two multipliers (medium scale), or four multipliers (standard scale).",
+        "definition": {
+            "countItemsInText": true,
+            "smallValueThreshold": 2,
+            "valueThreshold": 4,
+            "messageCodeForValueUpdate": "${Game.FreeSpin.Operations.DO_SET_ACTIVE_MULTIPLIERS}",
+            "orientationChangeMessageCode": "Config.Transition.Notifications.ON_ORIENTATION_CHANGE_DURING_SUMMARY",
+            "smallValueTransform": {
+                // Single multiplier
+                "desktop": {
+                    "positionX": 0,
+                    "positionY": 116.5,
+                    "scaleX": 1.5,
+                    "scaleY": 1.5
+                },
+                "mobileLandscape": {
+                    "positionX": 0,
+                    "positionY": 120,
+                    "scaleX": 1.5,
+                    "scaleY": 1.2
+                },
+                "mobilePortrait": {
+                    "positionX": 0,
+                    "positionY": 122,
+                    "scaleX": 1.675,
+                    "scaleY": 1.25
+                }
+            },
+            "defaultTransform": {
+                // Exactly 2 multiplier
+                "desktop": {
+                    "positionX": 0,
+                    "positionY": 116.5,
+                    "scaleX": 1.1,
+                    "scaleY": 1.1
+                },
+                "mobileLandscape": {
+                    "positionX": 0,
+                    "positionY": 122,
+                    "scaleX": 1.05,
+                    "scaleY": 1.05
+                },
+                "mobilePortrait": {
+                    "positionX": 0,
+                    "positionY": 112,
+                    "scaleX": 1.1,
+                    "scaleY": 1
+                }
+            },
+            "longValueTransform": {
+                // (4+) multipliers 
+                "desktop": {
+                    "positionX": 0,
+                    "positionY": 116.5,
+                    "scaleX": 1,
+                    "scaleY": 1
+                },
+                "mobileLandscape": {
+                    "positionX": 0,
+                    "positionY": 117,
+                    "scaleX": 1,
+                    "scaleY": 1
+                },
+                "mobilePortrait": {
+                    "positionX": 0,
+                    "positionY": 120,
+                    "scaleX": 1,
+                    "scaleY": 1
+                }
+            }
+        }
+    }
+]

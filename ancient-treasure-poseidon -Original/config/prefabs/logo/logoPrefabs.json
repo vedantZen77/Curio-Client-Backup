@@ -1,0 +1,190 @@
+[
+    {
+        "name": "logoStatic",
+        "description": "--------------   Game Logo - Static Jackpot  -------------------",
+        "definition": {
+            "assetDependencies": [
+                "C_BaseInitial_Prereq_Local.json"
+            ],
+            "components": [
+                "logoSpriteComponent"
+            ],
+            "behaviors": [
+                "fadeTweenLogo",
+                "pokerStarsLogoPositionController"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 1154,
+                            "y": 140
+                        },
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "desktop:ko": {
+                    "transform": {
+                        "position": {
+                            "x": 1148,
+                            "y": 137
+                        },
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "desktop:th": {
+                    "transform": {
+                        "position": {
+                            "x": 1146,
+                            "y": 133
+                        },
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "desktop:vi": {
+                    "transform": {
+                        "position": {
+                            "x": 1150,
+                            "y": 137
+                        },
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "desktop:zh-cn": {
+                    "transform": {
+                        "position": {
+                            "x": 1151,
+                            "y": 136
+                        },
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 1052,
+                                "y": 149
+                            },
+                            "scale": {
+                                "x": 0.75,
+                                "y": 0.75
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0
+                            }
+                        }
+                    }
+                },
+                "mobile:ko": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 1052,
+                                "y": 145
+                            },
+                            "scale": {
+                                "x": 0.75,
+                                "y": 0.75
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "scale": {
+                                "x": 0.9,
+                                "y": 0.9
+                            }
+                        }
+                    }
+                },
+                "mobile:th": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 1052,
+                                "y": 142
+                            },
+                            "scale": {
+                                "x": 0.75,
+                                "y": 0.75
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "scale": {
+                                "x": 0.85,
+                                "y": 0.85
+                            }
+                        }
+                    }
+                },
+                "mobile:vi": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 1052,
+                                "y": 146
+                            },
+                            "scale": {
+                                "x": 0.75,
+                                "y": 0.75
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "scale": {
+                                "x": 0.9,
+                                "y": 0.9
+                            }
+                        }
+                    }
+                },
+                "mobile:zh-cn": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 1052,
+                                "y": 146
+                            },
+                            "scale": {
+                                "x": 0.75,
+                                "y": 0.75
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "scale": {
+                                "x": 0.9,
+                                "y": 0.9
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

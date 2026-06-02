@@ -1,0 +1,56 @@
+[
+  {
+    "name": "freeSpinsSummaryScrimPrefab",
+    "definition": {
+      "alpha": 0,
+      "interactive": false,
+      "components": ["blackScrim60"],
+      "behaviors": [
+        "showFreeSpinsSummaryScrim",
+        "reparentFreeSpinsSummaryScrimToUpperLayer"
+      ],
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": 640,
+              "y": 330
+            },
+            "scale": {
+              "x": 1.15,
+              "y": 1.15
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 640,
+                "y": 330
+              },
+              "scale": {
+                "x": 1.15,
+                "y": 1.15
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 0,
+                "y": 645
+              },
+              "scale": {
+                "x": 1.5,
+                "y": 1.5
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+]
+
+

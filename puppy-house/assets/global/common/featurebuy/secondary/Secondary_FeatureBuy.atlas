@@ -1,0 +1,180 @@
+Secondary_FeatureBuy-0.png
+size: 1935, 1155
+format: png
+filter: Linear, Linear
+repeat: none
+BonusBuy_BK
+  rotate: false
+  xy: 1, 1
+  size: 1000, 1153
+  orig: 1000, 1153
+  offset: 0, 0
+  index: -1
+Selection_BK_1
+  rotate: false
+  xy: 1003, 1
+  size: 552, 933
+  orig: 552, 933
+  offset: 0, 0
+  index: -1
+Btn_BuyFree_BK
+  rotate: false
+  xy: 1557, 1
+  size: 377, 510
+  orig: 377, 510
+  offset: 0, 0
+  index: -1
+Btn_BuyFree_BK_Top
+  rotate: false
+  xy: 1557, 513
+  size: 377, 510
+  orig: 377, 510
+  offset: 0, 0
+  index: -1
+Btn_Buy
+  rotate: false
+  xy: 1003, 936
+  size: 215, 215
+  orig: 215, 215
+  offset: 0, 0
+  index: -1
+_empty
+  rotate: false
+  xy: 1003, 1153
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Num_3
+  rotate: false
+  xy: 1003, 1153
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Num_5
+  rotate: false
+  xy: 1003, 1153
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Num_6
+  rotate: false
+  xy: 1003, 1153
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK
+  rotate: false
+  xy: 1003, 1153
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_0
+  rotate: false
+  xy: 1003, 1153
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_1
+  rotate: false
+  xy: 1003, 1153
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_2
+  rotate: false
+  xy: 1003, 1153
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_3
+  rotate: false
+  xy: 1003, 1153
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+ReduceBet
+  rotate: false
+  xy: 1006, 1153
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Btn_Cancel
+  rotate: false
+  xy: 1220, 936
+  size: 215, 215
+  orig: 215, 215
+  offset: 0, 0
+  index: -1
+Selection_BK
+  rotate: false
+  xy: 1437, 936
+  size: 2, 6
+  orig: 2, 6
+  offset: 0, 0
+  index: -1
+Selection
+  rotate: false
+  xy: 1441, 936
+  size: 2, 5
+  orig: 2, 5
+  offset: 0, 0
+  index: -1
+Num_4
+  rotate: false
+  xy: 1445, 936
+  size: 1, 5
+  orig: 1, 5
+  offset: 0, 0
+  index: -1
+Num
+  rotate: false
+  xy: 1448, 936
+  size: 1, 2
+  orig: 1, 2
+  offset: 0, 0
+  index: -1
+Price_BK_Disabled
+  rotate: false
+  xy: 1448, 936
+  size: 1, 2
+  orig: 1, 2
+  offset: 0, 0
+  index: -1
+
+Secondary_FeatureBuy-1.png
+size: 1901, 1014
+format: png
+filter: Linear, Linear
+repeat: none
+BonusBuyConfirm_BK
+  rotate: false
+  xy: 1, 1
+  size: 791, 1012
+  orig: 791, 1012
+  offset: 0, 0
+  index: -1
+Selection_BK_0
+  rotate: false
+  xy: 794, 1
+  size: 552, 934
+  orig: 552, 934
+  offset: 0, 0
+  index: -1
+Selection_BK_2
+  rotate: false
+  xy: 1348, 1
+  size: 552, 934
+  orig: 552, 934
+  offset: 0, 0
+  index: -1
+

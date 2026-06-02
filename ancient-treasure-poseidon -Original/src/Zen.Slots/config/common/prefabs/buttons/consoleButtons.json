@@ -1,0 +1,174 @@
+[
+    {
+        "name": "Console_Button",
+        "definition": {
+            "autoCenterPivot": true,
+            "components": []
+        }
+    },
+    {
+        "name": "Centered_Label",
+        "prefab": "Console_Button",
+        "definition": {
+            "hAlign": "center",
+            "vAlign": "middle"
+        }
+    },
+    {
+        "name": "Console_Generic_Button_1",
+        "prefab": "Console_Button",
+        "definition": {
+            "type": "uiButton",
+            "size": {
+                "width": 150,
+                "height": 25
+            },
+            "displayComponents": {
+                "enabled": "Btn_1",
+                "over": "Btn_1_Over",
+                "down": "Btn_1",
+                "selected": "Btn_1_Selected",
+                "selectedOver": "Btn_1_Selected_Over"
+            },
+            "children": [
+                {
+                    "prefab": "Console_Base_Label",
+                    "transform": {
+                        "position": {
+                            "x": 10
+                        }
+                    },
+                    "size": {
+                        "width": 130,
+                        "height": 25
+                    },
+                    "behaviors": [
+                        "simpleLocalizeTextBehavior"
+                    ]
+                }
+            ],
+            "behaviors": [
+                "consoleToggleButtonTransitionBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Generic_Button_2",
+        "prefab": "Console_Button",
+        "definition": {
+            "type": "uiButton",
+            "size": {
+                "width": 220,
+                "height": 36
+            },
+            "displayComponents": {
+                "enabled": "Btn_2",
+                "over": "Btn_2_Over",
+                "down": "Btn_2"
+            },
+            "children": [
+                {
+                    "prefab": "Console_Base_Label",
+                    "transform": {
+                        "position": {
+                            "x": 10,
+                            "y": 4
+                        }
+                    },
+                    "size": {
+                        "width": 200,
+                        "height": 28
+                    },
+                    "behaviors": [
+                        "simpleLocalizeTextBehavior"
+                    ]
+                }
+            ],
+            "behaviors": [
+                "consoleToggleButtonTransitionBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Generic_Button_3",
+        "prefab": "Console_Button",
+        "definition": {
+            "type": "uiButton",
+            "size": {
+                "width": 356,
+                "height": 63
+            },
+            "displayComponents": {
+                "enabled": "Btn_3",
+                "over": "Btn_3_Over",
+                "down": "Btn_3"
+            },
+            "children": [
+                {
+                    "prefab": "Console_Base_Label",
+                    "transform": {
+                        "position": {
+                            "x": 23,
+                            "y": 15
+                        }
+                    },
+                    "size": {
+                        "width": 320,
+                        "height": 30
+                    },
+                    "behaviors": [
+                        "simpleLocalizeTextBehavior"
+                    ]
+                }
+            ],
+            "behaviors": [
+                "consoleButtonTransitionBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Generic_ToggleButton_3",
+        "prefab": "Console_Button",
+        "definition": {
+            "type": "uiToggleButton",
+            "size": {
+                "width": 166,
+                "height": 38
+            },
+            "displayComponents": {
+                "enabled": "Btn_1",
+                "over": "Btn_1_Over",
+                "down": "Btn_1",
+                "enabledToggle": "Btn_1_Selected",
+                "overToggle": "Btn_1_Selected_Over",
+                "downToggle": "Btn_1_Selected"
+            },
+            "children": [
+                {
+                    "prefab": "Console_Base_Label",
+                    "style": {
+                        "fontFamily": "Helvetica",
+                        "fontWeight": "bold",
+                        "fontSize": "18pt",
+                        "fill": "#FFFFFF"
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 10
+                        }
+                    },
+                    "size": {
+                        "width": 146,
+                        "height": 38
+                    },
+                    "behaviors": [
+                        "simpleLocalizeTextBehavior"
+                    ]
+                }
+            ],
+            "behaviors": [
+                "consoleToggleButtonTransitionBehavior"
+            ]
+        }
+    }
+]

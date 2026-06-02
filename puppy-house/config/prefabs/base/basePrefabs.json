@@ -1,0 +1,151 @@
+[
+    {
+        "name": "baseBackground",
+        "description": "Base game background",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 2
+                        },
+                        "scale": {
+                            "x": 4.4,
+                            "y": 4.4
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": 0
+                            },
+                            "scale": {
+                                "x": 4.8,
+                                "y": 4.8
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": 0
+                            },
+                            "scale": {
+                                "x": 5,
+                                "y": 5.8
+                            }
+                        }
+                    }
+                }
+            },
+            "components": [
+                "baseBgComponent"
+            ],
+            "children": [
+                {
+                    "name": "fogOverlay",
+                    "components": [
+                        "bgFogSprite1",
+                        "bgFogSprite2"
+                    ]
+                }
+            ],
+            // "behaviors": [
+            //     "bgPulseAnimation",
+            //     "showBaseBackground",
+            //     "hideBaseBackground"
+            // ],
+            "isVisible": true,
+            "alpha": 1
+        }
+    },
+    {
+        "name": "gameAreaCenterOffset",
+        "description": "Common device overrides on root level entities to set the origin in the center of the screen",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 640,
+                            "y": 360
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 640,
+                                "y": 360
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 360,
+                                "y": 640
+                            },
+                            "scale": {
+                                "x": 0.83,
+                                "y": 0.83
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "reelScaleCenterOffset",
+        "prefab": "gameAreaCenterOffset",
+        "description": "Orient from the center of the screen and slight scale down in portrait",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "y": 630
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

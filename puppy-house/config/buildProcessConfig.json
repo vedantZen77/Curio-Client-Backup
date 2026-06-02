@@ -1,0 +1,39 @@
+{
+    "deleteList": [
+        "index.html",
+        "assets/testing",
+        "config/core/disabled",
+        "lib/preloadjs.js",
+        "_blank.txt"
+    ],
+    "minification": [
+        {
+            "sourceFiles": [
+                "lib/preloader.js"
+            ],
+            "targetFile": "lib/preloader.js",
+            "addVersion": true
+        },
+        {
+            "sourceFiles": [
+                "lib/appInsights.js",
+                "lib/pixi.js",
+                "lib/pixi-particles.js",
+                "lib/pixi-spine.js",
+                "lib/bezier-easing.js"
+            ],
+            "targetFile": "lib/libs.min.js",
+            "addVersion": false
+        },
+        {
+            "sourceFiles": [
+                "lib/lions.js"
+            ],
+            "targetFile": "lib/lions.min.js",
+            "addVersion": false
+        }
+    ],
+    "versioning": {
+        "certification": "1.0.0"
+    }
+}

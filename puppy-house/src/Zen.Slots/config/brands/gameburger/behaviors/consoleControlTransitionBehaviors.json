@@ -1,0 +1,141 @@
+[
+  {
+    "name": "consoleButtonTransitionBehavior",
+    "type": "uiControlTransition",
+    "override": "replace",
+    "description": "Control transition behavior for console buttons",
+    "states": {
+      "enabled": {
+        "displayComponent": "enabled",
+        "labelAlpha": 1
+      },
+      "disabled": {
+        "displayComponent": "enabled",
+        "labelAlpha": 0.35
+      },
+      "over": {
+        "displayComponent": "over"
+      },
+      "down": {
+        "displayComponent": "over",
+        "scale": {
+          "x": 0.90,
+          "y": 0.90
+        }
+      }
+    }
+  },
+  {
+    "name": "Mobile_BetAutoplay_ControlTransition",
+    "type": "uiControlTransition",
+    "override": "replace",
+    "states": {
+      "enabled": {
+        "displayComponent": [
+          "enabled",
+          "icon"
+        ]
+      },
+      "disabled": {
+        "displayComponent": [
+          "enabled",
+          "iconDisabled"
+        ],
+        "alpha": 1
+      },
+      "over": {
+        "displayComponent": [
+          "over",
+          "icon"
+        ]
+      },
+      "down": {
+        "displayComponent": [
+          "over",
+          "icon"
+        ],
+        "scale": {
+          "x": 0.90,
+          "y": 0.90
+        }
+      },
+      "enabledToggle": {
+        "displayComponent": [
+          "enabled",
+          "icon"
+        ]
+      },
+      "disabledToggle": {
+        "displayComponent": [
+          "enabled",
+          "icon"
+        ],
+        "alpha": 1
+      },
+      "overToggle": {
+        "displayComponent": [
+          "over",
+          "icon"
+        ]
+      },
+      "downToggle": {
+        "displayComponent": [
+          "over",
+          "icon"
+        ],
+        "scale": {
+          "x": 0.90,
+          "y": 0.90
+        }
+      }
+    }
+  },
+  {
+    "name": "consoleAutoplayButtonStartTransitionBehavior",
+    "type": "uiControlTransition",
+    "override": "replace",
+    "description": "Control transition behavior for the autoplay button",
+    "states": {
+      "enabled": {
+        "displayComponent": [
+          "enabled",
+          "icon"
+        ],
+        "scale": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      "disabled": {
+        "displayComponent": [
+          "enabled",
+          "iconDisabled"
+        ],
+        "scale": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      "over": {
+        "displayComponent": [
+          "over",
+          "icon"
+        ],
+        "scale": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      "down": {
+        "displayComponent": [
+          "over",
+          "icon"
+        ],
+        "scale": {
+          "x": 0.90,
+          "y": 0.90
+        }
+      }
+    }
+  }
+]

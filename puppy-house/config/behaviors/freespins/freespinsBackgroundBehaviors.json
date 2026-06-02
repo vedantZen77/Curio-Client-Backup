@@ -1,0 +1,139 @@
+[
+    {
+        "name": "showOnFreeSpins",
+        "type": "visibilityOnMessage",
+        "description": "Show on standard Free Spins start, hide on others if necessary.",
+        "definition": {
+            "messages": [
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "showOnSuper",
+        "type": "visibilityOnMessage",
+        "description": "Show on Super Free Spins start.",
+        "definition": {
+            "messages": [
+                "${Game.General.Notifications.ON_SUPER_FREE_SPINS_STARTED}",
+                "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "showOnMax",
+        "type": "visibilityOnMessage",
+        "description": "Show on Max Free Spins start.",
+        "definition": {
+            "messages": [
+                "${Game.General.Notifications.ON_MAX_FREE_SPINS_STARTED}",
+                "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "hideOnFreeSpins",
+        "type": "visibilityOnMessage",
+        "description": "Hide during FreeSpin stages",
+        "definition": {
+            "messages": [
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "hideOnSuper",
+        "type": "visibilityOnMessage",
+        "description": "Hide during Super FreeSpin stage",
+        "definition": {
+            "messages": [
+                "${Game.General.Notifications.ON_SUPER_FREE_SPINS_STARTED}",
+                "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "hideOnMax",
+        "type": "visibilityOnMessage",
+        "description": "Hide during Max FreeSpin stage",
+        "definition": {
+            "messages": [
+                "${Game.General.Notifications.ON_MAX_FREE_SPINS_STARTED}",
+                "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "fadeInFreeSpinsBackground",
+        "type": "tweenOnMessage",
+        "description": "Fade in freespins backgrounds for smooth transition",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                            "${Game.General.Notifications.ON_SUPER_FREE_SPINS_STARTED}",
+                            "${Game.General.Notifications.ON_MAX_FREE_SPINS_STARTED}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeIn",
+                            "autoRun": true,
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "from": {
+                                "alpha": 0
+                            },
+                            "to": {
+                                "alpha": 1.0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "fadeOutFreeSpinsBackground",
+        "type": "tweenOnMessage",
+        "description": "Fade out freespins backgrounds when returning to base",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeOut",
+                            "autoRun": true,
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "from": {
+                                "alpha": 1.0
+                            },
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

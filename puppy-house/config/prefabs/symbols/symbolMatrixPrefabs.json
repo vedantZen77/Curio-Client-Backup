@@ -1,0 +1,537 @@
+[
+    {
+        "name": "baseSymbolMatrixPositioned",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            // The origin point is the center of the top-left symbol in the matrix
+                            "x": -321,
+                            "y": -193.5
+                        },
+                        "scale": {
+                            "x": 0.956,
+                            "y": 0.965
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": -329,
+                                "y": -184.5
+                            },
+                            "scale": {
+                                "x": 0.97,
+                                "y": 0.93
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                // The origin point is the center of the top-left symbol in the matrix
+                                "x": -321,
+                                "y": -202
+                            },
+                            "scale": {
+                                "x": 0.956,
+                                "y": 0.98
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "prefab": "baseSymbolMatrixPositioned",
+        "name": "symbolMatrixPrefab",
+        "type": "symbolMatrix",
+        "definition": {
+            "generateReelStopsWhenNotProvided": true,
+            "size": {
+                // Visarea grid, number of columns (x) and rows (y)
+                "x": 6,
+                "y": 8,
+                "z": 1
+            },
+            // number of padded symbols needed beh
+            "padding": {
+                "x": 0,
+                "y": 1
+            },
+            "symbolContainers": [
+                "explodingSymbolsContainer"
+            ],
+            // "transform": {
+            //     // "position": {
+            //     //     "x": -321.25,
+            //     //     "y": -186
+            //     // },
+            //     "scale": {
+            //         "x": 0.956,
+            //         "y": 0.95
+            //     }
+            // },
+            "defaultCell": {
+                // Symbol size (y=52.5 so that 8 rows * 52.5 = 420 total height, same as old 7*60)
+                "size": {
+                    "x": 127,
+                    "y": 52.5
+                },
+                "boundary": {
+                    // Offset from the origin; accounts for padding above visArea cells
+                    "position": {
+                        "x": -127,
+                        "y": -52.5
+                    },
+                    // size includes the spacing (x,y) defined in modifiers
+                    "size": {
+                        "x": 1009,
+                        "y": 667
+                    }
+                }
+            },
+            "cells": {
+                "0": {
+                    // Symbol size
+                    "size": {
+                        "x": 127,
+                        "y": 52.5
+                    },
+                    "boundary": {
+                        // Offset from the origin; accounts for padding above visArea cells
+                        "position": {
+                            "x": -127,
+                            "y": -109
+                        },
+                        // size includes the spacing (x,y) defined in modifiers
+                        "size": {
+                            "x": 127,
+                            "y": 52.5
+                        }
+                    }
+                },
+                "10": {
+                    // Symbol size
+                    "size": {
+                        "x": 127,
+                        "y": 52.5
+                    },
+                    "boundary": {
+                        // Offset from the origin; accounts for padding above visArea cells
+                        "position": {
+                            "x": -127,
+                            "y": -109
+                        },
+                        // size includes the spacing (x,y) defined in modifiers
+                        "size": {
+                            "x": 127,
+                            "y": 52.5
+                        }
+                    }
+                },
+                "20": {
+                    // Symbol size
+                    "size": {
+                        "x": 127,
+                        "y": 52.5
+                    },
+                    "boundary": {
+                        // Offset from the origin; accounts for padding above visArea cells
+                        "position": {
+                            "x": -127,
+                            "y": -109
+                        },
+                        // size includes the spacing (x,y) defined in modifiers
+                        "size": {
+                            "x": 127,
+                            "y": 52.5
+                        }
+                    }
+                },
+                "30": {
+                    // Symbol size
+                    "size": {
+                        "x": 127,
+                        "y": 52.5
+                    },
+                    "boundary": {
+                        // Offset from the origin; accounts for padding above visArea cells
+                        "position": {
+                            "x": -127,
+                            "y": -109
+                        },
+                        // size includes the spacing (x,y) defined in modifiers
+                        "size": {
+                            "x": 127,
+                            "y": 52.5
+                        }
+                    }
+                },
+                "40": {
+                    // Symbol size
+                    "size": {
+                        "x": 127,
+                        "y": 52.5
+                    },
+                    "boundary": {
+                        // Offset from the origin; accounts for padding above visArea cells
+                        "position": {
+                            "x": -127,
+                            "y": -109
+                        },
+                        // size includes the spacing (x,y) defined in modifiers
+                        "size": {
+                            "x": 127,
+                            "y": 52.5
+                        }
+                    }
+                },
+                "50": {
+                    // Symbol size
+                    "size": {
+                        "x": 127,
+                        "y": 52.5
+                    },
+                    "boundary": {
+                        // Offset from the origin; accounts for padding above visArea cells
+                        "position": {
+                            "x": -127,
+                            "y": -109
+                        },
+                        // size includes the spacing (x,y) defined in modifiers
+                        "size": {
+                            "x": 127,
+                            "y": 52.5
+                        }
+                    }
+                }
+            },
+            "calculators": {
+                "${Zen.Slots.SymbolMatrixCalculatorCategories.DYNAMIC_SYMBOL_SIZE}": [
+                    {
+                        "type": "${Zen.Slots.SymbolMatrixDynamicSymbolSizeCalculatorTypes.GRID}"
+                    }
+                ],
+                "cascadingDelay": [
+                    {
+                        "type": "symbolMatrixAnimatorGridCascadingDelayCalculator"
+                    }
+                ]
+            },
+            "projectors": [
+                {
+                    "type": "symbolMatrixGridProjector"
+                }
+            ],
+            "models": [
+                {
+                    "type": "symbolMatrixReelSetModel",
+                    "dataProvider": "defaultSymbolMatrixModelDataProvider",
+                    "direction": "vertical"
+                },
+                {
+                    "type": "symbolMatrixSymbolGridModel",
+                    "dataProvider": "defaultSymbolMatrixModelDataProvider",
+                    "resultBufferSize": 8,
+                    "resolutionBufferSize": 1
+                },
+                {
+                    "type": "symbolMatrixSpinModesModel",
+                    "dataProvider": "defaultSymbolMatrixModelDataProvider"
+                },
+                {
+                    "type": "symbolMatrixReelOffsetsModel",
+                    "dataProvider": "defaultSymbolMatrixModelDataProvider",
+                    "direction": "vertical"
+                },
+                {
+                    "type": "symbolMatrixCascadingModel"
+                }
+            ],
+            "modelDataProviders": [
+                {
+                    "type": "defaultSymbolMatrixModelDataProvider"
+                }
+            ],
+            "modifiers": [
+                {
+                    "type": "${Zen.Slots.SymbolMatrixModifierTypes.DYNAMIC_SYMBOL_SIZE_GRID_LAYOUT}",
+                    "spacing": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    }
+                },
+                {
+                    "type": "${Zen.Slots.SymbolMatrixModifierTypes.DYNAMIC_SYMBOL_SIZE_SHIFT}",
+                },
+                {
+                    "type": "${Zen.Slots.SymbolMatrixModifierTypes.DYNAMIC_SYMBOL_SIZE_UPDATE_SYMBOL}",
+                    "animationStatesByGroupSize": {
+                        "2": "Height2",
+                        "3": "Height3",
+                        "4": "Height4",
+                        "5": "Height5",
+                        "6": "Height6",
+                        "7": "Height7",
+                        "8": "Height8"
+                    }
+                },
+                {
+                    "type": "symbolMatrixSpinSpeedAnimationStateModifier",
+                    "entries": [
+                        {
+                            "axis": "y",
+                            "minSpeed": 0,
+                            "maxSpeed": 100,
+                            "animationState": "static",
+                            "allSymbols": false
+                        },
+                        {
+                            "axis": "y",
+                            "minSpeed": 100,
+                            "animationState": "vblur",
+                            "allSymbols": false
+                        }
+                    ]
+                },
+                {
+                    // symbols listed in serviceConfig.json 
+                    // Wild at end = highest priority, always renders on top so WILD text stays visible
+                    // slide = sort runs on REPLACE_SYMBOL (when symbols land), not SHIFT (before replace)
+                    "type": "symbolMatrixDepthSortModifier",
+                    "listenerType": "slide",
+                    "depthOrder": [
+                        [
+                            "Low6",
+                            "Low5",
+                            "Low4",
+                            "Low3",
+                            "Low2",
+                            "Low1",
+                            "High5",
+                            "High4",
+                            "High3",
+                            "High2",
+                            "High1" 
+                        ],
+                        [
+                            "Scatter",
+                            "SuperScatter",
+                            "Scatter1",
+                            "Scatter2",
+                            "Scatter3",
+                            "Scatter4",
+                            "Scatter5"
+                        ],
+                        "Wild"
+                    ]
+                }
+            ],
+            "components": [
+                "reelClipArea"
+                // "symbolMatrixBoundaryDebugShape"
+            ],
+            "behaviors": [
+                "scatterSymbolCounter",
+                // "hiddenDuringFreeSpinsStarted"
+            ]
+        }
+    }
+    // {
+    //     "name": "bonusSymbolMatrixPrefab",
+    //     "type": "symbolMatrix",
+    //     "definition": {
+    //         "generateReelStopsWhenNotProvided": true,
+    //         "behaviors": [
+    //             "hiddenDuringFreeSpinsStarted",
+    //             "fadeOutDuringPickBonus",
+    //             "fadeOutDuringFreeSpinsSummary"
+    //         ],
+    //         "transform": {
+    //             "position": {
+    //                 // The origin point is the center of the top-left symbol in the matrix
+    //                 "x": -11,
+    //                 "y": 431
+    //             },
+    //             "scale": {
+    //                 "x": 0.6,
+    //                 "y": 0.7
+    //             }
+    //         },
+    //         "deviceOverrides": {
+    //             "mobile": {
+    //                 "landscape": {
+    //                     "transform": {
+    //                         "position": {
+    //                             "x": -209
+    //                         }
+    //                     }
+    //                 },
+    //                 "portrait": {
+    //                     "transform": {
+    //                         "position": {
+    //                             "x": -211
+    //                         }
+    //                     }
+    //                 }
+    //             }
+    //         },
+    //         "size": {
+    //             // Visarea grid, number of columns (x) and rows (y)
+    //             "x": 4,
+    //             "y": 1,
+    //             "z": 1
+    //         },
+    //         // number of padded symbols needed beh
+    //         "padding": {
+    //             "x": 0,
+    //             "y": 0
+    //         },
+    //         "symbolContainers": [
+    //             "bonusSymbolMatrix",
+    //             "bonusReelRetriggerContainer"
+    //         ],
+    //         "defaultCell": {
+    //             // Symbol size
+    //             "size": {
+    //                 "x": 127,
+    //                 "y": 60
+    //             },
+    //             "boundary": {
+    //                 // Offset from the origin; accounts for padding above visArea cells
+    //                 "position": {
+    //                     "x": -127,
+    //                     "y": -60
+    //                 },
+    //                 // size includes the spacing (x,y) defined in modifiers
+    //                 "size": {
+    //                     "x": 1009,
+    //                     "y": 584
+    //                 }
+    //             }
+    //         },
+    //         "calculators": {
+    //             "cascadingDelay": [
+    //                 {
+    //                     "type": "symbolMatrixAnimatorGridCascadingDelayCalculator"
+    //                 }
+    //             ]
+    //         },
+    //         "projectors": [
+    //             {
+    //                 "type": "symbolMatrixGridProjector"
+    //             }
+    //         ],
+    //         "models": [
+    //             {
+    //                 "type": "symbolMatrixReelSetModel",
+    //                 "dataProvider": "defaultSymbolMatrixModelDataProvider",
+    //                 "direction": "vertical"
+    //             },
+    //             {
+    //                 "type": "symbolMatrixSymbolGridModel",
+    //                 "dataProvider": "defaultSymbolMatrixModelDataProvider",
+    //                 "resultBufferSize": 4,
+    //                 "resolutionBufferSize": 1
+    //             },
+    //             {
+    //                 "type": "symbolMatrixSpinModesModel",
+    //                 "dataProvider": "defaultSymbolMatrixModelDataProvider"
+    //             },
+    //             {
+    //                 "type": "symbolMatrixReelOffsetsModel",
+    //                 "dataProvider": "defaultSymbolMatrixModelDataProvider",
+    //                 "direction": "vertical"
+    //             },
+    //             {
+    //                 "type": "symbolMatrixCascadingModel",
+    //                 "config": {
+    //                     "cascadeDirection": {
+    //                         "x": -1
+    //                     }
+    //                 }
+    //             }
+    //         ],
+    //         "modelDataProviders": [
+    //             {
+    //                 "type": "defaultSymbolMatrixModelDataProvider"
+    //             }
+    //         ],
+    //         "modifiers": [
+    //             {
+    //                 "type": "${Zen.Slots.SymbolMatrixModifierTypes.GRID_LAYOUT}",
+    //                 "spacing": {
+    //                     "x": 0,
+    //                     "y": 0,
+    //                     "z": 0
+    //                 }
+    //             },
+    //             {
+    //                 "type": "${Zen.Slots.SymbolMatrixModifierTypes.SHIFT}",
+    //                 "additionalOffsetForShiftedSymbols": {
+    //                     "x": 0
+    //                 }
+    //             },
+    //             {
+    //                 "type": "symbolMatrixUpdateSymbolModifier"
+    //             },
+    //             {
+    //                 "type": "symbolMatrixSpinSpeedAnimationStateModifier",
+    //                 "entries": [
+    //                     {
+    //                         "axis": "y",
+    //                         "minSpeed": 0,
+    //                         "maxSpeed": 100,
+    //                         "animationState": "static",
+    //                         "allSymbols": false
+    //                     },
+    //                     {
+    //                         "axis": "y",
+    //                         "minSpeed": 100,
+    //                         "animationState": "vblur",
+    //                         "allSymbols": false
+    //                     }
+    //                 ]
+    //             },
+    //             {
+    //                 // symbols listed in serviceConfig.json 
+    //                 "type": "symbolMatrixDepthSortModifier",
+    //                 "depthOrder": [
+    //                     [
+    //                         "Low6",
+    //                         "Low5",
+    //                         "Low4",
+    //                         "Low3",
+    //                         "Low2",
+    //                         "Low1",
+    //                         "High4",
+    //                         "High3",
+    //                         "High2"
+    //                     ],
+    //                     "Wild",
+    //                     "High1",
+    //                     [
+    //                         "Scatter",
+    //                         "Scatter1",
+    //                         "Scatter2",
+    //                         "Scatter3",
+    //                         "Scatter4",
+    //                         "Scatter5"
+    //                     ]
+    //                 ],
+    //                 "listenerType": "slide"
+    //             }
+    //         ],
+    //         "components": [
+    //             "bonusMatrixClipArea"
+    //             // "symbolMatrixBoundaryDebugShape"
+    //         ]
+    //     }
+    // }
+]

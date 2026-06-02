@@ -1,0 +1,243 @@
+[
+    {
+        "name": "freeSpinsBackgroundSprite",
+        "type": "sprite",
+        "description": "Free Spins background",
+        "definition": {
+            "assetName": "FS_BG.png",
+            "transform": {
+                "position": {
+                    "x": -3,
+                    "y": 54.5
+                }
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    },
+    {
+        "name": "freeSpinsBackgroundSummaryMedusaSprite",
+        "type": "sprite",
+        "description": "Free Spins background character",
+        "definition": {
+            "assetName": "FreeSpins_Medusa.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0,
+            "behaviors": [
+                "summaryMedusaVisibilityController",
+                "freeSpinsMedusaCharacterFadeIn"
+            ]
+        }
+    },
+    
+    // {
+    //     "name": "freeSpinsBackgroundFlickerMedusaSprite",
+    //     "type": "sprite",
+    //     "description": "Free Spins background character",
+    //     "definition": {
+    //         "assetName": "FreeSpins_Medusa.png",
+    //         "anchor": {
+    //             "x": 0.5,
+    //             "y": 0.5
+    //         },
+    //         "transform": {
+    //             "position": {
+    //                 "x": 262,
+    //                 "y": -165
+    //             },
+    //             "scale": {
+    //                 "x": 0.6,
+    //                 "y": 0.6
+    //             }
+    //         },
+    //         "alpha": 0,
+    //         "behaviors": [
+    //             "flickerMedusaVisibilityController",
+    //             "medusaShadowFlickerAnimation"
+    //         ]
+    //     }
+    // },
+    {
+        "name": "freeSpinsSummaryFogSprite",
+        "type": "sprite",
+        "description": "Free Spins Summary Fog",
+        "definition": {
+            "assetName": "FreeSpin_Summary_Fog.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0,
+            "isVisible": true,
+            "behaviors": [
+                "summaryFogSpawnTween",
+                "summaryFogSpawnTimer"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsSummaryFogSprite1",
+        "type": "sprite",
+        "description": "Free Spins Summary Fog Left to Right",
+        "definition": {
+            "assetName": "FreeSpin_Summary_Fog.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0,
+            "blendMode": "screen",
+            "behaviors": [
+                "summaryFogLeftToRightTween",
+                "summaryFogController"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsSummaryFogSprite2",
+        "type": "sprite",
+        "description": "Free Spins Summary Fog Right to Left",
+        "definition": {
+            "assetName": "FreeSpin_Summary_Fog.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0,
+            "blendMode": "screen",
+            "behaviors": [
+                "summaryFogRightToLeftTween",
+                "summaryFogController"
+            ]
+        }
+    },
+    {
+        "name": "retriggerGlowSprite",
+        "type": "sprite",
+        "description": "Retrigger Glow",
+        "definition": {
+            "assetName": "MultiGlowAsset.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 90
+                }
+            },
+            "behaviors": [
+                "retriggerGlowhandler"
+            ]
+        }
+    },
+    {
+        "name": "multiplierMeterGlowSprite",
+        "template": "retriggerGlowSprite",
+        "definition": {
+            "alpha": 0.2,
+            "blendMode": "add",
+            "transform": {
+                "position": {
+                    "x": 7,
+                    "y": 15.5
+                },
+                "scale": {
+                    "x": -0.1,
+                    "y": 0.15
+                }
+            },
+            "behaviors": [
+                "multiplierMeterGlowHandler"
+            ]
+        }
+    },
+    {
+        "name": "retriggerMeterGlowSprite",
+        "type": "sprite",
+        "description": "Retrigger Glow",
+        "definition": {
+            "alpha": 0,
+            "blendMode": "add",
+            "assetName": "MultiGlowAsset.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": 576,
+                    "y": 113
+                },
+                "scale": {
+                    "x": "0.25",
+                    "y": "0.15"
+                }
+            },
+            "behaviors": [
+                "tweenFreeSpinsMeterValue",
+                "retriggerMeterGlowhandler"
+            ]
+        }
+    },
+    {
+        "name": "winScrimComponent",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Scrim.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    },
+    {
+        "name": "freeSpinsText",
+        "type": "sprite",
+        "definition": {
+            "assetName": "FS_MeterText.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": 412,
+                    "y": 111
+                },
+                "scale":{
+                    "x":0.38,
+                    "y":0.38
+                }
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 412,
+                            "y": 111
+                        }
+                    }
+                },
+                // "desktop:ru": {
+                //     "transform": {
+                //         "position": {
+                //             "x": 440,
+                //             "y": 111
+                //         },
+                //         "scale": {
+                //             "x": 0.8,
+                //             "y": 0.8
+                //         }
+                //     }
+                // }
+            }
+        }
+    }
+]

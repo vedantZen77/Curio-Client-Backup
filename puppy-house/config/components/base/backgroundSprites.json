@@ -1,0 +1,158 @@
+[
+    {
+        "name": "bgFogSprite1",
+        "type": "sprite",
+        "description": "BG Fog Left to Right",
+        "definition": {
+            "assetName": "BG_Fog.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0,
+            "blendMode": "screen",
+            "behaviors": [
+                "fogLoopLeftToRightTween",
+                "fogLoopController"
+            ]
+        }
+    },
+    {
+        "name": "bgFogSprite2",
+        "type": "sprite",
+        "description": "BG Fog Right to Left",
+        "definition": {
+            "assetName": "BG_Fog.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0,
+            "blendMode": "screen",
+            "behaviors": [
+                "fogLoopRightToLeftTween",
+                "fogLoopController"
+            ]
+        }
+    },
+    {
+        "name": "bgFogSprite1FS",
+        "type": "sprite",
+        "description": "BG Fog Left to Right — Free Spins version (uses fogLoopLTR_FS for independent positioning)",
+        "definition": {
+            "assetName": "BG_Fog.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0,
+            "blendMode": "screen",
+            "behaviors": [
+                "fogLoopLTR_FS",
+                "fogLoopController"
+            ]
+        }
+    },
+    {
+        "name": "bgFogSprite2FS",
+        "type": "sprite",
+        "description": "BG Fog Right to Left — Free Spins version (uses fogLoopRTL_FS for independent positioning)",
+        "definition": {
+            "assetName": "BG_Fog.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0,
+            "blendMode": "screen",
+            "behaviors": [
+                "fogLoopRTL_FS",
+                "fogLoopController"
+            ]
+        }
+    },
+    {
+        "name": "bgFogSprite1FSOptions",
+        "type": "sprite",
+        "description": "BG Fog Left to Right — Free Spins Options version (uses fogLoopLTR_FSOptions for independent positioning)",
+        "definition": {
+            "assetName": "BG_Fog.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0,
+            "blendMode": "screen",
+            "behaviors": [
+                "fogLoopLTR_FSOptions",
+                "fogLoopController"
+            ]
+        }
+    },
+    {
+        "name": "bgFogSprite2FSOptions",
+        "type": "sprite",
+        "description": "BG Fog Right to Left — Free Spins Options version (uses fogLoopRTL_FSOptions for independent positioning)",
+        "definition": {
+            "assetName": "BG_Fog.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 0,
+            "blendMode": "screen",
+            "behaviors": [
+                "fogLoopRTL_FSOptions",
+                "fogLoopController"
+            ]
+        }
+    },
+    {
+        "name": "bgComponent",
+        "type": "sprite",
+        "description": "Base game static background (Blue/Normal)",
+        "definition": {
+            "assetName": "5Lions_BG.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    },
+    {
+        "name": "freeSpinsBgPink",
+        "type": "sprite",
+        "description": "Background for Normal Free Spins (Pink)",
+        "definition": {
+            "assetName": "5Lions_BG_PINK.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    },
+    {
+        "name": "freeSpinsBgGreen",
+        "type": "sprite",
+        "description": "Background for Super Free Spins (Green)",
+        "definition": {
+            "assetName": "5Lions_BG_GREEN.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    },
+    {
+        "name": "freeSpinsBgRed",
+        "type": "sprite",
+        "description": "Background for Max Free Spins (Red)",
+        "definition": {
+            "assetName": "5Lions_BG_RED.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    }
+]

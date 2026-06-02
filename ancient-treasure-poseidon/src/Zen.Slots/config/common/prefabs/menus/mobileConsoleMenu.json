@@ -1,0 +1,174 @@
+[
+    {
+        "name": "Mobile_Menu",
+        "definition": {
+            "type": "mobileMenuPanel",
+            "interactive": true,
+            "isVisible": false,
+            "flowWhenNotVisible": true,
+            "wrapContent": false,
+            "displayComponents": [
+                "Panel_Black_Backing"
+            ],
+            "scrollableContentName": "Mobile_Console_Menu",
+            "shadowLeftName": "Menu_Shadow_Left",
+            "shadowRightName": "Menu_Shadow_Right",
+            "children": [
+                {
+                    "name": "Mobile_Console_Menu",
+                    "prefab": "Console_Menu_Mobile",
+                    "type": "mobileConsoleMenu",
+                    "flowPriority": "horizontal",
+                    "interactive": true,
+                    "padding": 0,
+                    "layout": {
+                        "wrapContent": false,
+                        "overflowMode": "clip",
+                        "overflowYMode": "clip",
+                        "overflowXMode": "auto",
+                        "scrollbars": {
+                            "trackComponent": "Console_Panel_Scrollbar_Bar",
+                            "handleComponent": "Console_Panel_Scrollbar_Handle",
+                            "hitAreaWidth": 0,
+                            "hitAreaHeight": 0
+                        }
+                    },
+                    "menuCellSize": {
+                        "x": 70,
+                        "y": 100
+                    },
+                    "menuCellMargin": {
+                        "left": 45,
+                        "right": 45
+                    },
+                    "size": {
+                        "width": 42,
+                        "height": 100
+                    },
+                    "behaviors": [
+                        "hideConsoleMenuVisibilityOn",
+                        "hideConsoleMenuVisibilityOff_Mobile",
+                        "Settings_Panel_ClickProxy",
+                        "resetScrollPosition"
+                    ]
+                },
+                {
+                    "name": "Menu_Shadow_Left",
+                    "prefab": "Mobile_Panel_Shadow_Left",
+                    "size": {
+                        "width": 92,
+                        "height": 100
+                    },
+                    "components": []
+                },
+                {
+                    "name": "Menu_Shadow_Right",
+                    "prefab": "Mobile_Panel_Shadow_Right",
+                    "size": {
+                        "width": 92,
+                        "height": 100
+                    },
+                    "components": []
+                },
+                {
+                    "prefab": "Mobile_Menu_Accent"
+                }
+            ],
+            "behaviors": [
+                "hideConsoleMenuVisibilityOn",
+                "hideConsoleMenuVisibilityOff_Mobile"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Menu_Accent",
+        "definition": {
+            "type": "uiPanel",
+            "size": {
+                "height": 4
+            },
+            "displayComponents": {
+                "background": "Panel_Menu_AccentColor"
+            },
+            "behaviors": [
+                "fitToParentWidth"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Console_Menu_Pagination",
+        "definition": {
+            "type": "uiPanel",
+            "isVisible": false,
+            "layout": {
+                "layoutMode": "flow",
+                "horizontalOrigin": "center"
+            },
+            "size": {
+                "height": 56
+            },
+            "transform": {
+                "position": {
+                    "y": 100
+                }
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "isVisible": false
+                    },
+                    "landscape": {
+                        "isVisible": false
+                    }
+                }
+            },
+            "children": [
+                {
+                    "prefab": "Mobile_Console_Menu_Pagination_Dot_Active",
+                    "name": "Mobile_Console_Menu_Pagination_Dot_01",
+                    "alpha": 1.00
+                },
+                {
+                    "prefab": "Mobile_Console_Menu_Pagination_Dot_Active",
+                    "name": "Mobile_Console_Menu_Pagination_Dot_02",
+                    "alpha": 0.25
+                },
+                {
+                    "prefab": "Mobile_Console_Menu_Pagination_Dot_Active",
+                    "name": "Mobile_Console_Menu_Pagination_Dot_03",
+                    "alpha": 0.25
+                }
+            ],
+            "behaviors": [
+                "fitToParentWidthAndCenter",
+                "Menu_Pagination"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Console_Menu_Pagination_Dot_Active",
+        "definition": {
+            "type": "uiPanel",
+            "size": {
+                "width": 30,
+                "height": 58
+            },
+            "displayComponents": [
+                "Icon_Pagination_Active"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Console_Menu_Pagination_Dot_Inactive",
+        "definition": {
+            "type": "uiPanel",
+            "size": {
+                "width": 30,
+                "height": 58
+            },
+            "displayComponents": [
+                "Icon_Pagination_Inactive"
+            ]
+        }
+    }
+]

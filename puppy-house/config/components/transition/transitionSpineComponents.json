@@ -1,0 +1,200 @@
+[
+  {
+    "name": "baseToFSSpineComponent",
+    "type": "spineAnimation",
+    "description": "Water vortex",
+    "definition": {
+      "assetName": "Base_To_FS.json",
+      "skin": "default",
+      "animationId": "Transition",
+      "loop": false,
+      "autoPlay": false,
+      "isVisible": false,
+      "setVisibleOnPlay": true,
+      "animationAliases": [
+        {
+          "aliasName": "transitionAlias",
+          "trackIndex": 0,
+          "loop": false,
+          "playMessages": [
+            "Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE",
+            "Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS"
+          ],
+          "animationName": [
+            "Transition"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "FSMessageBGComponent",
+    "type": "spineAnimation",
+    "description": "Free Spins intro/summary background (middle layer)",
+    "definition": {
+      "assetName": "FSMessageBG.json",
+      "secondaryAssets": [
+        {
+          "autoPlayOnLoad": false,
+          "assetName": "Secondary_FSMessageBG.json",
+          "messages": [
+            "FS_INTRO_SECONDARY_LOADED",
+            "FS_SUMMARY_SECONDARY_LOADED"
+          ]
+        }
+      ],
+      "behaviors": [
+        "visibleDuringFreeSpinsStarted",
+        "forceShowDuringSummary",
+        "fsMessageBGSkinSwitcher"
+      ],
+      "skin": "fsIntro",
+      "animationId": "animation",
+      "loop": false,
+      "autoPlay": false,
+      "isVisible": false,
+      "setVisibleOnPlay": true,
+      "alpha": 0,
+      "animationSequences": [
+        {
+          "name": "FSMessageSequence",
+          "playMessages": [
+            "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS"
+          ],
+          "sequenceEntries": [
+            {
+              "type": "animation",
+              "trackIndex": 1,
+              "animationName": "animation",
+              "loop": true
+            },
+            {
+              "type": "tween",
+              "trackIndex": 0,
+              "duration": 1,
+              "tweenTo": {
+                "alpha": 1
+              }
+            }
+          ]
+        },
+        {
+          "name": "FSMessageRefreshSequence",
+          "playMessages": [
+            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH"
+          ],
+          "sequenceEntries": [
+            {
+              "type": "animation",
+              "trackIndex": 1,
+              "animationName": "animation",
+              "loop": true
+            },
+            {
+              "type": "set_properties",
+              "trackIndex": 0,
+              "properties": {
+                "alpha": 1
+              }
+            }
+          ]
+        },
+        {
+          "name": "FSSummarySequence",
+          "playMessages": [
+            "Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL",
+            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH"
+          ],
+          "sequenceEntries": [
+            {
+              "type": "animation",
+              "trackIndex": 1,
+              "animationName": "animation",
+              "loop": true
+            },
+            {
+              "type": "set_properties",
+              "trackIndex": 0,
+              "properties": {
+                "alpha": 1
+              }
+            }
+          ]
+        },
+        {
+          "name": "fadeOutSequence",
+          "playMessages": [
+            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+            "Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO"
+          ],
+          "sequenceEntries": [
+            {
+              "type": "animation",
+              "trackIndex": 1,
+              "animationName": "animation",
+              "loop": true
+            },
+            {
+              "type": "tween",
+              "trackIndex": 0,
+              "duration": 0.333,
+              "tweenTo": {
+                "alpha": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "flashComponent",
+    "type": "spineAnimation",
+    "description": "White flash that occurs when spin button is pressed in free spins",
+    "definition": {
+      "assetName": "Flash.json",
+      "resetMessages": [
+        "TURN_OFF_FLASH"
+      ],
+      "skin": "default",
+      "animationId": "flashSequence",
+      "loop": false,
+      "autoPlay": false,
+      "isVisible": true,
+      "setVisibleOnPlay": false,
+      "animationSequences": [
+        {
+          "name": "flashSequence",
+          "loop": false,
+          "playMessages": [
+            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT"
+          ],
+          "sequenceEntries": [
+            {
+              "type": "animation",
+              "trackIndex": 1,
+              "animationName": "Flash",
+              "loop": false
+            },
+            {
+              "type": "timer",
+              "trackIndex": 1,
+              "duration": 1.25
+            },
+            {
+              "type": "message_post",
+              "trackIndex": 1,
+              "messages": [
+                "TURN_OFF_FLASH"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

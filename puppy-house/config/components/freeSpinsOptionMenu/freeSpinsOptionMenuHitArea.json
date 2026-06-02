@@ -1,0 +1,37 @@
+[
+  {
+    "name": "freeSpinsOptionMenu_HitArea",
+    "type": "graphics",
+    "definition": {
+      "shapeType": "rectangle",
+      "alpha": 0,
+      "color": "0x00ff00",
+      "width": 282.72,
+      "height": 800,
+      "transform": {
+        "position": { "x": -144, "y": -395 },
+        "scale": { "x": 1, "y": 1 }
+      },
+      "deviceOverrides": {
+        "mobile": {
+          "portrait": {
+            "transform": {
+              "position": { "x": -650, "y": -120 },
+              "scale": { "x": 1, "y": 1 }
+            },
+            "width": 1300,
+            "height": 235
+          },
+          "landscape": {
+            "transform": {
+              "position": { "x": -144, "y": -395 },
+              "scale": { "x": 1, "y": 1 }
+            },
+            "width": 282.72,
+            "height": 800
+          }
+        }
+      }
+    }
+  }
+]

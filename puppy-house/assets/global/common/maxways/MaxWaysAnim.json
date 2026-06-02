@@ -1,0 +1,424 @@
+{
+	"skeleton": {
+		"hash": "zGqIXuY8NQyklXHGLmSflAH4V1E",
+		"spine": "3.7.94",
+		"width": 320,
+		"height": 213.73,
+		"fps": 25,
+		"images": "",
+		"audio": ""
+	},
+	"bones": [
+		{
+			"name": "root",
+			"scaleX": 0.5,
+			"scaleY": 0.5
+		},
+		{
+			"name": "Main",
+			"parent": "root",
+			"scaleX": 0.5,
+			"scaleY": 0.5
+		},
+		{
+			"name": "Ref",
+			"parent": "root",
+			"y": 67.47,
+			"scaleX": 0.5,
+			"scaleY": 0.5
+		},
+		{
+			"name": "MaxWays",
+			"parent": "Main"
+		},
+		{
+			"name": "MaxWaysBlast",
+			"parent": "Main"
+		}
+	],
+	"slots": [
+		{
+			"name": "BaseGameUI_Desktop_4",
+			"bone": "Ref"
+		},
+		{
+			"name": "MaxWays_Blast",
+			"bone": "MaxWaysBlast",
+			"attachment": "MaxWays_Blast_00"
+		},
+		{
+			"name": "MaxWays_00",
+			"bone": "MaxWays",
+			"attachment": "MaxWays_40"
+		}
+	],
+	"skins": {
+		"default": {
+			"MaxWays_00": {
+				"MaxWays_12": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_15": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_18": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_21": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_24": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_26": {
+					"y": 0.5,
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_27": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_28": {
+					"y": 1,
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_30": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_33": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_36": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_38": {
+					"y": 1,
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_39": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_40": {
+					"y": 1,
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_42": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_45": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_48": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_51": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_54": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_57": {
+					"width": 376,
+					"height": 461
+				},
+				"MaxWays_60": {
+					"width": 376,
+					"height": 461
+				}
+			},
+			"MaxWays_Blast": {
+				"MaxWays_Blast_00": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_03": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_06": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_09": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_12": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_15": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_18": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_21": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_24": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_27": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_30": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_33": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_36": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_39": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_42": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_45": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_48": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_51": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_54": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_57": {
+					"width": 1059,
+					"height": 720
+				},
+				"MaxWays_Blast_60": {
+					"width": 1059,
+					"height": 720
+				}
+			}
+		}
+	},
+	"animations": {
+		"animation": {
+			"slots": {
+				"MaxWays_00": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": "MaxWays_12"
+						},
+						{
+							"time": 0.08,
+							"name": "MaxWays_15"
+						},
+						{
+							"time": 0.16,
+							"name": "MaxWays_18"
+						},
+						{
+							"time": 0.24,
+							"name": "MaxWays_21"
+						},
+						{
+							"time": 0.32,
+							"name": "MaxWays_24"
+						},
+						{
+							"time": 0.4,
+							"name": "MaxWays_26"
+						},
+						{
+							"time": 0.48,
+							"name": "MaxWays_27"
+						},
+						{
+							"time": 0.56,
+							"name": "MaxWays_28"
+						},
+						{
+							"time": 0.64,
+							"name": "MaxWays_30"
+						},
+						{
+							"time": 0.72,
+							"name": "MaxWays_33"
+						},
+						{
+							"time": 0.8,
+							"name": "MaxWays_36"
+						},
+						{
+							"time": 0.88,
+							"name": "MaxWays_38"
+						},
+						{
+							"time": 0.96,
+							"name": "MaxWays_39"
+						},
+						{
+							"time": 1.04,
+							"name": "MaxWays_40"
+						},
+						{
+							"time": 1.12,
+							"name": "MaxWays_42"
+						},
+						{
+							"time": 1.2,
+							"name": "MaxWays_45"
+						},
+						{
+							"time": 1.28,
+							"name": "MaxWays_48"
+						},
+						{
+							"time": 1.36,
+							"name": "MaxWays_51"
+						},
+						{
+							"time": 1.44,
+							"name": "MaxWays_54"
+						},
+						{
+							"time": 1.52,
+							"name": "MaxWays_57"
+						},
+						{
+							"time": 1.6,
+							"name": "MaxWays_60"
+						}
+					]
+				},
+				"MaxWays_Blast": {
+					"attachment": [
+						{
+							"time": 0.08,
+							"name": "MaxWays_Blast_03"
+						},
+						{
+							"time": 0.16,
+							"name": "MaxWays_Blast_06"
+						},
+						{
+							"time": 0.24,
+							"name": "MaxWays_Blast_09"
+						},
+						{
+							"time": 0.32,
+							"name": "MaxWays_Blast_12"
+						},
+						{
+							"time": 0.4,
+							"name": "MaxWays_Blast_15"
+						},
+						{
+							"time": 0.48,
+							"name": "MaxWays_Blast_18"
+						},
+						{
+							"time": 0.56,
+							"name": "MaxWays_Blast_21"
+						},
+						{
+							"time": 0.64,
+							"name": "MaxWays_Blast_24"
+						},
+						{
+							"time": 0.72,
+							"name": "MaxWays_Blast_27"
+						},
+						{
+							"time": 0.8,
+							"name": "MaxWays_Blast_30"
+						},
+						{
+							"time": 0.88,
+							"name": "MaxWays_Blast_33"
+						},
+						{
+							"time": 0.96,
+							"name": "MaxWays_Blast_36"
+						},
+						{
+							"time": 1.04,
+							"name": "MaxWays_Blast_39"
+						},
+						{
+							"time": 1.12,
+							"name": "MaxWays_Blast_42"
+						},
+						{
+							"time": 1.2,
+							"name": "MaxWays_Blast_45"
+						},
+						{
+							"time": 1.28,
+							"name": "MaxWays_Blast_48"
+						},
+						{
+							"time": 1.36,
+							"name": "MaxWays_Blast_51"
+						},
+						{
+							"time": 1.44,
+							"name": "MaxWays_Blast_54"
+						},
+						{
+							"time": 1.52,
+							"name": "MaxWays_Blast_57"
+						},
+						{
+							"time": 1.6,
+							"name": "MaxWays_Blast_60"
+						}
+					]
+				}
+			},
+			"bones": {
+				"MaxWaysBlast": {
+					"translate": [
+						{
+							"time": 0,
+							"x": 0,
+							"y": 94.79
+						}
+					]
+				}
+			}
+		}
+	}
+}

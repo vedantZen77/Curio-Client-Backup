@@ -1,0 +1,122 @@
+[
+    {
+        "name": "payoutDisplayController",
+        "type": "Game.PayoutDisplayBehavior",
+        "description": "Main controller that updates all payout display components dynamically",
+        "definition": {
+            "symbolCountComponentName": "payoutDisplaySymbolCount",
+            "symbolIconComponentName": "payoutDisplaySymbolIcon",
+            "winAmountComponentName": "payoutDisplayAmount",
+            "waysCountComponentName": "payoutDisplayWaysCount",
+            "matrixName": "symbolMatrix",
+            "messages": [
+                "${Zen.Slots.WinPresentationMessage.SHOW_WAYS_PAY_INFO}"
+            ]
+        }
+    },
+    {
+        "name": "payoutDisplayShowOnWin",
+        "type": "changePropertiesOnMessage",
+        "description": "Shows the payout display when a win occurs",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Zen.Slots.WinPresentationMessage.SHOW_WAYS_PAY_INFO}"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "alpha": 1
+                    }
+                },
+                {
+                    "messages": [
+                        "${Zen.Slots.SymbolMatrixCascadePhaseEvent.REMOVE_ENDED}",
+                        "${Zen.Slots.ReelMessage.SPIN_START}",
+                        "${Zen.Slots.BetMessages.BET_UPDATED}"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "payoutDisplayFadeIn",
+        "type": "tweenOnMessage",
+        "description": "Fades in the payout display",
+        "definition": {
+            "messages": {
+                "start": [
+                    "${Zen.Slots.WinPresentationMessage.SHOW_WAYS_PAY_INFO}"
+                ]
+            },
+            "tweens": [
+                {
+                    "duration": 0.3,
+                    "from": {
+                        "alpha": 0,
+                        "isVisible": true
+                    },
+                    "to": {
+                        "alpha": 1,
+                        "isVisible": true
+                    },
+                    "options": {
+                        "ease": "EASE_IN_OUT"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "payoutDisplayFadeOut",
+        "type": "tweenOnMessage",
+        "description": "Fades out the payout display",
+        "definition": {
+            "messages": {
+                "start": [
+                    "${Zen.Slots.SymbolMatrixCascadePhaseEvent.REMOVE_ENDED}",
+                    "${Zen.Slots.ReelMessage.SPIN_START}"
+                ]
+            },
+            "tweens": [
+                {
+                    "duration": 0.2,
+                    "from": {
+                        "alpha": 1
+                    },
+                    "to": {
+                        "alpha": 0,
+                        "isVisible": false
+                    },
+                    "options": {
+                        "ease": "EASE_IN_OUT"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "clearPayoutDisplayOnBetChange",
+        "type": "changePropertiesOnMessage",
+        "description": "Clears the payout display when bet changes",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Zen.Slots.BetMessages.BET_UPDATED}",
+                        "${Zen.Slots.FinancialMessage.BET_CHANGED}"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                }
+            ]
+        }
+    }
+]
+

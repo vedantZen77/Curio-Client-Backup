@@ -1,0 +1,556 @@
+[
+    {
+        "name": "Console_Bet_Title_Label",
+        "override": "merge",
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "top": 0
+                    },
+                    "size": {
+                        "width": 148,
+                        "height": 22
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "top": -2
+                    },
+                    "size": {
+                        "width": 240,
+                        "height": 27
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Credits_Title_Label",
+        "override": "merge",
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "top": 0
+                    },
+                    "size": {
+                        "width": 148,
+                        "height": 22
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "top": -2
+                    },
+                    "size": {
+                        "width": 240,
+                        "height": 27
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_FreeGames_Bet_Label",
+        "override": "merge",
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "top": 0
+                    },
+                    "size": {
+                        "width": 148,
+                        "height": 22
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "top": -2
+                    },
+                    "size": {
+                        "width": 240,
+                        "height": 27
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Win_Title_Label",
+        "override": "merge",
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "top": 0
+                    },
+                    "size": {
+                        "width": 148,
+                        "height": 22
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "top": -2
+                    },
+                    "size": {
+                        "width": 240,
+                        "height": 27
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Total_Win_Title_Label",
+        "override": "merge",
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "top": 0
+                    },
+                    "size": {
+                        "width": 148,
+                        "height": 22
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "top": -2
+                    },
+                    "size": {
+                        "width": 240,
+                        "height": 27
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Bet_Value_Label",
+        "override": "merge",
+        "deviceOverrides": {
+            "style": {
+                "fill": "#e8e8e8",
+                "fontSize": "20pt"
+            },
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "top": 0
+                    },
+                    "size": {
+                        "width": 148,
+                        "height": 28
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "top": -5
+                    },
+                    "size": {
+                        "width": 240,
+                        "height": 38
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Credits_Value_Label",
+        "override": "merge",
+        "deviceOverrides": {
+            "style": {
+                "fill": "#e8e8e8",
+                "fontSize": "20pt"
+            },
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "top": 0
+                    },
+                    "size": {
+                        "width": 148,
+                        "height": 28
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "top": -5
+                    },
+                    "size": {
+                        "width": 240,
+                        "height": 38
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Total_Win_Value_Label",
+        "override": "merge",
+        "deviceOverrides": {
+            "style": {
+                "fill": "#e8e8e8",
+                "fontSize": "20pt"
+            },
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "top": 0
+                    },
+                    "size": {
+                        "width": 148,
+                        "height": 28
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "top": -5
+                    },
+                    "size": {
+                        "width": 240,
+                        "height": 38
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Win_Value_Label",
+        "override": "merge",
+        "deviceOverrides": {
+            "style": {
+                "fill": "#e8e8e8",
+                "fontSize": "20pt"
+            },
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "top": 0
+                    },
+                    "size": {
+                        "width": 148,
+                        "height": 28
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "top": -5
+                    },
+                    "size": {
+                        "width": 240,
+                        "height": 38
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_FreeGames_Free_Label",
+        "override": "merge",
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "top": 0
+                    },
+                    "size": {
+                        "width": 148,
+                        "height": 28
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "top": -5
+                    },
+                    "size": {
+                        "width": 240,
+                        "height": 38
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Credits",
+        "override": "replace",
+        "type": "uiPanel",
+        "interactive": true,
+        "size": {
+            "width": 148,
+            "height": 54
+        },
+        "margin": {
+            "top": 3,
+            "bottom": 5
+        },
+        "postMessagesOver": [
+            "SHOW_BONUS_BUBBLE"
+        ],
+        "postMessagesOut": [
+            "HIDE_BONUS_BUBBLE"
+        ],
+        "postMessages": [
+            "CREDITS_CLICKED",
+            "HIDE_BONUS_BUBBLE"
+        ],
+        "displayComponents": [
+            "Outer_Console_Panel_Large"
+        ],
+        "children": [
+            {
+                "prefab": "Console_Game_Title_Label_Top"
+            },
+            {
+                "prefab": "Console_Credits_Title_Label"
+            },
+            {
+                "prefab": "Console_Credits_Value_Label"
+            },
+            {
+                "prefab": "Console_Game_Title_Label_Bottom"
+            }
+        ],
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "size": {
+                        "width": 148,
+                        "height": 66
+                    }
+                },
+                "landscape": {
+                    "size": {
+                        "width": 168,
+                        "height": 66
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Win",
+        "override": "merge",
+        "displayComponents": [
+            "Outer_Console_Panel_Small_Flipped"
+        ]
+    },
+    {
+        "name": "Console_TotalWin",
+        "override": "merge",
+        "displayComponents": [
+            "Outer_Console_Panel_Small_Flipped"
+        ]
+    },
+    {
+        "name": "Console_Bet_Demo_Container",
+        "override": "merge",
+        "displayComponents": [
+            "Outer_Console_Panel_Small_Bet"
+        ],
+        "children": [
+            {
+                "prefab": "Console_Bet_Container"
+            },
+            {
+                "prefab": "Console_Win_Real_Money_Button",
+                "children": [
+                    {
+                        "transform": {
+                            "position": {
+                                "x": 11,
+                                "y": 5
+                            }
+                        }
+                    }
+                ],
+                "size": {
+                    "width": 204,
+                    "height": 58
+                },
+                "transform": {
+                    "position": {
+                        "x": 6,
+                        "y": -2
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "name": "Console_Bet_Demo_Container_Feature",
+        "override": "merge",
+        "displayComponents": [
+            "Outer_Console_Panel_Small_Bet"
+        ],
+        "children": [
+            {
+                "prefab": "Console_Bet_Container"
+            },
+            {
+                "prefab": "Console_Win_Real_Money_Button",
+                "children": [
+                    {
+                        "transform": {
+                            "position": {
+                                "x": 11,
+                                "y": 5
+                            }
+                        }
+                    }
+                ],
+                "size": {
+                    "width": 202,
+                    "height": 58
+                },
+                "transform": {
+                    "position": {
+                        "x": 8,
+                        "y": 0
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "name": "Console_FreeGames_Count",
+        "override": "merge",
+        "displayComponents": {
+            "enabled": "Outer_Console_Panel_Small_Flipped",
+            "over": "Outer_Console_Panel_Small_Flipped",
+            "down": "Outer_Console_Panel_Small_Flipped"
+        },
+        "behaviors": [
+            "consoleButtonTransitionBehavior",
+            "ConsoleView_Visible_FreeGames",
+            "Console_Controls_Enability"
+        ]
+    },
+    {
+        "name": "Console_Autoplay_Count_Label",
+        "override": "merge",
+        "components": [],
+        "deviceOverrides": {
+            "desktop": {
+                "transform": {
+                    "position": {
+                        "x": 13,
+                        "y": 20
+                    }
+                },
+                "size": {
+                    "width": 48,
+                    "height": 20
+                }
+            },
+            "mobile": {
+                "transform": {
+                    "position": {
+                        "x": 12,
+                        "y": 33
+                    }
+                },
+                "size": {
+                    "width": 65,
+                    "height": 20
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Autoplay_Count_Landscape_Label",
+        "override": "merge",
+        "transform": {
+            "position": {
+                "x": 12,
+                "y": 50
+            }
+        },
+        "size": {
+            "width": 25,
+            "height": 20
+        }
+    },
+    {
+        "name": "Mobile_AutoplayStop_Button",
+        "override": "merge",
+        "children": [
+            {},
+            {
+                "behaviors": [
+                    "updateAutoplayText",
+                    "autoplayStopValueAdjuster"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Console_Win_Real_Money_Button_Mobile",
+        "override": "merge",
+        "size": {
+            "width": 200,
+            "height": 58
+        },
+        "transform": {
+            "position": {
+                "y": -2
+            }
+        },
+        "children": [
+            {
+                "deviceOverrides": {
+                    "mobile": {
+                        "landscape": {
+                            "transform": {
+                                "position": {
+                                    "x": -15,
+                                    "y": 3
+                                }
+                            }
+                        },
+                        "portrait": {
+                            "transform": {
+                                "position": {
+                                    "x": -5,
+                                    "y": 3
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        ],
+        "deviceOverrides": {
+            "mobile": {
+                "landscape": {
+                    "size": {
+                        "width": 240,
+                        "height": 66
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 160,
+                            "y": 24
+                        }
+                    }
+                },
+                "portrait": {
+                    "size": {
+                        "width": 200,
+                        "height": 58
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 100,
+                            "y": 26
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

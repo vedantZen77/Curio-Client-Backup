@@ -1,0 +1,500 @@
+{
+    "skeleton": {
+        "hash": "mTU9VNwcINM9Pin+pGjeDerfT5A",
+        "spine": "3.7.94",
+        "width": 1020,
+        "height": 1020,
+        "images": "./images/",
+        "audio": ""
+    },
+    "bones": [
+        {
+            "name": "root",
+            "scaleX": 0.5,
+            "scaleY": 0.5
+        },
+        {
+            "name": "Main",
+            "parent": "root"
+        },
+        {
+            "name": "Txt1",
+            "parent": "Main"
+        },
+        {
+            "name": "Txt2",
+            "parent": "Main",
+            "y": -134.63
+        },
+        {
+            "name": "FS",
+            "parent": "Main",
+            "y": -309.8
+        },
+        {
+            "name": "Txt3",
+            "parent": "FS",
+            "y": -89.21
+        }
+    ],
+    "slots": [
+        {
+            "name": "Scrim",
+            "bone": "Main",
+            "color": "1d1933ff",
+            "attachment": "Glow_Circle"
+        },
+        {
+            "name": "Txt1",
+            "bone": "Txt1",
+            "attachment": "Txt_Free_Spins"
+        },
+        {
+            "name": "Txt2",
+            "bone": "Txt2",
+            "attachment": "Txt_Unlimited"
+        },
+        {
+            "name": "Txt3",
+            "bone": "Txt3",
+            "attachment": "Txt_Extra_Free_Spins"
+        },
+        {
+            "name": "Txt1_Add",
+            "bone": "Txt1",
+            "color": "ffffff00",
+            "attachment": "Txt_Free_Spins",
+            "blend": "additive"
+        },
+        {
+            "name": "Txt2_Add",
+            "bone": "Txt2",
+            "color": "ffffff00",
+            "attachment": "Txt_Unlimited",
+            "blend": "additive"
+        },
+        {
+            "name": "Txt_Add",
+            "bone": "Txt3",
+            "color": "ffffff00",
+            "attachment": "Txt_Extra_Free_Spins",
+            "blend": "additive"
+        },
+        {
+            "name": "Sym11_1",
+            "bone": "FS",
+            "attachment": "Retrigger"
+        },
+        {
+            "name": "Sym11_1_Add",
+            "bone": "FS",
+            "color": "ffffff00",
+            "attachment": "Retrigger",
+            "blend": "additive"
+        },
+        {
+            "name": "Sym11_2",
+            "bone": "FS",
+            "attachment": "Retrigger"
+        },
+        {
+            "name": "Sym11_2_Add",
+            "bone": "FS",
+            "color": "ffffff00",
+            "attachment": "Retrigger",
+            "blend": "additive"
+        },
+        {
+            "name": "Sym11_3",
+            "bone": "FS",
+            "attachment": "Retrigger"
+        },
+        {
+            "name": "Sym11_3_Add",
+            "bone": "FS",
+            "color": "ffffff00",
+            "attachment": "Retrigger",
+            "blend": "additive"
+        }
+    ],
+    "skins": {
+        "default": {
+            "Scrim": {
+                "Glow_Circle": {
+                    "y": -80,
+                    "scaleX": 3.4,
+                    "scaleY": 3.4,
+                    "width": 600,
+                    "height": 600
+                }
+            },
+            "Sym11_1": {
+                "Retrigger": {
+                    "x": -193,
+                    "y": 54.8,
+                    "width": 178,
+                    "height": 165
+                }
+            },
+            "Sym11_1_Add": {
+                "Retrigger": {
+                    "x": -193,
+                    "y": 54.8,
+                    "width": 178,
+                    "height": 165
+                }
+            },
+            "Sym11_2": {
+                "Retrigger": {
+                    "y": 54.8,
+                    "width": 178,
+                    "height": 165
+                }
+            },
+            "Sym11_2_Add": {
+                "Retrigger": {
+                    "y": 54.8,
+                    "width": 178,
+                    "height": 165
+                }
+            },
+            "Sym11_3": {
+                "Retrigger": {
+                    "x": 193,
+                    "y": 54.8,
+                    "width": 178,
+                    "height": 165
+                }
+            },
+            "Sym11_3_Add": {
+                "Retrigger": {
+                    "x": 193,
+                    "y": 54.8,
+                    "width": 178,
+                    "height": 165
+                }
+            },
+            "Txt1": {
+                "Txt_Free_Spins": {
+                    "y": 0.5,
+                    "width": 1456,
+                    "height": 199
+                }
+            },
+            "Txt1_Add": {
+                "Txt_Free_Spins": {
+                    "y": 0.5,
+                    "width": 1456,
+                    "height": 199
+                }
+            },
+            "Txt2": {
+                "Txt_Unlimited": {
+                    "y": 0.5,
+                    "width": 1456,
+                    "height": 118
+                }
+            },
+            "Txt2_Add": {
+                "Txt_Unlimited": {
+                    "y": 0.5,
+                    "width": 1456,
+                    "height": 118
+                }
+            },
+            "Txt3": {
+                "Txt_Extra_Free_Spins": {
+                    "y": 0.5,
+                    "width": 1456,
+                    "height": 118
+                }
+            },
+            "Txt_Add": {
+                "Txt_Extra_Free_Spins": {
+                    "y": 0.5,
+                    "width": 1456,
+                    "height": 118
+                }
+            }
+        }
+    },
+    "animations": {
+        "Idle": {
+            "slots": {
+                "Sym11_1_Add": {
+                    "color": [
+                        {
+                            "time": 5,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5.3333,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.495,
+                                0,
+                                0,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 6.3333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Sym11_2_Add": {
+                    "color": [
+                        {
+                            "time": 5,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5.3333,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.495,
+                                0,
+                                0,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 6.3333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Sym11_3_Add": {
+                    "color": [
+                        {
+                            "time": 5,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5.3333,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.495,
+                                0,
+                                0,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 6.3333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Txt1_Add": {
+                    "color": [
+                        {
+                            "time": 3,
+                            "color": "ffffff00",
+                            "curve": [
+                                0,
+                                0,
+                                0.46,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 3.3333,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 4.3333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Txt2_Add": {
+                    "color": [
+                        {
+                            "time": 4,
+                            "color": "ffffff00",
+                            "curve": [
+                                0,
+                                0,
+                                0.46,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 4.3333,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5.3333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Txt_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00",
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 5,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.25,
+                                0,
+                                0.75,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5.3333,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.25,
+                                0,
+                                0,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 6.3333,
+                            "color": "ffffff00",
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 8.3333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "Txt1": {
+                    "scale": [
+                        {
+                            "time": 3,
+                            "x": 1,
+                            "y": 1,
+                            "curve": [
+                                0,
+                                0,
+                                0.46,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 3.3333,
+                            "x": 1.1,
+                            "y": 1.1,
+                            "curve": [
+                                0.25,
+                                0,
+                                0,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 4.3333,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                },
+                "Txt2": {
+                    "scale": [
+                        {
+                            "time": 4,
+                            "x": 1,
+                            "y": 1,
+                            "curve": [
+                                0,
+                                0,
+                                0.46,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 4.3333,
+                            "x": 1.1,
+                            "y": 1.1,
+                            "curve": [
+                                0.25,
+                                0,
+                                0,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5.3333,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                },
+                "FS": {
+                    "scale": [
+                        {
+                            "time": 5,
+                            "x": 1,
+                            "y": 1,
+                            "curve": [
+                                0,
+                                0,
+                                0.46,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 5.3333,
+                            "x": 1.1,
+                            "y": 1.1,
+                            "curve": [
+                                0.25,
+                                0,
+                                0,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 6.3333,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Console_Max_Bet_Container",
+        "type": "uiPanel",
+        "description": "Positions and holds the max bet butterfly wing button.",
+        "definition": {
+            "flowWhenNotVisible": true,
+            "autoCenterPivot": true,
+            "size": {
+                "width": 76,
+                "height": 44
+            },
+            "margin": {
+                "top": 39
+            },
+            "children": [
+                {
+                    "prefab": "Console_Max_Bet_Button"
+                }
+            ]
+        }
+    }
+]

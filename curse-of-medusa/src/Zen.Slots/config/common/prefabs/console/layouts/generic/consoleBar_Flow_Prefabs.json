@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Desktop_Console_Flow_Container",
+        "prefab": "Console_Flow_Container",
+        "definition": {
+            "size": {
+                "width": 1260,
+                "height": 54
+            }
+        }
+    },
+    {
+        "name": "ConsoleBar_Left",
+        "prefab": "Desktop_Console_Flow_Container",
+        "description": "Flows content relative to the left edge of the console bar. Use to produce a custom layout.",
+        "definition": {
+            "layout": {
+                "horizontalOrigin": "left"
+            }
+        }
+    }
+]

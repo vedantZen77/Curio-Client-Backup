@@ -1,0 +1,157 @@
+[
+    {
+        "name": "Mobile_ConsoleBar_BaseGameContainer",
+        "description": "The bar elements that show while in base game, a child of Mobile_ConsoleBar_GameScreens.",
+        "type": "uiPanel",
+        "definition": {
+            "isVisible": true,
+            "invalidateParent": false,
+            "size": {
+                "width": 1280
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "height": 90
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "height": 66
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "consoleBarDistributor",
+                "Console_BetProxy_BetClicked",
+                "Console_BetProxy_DecreaseBet",
+                "Console_BetProxy_IncreaseBet",
+                "SetIsVisible_Consolebar_BaseGame",
+                "ConsoleElementsFadeOut",
+                "ConsoleElementsFadeIn"
+            ],
+            "children": [
+                {
+                    "name": "Mobile_ConsoleBar_Left",
+                    "description": "Name used by consoleBarDistributor",
+                    "prefab": "Mobile_ConsoleBar_Left"
+                },
+                {
+                    "name": "Mobile_ConsoleBar_Center",
+                    "description": "Name used by consoleBarDistributor",
+                    "prefab": "Mobile_ConsoleBar_Center"
+                },
+                {
+                    "name": "Mobile_ConsoleBar_Right",
+                    "description": "Name used by consoleBarDistributor",
+                    "prefab": "Mobile_ConsoleBar_Right"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_ConsoleBar_Left",
+        "prefab": "ConsoleBar_Left",
+        "definition": {
+            "behaviors": [
+                "ConsoleElementsFadeOut",
+                "ConsoleElementsFadeIn"
+            ],
+            "children": [
+                {
+                    "prefab": "ConsoleSpinButton_LeftHand_Panel"
+                },
+                {
+                    "prefab": "Mobile_Menu_Spacer"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_ConsoleBar_Center",
+        "prefab": "Console_Flow_Container",
+        "definition": {
+            "layout": {
+                "layoutMode": "none",
+                "horizontalOrigin": "center"
+            },
+            "behaviors": [
+                "ConsoleElementsFadeOut",
+                "ConsoleElementsFadeIn"
+            ],
+            "children": [
+                {
+                    "prefab": "ConsoleSpinButton_LeftHand_Panel_Center"
+                },
+                {
+                    "prefab": "Console_Credits"
+                },
+                {
+                    "prefab": "Mobile_Console_Bet_Demo_Container"
+                },
+                {
+                    "prefab": "Console_Bet_FreeGames"
+                },
+                {
+                    "prefab": "Mobile_Console_FreeGames_Landscape"
+                },
+                {
+                    "prefab": "Console_Win"
+                },
+                {
+                    "prefab": "ConsoleSpinButton_RightHand_Panel_Center"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_ConsoleBar_Right",
+        "prefab": "Console_Flow_Container",
+        "definition": {
+            "layout": {
+                "horizontalOrigin": "right"
+            },
+            "behaviors": [
+                "ConsoleElementsFadeOut",
+                "ConsoleElementsFadeIn"
+            ],
+            "children": [
+                {
+                    "name": "Console_Quick_Spin_Button",
+                    "prefab": "Console_Quick_Spin_Button",
+                    "description": "Toggles on and off quick spin.  Name used by automation.",
+                    "size": {
+                        "width": 52,
+                        "height": 66
+                    },
+                    "margin": {
+                        "top": 0,
+                        "right": 16,
+                        "bottom": 0,
+                        "left": 16
+                    }
+                },
+                {
+                    "name": "Console_Sounds_Button",
+                    "prefab": "Console_Sounds_Button",
+                    "description": "Toggles on and off sound.  Name used by automation.",
+                    "size": {
+                        "width": 52,
+                        "height": 66
+                    },
+                    "margin": {
+                        "top": 0,
+                        "right": 16,
+                        "bottom": 0,
+                        "left": 16
+                    }
+                },
+                {
+                    "prefab": "ConsoleSpinButton_RightHand_Panel"
+                }
+            ]
+        }
+    }
+]

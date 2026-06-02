@@ -1,0 +1,293 @@
+LavaSplashAnim.png
+size: 1804, 2035
+format: png8
+filter: Linear, Linear
+repeat: none
+JackpotSplash_00
+  rotate: false
+  xy: 1, 1
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_01
+  rotate: false
+  xy: 452, 1
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_02
+  rotate: false
+  xy: 903, 1
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_03
+  rotate: false
+  xy: 1354, 1
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_04
+  rotate: false
+  xy: 1, 186
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_05
+  rotate: false
+  xy: 452, 186
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_06
+  rotate: false
+  xy: 903, 186
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_07
+  rotate: false
+  xy: 1354, 186
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_08
+  rotate: false
+  xy: 1, 371
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_09
+  rotate: false
+  xy: 452, 371
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_10
+  rotate: false
+  xy: 903, 371
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_11
+  rotate: false
+  xy: 1354, 371
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_12
+  rotate: false
+  xy: 1, 556
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_13
+  rotate: false
+  xy: 1, 741
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_14
+  rotate: false
+  xy: 1, 926
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_15
+  rotate: false
+  xy: 1, 1111
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_16
+  rotate: false
+  xy: 1, 1296
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_17
+  rotate: false
+  xy: 1, 1481
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_18
+  rotate: false
+  xy: 1, 1666
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_19
+  rotate: false
+  xy: 1, 1851
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_20
+  rotate: false
+  xy: 452, 556
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_21
+  rotate: false
+  xy: 903, 556
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_22
+  rotate: false
+  xy: 1354, 556
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_23
+  rotate: false
+  xy: 452, 741
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_24
+  rotate: false
+  xy: 903, 741
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_25
+  rotate: false
+  xy: 1354, 741
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_26
+  rotate: false
+  xy: 452, 926
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_27
+  rotate: false
+  xy: 903, 926
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_28
+  rotate: false
+  xy: 1354, 926
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_29
+  rotate: false
+  xy: 452, 1111
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_30
+  rotate: false
+  xy: 452, 1296
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_31
+  rotate: false
+  xy: 452, 1481
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_32
+  rotate: false
+  xy: 452, 1666
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_33
+  rotate: false
+  xy: 452, 1851
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_34
+  rotate: false
+  xy: 903, 1111
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_35
+  rotate: false
+  xy: 1354, 1111
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_36
+  rotate: false
+  xy: 903, 1296
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_37
+  rotate: false
+  xy: 1354, 1296
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_38
+  rotate: false
+  xy: 903, 1481
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_39
+  rotate: false
+  xy: 903, 1666
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+JackpotSplash_40
+  rotate: false
+  xy: 903, 1851
+  size: 449, 183
+  orig: 449, 183
+  offset: 0, 0
+  index: -1
+

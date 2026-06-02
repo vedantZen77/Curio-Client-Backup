@@ -1,0 +1,28 @@
+[
+    {
+        "name": "megawaysDisplayExternalContainer",
+        "definition": {
+            "transform": {
+                "position": {
+                    "y": -375
+                }
+            },
+            "children": [
+                {
+                    "prefab": "megawaysDisplayContainer",
+                    "description": "Mega ways Display"
+                }
+            ]
+        }
+    },
+    {
+        // Megaways Version
+        "name": "megawaysDisplayContainer",
+        "definition": {
+            "components": [
+                "megawaysDisplayTitle",
+                "megawaysDisplayValue"
+            ]
+        }
+    }
+]

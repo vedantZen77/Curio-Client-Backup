@@ -1,0 +1,296 @@
+[
+    {
+        "name": "Panel_Backing",
+        "template": "centeredSprite",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 80,
+                    "y": 25
+                }
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "assetName": "Panel_Backing.png"
+                },
+                "mobile": {
+                    // NOT needed for gameburger mobile, but still needs to be stubbed out
+                    "assetName": "Btn_FreeGames_Over.png",
+                    "isVisible": false
+                }
+            }
+        }
+    },
+    {
+        "name": "Panel_Backing_Bet",
+        "template": "Panel_Backing",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 115,
+                    "y": 28
+                }
+            }
+        }
+    },
+    {
+        "name": "Panel_Backing_Bet_Feature",
+        "template": "Panel_Backing",
+        "description": "These variants of the Backing graphic are used because of various additional offsets that are added to the bet objects.",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 80,
+                    "y": 30
+                }
+            }
+        }
+    },
+    {
+        "name": "Round_Background_Mobile",
+        "override": "merge",
+        "deviceOverrides": {
+            "desktop": {
+                "assetName": "Panel_FreeGames.png",
+                "top": 0,
+                "right": 10,
+                "bottom": 0,
+                "left": 10
+            },
+            "mobile": {
+                "assetName": "Btn_FreeGames.png",
+                "top": 13,
+                "right": 14,
+                "bottom": 13,
+                "left": 13
+            }
+        }
+    },
+    {
+        "name": "Round_Background_Over_Mobile",
+        "override": "merge",
+        "deviceOverrides": {
+            "desktop": {
+                "assetName": "Panel_FreeGames.png",
+                "top": 0,
+                "right": 2,
+                "bottom": 0,
+                "left": 12
+            },
+            "mobile": {
+                "assetName": "Btn_FreeGames.png",
+                "top": 13,
+                "right": 13,
+                "bottom": 12,
+                "left": 13
+            }
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Menu",
+        "template": "Console_Menu_Item_Home_Selected",
+        "definition": {
+            "assetName": "Btn_Menu_Back.png"
+        }
+    },
+    {
+        "name": "Btn_Butterfly_Shadow",
+        "template": "centeredSprite",
+        "definition": {
+            "assetName": "Btn_Butterfly_Fade.png"
+        }
+    },
+    {
+        "name": "Btn_Butterfly_Shadow_Rotated",
+        "template": "centeredSprite",
+        "definition": {
+            "assetName": "Btn_Butterfly_Fade.png",
+            "transform": {
+                "rotation": {
+                    "z": -90
+                }
+            }
+        }
+    },
+    {
+        "name": "Btn_Butterfly_Active",
+        "override": "merge",
+        "assetName": "Btn_Butterfly_Active.png",
+        "transform": {
+            "position": {
+                "x": 50,
+                "y": 22
+            }
+        }
+    },
+    {
+        "name": "Btn_Butterfly_Active_Over",
+        "override": "merge",
+        "assetName": "Btn_Butterfly_Active_Over.png",
+        "transform": {
+            "position": {
+                "x": 50,
+                "y": 22
+            }
+        }
+    },
+    {
+        "name": "Btn_Butterfly_Active_Down",
+        "override": "merge",
+        "assetName": "Btn_Butterfly_Active.png",
+        "transform": {
+            "position": {
+                "x": 50,
+                "y": 22
+            }
+        }
+    },
+    {
+        "name": "Btn_ButterflyMirrored_Active",
+        "override": "merge",
+        "assetName": "Btn_Butterfly_Active.png",
+        "transform": {
+            "scale": {
+                "x": 1
+            },
+            "position": {
+                "x": 45,
+                "y": 22
+            },
+            "rotation": {
+                "z": 180
+            }
+        }
+    },
+    {
+        "name": "Btn_Butterfly_Active_Mobile",
+        "override": "merge",
+        "assetName": "Btn_Butterfly_Active.png",
+        "anchor": {
+            "x": 0.5,
+            "y": 0.5
+        },
+        "transform": {
+            "position": {
+                "x": 49,
+                "y": 33
+            },
+            "rotation": {
+                "z": 0
+            }
+        }
+    },
+    {
+        "name": "Btn_Butterfly_Active_Mobile_Mirror",
+        "template": "Btn_Butterfly_Active_Mobile",
+        "definition": {
+            "assetName": "Btn_Butterfly_Active.png",
+            "transform": {
+                "anchor": {
+                    "x": 0.5,
+                    "y": 0.5
+                },
+                "position": {
+                    "x": 49,
+                    "y": 33
+                }
+            }
+        }
+    },
+    {
+        "name": "Btn_Butterfly_Active_Mobile_Rotated",
+        "override": "merge",
+        "assetName": "Btn_Butterfly_Active.png",
+        "transform": {
+            "position": {
+                "x": 33,
+                "y": 40
+            },
+            "rotation": {
+                "z": 90
+            }
+        }
+    },
+    {
+        "name": "Btn_Butterfly_Active_Mobile_Rotated_Mirror",
+        "template": "Btn_Butterfly_Active_Mobile_Rotated",
+        "definition": {
+            "assetName": "Btn_Butterfly_Active.png",
+            "transform": {
+                "position": {
+                    "x": 33,
+                    "y": 60
+                },
+                "rotation": {
+                    "z": 90
+                }
+            }
+        }
+    },
+    {
+        "name": "Btn_ButterflyMirrored_Over",
+        "override": "merge",
+        "assetName": "Btn_Butterfly_Active_Over.png",
+        "transform": {
+            "scale": {
+                "x": 1
+            },
+            "position": {
+                "x": 45,
+                "y": 22
+            },
+            "rotation": {
+                "z": 180
+            }
+        }
+    },
+    {
+        "name": "Btn_ButterflyMirrored_Down",
+        "override": "merge",
+        "assetName": "Btn_Butterfly_Active.png",
+        "transform": {
+            "scale": {
+                "x": 1
+            },
+            "position": {
+                "x": 50,
+                "y": 22
+            },
+            "rotation": {
+                "z": 180
+            }
+        }
+    },
+    {
+        "name": "Console_Background_Landscape_Mobile",
+        "type": "nineSlicePlane",
+        "definition": {
+            "assetName": "Mobile_Console_Landscape_Bar.png",
+            "top": 0,
+            "right": 205,
+            "bottom": 0,
+            "left": 205
+        }
+    },
+    {
+        "name": "Console_Background_Portrait_Mobile",
+        "type": "nineSlicePlane",
+        "definition": {
+            "assetName": "Mobile_Console_Portrait_Bar.png",
+            "top": 0,
+            "right": 100,
+            "bottom": 0,
+            "left": 100
+        }
+    },
+    {
+        "name": "Console_Background",
+        "override": "merge",
+        "alpha": 0
+    },
+    {
+        "name": "Panel_InfoBar_Background",
+        "override": "merge",
+        "alpha": 0
+    }
+]

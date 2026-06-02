@@ -1,0 +1,26 @@
+<font>
+	<info face="JP_Tier0" size="215" />
+	<common lineHeight="215" pages="1" scaleH="512" scaleW="1024" />
+	<pages>
+		<page file="JP_Tier0.png" id="0" />
+	</pages>
+	<chars count="15">
+		<char chnl="0" height="180" id="48" letter="0" page="0" width="116" x="0" xadvance="95" xoffset="1" y="20" yoffset="0" />
+		<char chnl="0" height="177" id="49" letter="1" page="0" width="116" x="116" xadvance="95" xoffset="10" y="20" yoffset="3" />
+		<char chnl="0" height="180" id="50" letter="2" page="0" width="116" x="232" xadvance="95" xoffset="1" y="20" yoffset="0" />
+		<char chnl="0" height="180" id="51" letter="3" page="0" width="116" x="348" xadvance="95" xoffset="1" y="20" yoffset="0" />
+		<char chnl="0" height="180" id="52" letter="4" page="0" width="116" x="464" xadvance="95" xoffset="0" y="20" yoffset="0" />
+		<char chnl="0" height="178" id="53" letter="5" page="0" width="116" x="580" xadvance="95" xoffset="1" y="20" yoffset="2" />
+		<char chnl="0" height="180" id="54" letter="6" page="0" width="116" x="696" xadvance="95" xoffset="1" y="20" yoffset="0" />
+		<char chnl="0" height="180" id="55" letter="7" page="0" width="116" x="812" xadvance="95" xoffset="0" y="20" yoffset="0" />
+		<char chnl="0" height="180" id="56" letter="8" page="0" width="116" x="0" xadvance="95" xoffset="1" y="201" yoffset="0" />
+		<char chnl="0" height="180" id="57" letter="9" page="0" width="116" x="116" xadvance="95" xoffset="1" y="201" yoffset="0" />
+		<char chnl="0" height="98" id="46" letter="." page="0" width="66" x="232" xadvance="40" xoffset="-3" y="201" yoffset="82" />
+		<char chnl="0" height="98" id="44" letter="," page="0" width="66" x="297" xadvance="40" xoffset="-3" y="201" yoffset="82" />
+		<char chnl="0" height="180" id="39" letter="'" page="0" width="66" x="363" xadvance="40" xoffset="0" y="201" yoffset="0" />
+		<char chnl="0" height="180" id="32" letter=" " page="0" width="0" x="0" xadvance="40" xoffset="0" y="161" yoffset="0" />
+		<char chnl="0" height="180" id="9" letter=" " page="0" width="0" x="0" xadvance="40" xoffset="0" y="161" yoffset="0" />
+	</chars>
+	<kernings count="0">
+	</kernings>
+</font>

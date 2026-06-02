@@ -1,0 +1,61 @@
+[
+    {
+        "name": "Console_Dialog",
+        "description": "Base dialog for other dialog prefabs.",
+        "definition": {
+            "type": "uiPanel",
+            "isVisible": false,
+            "interactive": true,
+            "displayComponents": {
+                "enabled": "Dialog_Background"
+            },
+            "size": {
+                "width": 550,
+                "height": 200
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 365,
+                            "y": 260
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        }
+                    }
+                },
+                "mobile": {
+                    "displayComponents": {
+                        "enabled": "Panel_Popup"
+                    },
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 90,
+                                "y": 100
+                            },
+                            "scale": {
+                                "x": 2.0,
+                                "y": 2.0
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "scale": {
+                                "x": 2.0,
+                                "y": 2.0
+                            },
+                            "position": {
+                                "x": 90,
+                                "y": 100
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

@@ -1,0 +1,108 @@
+[
+    {
+        "name": "Mobile_ConsoleBar_MenuContainer",
+        "description": "The bar elements that show while in base game, a child of Mobile_ConsoleBar_GameScreens.",
+        "type": "uiPanel",
+        "interactive": true,
+        "definition": {
+            "isVisible": true,
+            "invalidateParent": false,
+            "size": {
+                "width": 1280
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "height": 90
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "height": 66
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "consoleBarDistributor"
+            ],
+            "children": [
+                {
+                    "name": "Mobile_ConsoleBar_Left",
+                    "prefab": "ConsoleBar_Left",
+                    "description": "Anchor the menu on the left for all active game modes (intro screen has its own menu).",
+                    "children": [
+                        {
+                            "prefab": "ConsoleSpinButton_LeftHand_Panel"
+                        },
+                        {
+                            "prefab": "Mobile_Console_Menu_Buttons_Container"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Console_Menu_Buttons_Container",
+        "prefab": "Console_Container",
+        "interactive": true,
+
+        "definition": {
+            "size": {
+                "width": 52
+            },
+            "margin": {
+                "left": 16,
+                "right": 16
+            },
+            "children": [
+                {
+                    "prefab": "Console_Menu_Show_Button",
+                    "behaviors": [
+                        "consoleButtonTransitionBehavior",
+                        "showConsoleMenuVisibilityOn_Mobile",
+                        "showConsoleMenuVisibilityOff",
+                        "Mobile_Menu_ClickProxy"
+                    ]
+                },
+                {
+                    "prefab": "Console_Menu_Hide_Button",
+                    "behaviors": [
+                        "consoleButtonTransitionBehavior",
+                        "hideConsoleMenuVisibilityOn",
+                        "hideConsoleMenuVisibilityOff_Mobile"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Menu_Spacer",
+        "description": "A spacer to keep content out of the menu button area when using flow for mobile.",
+        "prefab": "Console_Container",
+        "definition": {
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "width": 52,
+                            "height": 90
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "width": 52,
+                            "height": 66
+                        }
+                    }
+                }
+            },
+            "margin": {
+                "left": 16,
+                "right": 16
+            }
+        }
+    }
+]

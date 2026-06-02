@@ -1,0 +1,263 @@
+[
+    {
+        // Hit area for the selection screen buttons - covers entire option card
+        "name": "featureBuySelectionButtonHitArea",
+        "type": "graphics",
+        "definition": {
+            "shapeType": "rectangle",
+            "alpha": 0,
+            // "color": "0x00ff00",
+            "width": 500,
+            "height": 845,
+            "transform": {
+                "position": {
+                    "x": -248,
+                    "y": -411.5
+                }
+            }
+        }
+    },
+    {
+        // Feature buy menu - Selection Template
+        "name": "featureBuyMenu_Selection_Template",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_Btn_FeatureBuy_Menu_Selection.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Btn_FeatureBuy_Menu_Selection.json",
+                    "autoUpdate": true,
+                    "additionalFramesBeforeSecondarySwap": 3
+                }
+            ],
+            "animationId": "Active",
+            "loop": false,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "blendTargets": [
+                {
+                    "fromAnimationName": "Active",
+                    "toAnimationName": "Over",
+                    "duration": 0.25
+                },
+                {
+                    "fromAnimationName": "Over",
+                    "toAnimationName": "Active",
+                    "duration": 0.25
+                }
+            ]
+        }
+    },
+    {
+        // Feature buy menu - Buy Button Selection 0
+        "name": "featureBuyMenu_BuyBtn_0",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_Btn_FeatureBuy_Menu_Nav.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Btn_FeatureBuy_Menu_Nav.json",
+                    "autoUpdate": true,
+                    "switchConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.PurchaseData.IS_PURCHASE_INDEX_AVAILABLE}:0": true,
+                            "${Game.General.Data.IS_FEATURE_BUY_SELECTION0_AVAILABLE}": true
+                        }
+                    }
+                }
+            ],
+            "skin": "Buy",
+            "animationId": "Active",
+            "loop": true,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "transform": {
+                "position": {
+                    "y": 173
+                },
+                "scale": {
+                    "x": 1.4,
+                    "y": 1.25
+                }
+            },
+            "animationAliases": [
+                {
+                    "aliasName": "overAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_OVER"
+                    ],
+                    "animationName": [
+                        "Over"
+                    ]
+                },
+                {
+                    "aliasName": "overOffAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_OVER_OFF"
+                    ],
+                    "animationName": [
+                        "Active"
+                    ]
+                }
+            ],
+            "behaviors": [
+                "changeFeatureBuy_Selection0_Price_Visibility"
+            ]
+        }
+    },
+    {
+        // Feature buy menu - Selection 0
+        "name": "featureBuyMenu_Selection_0",
+        "template": "featureBuyMenu_Selection_Template",
+        "definition": {
+            "skin": "Selection_0"
+        }
+    },
+    {
+        // Feature buy menu - Selection 1
+        "name": "featureBuyMenu_Selection_1",
+        "template": "featureBuyMenu_Selection_Template",
+        "definition": {
+            "skin": "Selection_1"
+        }
+    },
+    {
+        // Feature buy menu - Buy Button Selection 1
+        "name": "featureBuyMenu_BuyBtn_1",
+        "template": "featureBuyMenu_BuyBtn_0",
+        "definition": {
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Btn_FeatureBuy_Menu_Nav.json",
+                    "autoUpdate": true,
+                    "switchConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.PurchaseData.IS_PURCHASE_INDEX_AVAILABLE}:1": true,
+                            "${Game.General.Data.IS_FEATURE_BUY_SELECTION1_AVAILABLE}": true
+                        }
+                    }
+                }
+            ],
+            "behaviors": [
+                "changeFeatureBuy_Selection1_Price_Visibility"
+            ]
+        }
+    },
+    {
+        // Feature buy menu - Selection 2
+        "name": "featureBuyMenu_Selection_2",
+        "template": "featureBuyMenu_Selection_Template",
+        "definition": {
+            "skin": "Selection_2"
+        }
+    },
+    {
+        // Feature buy menu - Buy Button Selection 2
+        "name": "featureBuyMenu_BuyBtn_2",
+        "template": "featureBuyMenu_BuyBtn_0",
+        "definition": {
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Btn_FeatureBuy_Menu_Nav.json",
+                    "autoUpdate": true,
+                    "switchConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.PurchaseData.IS_PURCHASE_INDEX_AVAILABLE}:2": true,
+                            "${Game.General.Data.IS_FEATURE_BUY_SELECTION2_AVAILABLE}": true
+                        }
+                    }
+                }
+            ],
+            "behaviors": [
+                "changeFeatureBuy_Selection2_Price_Visibility"
+            ]
+        }
+    },
+    {
+        // Hit area for the selection screen cancel button
+        "name": "featureBuyCancelButtonHitArea",
+        "type": "graphics",
+        "definition": {
+            "shapeType": "rectangle",
+            "alpha": 0,
+            "color": "0x00ff00",
+            "transform": {
+                "position": {
+                    "x": -108,
+                    "y": -79
+                }
+            },
+            "width": 217,
+            "height": 156
+        }
+    },
+    {
+        // Hit area for the selection screen cancel button
+        "name": "featureBuyConfirmationCancelButtonHitArea",
+        "type": "graphics",
+        "definition": {
+            "shapeType": "rectangle",
+            "alpha": 0,
+            "color": "0x00ff00",
+            "transform": {
+                "position": {
+                    "x": -108,
+                    "y": -79
+                }
+            },
+            "width": 217,
+            "height": 156
+        }
+    },
+    {
+        // Feature buy menu - Cancel button
+        "name": "featureBuyMenu_CancelButton",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_Btn_FeatureBuy_Menu_Nav.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Btn_FeatureBuy_Menu_Nav.json",
+                    "autoUpdate": true
+                }
+            ],
+            "skin": "Cancel",
+            "animationId": "Active",
+            "loop": true,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "animationAliases": [
+                {
+                    "aliasName": "overAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_CANCEL_BUTTON_OVER"
+                    ],
+                    "animationName": [
+                        "Over"
+                    ]
+                },
+                {
+                    "aliasName": "overOffAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_CANCEL_BUTTON_OVER_OFF"
+                    ],
+                    "animationName": [
+                        "Active"
+                    ]
+                }
+            ]
+        }
+    }
+]

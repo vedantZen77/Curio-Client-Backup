@@ -1,0 +1,62 @@
+[
+    {
+        "name": "jackpotMeter_Static_Value_Tier_0",
+        "type": "bitmapText",
+        "definition": {
+            "text": "",
+            "font": "45px JP_Tier0",
+            "wordWrap": false,
+            "hAlign": "center",
+            "vAlign": "middle",
+            "clientAreaWidth": 260,
+            "clientAreaHeight": 58,
+            "behaviors": [
+                "GrandAwardTextSetter"
+            ],
+            "creationConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.IS_PROGRESSIVE}": false
+                }
+            }
+        }
+    },
+    {
+        "name": "jackpotMeter_Static_Value_Tier_1",
+        "template": "jackpotMeter_Static_Value_Tier_0",
+        "definition": {
+            "text": "",
+            "font": "32px JP_LowerTiers",
+            "clientAreaWidth": 275,
+            "clientAreaHeight": 45,
+            "behaviors": [
+                "MajorAwardTextSetter"
+            ]
+        }
+    },
+    {
+        "name": "jackpotMeter_Static_Value_Tier_2",
+        "template": "jackpotMeter_Static_Value_Tier_0",
+        "definition": {
+            "text": "",
+            "font": "32px JP_LowerTiers",
+            "clientAreaWidth": 275,
+            "clientAreaHeight": 45,
+            "behaviors": [
+                "MinorAwardTextSetter"
+            ]
+        }
+    },
+    {
+        "name": "jackpotMeter_Static_Value_Tier_3",
+        "template": "jackpotMeter_Static_Value_Tier_0",
+        "definition": {
+            "text": "",
+            "font": "32px JP_LowerTiers",
+            "clientAreaWidth": 275,
+            "clientAreaHeight": 45,
+            "behaviors": [
+                "MiniAwardTextSetter"
+            ]
+        }
+    }
+]

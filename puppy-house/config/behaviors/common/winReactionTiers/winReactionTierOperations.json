@@ -1,0 +1,45 @@
+[
+    {
+        "name": "baseModifyBasedOnWinReactionTier",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_0",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_0"
+                    ],
+                    "properties": {}
+                },
+                {
+                    "messages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_1",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_1"
+                    ],
+                    "properties": {}
+                },
+                {
+                    "messages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_2",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_2"
+                    ],
+                    "properties": {}
+                },
+                {
+                    "messages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_3",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_3"
+                    ],
+                    "properties": {}
+                },
+                {
+                    "messages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_4",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_4"
+                    ],
+                    "properties": {}
+                }
+            ]
+        }
+    }
+]

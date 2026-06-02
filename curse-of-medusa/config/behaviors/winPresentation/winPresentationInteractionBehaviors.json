@@ -1,0 +1,68 @@
+[
+    {
+        "name": "winPresentationTapped",
+        "type": "inputEvent",
+        "definition": {
+            "eventTypes": [
+                "tap"
+            ],
+            "triggeredBehaviors": [
+                "postWinPresentationTapped"
+            ]
+        }
+    },
+    {
+        "name": "winPresentationClicked",
+        "type": "inputEvent",
+        "definition": {
+            "eventTypes": [
+                "click"
+            ],
+            "triggeredBehaviors": [
+                "postWinPresentationClicked"
+            ]
+        }
+    },
+    {
+        "name": "postWinPresentationTapped",
+        "type": "messagePost",
+        "definition": {
+            "postType": "postPriority",
+            "code": "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_USER_INTERRUPT}",
+            "parcel": "Tap"
+        }
+    },
+    {
+        "name": "postWinPresentationClicked",
+        "type": "messagePost",
+        "definition": {
+            "postType": "postPriority",
+            "code": "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_USER_INTERRUPT}",
+            "parcel": "Click"
+        }
+    },
+    {
+        "name": "winPresentationScrimVisibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_SCRIM_INACTIVE}"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_SCRIM_ACTIVE}"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    }
+]

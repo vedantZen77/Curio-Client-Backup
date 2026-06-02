@@ -1,0 +1,54 @@
+[
+    {
+        "name": "medusaSpriteComponentGlow1",
+        "type": "sprite",
+        "description": "In-game logo glow sprite - left eye",
+        "definition": {
+            "assetName": "Game_Logo_Glow.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "scale": {
+                    "x": 0.2,
+                    "y": 0.2
+                }
+            },
+            "alpha": 0,
+            "isVisible": false,
+            "blendMode": "add",
+            "behaviors": [
+                "medusaEyeSpriteGlow",
+                "medusaEyeGlow_Pulse",
+                "medusaEyeSummaryController"
+            ]
+        }
+    },
+    {
+        "name": "medusaSpriteComponentGlow2",
+        "type": "sprite",
+        "description": "In-game logo glow sprite - right eye",
+        "definition": {
+            "assetName": "Game_Logo_Glow.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "scale": {
+                    "x": 0.2,
+                    "y": 0.2
+                }
+            },
+            "alpha": 0,
+            "isVisible": false,
+            "blendMode": "add",
+            "behaviors": [
+                "medusaEyeSpriteGlow",
+                "medusaEyeGlow_Pulse",
+                "medusaEyeSummaryController"
+            ]
+        }
+    }
+]

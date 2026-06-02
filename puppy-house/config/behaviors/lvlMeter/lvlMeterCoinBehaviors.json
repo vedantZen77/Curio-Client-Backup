@@ -1,0 +1,395 @@
+[
+    {
+        "name": "coinSlot1Proxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_ACTIVATE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 1
+                }
+            },
+            "sequenceName": "activateCoinSequence",
+            //"skinName": "Active" Behavior is compatible with this uncomment it when neededa
+        }
+    },
+    {
+        "name": "coinSlot1DisableProxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_DISABLE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 1
+                }
+            },
+            "sequenceName": "deactivateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot2Proxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_ACTIVATE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 2
+                }
+            },
+            "sequenceName": "activateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot2DisableProxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_DISABLE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 2
+                }
+            },
+            "sequenceName": "deactivateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot3Proxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_ACTIVATE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 3
+                }
+            },
+            "sequenceName": "activateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot3DisableProxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_DISABLE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 3
+                }
+            },
+            "sequenceName": "deactivateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot4Proxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_ACTIVATE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 4
+                }
+            },
+            "sequenceName": "activateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot4DisableProxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_DISABLE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 4
+                }
+            },
+            "sequenceName": "deactivateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot5Proxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_ACTIVATE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 5
+                }
+            },
+            "sequenceName": "activateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot5DisableProxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_DISABLE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 5
+                }
+            },
+            "sequenceName": "deactivateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot6Proxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_ACTIVATE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 6
+                }
+            },
+            "sequenceName": "activateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot6DisableProxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_DISABLE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 6
+                }
+            },
+            "sequenceName": "deactivateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot7Proxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_ACTIVATE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 7
+                }
+            },
+            "sequenceName": "activateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot7DisableProxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_DISABLE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 7
+                }
+            },
+            "sequenceName": "deactivateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot8Proxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_ACTIVATE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 8
+                }
+            },
+            "sequenceName": "activateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot8DisableProxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_DISABLE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 8
+                }
+            },
+            "sequenceName": "deactivateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot9Proxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_ACTIVATE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 9
+                }
+            },
+            "sequenceName": "activateCoinSequence"
+        }
+    },
+    {
+        "name": "coinSlot9DisableProxy",
+        "type": "playSpineSequenceOnMessage",
+        "definition": {
+            "messages": [
+                "Config.LevelMeter.Operations.DO_DISABLE_COIN"
+            ],
+            "conditions": {
+                "context": {
+                    "slotIndex": 9
+                }
+            },
+            "sequenceName": "deactivateCoinSequence"
+        }
+    },
+    {
+        "name": "setCoinSlot3TextOnMessage",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.LevelMeter.Operations.UPDATE_COIN_TEXT"
+                    ],
+                    "conditions": {
+                        "parcel": {
+                            "slotIndex": 3
+                        }
+                    },
+                    "properties": {
+                        // Removed runtime template interpolation to avoid preload parsing errors
+                    },
+                    "getPropertiesFromParcel": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "setCoinSlot6TextOnMessage",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.LevelMeter.Operations.UPDATE_COIN_TEXT"
+                    ],
+                    "conditions": {
+                        "parcel": {
+                            "slotIndex": 6
+                        }
+                    },
+                    "properties": {},
+                    "getPropertiesFromParcel": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "setCoinSlot9TextOnMessage",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.LevelMeter.Operations.UPDATE_COIN_TEXT"
+                    ],
+                    "conditions": {
+                        "parcel": {
+                            "slotIndex": 9
+                        }
+                    },
+                    "properties": {},
+                    "getPropertiesFromParcel": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "setCoinSlot3SpinsTextOnMessage",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.LevelMeter.Operations.UPDATE_COIN_SPINS_TEXT"
+                    ],
+                    "conditions": {
+                        "parcel": {
+                            "slotIndex": 3
+                        }
+                    },
+                    "properties": {},
+                    "getPropertiesFromParcel": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "setCoinSlot6SpinsTextOnMessage",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.LevelMeter.Operations.UPDATE_COIN_SPINS_TEXT"
+                    ],
+                    "conditions": {
+                        "parcel": {
+                            "slotIndex": 6
+                        }
+                    },
+                    "properties": {},
+                    "getPropertiesFromParcel": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "setCoinSlot9SpinsTextOnMessage",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.LevelMeter.Operations.UPDATE_COIN_SPINS_TEXT"
+                    ],
+                    "conditions": {
+                        "parcel": {
+                            "slotIndex": 9
+                        }
+                    },
+                    "properties": {},
+                    "getPropertiesFromParcel": true
+                }
+            ]
+        }
+    }
+]

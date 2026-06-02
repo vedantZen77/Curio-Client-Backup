@@ -1,0 +1,1177 @@
+[
+    {
+        "name": "retriggerTimeline",
+        "type": "messageTimeline",
+        "definition": {
+            "startMessages": [
+                "${Game.Transition.Operations.DO_FREE_SPINS_RETRIGGER}"
+            ],
+            "stopMessages": [
+                "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}"
+            ],
+            "restartOnStartMessage": true,
+            "maximumLoops": 1,
+            "timeline": [
+                {
+                    "time": 2,
+                    "messages": [
+                        {
+                            "code": "Config.Transition.Operations.TWEEN_OUT_RETRIGGER_VALUE",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 2.25,
+                    "messages": [
+                        {
+                            "code": "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "retriggerInterruptTimeline",
+        "type": "messageTimeline",
+        "definition": {
+            "startMessages": [
+                "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}"
+            ],
+            "stopMessages": [],
+            "restartOnStartMessage": false,
+            "maximumLoops": 1,
+            "timeline": [
+                {
+                    "time": 0,
+                    "messages": [
+                        {
+                            "code": "Config.Transition.Operations.TWEEN_OUT_RETRIGGER_VALUE",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 0.3,
+                    "messages": [
+                        {
+                            "code": "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "cascadeRetriggerLandTimeline",
+        "type": "messageTimeline",
+        "definition": {
+            "startMessages": [
+                "${Game.Anticipation.Notifications.ON_BONUS_REEL_CASCADE_ANTICIPATION_HIT}"
+            ],
+            "stopMessages": [],
+            "restartOnStartMessage": true,
+            "maximumLoops": 1,
+            "timeline": [
+                {
+                    "time": 0.3,
+                    "messages": [
+                        {
+                            "code": "Config.Anticipation.Operations.DO_CASCADE_RETRIGGER_IMPACT",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "setRetriggerTextOnMessage",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_SET_RETRIGGER_TEXT}"
+                    ],
+                    "getPropertiesFromParcel": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "showDuringRetrigger",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_FREE_SPINS_RETRIGGER}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "alpha": 1.0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Transition.Operations.TWEEN_OUT_RETRIGGER_VALUE"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "ease_in_exponential",
+                            "duration": 0.3,
+                            "to": {
+                                "alpha": 0.0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "retriggerMeterGlowhandler",
+        "description": "Smaller glow that highlights the countup",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.FreeSpin.Operations.DO_PULSE_TOTAL_SPINS_METER}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "alpha": 1.0
+                            }
+                        },
+                        {
+                            "messagesOnComplete": [
+                                "fadeOutGlowTrigger"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "fadeOutGlowTrigger"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "delay": 0.10,
+                            "duration": 0.1,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "retriggerGlowhandler",
+        "description": "Smaller glow that highlights the countup",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_FREE_SPINS_RETRIGGER}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "alpha": 1.0
+                            },
+                            "messagesOnComplete": [
+                                "glowFadeOut"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "glowFadeOut"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "delay": 0.10,
+                            "duration": 0.1,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "reparentRetriggerValueToUpperLayer",
+        "type": "changeParentingOnMessage",
+        "definition": {
+            "entries": [
+                {
+                    "triggerMessages": [
+                        "${Game.Transition.Operations.DO_FREE_SPINS_RETRIGGER}"
+                    ],
+                    "parent": "slidingContainerUpper",
+                    "index": 1000
+                },
+                {
+                    "triggerMessages": [
+                        "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}",
+                        "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}"
+                    ],
+                    "parent": "winPresentationContainer"
+                }
+            ]
+        }
+    },
+    {
+        "name": "reparentRetriggerBubbleToUpperLayer",
+        "type": "changeParentingOnMessage",
+        "definition": {
+            "entries": [
+                {
+                    "triggerMessages": [
+                        "${Game.Transition.Operations.DO_FREE_SPINS_RETRIGGER}"
+                    ],
+                    "parent": "slidingContainerUpper",
+                    "index": 997
+                },
+                {
+                    "triggerMessages": [
+                        "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}",
+                        "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}"
+                    ],
+                    "parent": "winPresentationContainer"
+                }
+            ]
+        }
+    },
+    {
+        "name": "tweenRetriggerOnMessage",
+        "template": "showDuringRetrigger",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "tweens": [
+                        {
+                            "delay": 0.25,
+                            "messagesOnComplete": [
+                                {
+                                    "code": "Config.Transition.Operations.PLAY_RETRIGGER_HIT_EFFECTS",
+                                    "postType": "postPriority"
+                                }
+                            ],
+                            "from": {
+                                "transform.scale.x": 2.5,
+                                "transform.scale.y": 2.5,
+                                "transform.position.x": 692,
+                                "transform.position.y": 372
+                            },
+                            "to": {
+                                "transform.scale.x": 0.8,
+                                "transform.scale.y": 0.8,
+                                "transform.position.x": 692,
+                                "transform.position.y": 372
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "from": {
+                                            "transform.scale.x": 2.5,
+                                            "transform.scale.y": 2.5,
+                                            "transform.position.x": 736,
+                                            "transform.position.y": 353
+                                        },
+                                        "to": {
+                                            "transform.scale.x": 0.8,
+                                            "transform.scale.y": 0.8,
+                                            "transform.position.x": 736,
+                                            "transform.position.y": 353
+                                        }
+                                    },
+                                    "portrait": {
+                                        "from": {
+                                            "transform.scale.x": 2.5,
+                                            "transform.scale.y": 2.5,
+                                            "transform.position.x": 351,
+                                            "transform.position.y": 489
+                                        },
+                                        "to": {
+                                            "transform.scale.x": 0.8,
+                                            "transform.scale.y": 0.8,
+                                            "transform.position.x": 351,
+                                            "transform.position.y": 489
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "tweens": [
+                        {},
+                        {
+                            "messagesOnComplete": [
+                                "${Game.FreeSpin.Operations.DO_PULSE_TOTAL_SPINS_METER}"
+                            ],
+                            "ease": "linear",
+                            "duration": 0.3,
+                            "to": {
+                                "transform.scale.x": 0.1,
+                                "transform.scale.y": 0.1,
+                                "transform.position.x": 34,
+                                "transform.position.y": 563
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "to": {
+                                            "transform.scale.x": 0.1,
+                                            "transform.scale.y": 0.1,
+                                            "transform.position.x": 121,
+                                            "transform.position.y": 542
+                                        }
+                                    },
+                                    "portrait": {
+                                        "to": {
+                                            "transform.scale.x": 0.1,
+                                            "transform.scale.y": 0.1,
+                                            "transform.position.x": 112,
+                                            "transform.position.y": 1051
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "retriggerShake",
+        "template": "baseShake",
+        "definition": {
+            "messages": {
+                "subscribe": {
+                    "start": [
+                        "Config.Transition.Operations.PLAY_RETRIGGER_HIT_EFFECTS",
+                        "Config.Anticipation.Operations.DO_CASCADE_RETRIGGER_IMPACT",
+                        "SPINE_EVENT:15X",
+                        "SPINE_EVENT:30X",
+                        "SPINE_EVENT:60X"
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "name": "multiplierTimelineTurbo",
+        "type": "messageTimeline",
+        "definition": {
+            "startMessages": [
+                "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}"
+            ],
+            "stopMessages": [],
+            "restartOnStartMessage": true,
+            "maximumLoops": 1,
+            "startConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.DO_TURBO_SPIN}": true
+                }
+            },
+            "timeline": [
+                {
+                    "time": 1,
+                    "messages": [
+                        {
+                            "code": "${Game.Transition.Notifications.ON_MULTIPLIER_COMPLETE}",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "multiplierTimeline",
+        "type": "messageTimeline",
+        "definition": {
+            "startMessages": [
+                "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}"
+            ],
+            "stopMessages": [],
+            "restartOnStartMessage": true,
+            "maximumLoops": 1,
+            "startConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.DO_TURBO_SPIN}": false,
+                    "${Game.General.Data.FORCED_TURBO_ACTIVE}": false
+                }
+            },
+            "timeline": [
+                {
+                    "time": 1.5,
+                    "messages": [
+                        {
+                            "code": "Config.Transition.Operations.TWEEN_OUT_MULTIPLIER_VALUE",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 2,
+                    "messages": [
+                        {
+                            "code": "${Game.Transition.Notifications.ON_MULTIPLIER_COMPLETE}",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "multiplierTimelineForcedTurbo",
+        "type": "messageTimeline",
+        "definition": {
+            "startMessages": [
+                "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}"
+            ],
+            "stopMessages": [],
+            "restartOnStartMessage": true,
+            "maximumLoops": 1,
+            "startConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.FORCED_TURBO_ACTIVE}": true
+                }
+            },
+            "timeline": [
+                {
+                    "time": 1,
+                    "messages": [
+                        {
+                            "code": "${Game.Transition.Notifications.ON_MULTIPLIER_COMPLETE}",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "showDuringWinMultiplier",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "alpha": 1.0,
+                                "isVisible": true
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Notifications.ON_MULTIPLIER_COMPLETE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "ease_in_exponential",
+                            "duration": 0.3,
+                            "to": {
+                                "alpha": 0.0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "tweenWinMultiplierOnMessage",
+        "template": "showDuringWinMultiplier",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "delay": 0.1,
+                            "ease": "ease_out_back",
+                            "duration": 0.1,
+                            "from": {
+                                "transform.scale.x": 2.5,
+                                "transform.scale.y": 2.5,
+                                "transform.position.x": 0,
+                                "transform.position.y": 0
+                            },
+                            "to": {
+                                "transform.scale.x": 1,
+                                "transform.scale.y": 1,
+                                "transform.position.x": 0,
+                                "transform.position.y": -70
+                            },
+                            "startConditions": {
+                                "dataKeys": {
+                                    "${Zen.Slots.GameData.DO_TURBO_SPIN}": false,
+                                    "${Game.General.Data.FORCED_TURBO_ACTIVE}": false
+                                }
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "from": {
+                                            "transform.scale.x": 2.5,
+                                            "transform.scale.y": 2.5,
+                                            "transform.position.x": 0,
+                                            "transform.position.y": 0
+                                        },
+                                        "to": {
+                                            "transform.scale.x": 0.8,
+                                            "transform.scale.y": 0.8,
+                                            "transform.position.x": 1005,
+                                            "transform.position.y": 240.5
+                                        }
+                                    },
+                                    "portrait": {
+                                        "from": {
+                                            "transform.scale.x": 2.5,
+                                            "transform.scale.y": 2.5,
+                                            "transform.position.x": 0,
+                                            "transform.position.y": 0
+                                        },
+                                        "to": {
+                                            "transform.scale.x": 0.6,
+                                            "transform.scale.y": 0.6,
+                                            "transform.position.x": 623,
+                                            "transform.position.y": 406
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "delay": 0.05,
+                            "ease": "ease_out_back",
+                            "duration": 0.05,
+                            "from": {
+                                "transform.scale.x": 2.5,
+                                "transform.scale.y": 2.5,
+                                "transform.position.x": 0,
+                                "transform.position.y": 0
+                            },
+                            "to": {
+                                "transform.scale.x": 0.8,
+                                "transform.scale.y": 0.8,
+                                "transform.position.x": 0,
+                                "transform.position.y": -70
+                            },
+                            "startConditions": {
+                                "dataKeys": {
+                                    "${Zen.Slots.GameData.DO_TURBO_SPIN}": true,
+                                    "${Game.General.Data.FORCED_TURBO_ACTIVE}": true
+                                }
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "from": {
+                                            "transform.scale.x": 2.5,
+                                            "transform.scale.y": 2.5,
+                                            "transform.position.x": 1074,
+                                            "transform.position.y": 380
+                                        },
+                                        "to": {
+                                            "transform.scale.x": 0.8,
+                                            "transform.scale.y": 0.8,
+                                            "transform.position.x": 1005,
+                                            "transform.position.y": 240.5
+                                        }
+                                    },
+                                    "portrait": {
+                                        "from": {
+                                            "transform.scale.x": 2.5,
+                                            "transform.scale.y": 2.5,
+                                            "transform.position.x": 658,
+                                            "transform.position.y": 481
+                                        },
+                                        "to": {
+                                            "transform.scale.x": 0.6,
+                                            "transform.scale.y": 0.6,
+                                            "transform.position.x": 623,
+                                            "transform.position.y": 406
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Transition.Operations.TWEEN_OUT_MULTIPLIER_VALUE"
+                        ]
+                    },
+                    "tweens": [
+                        {},
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "transform.scale.x": 0.07,
+                                "transform.scale.y": 0.07,
+                                "transform.position.x": -298,
+                                "transform.position.y": -244
+                            },
+                            "messagesOnComplete": [
+                                "Config.Transition.Operations.SHOW_MULTIPLIER_DISPLAY_VALUE"
+                            ],
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "to": {
+                                            "transform.scale.x": 0.1,
+                                            "transform.scale.y": 0.1,
+                                            "transform.position.x": 745,
+                                            "transform.position.y": 53.5
+                                        }
+                                    },
+                                    "portrait": {
+                                        "to": {
+                                            "transform.scale.x": 0.1,
+                                            "transform.scale.y": 0.1,
+                                            "transform.position.x": 445,
+                                            "transform.position.y": 245
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Transition.Operations.TWEEN_OUT_MULTIPLIER_VALUE"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.FREE_SPINS_STARTED}",
+                                "${Game.GameStates.FREE_SPINS}",
+                                "${Game.GameStates.SUPER_FREE_SPINS_STARTED}",
+                                "${Game.GameStates.SUPER_FREE_SPINS}",
+                                "${Game.GameStates.MAX_FREE_SPINS_STARTED}",
+                                "${Game.GameStates.MAX_FREE_SPINS}"
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {},
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "transform.scale.x": 0.09,
+                                "transform.scale.y": 0.09,
+                                "transform.position.x": -408,
+                                "transform.position.y": -232
+                            },
+                            "messagesOnComplete": [
+                                "Config.Transition.Operations.SHOW_MULTIPLIER_DISPLAY_VALUE"
+                            ],
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "to": {
+                                            "transform.scale.x": 0.1,
+                                            "transform.scale.y": 0.1,
+                                            "transform.position.x": 666,
+                                            "transform.position.y": 50
+                                        }
+                                    },
+                                    "portrait": {
+                                        "to": {
+                                            "transform.scale.x": 0.1,
+                                            "transform.scale.y": 0.1,
+                                            "transform.position.x": 446,
+                                            "transform.position.y": 252.5
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "showMultiplierDisplayValueOnMessage",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Transition.Operations.SHOW_MULTIPLIER_DISPLAY_VALUE"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "messagesOnComplete": [
+                                {
+                                    "code": "Config.Transition.Operations.PLAY_BASE_GAME_MULTIPLIER_HIT",
+                                    "postType": "postPriority"
+                                }
+                            ],
+                            "ease": "linear",
+                            "duration": 0.05,
+                            "to": {
+                                "alpha": 1.0,
+                                "transform.scale.x": 0.6,
+                                "transform.scale.y": 0.6
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Transition.Operations.SHOW_MULTIPLIER_DISPLAY_VALUE"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "delay": 2.5,
+                            "duration": 0.05,
+                            "to": {
+                                "alpha": 0.0,
+                                "transform.scale.x": 0.6,
+                                "transform.scale.y": 0.6
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1.0,
+                                "transform.scale.x": 0.6,
+                                "transform.scale.y": 0.6
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1.0,
+                                "transform.scale.x": 0.6,
+                                "transform.scale.y": 0.6
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Notifications.ON_MULTIPLIER_COMPLETE}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "delay": 1.5,
+                            "duration": 0.3,
+                            "to": {
+                                "alpha": 0.0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Notifications.ON_MULTIPLIER_COMPLETE}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "delay": 1.5,
+                            "duration": 0.3,
+                            "to": {
+                                "alpha": 0.0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "hideWinSummaryDuringMultiplier",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.05,
+                            "to": {
+                                "alpha": 0.0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Zen.Slots.WinPresentationMessage.COUNT_UP_START}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 1.0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "hideWinMultiplierContainerDuringTurbo",
+        "type": "tweenOnMessage",
+        "description": "Hides the winMultiplierValueContainer popup and its scrim during turbo spin and forced turbo mode",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0.0
+                            },
+                            "completeImmediately": true
+                        },
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0.0
+                            },
+                            "target": "blackScrim70",
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0.0
+                            },
+                            "completeImmediately": true
+                        },
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0.0
+                            },
+                            "target": "blackScrim70",
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                            "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                            "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                            "${Zen.Slots.BetMessages.BET_UPDATED}",
+                            "GAME_START_ROUND"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0.0,
+                                "isVisible": false
+                            },
+                            "completeImmediately": true
+                        },
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0.0,
+                                "isVisible": false
+                            },
+                            "target": "blackScrim70",
+                            "completeImmediately": true
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "hideWinMultiplierScrimDuringTurbo",
+        "type": "tweenOnMessage",
+        "description": "Hides the blackScrim70 component in winMultiplierValueContainer during turbo spin and forced turbo mode",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0.0
+                            },
+                            "target": "blackScrim70"
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0.0
+                            },
+                            "target": "blackScrim70"
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": false,
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0.7
+                            },
+                            "target": "blackScrim70"
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Notifications.ON_MULTIPLIER_COMPLETE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0.0
+                            },
+                            "target": "blackScrim70"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "hideWinSummaryDuringRetrigger",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_FREE_SPINS_RETRIGGER}"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "alpha": 1
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "retriggerCompleteForwardToCountup",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}"
+            ],
+            "outputs": [
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_START}"
+            ]
+        }
+    }
+]

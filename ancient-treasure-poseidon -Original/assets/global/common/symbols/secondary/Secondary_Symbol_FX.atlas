@@ -1,0 +1,369 @@
+Secondary_Symbol_FX.jpg
+size: 499, 1014
+format: jpg
+filter: Linear, Linear
+repeat: none
+Bubbles_00
+  rotate: false
+  xy: 2, 2
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Bubbles_01
+  rotate: false
+  xy: 2, 125
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Bubbles_02
+  rotate: false
+  xy: 2, 248
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Bubbles_03
+  rotate: false
+  xy: 2, 371
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Bubbles_04
+  rotate: false
+  xy: 2, 494
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Land_Bubbles_00
+  rotate: false
+  xy: 2, 617
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Land_Bubbles_01
+  rotate: false
+  xy: 2, 676
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Land_Bubbles_02
+  rotate: false
+  xy: 2, 735
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Land_Bubbles_03
+  rotate: false
+  xy: 2, 794
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Land_Bubbles_04
+  rotate: false
+  xy: 2, 853
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Land_Bubbles_05
+  rotate: false
+  xy: 2, 912
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Sym1_Eye_Glow
+  rotate: false
+  xy: 2, 971
+  size: 30, 27
+  orig: 30, 27
+  offset: 0, 0
+  index: -1
+Bubbles_05
+  rotate: false
+  xy: 132, 2
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Bubbles_06
+  rotate: false
+  xy: 132, 125
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Bubbles_07
+  rotate: false
+  xy: 132, 248
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Land_Bubbles_06
+  rotate: false
+  xy: 132, 371
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Land_Bubbles_07
+  rotate: false
+  xy: 132, 430
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Land_Bubbles_08
+  rotate: false
+  xy: 132, 489
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Land_Bubbles_09
+  rotate: false
+  xy: 132, 548
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Bubbles_08
+  rotate: false
+  xy: 262, 2
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Bubbles_09
+  rotate: false
+  xy: 262, 125
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Land_Bubbles_10
+  rotate: false
+  xy: 262, 248
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Land_Bubbles_11
+  rotate: false
+  xy: 262, 307
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_00
+  rotate: false
+  xy: 392, 2
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Sym4_Facets
+  rotate: false
+  xy: 392, 119
+  size: 76, 74
+  orig: 76, 74
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_01
+  rotate: false
+  xy: 432, 2
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Bubbles_10
+  rotate: false
+  xy: 135, 607
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Land_Bubbles_12
+  rotate: false
+  xy: 135, 730
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Land_Bubbles_13
+  rotate: false
+  xy: 135, 789
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Land_Bubbles_14
+  rotate: false
+  xy: 135, 848
+  size: 131, 57
+  orig: 131, 57
+  offset: 0, 0
+  index: -1
+Bubbles_11
+  rotate: false
+  xy: 265, 366
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Bubbles_12
+  rotate: false
+  xy: 265, 489
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Sym2_Facets
+  rotate: false
+  xy: 265, 612
+  size: 91, 60
+  orig: 91, 60
+  offset: 0, 0
+  index: -1
+Bubbles_13
+  rotate: false
+  xy: 268, 674
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Land_Glow
+  rotate: false
+  xy: 358, 612
+  size: 59, 59
+  orig: 59, 59
+  offset: 0, 0
+  index: -1
+Bubbles_14
+  rotate: false
+  xy: 268, 797
+  size: 128, 121
+  orig: 128, 121
+  offset: 0, 0
+  index: -1
+Sym3_Facets
+  rotate: false
+  xy: 135, 907
+  size: 88, 66
+  orig: 88, 66
+  offset: 0, 0
+  index: -1
+Sym11_FS_Glow
+  rotate: false
+  xy: 225, 920
+  size: 82, 67
+  orig: 82, 67
+  offset: 0, 0
+  index: -1
+Glow_Circle
+  rotate: false
+  xy: 309, 920
+  size: 56, 56
+  orig: 56, 56
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_02
+  rotate: false
+  xy: 398, 673
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_03
+  rotate: false
+  xy: 398, 790
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_04
+  rotate: false
+  xy: 395, 195
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_05
+  rotate: false
+  xy: 395, 312
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_06
+  rotate: false
+  xy: 395, 429
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_07
+  rotate: false
+  xy: 419, 546
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_08
+  rotate: false
+  xy: 438, 663
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_09
+  rotate: false
+  xy: 438, 780
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_10
+  rotate: false
+  xy: 438, 897
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_11
+  rotate: false
+  xy: 435, 195
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_12
+  rotate: false
+  xy: 435, 312
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_13
+  rotate: false
+  xy: 435, 429
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_14
+  rotate: false
+  xy: 459, 546
+  size: 38, 115
+  orig: 38, 115
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,76 @@
+Secondary_Reel_Frame.png
+size: 437, 326
+format: png
+filter: Linear, Linear
+repeat: none
+Ways
+  rotate: false
+  xy: 0, 0
+  size: 437, 63
+  orig: 437, 63
+  offset: 0, 0
+  index: -1
+top gold bar
+  rotate: false
+  xy: 0, 63
+  size: 381, 37
+  orig: 381, 37
+  offset: 0, 0
+  index: -1
+topgoldbar
+  rotate: false
+  xy: 0, 63
+  size: 381, 37
+  orig: 381, 37
+  offset: 0, 0
+  index: -1
+BottomBaseReels_Base
+  rotate: false
+  xy: 0, 100
+  size: 356, 27
+  orig: 356, 27
+  offset: 0, 0
+  index: -1
+BaseColumn_Base
+  rotate: false
+  xy: 0, 127
+  size: 125, 169
+  orig: 125, 169
+  offset: 0, 0
+  index: -1
+top gold bar2
+  rotate: false
+  xy: 0, 296
+  size: 262, 30
+  orig: 262, 30
+  offset: 0, 0
+  index: -1
+topgoldbar2
+  rotate: false
+  xy: 0, 296
+  size: 262, 30
+  orig: 262, 30
+  offset: 0, 0
+  index: -1
+Pillar
+  rotate: false
+  xy: 125, 127
+  size: 96, 159
+  orig: 96, 159
+  offset: 0, 0
+  index: -1
+MidColumn_Base
+  rotate: false
+  xy: 221, 127
+  size: 92, 124
+  orig: 92, 124
+  offset: 0, 0
+  index: -1
+TopColumn_Base
+  rotate: false
+  xy: 313, 127
+  size: 101, 183
+  orig: 101, 183
+  offset: 0, 0
+  index: -1
+

@@ -1,0 +1,15 @@
+[
+    {
+        "name": "consoleEscapeDialogStack",
+        "type": "consoleEscapeDialogStack",
+        "definition": {
+            "fallbackCloseMessages": [
+                "HIDE_CONSOLE_MENU",
+                "CLOSE_ALL_DIALOGS"
+            ]
+        }
+    }
+]
+
+
+

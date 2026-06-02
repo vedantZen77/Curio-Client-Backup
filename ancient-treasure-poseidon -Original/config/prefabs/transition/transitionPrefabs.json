@@ -1,0 +1,323 @@
+[
+    {
+        // Water vortex and bubbles used when entering free spins
+        "name": "baseToFSPrefab",
+        "definition": {
+            "alpha": 0,
+            "children": [
+                {
+                    "name": "baseToFS",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "baseToFSSpineComponent"
+                    ]
+                },
+                {
+                    "name": "baseToFSParticles",
+                    "creationConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    },
+                    "components": [
+                        "baseToFSParticleComponent"
+                    ],
+                    "behaviors": [
+                        "rotateBubbles"
+                    ]
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 640,
+                            "y": 360
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 640,
+                                "y": 360
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 360,
+                                "y": 640
+                            }
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "baseToFSTransitionFades",
+                "freeSpinsStartedSpinOutProxy",
+                "freeSpinsStartedRefreshProxy"
+            ]
+        }
+    },
+    {
+        "name": "FSMessagePrefab",
+        "description": "Free Spins Info Graphic",
+        "definition": {
+            "children": [
+                {
+                    "name": "FSMessage",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "FSMessageComponent"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 140,
+                                    "y": 20
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 140,
+                                        "y": 20
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 50
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "FSAwardedBitmapFont",
+                    "components": [
+                        "freeSpinsAwardedValue"
+                    ],
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 115,
+                                    "y": -120
+                                }
+                            }
+                        },
+                        "desktop:ja": {
+                            "transform": {
+                                "position": {
+                                    "x": 35,
+                                    "y": -120
+                                }
+                            }
+                        },
+                        "desktop:ko": {
+                            "transform": {
+                                "position": {
+                                    "x": 63,
+                                    "y": -120
+                                }
+                            }
+                        },
+                        "desktop:th": {
+                            "transform": {
+                                "position": {
+                                    "x": 49,
+                                    "y": -21
+                                }
+                            }
+                        },
+                        "desktop:zh-cn": {
+                            "transform": {
+                                "position": {
+                                    "x": 69,
+                                    "y": -120
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 115,
+                                        "y": -120
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -23,
+                                        "y": -94
+                                    }
+                                }
+                            }
+                        },
+                        "mobile:ja": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 35,
+                                        "y": -120
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -103,
+                                        "y": -94
+                                    }
+                                }
+                            }
+                        },
+                        "mobile:ko": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 63,
+                                        "y": -120
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -75,
+                                        "y": -94
+                                    }
+                                }
+                            }
+                        },
+                        "mobile:th": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 49,
+                                        "y": -21
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -89,
+                                        "y": 5
+                                    }
+                                }
+                            }
+                        },
+                        "mobile:zh-cn": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 69,
+                                        "y": -120
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -69,
+                                        "y": -94
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "freeSpinsFlashContainer",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}",
+                        "${Game.AssetSetNames.PARTICLES}"
+                    ],
+                    "components": [
+                        "flashComponent",
+                        "flashParticlesComponent"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 140,
+                                    "y": 20
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 140,
+                                        "y": 20
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 50
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "behaviors": [
+                        "flashToggleController"
+                    ]
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 640,
+                            "y": 360
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 574,
+                                "y": 360
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 360,
+                                "y": 640
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

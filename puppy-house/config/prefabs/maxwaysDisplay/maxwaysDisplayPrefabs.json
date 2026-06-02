@@ -1,0 +1,162 @@
+[
+  {
+    "name": "maxwaysDisplayExternalContainer",
+    "definition": {
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": 1000,
+              "y": 20
+            },
+            "scale": {
+              "x": 0.7,
+              "y": 0.7
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x":1009,
+                "y":-56
+              },
+              "scale": {
+                "x": 0.75,
+                "y": 0.75
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x":385,
+                "y":-149.5
+              },
+              "scale": {
+                "x": 0.51,
+                "y": 0.51
+              }
+            }
+          }
+        }
+      },
+      "behaviors": [
+        "shiftMaxwaysDisplayOnFreeSpins",
+        "hideMaxwaysOnFreeSpinsChoiceRefresh",
+        "fadeOutDuringFreeSpinsChoice",
+        "fadeOutDuringPickBonus",
+        "fadeOutDuringFreeSpinsSummary"
+      ],
+      "children": [
+        {
+          "prefab": "maxwaysDisplayBackgroundContainer",
+          "description": "Maxways Background"
+        },
+        {
+          "prefab": "maxwaysDisplayContainer",
+          "description": "Maxways Display"
+        }
+      ]
+    }
+  },
+  {
+    // Maxways Version
+    "name": "maxwaysDisplayContainer",
+    "definition": {
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": 12.5,
+              "y": 260
+            },
+            "scale" :{
+              "x":1,
+              "y":1
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": -1.5,
+                "y": 2.5
+              },
+              "scale": {
+                "x": 1,
+                "y": 1
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 342.5,
+                "y": 658.5
+              },
+              "scale": {
+                "x": 1.1,
+                "y": 1.1
+              }
+            }
+          }
+        }
+      },
+      "components": [
+        "maxwaysDisplayTitle",
+        "maxwaysDisplayValue"
+      ]
+    }
+  },
+  {
+    "name": "maxwaysDisplayBackgroundContainer",
+    "definition": {
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": -172,
+              "y": 14
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": -82.5,
+                "y": 105
+              },
+              "scale": {
+                "x": 0.35,
+                "y": 0.35
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 156.5,
+                "y": 703.5
+              },
+              "scale": {
+                "x": 0.45,
+                "y": 0.4
+              }
+            }
+          }
+        }
+      },
+      "components": [
+        "maxwaysDisplayBackground"
+      ]
+    }
+  }
+]

@@ -1,0 +1,27 @@
+secondary_FSCard_Local.png
+size: 950, 240
+format: png
+filter: Linear, Linear
+repeat: none
+Txt_Btn_BUYFree
+  rotate: false
+  xy: 4, 4
+  size: 310, 232
+  orig: 310, 232
+  offset: 0, 0
+  index: -1
+Txt_Btn_Left
+  rotate: false
+  xy: 320, 4
+  size: 310, 205
+  orig: 310, 205
+  offset: 0, 0
+  index: -1
+Txt_Btn_Wild
+  rotate: false
+  xy: 636, 4
+  size: 310, 130
+  orig: 310, 130
+  offset: 0, 0
+  index: -1
+

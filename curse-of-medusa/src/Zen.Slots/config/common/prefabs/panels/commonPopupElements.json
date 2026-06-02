@@ -1,0 +1,54 @@
+[
+    {
+        "name": "Console_Panel_Shadow",
+        "definition": {
+            "type": "uiPanel",
+            "autoCenterPivot": true,
+            "size": {
+                "width": 350,
+                "height": 40
+            },
+            "displayComponents": {
+                "background": "FX_GradientFade"
+            }
+        }
+    },
+    {
+        "name": "Console_Panel_Shadow_Top",
+        "prefab": "Console_Panel_Shadow",
+        "definition": {
+            "transform": {
+                "rotation": {
+                    "z": 180
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Panel_Shadow_Bottom",
+        "prefab": "Console_Panel_Shadow",
+        "definition": {}
+    },
+    {
+        "name": "Mobile_Panel_Shadow_Left",
+        "prefab": "Console_Panel_Shadow",
+        "definition": {
+            "transform": {
+                "rotation": {
+                    "z": 90
+                }
+            }
+        }
+    },
+    {
+        "name": "Mobile_Panel_Shadow_Right",
+        "prefab": "Console_Panel_Shadow",
+        "definition": {
+            "transform": {
+                "rotation": {
+                    "z": -90
+                }
+            }
+        }
+    }
+]

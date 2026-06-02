@@ -1,0 +1,162 @@
+{
+	"skeleton": {
+		"hash": "c0Ux8b0gXc9Mma4CMYPlf0Pt3Qs",
+		"spine": "3.7.94",
+		"width": 1582,
+		"height": 1012,
+		"images": "./images/",
+		"audio": ""
+	},
+	"bones": [
+		{
+			"name": "root"
+		},
+		{
+			"name": "MAIN",
+			"parent": "root"
+		},
+		{
+			"name": "BK_L",
+			"parent": "MAIN"
+		},
+		{
+			"name": "Btn",
+			"parent": "MAIN"
+		},
+		{
+			"name": "BK_R",
+			"parent": "MAIN"
+		}
+	],
+	"slots": [
+		{
+			"name": "BK_L",
+			"bone": "BK_L",
+			"attachment": "BonusBuyConfirm_BK"
+		},
+		{
+			"name": "BK_R",
+			"bone": "BK_R",
+			"attachment": "BonusBuyConfirm_BK"
+		},
+		{
+			"name": "Txt",
+			"bone": "MAIN",
+			"attachment": "Txt"
+		},
+		{
+			"name": "BK1",
+			"bone": "Btn"
+		},
+		{
+			"name": "Txt2",
+			"bone": "Btn"
+		}
+	],
+	"skins": {
+		"default": {
+			"BK_L": {
+				"BonusBuyConfirm_BK": {
+					"x": -395.5,
+					"width": 791,
+					"height": 1012
+				}
+			},
+			"BK_R": {
+				"BonusBuyConfirm_BK": {
+					"x": 395.5,
+					"scaleX": -1,
+					"width": 791,
+					"height": 1012
+				}
+			}
+		},
+		"Selection_BuyFS": {
+			"BK1": {
+				"BK1": {
+					"name": "_empty",
+					"x": 0.35,
+					"y": -205.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Txt": {
+				"Txt": {
+					"name": "Txt_BuyFreeConfirm",
+					"y": 190,
+					"width": 800,
+					"height": 240
+				}
+			},
+			"Txt2": {
+				"Txt2": {
+					"name": "_empty",
+					"x": 0.35,
+					"y": -205.4,
+					"width": 1,
+					"height": 1
+				}
+			}
+		},
+		"Selection_BuyFSMystery": {
+			"BK1": {
+				"BK1": {
+					"name": "_empty",
+					"x": 0.35,
+					"y": -205.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Txt": {
+				"Txt": {
+					"name": "Txt_BuyMistFreeConfirm",
+					"y": 190,
+					"width": 990,
+					"height": 250
+				}
+			},
+			"Txt2": {
+				"Txt2": {
+					"name": "_empty",
+					"x": 0.35,
+					"y": -205.4,
+					"width": 1,
+					"height": 1
+				}
+			}
+		},
+		"Selection_BuyFSSuper": {
+			"BK1": {
+				"BK1": {
+					"name": "_empty",
+					"x": 0.35,
+					"y": -205.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Txt": {
+				"Txt": {
+					"name": "Txt_BuySuperFreeConfirm",
+					"y": 190,
+					"width": 990,
+					"height": 250
+				}
+			},
+			"Txt2": {
+				"Txt2": {
+					"name": "_empty",
+					"x": 0.35,
+					"y": -205.4,
+					"width": 1,
+					"height": 1
+				}
+			}
+		}
+	},
+	"animations": {
+		"Static": {}
+	}
+}

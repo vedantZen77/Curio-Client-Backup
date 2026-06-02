@@ -1,0 +1,40 @@
+[
+    {
+        "name": "visibleDuringFreeSpinsGameplay",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true,
+                        "isActive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true,
+                        "isActive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}"
+                    ],
+                    "properties": {
+                        "alpha": 0,
+                        "isVisible": false,
+                        "isActive": false
+                    }
+                }
+            ]
+        }
+    }
+]

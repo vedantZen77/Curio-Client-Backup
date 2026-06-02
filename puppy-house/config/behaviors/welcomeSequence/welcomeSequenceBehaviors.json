@@ -1,0 +1,101 @@
+[
+    {
+        // Handles interrupting the welcome message if a reel spin occurs
+        "name": "hideWelcomeMessageProxy",
+        "type": "messageProxy",
+        "doComplexParsing": true,
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.ReelMessage.SPIN_START}",
+                "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_BUTTON_PRESSED"
+            ],
+            "outputs": [
+                "Config.WelcomeSequence.Operations.DO_TRIGGER_WELCOME_OUTRO"
+            ]
+        }
+    },
+    {
+        // Sequences the welcome message actions
+        "name": "welcomeMessageSequencer",
+        "type": "actionSequencer",
+        "definition": {
+            "actionQueues": {
+                "welcomeSequence": {
+                    "triggerMessages": [
+                        "${Game.WelcomeSequence.Operations.DO_INITIATE_WELCOME_SEQUENCE}"
+                    ],
+                    "actions": [
+                        {
+                            "type": "messagePost",
+                            "code": "Config.WelcomeSequence.Operations.DO_SETUP_FOR_WELCOME",
+                            "postType": "postPriority"
+                        },
+                        {
+                            "type": "handleDelayAndMessage",
+                            "listenCode": "Config.WelcomeSequence.Operations.DO_TRIGGER_WELCOME_OUTRO",
+                            "delay": 5,
+                            "timeoutCode": "Config.WelcomeSequence.Notifications.ON_WELCOME_TIMEOUT_EVENT"
+                        },
+                        {
+                            "type": "messagePost",
+                            "codes": [
+                                "Config.WelcomeSequence.Operations.DO_PLAY_WELCOME_OUTRO",
+                                "Config.WelcomeSequence.Notifications.ON_WELCOME_SEQUENCE_COMPLETED"
+                            ]
+                        },
+                        {
+                            "type": "skipAllQueues"
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "name": "welcomePrefabTweens",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.WelcomeSequence.Operations.DO_SETUP_FOR_WELCOME"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "InstantOn",
+                            "ease": "linear",
+                            "autoRun": false,
+                            "delay": 0,
+                            "duration": 0,
+                            "to": {
+                                "isVisible": true,
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.WelcomeSequence.Operations.DO_PLAY_WELCOME_OUTRO"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeOut",
+                            "ease": "linear",
+                            "autoRun": false,
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

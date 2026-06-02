@@ -1,0 +1,437 @@
+[
+    {
+        "name": "baseBackground",
+        "description": "Base game background",
+        "definition": {
+            "components": [
+                "baseBgComponent"
+            ],
+            "isVisible": true,
+            "alpha": 1
+        }
+    },
+    {
+        "name": "bgBubblesFXPrefab",
+        "description": "Bubble particles used through out game",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "children": [
+                {
+                   "name": "bubbleDependencyContainer",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.PARTICLES}"
+                    ],
+                    "children": [
+                        {
+                            "name": "leftBubbles",
+                            "components": [
+                                "bubbleStreamL"
+                            ],
+                            "deviceOverrides": {
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": -363,
+                                            "y": 400
+                                        },
+                                        "scale": {
+                                            "x": 1,
+                                            "y": 1
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": -363,
+                                                "y": 400
+                                            },
+                                            "scale": {
+                                                "x": 1,
+                                                "y": 1
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": -326,
+                                                "y": -108
+                                            },
+                                            "scale": {
+                                                "x": 1,
+                                                "y": 1
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "name": "rightBubbles",
+                            "components": [
+                                "bubbleStreamR"
+                            ],
+                            "deviceOverrides": {
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 594,
+                                            "y": 400
+                                        },
+                                        "scale": {
+                                            "x": 1,
+                                            "y": 1
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 594,
+                                                "y": 400
+                                            },
+                                            "scale": {
+                                                "x": 1,
+                                                "y": 1
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 273,
+                                                "y": 0
+                                            },
+                                            "scale": {
+                                                "x": 1,
+                                                "y": 1
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "name": "centerBubbles",
+                            "components": [
+                                "bk_Bubbles"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "isVisible": true,
+            "alpha": 1,
+            "behaviors": [
+                "bubbleAlphaStates"
+            ]
+        }
+    },
+    {
+        // Lava Reactionary Tiers
+        "name": "foregroundLava",
+        "definition": {
+            "children": [
+                {
+                    "name": "foregroundLavaSlidingContainer",
+                    "transform": {
+                        "position": {
+                            "x": 300,
+                            "y": 165
+                        }
+                    },
+                    "deviceOverrides": {
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 155
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 150
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "components": [
+                        "octopusComponent",
+                        "foregroundEmbers",
+                        "foregroundLavaComponent"
+                    ],
+                    "children": [
+                        {
+                            "name": "symbolLandParticlesContainer",
+                            "transform": {
+                                "position": {
+                                    "x": -385,
+                                    "y": 390
+                                }
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "transform": {
+                                        "position": {
+                                            "x": -325
+                                        }
+                                    }
+                                }
+                            },
+                            "behaviors": [
+                                "escalatingReelLandProxy"
+                            ],
+                            "components": [
+                                "foregroundLavaSplashColumn1",
+                                "foregroundLavaSplashColumn2",
+                                "foregroundLavaSplashColumn3",
+                                "foregroundLavaSplashColumn4",
+                                "foregroundLavaSplashColumn5",
+                                "foregroundLavaSplashColumn6"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "behaviors": [
+                "setWinTierData",
+                "musicTierReactionTriggerConverter",
+                "winReactionTierSnapBehavior",
+                "jumpToMaxWinReactionTier",
+                "freeSpinsMusicLayerTriggerProxy",
+                "freeSpinsWinTierDetectProxy",
+                "freeSpinsWinTierTriggerProxy"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 490,
+                            "y": 145
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 685,
+                                "y": 135
+                            },
+                            "scale": {
+                                "x": 1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 300,
+                                "y": 460
+                            },
+                            "scale": {
+                                "x": 1
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "baseForegroundContainer",
+        "definition": {
+            "children": [
+                {
+                    "name": "foregroundCoralRight",
+                    "components": [
+                        "foregroundCoralComponent"
+                    ]
+                },
+                {
+                    "name": "foregroundCoralLeft",
+                    "components": [
+                        "foregroundCoralComponent"
+                    ],
+                    "transform": {
+                        "scale": {
+                            "x": -1
+                        },
+                        "position": {
+                            "x": 1280
+                        }
+                    },
+                    "deviceOverrides": {
+                        "mobile": {
+                            "landscape": {
+                                "isVisible": true
+                            },
+                            "portrait": {
+                                "isVisible": false
+                            }
+                        }
+                    }
+                }
+            ],
+            "behaviors": [
+                "baseGameTransition_Tweens",
+                "RefreshIntoPickBonus_TurnOn",
+                "RefreshIntoFreeSpins_TurnOff",
+                "pickBonusTransition_FadeIn",
+                "pickBonusToFS_FadeOut"
+            ]
+        }
+    },
+    {
+        "name": "fsForegroundContainer",
+        "definition": {
+            "components": [
+                "freeSpinsForegroundEnvironmentalComponent"
+            ],
+            "assetDependencies": [
+                "${Game.AssetSetNames.FREE_SPINS}"
+            ],
+            "alpha": 0,
+            "behaviors": [
+                "freespinTransition_Tweens",
+                "FS_FG_RefreshIntoFreeSpins_TurnOn"
+            ]
+        }
+    },
+    {
+        "name": "fishParticlesPrefab",
+        "description": "Fish particles",
+        "definition": {
+            "assetDependencies": [
+                "${Game.AssetSetNames.PARTICLES}"
+            ],
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "children": [
+                {
+                    "name": "fishParticlesContainer1",
+                    "components": [
+                        "fishParticlesComponent1"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": 60,
+                            "y": -360
+                        },
+                        "scale": {
+                            "x": -1,
+                            "y": 1
+                        }
+                    },
+                    "deviceOverrides": {
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 60,
+                                        "y": -320
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 530,
+                                        "y": -500
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "fishParticlesContainer2",
+                    "components": [
+                        "fishParticlesComponent2"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": 60,
+                            "y": -360
+                        }
+                    },
+                    "deviceOverrides": {
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 60,
+                                        "y": -320
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -400,
+                                        "y": -300
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "fishParticlesContainer3",
+                    "components": [
+                        "fishParticlesComponent3"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": 410,
+                            "y": -100
+                        }
+                    },
+                    "deviceOverrides": {
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 410,
+                                        "y": -100
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 175,
+                                        "y": -250
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "behaviors": [
+                "fishSpawnTimer",
+                "fishSpawnBag"
+            ]
+        }
+    }
+]

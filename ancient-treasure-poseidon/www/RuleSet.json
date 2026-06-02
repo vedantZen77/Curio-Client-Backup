@@ -1,0 +1,46 @@
+﻿{
+    "excludedCurrencies": [
+        "FKP",
+        "GIP",
+        "BHD",
+        "IQD",
+        "IRR",
+        "KWD",
+        "LBP",
+        "NLG",
+        "OMR",
+        "QAR",
+        "SAR",
+        "BEF",
+        "FRF",
+        "GRD",
+        "IEP",
+        "ITL",
+        "ATS",
+        "DEM",
+        "EEK",
+        "ESP",
+        "FIM",
+        "LTL",
+        "PTE",
+        "SKK"
+    ],
+    "stopOnResponse": {
+        "normal": false,
+        "quickSpin": true,
+        "freeSpins": true
+    },
+    "disableAnalytics": false,
+    "spaceToSpin": {
+        "available": true,
+        "default": true
+    },
+    "bonusBubbleEnabled": true,
+    "autoPlay": {
+        "stopOnMenuOpened": true,
+        "allowCustomInFreeGames": true
+    },
+    "defaultSpinTime": 2.4,
+    "introScreenEnabled": false,
+    "tutorialEnabled": false
+}

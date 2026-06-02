@@ -1,0 +1,1081 @@
+[
+    {
+        "name": "featureBuy_BaseVisibilityController",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_PICK_BONUS}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    // Always bring the logo back in when transitioning to base game.
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "options": {
+                                "delay": 0.5
+                            },
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    // Only bring the logo back in when transitioning from the bonus into base game.
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}"
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_LockedButton_StatesController",
+        "description": "Currently is calling direct animations in the Locked Feature Button spine component",
+        "type": "uiControlAnimatedTransition",
+        "definition": {
+            "states": {
+                "enabled": {
+                    "displayComponent": "button",
+                    "animation": "Active"
+                },
+                "disabled": {
+                    "displayComponent": "button",
+                    "animation": "Active"
+                },
+                "over": {
+                    "displayComponent": "button",
+                    "animation": "Over"
+                },
+                "down": {
+                    "displayComponent": "button",
+                    "animation": "Dep"
+                }
+            }
+        }
+    },
+    {
+        "name": "featureBuy_MainButton_StatesController",
+        "description": "Currently is calling direct animations in the main Buy Feature Button spine component",
+        "type": "uiControlAnimatedTransition",
+        "definition": {
+            "states": {
+                "enabled": {
+                    "displayComponent": "button",
+                    "animation": "Active"
+                },
+                "disabled": {
+                    "displayComponent": "button",
+                    "animation": "Active"
+                },
+                "over": {
+                    "displayComponent": "button",
+                    "animation": "Over"
+                },
+                "down": {
+                    "displayComponent": "button",
+                    "animation": "Dep"
+                }
+            }
+        }
+    },
+    {
+        // Determines when the feature buy button is available
+        "name": "featureBuy_Button_EnabilityController",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "bigWinNotActive": {
+                    "trueMessages": [
+                        "${Game.Transition.Notifications.ON_TRANSITION_TO_BASE_COMPLETED}",
+                        "Config.Countup.Notifications.ON_BIG_WIN_LINGER_COMPLETED",
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE",
+                        "${Game.BigWin.Operations.DO_FADE_OUT}",
+                        "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY",
+                        "${Zen.Slots.ReelMessage.SPIN_START}",
+                        "${Zen.Slots.BetMessages.BET_UPDATED}",
+                        "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                        "${Game.Countup.Notifications.ON_LINGER_COMPLETED}"
+                    ],
+                    "falseMessages": [
+                        "Config.Countup.Notifications.ON_HIT_15x",
+                        "Config.Countup.Notifications.ON_HIT_30x",
+                        "Config.Countup.Notifications.ON_HIT_60x",
+                        "Config.Countup.Notifications.ON_HIT_90x",
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START"
+                    ],
+                    "initialState": true
+                },
+                "notFinalFreeGame": {
+                    "trueMessages": [
+                        "${Zen.Slots.FreeGamesMessage.CLOSE_ALL_DIALOGS}"
+                    ],
+                    "falseMessages": [
+                        "${Zen.Slots.FreeGamesMessage.LAST_SPIN_IN_FREEGAME}"
+                    ],
+                    "initialState": true
+                },
+                "notTransitioning": {
+                    "trueMessages": [
+                        "${Zen.Slots.GameplayMessage.FEATURE_COMPLETE}",
+                        "${Zen.ClientServiceMessage.INSUFFICIENT_FUNDS_ERROR}"
+                    ],
+                    "falseMessages": [
+                        "${Zen.Slots.GameplayMessage.FEATURE_STARTED}",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BONUS_CHOICE}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                        "Config.Transition.BaseToFreeSpins.Notifications.ON_TRANSITION_STARTED",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+                    ],
+                    "initialState": true
+                },
+                "notshowingSelectionMenu": {
+                    "trueMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED",
+                        "HIDE_CONSOLE_MENU"
+                    ],
+                    "falseMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_OPENED"
+                    ],
+                    "initialState": true
+                },
+                "notSpinning": {
+                    "trueMessages": [
+                        // Win Presentation
+                        "${Zen.Slots.ReelMessage.WIN_PRESENTATION_END}"
+                    ],
+                    "falseMessages": [
+                        // Spinning Reels
+                        "${Zen.Slots.ReelMessage.SPIN_START}"
+                    ],
+                    "initialState": true
+                },
+                "daisyWheelOff": {
+                    "trueMessages": [
+                        "${Zen.DaisyWheelMessages.DAISY_WHEEL_OFF}"
+                    ],
+                    "falseMessages": [
+                        "${Zen.DaisyWheelMessages.DAISY_WHEEL_ON}"
+                    ],
+                    "initialState": true
+                },
+                "AutoPlayOff": {
+                    "trueMessages": [
+                        "AutoPlay.Stop",
+                        "AutoPlay.Interrupt",
+                        "${Zen.Slots.AutoPlayMessage.COMPLETE}"
+                    ],
+                    "falseMessages": [
+                        "AutoPlay.Start"
+                    ],
+                    "initialState": true
+                },
+                "showingConfirmationMenu": {
+                    "trueMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+                    ],
+                    "falseMessages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+                    ],
+                    "initialState": true
+                },
+                "antiBetOff": {
+                    "trueMessages": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_OFF"
+                    ],
+                    "falseMessages": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+                    ],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "bigWinNotActive",
+                        "notFinalFreeGame",
+                        "notTransitioning",
+                        "notshowingSelectionMenu",
+                        "showingConfirmationMenu",
+                        "notSpinning",
+                        "daisyWheelOff",
+                        "AutoPlayOff",
+                        "antiBetOff"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true,
+                        "interactive": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false,
+                        "interactive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_LockedButton_VisibilityController",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_SHOW_LOCKED_FEATURE_BUY_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true,
+                        "isActive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_SHOW_MAIN_FEATURE_BUY_BUTTON"
+                    ],
+                    "properties": {
+                        "alpha": 0,
+                        "isVisible": false,
+                        "isActive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        // Message proxy - Input is from previous proxy ^^^, this determines whether your in free games or not.
+        "name": "featureBuy_OpenMenuIfNotFreeGames_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_BUTTON_PRESSED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.FreeGamesData.CURRENT_OFFER}": "=undefined",
+                    // "${Zen.Slots.FreeGamesDataKey.HAS_NEXT_OFFER_PENDING_DISPLAY}": false
+                }
+            },
+            "outputs": [
+                "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+            ],
+            "outputsOnFailure": [
+                "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_NOT_AVAILABLE_IN_FREE_GAMES"
+            ]
+        }
+    },
+    {
+        "name": "menuSelectionBtn_States",
+        "type": "changePropertiesOnMessage",
+        "description": "Enables and disables all the buttons in the buy feature menu",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_FEATURE_BUY_MENU_BUTTONS"
+                    ],
+                    "properties": {
+                        "isEnabled": true,
+                        "interactive": true,
+                        "isActive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+                    ],
+                    "properties": {
+                        "isEnabled": false,
+                        "interactive": false,
+                        "isActive": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_toggleButton_EnabilityController_Selection0",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "betValid": {
+                    "trueMessages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION0_BUTTON"
+                    ],
+                    "falseMessages": [
+                        "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION0_BUTTON"
+                    ],
+                    "initialState": true
+                },
+                "showingSelectionMenu": {
+                    "falseMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED"
+                    ],
+                    "trueMessages": [
+                        "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED"
+                    ],
+                    "initialState": true
+                },
+                "showingConfirmationMenu": {
+                    "falseMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_SELECTION_MENU_OPEN"
+                    ],
+                    "trueMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED"
+                    ],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "betValid",
+                        "showingSelectionMenu",
+                        "showingConfirmationMenu"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true,
+                        "interactive": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false,
+                        "interactive": false
+                        // It cannot be set to inActive as it will need to receive message to update pips level
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_AlwaysActive_EnabilityController_Selection1",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "betValid": {
+                    "trueMessages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION1_BUTTON"
+                    ],
+                    "falseMessages": [
+                        "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION1_BUTTON"
+                    ],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "betValid"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true,
+                        "interactive": true,
+                        "isActive": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false,
+                        "interactive": false,
+                        "isActive": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_toggleButton_EnabilityController_Selection1",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "betValid": {
+                    "trueMessages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION1_BUTTON"
+                    ],
+                    "falseMessages": [
+                        "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION1_BUTTON"
+                    ],
+                    "initialState": true
+                },
+                "showingSelectionMenu": {
+                    "falseMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED"
+                    ],
+                    "trueMessages": [
+                        "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED"
+                    ],
+                    "initialState": true
+                },
+                "showingConfirmationMenu": {
+                    "falseMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_SELECTION_MENU_OPEN"
+                    ],
+                    "trueMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED"
+                    ],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "betValid",
+                        "showingSelectionMenu",
+                        "showingConfirmationMenu"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true,
+                        "interactive": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false,
+                        "interactive": false
+                        // It cannot be set to inActive as it will need to receive message to update pips level
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_toggleButton_EnabilityController_Selection2",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "betValid": {
+                    "trueMessages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION2_BUTTON"
+                    ],
+                    "falseMessages": [
+                        "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION2_BUTTON"
+                    ],
+                    "initialState": true
+                },
+                "showingSelectionMenu": {
+                    "falseMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED"
+                    ],
+                    "trueMessages": [
+                        "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED"
+                    ],
+                    "initialState": true
+                },
+                "showingConfirmationMenu": {
+                    "falseMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_SELECTION_MENU_OPEN"
+                    ],
+                    "trueMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED"
+                    ],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "betValid",
+                        "showingSelectionMenu",
+                        "showingConfirmationMenu"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true,
+                        "interactive": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false,
+                        "interactive": false
+                        // It cannot be set to inActive as it will need to receive message to update pips level
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "menuSelectionButtonStatesController",
+        "description": "Currently is calling direct animations in the Buy Feature Menu Buttons spine component",
+        "type": "uiControlAnimatedTransition",
+        "definition": {
+            "states": {
+                "enabled": {
+                    "displayComponent": [
+                        "backPanel"
+                    ],
+                    "animation": "Active"
+                },
+                "disabled": {
+                    "displayComponent": [
+                        "backPanel"
+                    ],
+                    "animation": "Disabled"
+                },
+                "over": {
+                    "displayComponent": [
+                        "backPanel"
+                    ],
+                    "animation": "Over"
+                },
+                "down": {
+                    "displayComponent": [
+                        "backPanel"
+                    ],
+                    "animation": "Dep"
+                }
+            }
+        }
+    },
+    {
+        "name": "featureBuy_toggleButton_EnabilityController_Cancel",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "showingConfirmationMenu": {
+                    "falseMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_SELECTION_MENU_OPEN"
+                    ],
+                    "trueMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED"
+                    ],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "showingConfirmationMenu"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true,
+                        "interactive": true,
+                        "isActive": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false,
+                        "interactive": false,
+                        "isActive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "cancelButtonStatesController",
+        "description": "Currently is calling direct animations in the Buy Feature Menu Buttons spine component",
+        "type": "uiControlAnimatedTransition",
+        "definition": {
+            "states": {
+                "enabled": {
+                    "displayComponent": "enabled",
+                    "animation": "Active"
+                },
+                "disabled": {
+                    "displayComponent": "enabled",
+                    "animation": "Disabled"
+                },
+                "over": {
+                    "displayComponent": "enabled",
+                    "animation": "Over"
+                },
+                "down": {
+                    "displayComponent": "enabled",
+                    "animation": "Dep"
+                }
+            }
+        }
+    },
+    {
+        "name": "menuButtonOKStatesController",
+        "description": "Currently is calling direct animations in the Buy Feature Menu Buttons spine component",
+        "type": "uiControlAnimatedTransition",
+        "definition": {
+            "states": {
+                "enabled": {
+                    "displayComponent": [
+                        "enabled"
+                    ],
+                    "animation": "Active"
+                },
+                "disabled": {
+                    "displayComponent": [
+                        "enabled"
+                    ],
+                    "animation": "Disabled"
+                },
+                "over": {
+                    "displayComponent": [
+                        "enabled"
+                    ],
+                    "animation": "Over"
+                },
+                "down": {
+                    "displayComponent": [
+                        "enabled"
+                    ],
+                    "animation": "Dep"
+                }
+            }
+        }
+    },
+    {
+        "name": "featureBuy_MainButton_AttractTimer",
+        "type": "environmentalController",
+        "definition": {
+            "isActive": false,
+            "minDuration": 8,
+            "maxDuration": 10,
+            "chanceToPost": 1.0,
+            "startMessages": [
+                "Config.FeatureBuy.Operations.DO_SHOW_MAIN_FEATURE_BUY_BUTTON",
+                "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+            ],
+            "stopMessages": [
+                "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+            ],
+            "onTimerEndMessages": [
+                "Config.FeatureBuy.Operations.DO_PLAY_FEATURE_BUY_BUTTON_ATTRACT"
+            ]
+        }
+    },
+    {
+        "name": "featureBuyMenuButtonSpinPositionController",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    // Landscape - Left
+                    "messages": [
+                        "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.LANDSCAPE}",
+                        "LandscapeSpinButtonPositionChanged"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.SystemSettingData.SPIN_POSITION_LANDSCAPE}": [
+                                2,
+                                3,
+                                4
+                            ],
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "${Zen.Orientation.LANDSCAPE}"
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "transform": {
+                            "position": {
+                                "x": 138,
+                                "y": 88
+                            }
+                        }
+                    }
+                },
+                {
+                    // Landscape - Top most left
+                    "messages": [
+                        "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.LANDSCAPE}",
+                        "LandscapeSpinButtonPositionChanged"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.SystemSettingData.SPIN_POSITION_LANDSCAPE}": [
+                                0,
+                                1
+                            ],
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "${Zen.Orientation.LANDSCAPE}"
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "transform": {
+                            "position": {
+                                "x": 138,
+                                "y": 550
+                            }
+                        }
+                    }
+                },
+                {
+                    // Landscape - Right (default)
+                    "messages": [
+                        "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.LANDSCAPE}",
+                        "LandscapeSpinButtonPositionChanged"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.SystemSettingData.SPIN_POSITION_LANDSCAPE}": [
+                                7,
+                                8,
+                                9
+                            ],
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "${Zen.Orientation.LANDSCAPE}"
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "transform": {
+                            "position": {
+                                "x": 1118,
+                                "y": 88
+                            }
+                        }
+                    }
+                },
+                {
+                    // Landscape - Right  - Top most right
+                    "messages": [
+                        "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.LANDSCAPE}",
+                        "LandscapeSpinButtonPositionChanged"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.SystemSettingData.SPIN_POSITION_LANDSCAPE}": [
+                                5,
+                                6
+                            ],
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "${Zen.Orientation.LANDSCAPE}"
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "transform": {
+                            "position": {
+                                "x": 1118,
+                                "y": 550
+                            }
+                        }
+                    }
+                },
+                {
+                    // Portrait - Right & Center (default)
+                    "messages": [
+                        "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.PORTRAIT}",
+                        "PortraitSpinButtonPositionChanged"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.SystemSettingData.SPIN_POSITION_PORTRAIT}": [
+                                1,
+                                2
+                            ],
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "${Zen.Orientation.PORTRAIT}"
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "transform": {
+                            "position": {
+                                "x": -200,
+                                "y": 350
+                            }
+                        }
+                    }
+                },
+                {
+                    // Portrait - Left
+                    "messages": [
+                        "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.PORTRAIT}",
+                        "PortraitSpinButtonPositionChanged"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.SystemSettingData.SPIN_POSITION_PORTRAIT}": [
+                                0
+                            ],
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "${Zen.Orientation.PORTRAIT}"
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "transform": {
+                            "position": {
+                                "x": 200,
+                                "y": 350
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        // Fire LandscapeSpinButtonPositionChanged message to have objects against different times of the game
+        "name": "spinButtonPositionGameStateConverterLandscape",
+        "type": "messageConverter",
+        "definition": {
+            "inputCode": "LandscapeSpinButtonPositionChanged",
+            "messageStates": [
+                {
+                    "codes": [],
+                    "outputMessage": {}
+                },
+                {
+                    // Free Spins game layout
+                    "codes": [
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                        "Config.Transition.BaseToFreeSpins.Notifications.ON_TRANSITION_STARTED"
+                    ],
+                    "outputMessage": {
+                        "code": "LandscapeSpinButtonPositionChanged:FreeSpins"
+                    }
+                },
+                {
+                    // Free Spins game layout
+                    "codes": [
+                        "${Game.Transition.Operations.DO_REFRESH_TO_BONUS_CHOICE}",
+                        "Config.Transition.BaseToFreeSpins.Notifications.ON_TRANSITION_STARTED"
+                    ],
+                    "outputMessage": {
+                        "code": "LandscapeSpinButtonPositionChanged:BonusChoice"
+                    }
+                },
+                {
+                    // Bonus Anticipation game layout
+                    "codes": [
+                        "${Game.Anticipation.Notifications.ON_ANTICIPATION_STARTED}"
+                    ],
+                    "outputMessage": {
+                        "code": "LandscapeSpinButtonPositionChanged:BonusAnticipation"
+                    }
+                },
+                {
+                    // Bonus Anticipation Complete game layout
+                    "codes": [
+                        "${Game.Anticipation.Notifications.ON_ANTICIPATION_COMPLETED}"
+                    ],
+                    "outputMessage": {
+                        "code": "LandscapeSpinButtonPositionChanged:BonusAnticipationComplete"
+                    }
+                },
+                {
+                    // Default layout
+                    "isDefault": true,
+                    "codes": [
+                        "Config.Transition.BaseToFreeSpins.Notifications.ON_TRANSITION_STARTED"
+                    ],
+                    "outputMessage": {
+                        "code": "LandscapeSpinButtonPositionChanged:BaseGame"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_AlphaController_AntiBet",
+        "type": "changePropertiesOnMessage",
+        "description": "Controls featureBuy button alpha based on antiBet state - 0.5 when antiBet is ON, 1.0 when OFF",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+                    ],
+                    "properties": {
+                        "alpha": 0.5
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_OFF"
+                    ],
+                    "properties": {
+                        "alpha": 1.0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyBtnFadeTweenDuringFs",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_PICK_BONUS}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.ANTIBET_MODE}": [
+                                1
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "options": {
+                                "delay": 0.5
+                            },
+                            "to": {
+                                "alpha": 0.5
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.ANTIBET_MODE}": [
+                                0
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "options": {
+                                "delay": 0.5
+                            },
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}"
+                            ],
+                            "${Game.General.Data.ANTIBET_MODE}": [
+                                1
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 0.5
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}"
+                            ],
+                            "${Game.General.Data.ANTIBET_MODE}": [
+                                0
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

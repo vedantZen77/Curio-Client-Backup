@@ -1,0 +1,632 @@
+[
+  {
+    "name": "reelContainerPrefab",
+    "description": "The prefab containing the reel container and related elements",
+    "definition": {
+      "children": [
+        {
+          "prefab": "reelScrimPrefab",
+          "description": "--------------   Anticipation Light Rays   -------------------",
+          "deviceOverrides": {
+            "desktop": {
+              "transform": {
+                "position": {
+                  "x": 0,
+                  "y": 0
+                },
+                "scale": {
+                  "x": 1.1,
+                  "y": 1.1
+                }
+              }
+            },
+            "mobile": {
+              "landscape": {
+                "transform": {
+                  "position": {
+                    "x": 0,
+                    "y": 0
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1
+                  }
+                }
+              },
+              "portrait": {
+                "transform": {
+                  "position": {
+                    "x": -70,
+                    "y": 33
+                  },
+                  "scale": {
+                    "x": 0.825,
+                    "y": 0.825
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "prefab": "anticipationRaysPrefab",
+          "description": "--------------   Anticipation Light Rays   -------------------",
+          "deviceOverrides": {
+            "desktop": {
+              "transform": {
+                "position": {
+                  "x": 100,
+                  "y": 38
+                },
+                "scale": {
+                  "x": 1,
+                  "y": 1
+                }
+              }
+            },
+            "mobile": {
+              "landscape": {
+                "transform": {
+                  "position": {
+                    "x": 100,
+                    "y": 38
+                  },
+                  "scale": {
+                    "x": 1,
+                    "y": 1
+                  }
+                }
+              },
+              "portrait": {
+                "transform": {
+                  "position": {
+                    "x": 10,
+                    "y": 64
+                  },
+                  "scale": {
+                    "x": 0.825,
+                    "y": 0.825
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "prefab": "reelContainerContents"
+        },
+        {
+          "name": "reelFrameBG",
+          "description": "--------------   Reel Frame   -------------------",
+          "components": [
+            "reelFrame"
+          ],
+          "deviceOverrides": {
+            "desktop": {
+              "transform": {
+                "position": {
+                  "x": 82,
+                  "y": 34.5
+                },
+                "scale": {
+                  "x": 0.69,
+                  "y": 0.735
+                }
+              }
+            },
+            "mobile": {
+              "landscape": {
+                "transform": {
+                  "position": {
+                    "x": 79.5,
+                    "y": 14.5
+                  },
+                  "scale": {
+                    "x": 1.53,
+                    "y": 1.44
+                  }
+                }
+              },
+              "portrait": {
+                "transform": {
+                  "position": {
+                    "x": 2,
+                    "y": 36
+                  },
+                  "scale": {
+                    "x": 1.243,
+                    "y": 1.259
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "prefab": "lvlMeterContainer",
+          "description": "-------------------------------------- Level Meter ------------------------------------------"
+        },
+        {
+          "name": "levelMeterTrailEntity",
+          "description": "Particle trail that animates from LevelUpCoin symbols to level meter coin slots. Always present; emission is controlled in code.",
+          "components": [
+            "levelMeterTrailParticle"
+          ]
+        }
+      ],
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": 594,
+              "y": 330
+            },
+            "scale": {
+              "x": 1.33,
+              "y": 1.11
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 640,
+                "y": 311
+              },
+              "scale": {
+                "x": 1.3,
+                "y": 1.1
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 357.5,
+                "y": 425.5
+              },
+              "scale": {
+                "x": 1.12,
+                "y": 1
+              }
+            }
+          }
+        }
+      },
+      "behaviors": [
+        "transitionToFreeSpinsChoiceTimeline",
+        "transitionToFreeSpinsTimeline",
+        "transitionToBaseFromFreeSpinsTimeline",
+        "transitionToPickBonusTimeline",
+        "transitionFromPickBonusTimeline",
+        "fadeOutDuringFreeSpinsChoice",
+        "fadeOutDuringPickBonus"
+      ]
+    }
+  },
+  {
+    "name": "reelContainerContents",
+    "definition": {
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": 100,
+              "y": 38
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 100,
+                "y": 38
+              },
+              "scale": {
+                "x": 1,
+                "y": 1
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 15,
+                "y": 63
+              },
+              "scale": {
+                "x": 0.825,
+                "y": 0.825
+              }
+            }
+          }
+        }
+      },
+      "children": [
+        {
+          "prefab": "reelAnticipationContainerBack",
+          "description": "--------------   Spinning Reel Anticipation   -------------------"
+        },
+        {
+          // This name is referenced by several elements and should not change
+          "name": "symbolMatrix",
+          "type": "symbolMatrix",
+          "prefab": "symbolMatrixPrefab"
+        },
+        {
+          "prefab": "baseSymbolMatrixPositioned",
+          "name": "explodingSymbolsContainer"
+        },
+        {
+          "prefab": "anticipationBubblesPrefab",
+          "description": "--------------   Anticipation Bubbles on Cascade  -------------------"
+        },
+        {
+          // Do not add or remove anything from this container. In regulated markets without quickspin, this entire container gets destroyed.
+          "name": "clickReelContainer",
+          "components": [
+            "clickReelViz"
+          ]
+        },
+        {
+          "prefab": "reelOverlayPrefab",
+          "description": "--------------   Elements in front of the reels   -------------------"
+        },
+        // {
+        //   "prefab": "freeSpinsMultiplierMeter"
+        // },
+        {
+          "prefab": "welcomeSequencePrefab"
+        }
+      ]
+    }
+  },
+  {
+    "name": "reelOverlayPrefab",
+    "description": "The prefab to contain elements that lie over the reels",
+    "definition": {
+      "children": [
+        {
+          "name": "reelFlashContainer",
+          "description": "--------------   Reel Flash Effects   -------------------",
+          "components": [
+            "whiteQuickStopScrim",
+            // "whiteQuickStopScrimTop",
+            "anticipationFlashScrim",
+            // "anticipationFlashScrimTop"
+          ]
+        },
+        {
+          "prefab": "winSymbolContainer",
+          "description": "--------------   Winning Symbol Presentation   -------------------"
+        },
+        {
+          "prefab": "reelAnticipationContainer",
+          "description": "--------------   Spinning Reel Anticipation   -------------------"
+        },
+        {
+          "prefab": "cascadingAnticipationContainer",
+          "description": "--------------   Cascading Anticipation   -------------------"
+        },
+        {
+          "prefab": "winPresentationContainer",
+          "description": "--------------   Win Presentation - Countup    -------------------"
+        }
+      ]
+    }
+  },
+  {
+    "name": "reelScrimPrefab",
+    "description": "Scrim behind reels and top row",
+    "definition": {
+      "children": [
+        {
+          "name": "reelScrimMain",
+          "description": "--------------   scrim behind reels   -------------------",
+          "children": [
+            {
+              "name": "mainReelScrim",
+              "components": [
+                "reelScrimComponent"
+              ],
+              "alpha": 0.5,
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": {
+                      "x": 72,
+                      "y": 33
+                    },
+                    "scale": {
+                      "x": 0.85,
+                      "y": 0.9
+                    }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                      "position": {
+                        "x": 86.5,
+                        "y": 48
+                      },
+                      "scale": {
+                        "x": 0.95,
+                        "y": 1
+                      }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": {
+                        "x": 85,
+                        "y": 20
+                      },
+                      "scale": {
+                        "x": 0.92,
+                        "y": 1.03
+                      }
+                    }
+                  }
+                }
+              },
+              "transform": {
+                "position": {
+                  "x": 72,
+                  "y": 33
+                },
+                "scale": {
+                  "x": 0.85,
+                  "y": 0.9
+                }
+              }
+            },
+            {
+              "name": "mainReelLine1",
+              "components": [
+                "reelScrimLineComponent"
+              ],
+              "localAlpha": 1,
+              "globalAlpha": 1,
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": {
+                      "x": -145.5,
+                      "y": 47.5
+                    },
+                    "scale": {
+                      "x": 1,
+                      "y": 0.25
+                    }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                      "position": {
+                        "x": -167,
+                        "y": 47.5
+                      },
+                      "scale": {
+                        "x": 0.7,
+                        "y": 0.25
+                      }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": {
+                        "x": -157,
+                        "y": 3.5
+                      },
+                      "scale": {
+                        "x": 0.9,
+                        "y": 0.3
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "name": "mainReelLine2",
+              "components": [
+                "reelScrimLineComponent"
+              ],
+              "localAlpha": 1,
+              "globalAlpha": 1,
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": {
+                      "x": -35.3,
+                      "y": 55.5
+                    },
+                    "scale": {
+                      "x": 1,
+                      "y": 0.25
+                    }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                      "position": {
+                        "x": -44,
+                        "y": 47.5
+                      },
+                      "scale": {
+                        "x": 0.7,
+                        "y": 0.25
+                      }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": {
+                        "x": -36,
+                        "y": 3.5
+                      },
+                      "scale": {
+                        "x": 0.9,
+                        "y": 0.3
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "name": "mainReelLine3",
+              "components": [
+                "reelScrimLineComponent"
+              ],
+              "localAlpha": 1,
+              "globalAlpha": 1,
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": {
+                      "x": 75,
+                      "y": 55.5
+                    },
+                    "scale": {
+                      "x": 1,
+                      "y": 0.25
+                    }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                      "position": {
+                        "x": 79,
+                        // "y": 47.5
+                        "y": 44
+                      },
+                      "scale": {
+                        "x": 0.85,
+                        "y": 0.25
+                      }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": {
+                        "x": 86.5,
+                        "y": 3.5
+                      },
+                      "scale": {
+                        "x": 0.9,
+                        "y": 0.3
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "name": "mainReelLine4",
+              "components": [
+                "reelScrimLineComponent"
+              ],
+              "localAlpha": 1,
+              "globalAlpha": 1,
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": {
+                      "x": 185.3,
+                      "y": 55.5
+                    },
+                    "scale": {
+                      "x": 1,
+                      "y": 0.25
+                    }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                      "position": {
+                        "x": 202,
+                        "y": 41.5
+                      },
+                      "scale": {
+                        "x": 0.8,
+                        "y": 0.25
+                      }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": {
+                        "x": 207.5,
+                        "y": 3.5
+                      },
+                      "scale": {
+                        "x": 0.9,
+                        "y": 0.3
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "name": "mainReelLine5",
+              "components": [
+                "reelScrimLineComponent"
+              ],
+              "localAlpha": 1,
+              "globalAlpha": 1,
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": {
+                      "x": 296,
+                      "y": 55.5
+                    },
+                    "scale": {
+                      "x": 1,
+                      "y": 0.25
+                    }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                      "position": {
+                        "x": 326,
+                        "y": 44.5
+                      },
+                      "scale": {
+                        "x": 0.7,
+                        "y": 0.26
+                      }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": {
+                        "x": 330.5,
+                        "y": 3.5
+                      },
+                      "scale": {
+                        "x": 0.9,
+                        "y": 0.3
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

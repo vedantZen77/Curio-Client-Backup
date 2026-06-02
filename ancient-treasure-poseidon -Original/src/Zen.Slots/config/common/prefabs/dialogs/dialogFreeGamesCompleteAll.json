@@ -1,0 +1,95 @@
+[
+    {
+        "name": "Console_Dialog_FreeGamesCompleteAll",
+        "prefab": "Console_Dialog_FreeGames",
+        "definition": {
+            "children": [
+                {
+                    "name": "Console_Dialog_FreeGamesCompleteAll_Container",
+                    "children": [
+                        {
+                            "name": "Console_Dialog_FreeGamesCompleteAll_TextContainer",
+                            "children": [
+                                {
+                                    "prefab": "Console_Dialog_FreeGames_Title",
+                                    "name": "Console_Dialog_FreeGamesCompleteAll_Lbl_Complete",
+                                    "text": "FreeGames_Lbl_FreeGamesComplete"
+                                },
+                                {
+                                    "prefab": "Console_Dialog_FreeGames_Body",
+                                    "name": "Console_Dialog_FreeGamesCompleteAll_Lbl_NoMoreOffers",
+                                    "text": "FreeGames_Lbl_NoMoreOffers",
+                                    "deviceOverrides": {
+                                        "mobile": {
+                                            "landscape": {
+                                                "transform": {
+                                                    "position": {
+                                                        "x": 0,
+                                                        "y": 120
+                                                    },
+                                                    "scale": {
+                                                        "x": 1.0,
+                                                        "y": 1.0
+                                                    }
+                                                }
+                                            },
+                                            "portrait": {
+                                                "transform": {
+                                                    "position": {
+                                                        "x": -212,
+                                                        "y": 120
+                                                    },
+                                                    "scale": {
+                                                        "x": 1.5,
+                                                        "y": 1.5
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        "desktop": {
+                                            "transform": {
+                                                "position": {
+                                                    "x": 0,
+                                                    "y": 120
+                                                },
+                                                "scale": {
+                                                    "x": 1.0,
+                                                    "y": 1.0
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGamesCompleteAll_ButtonContainer",
+                            "layout": {
+                                "layoutMode": "flow",
+                                "horizontalOrigin": "center",
+                                "hAlign": "center"
+                            },
+                            "children": [
+                                {
+                                    "prefab": "Console_Generic_Button_3",
+                                    "name": "Console_Dialog_FreeGamesCompleteAll_BackToGameButton",
+                                    "postMessages": [
+                                        "BACK_TO_GAME",
+                                        "HIDE_CONSOLE_MENU"
+                                    ],
+                                    "children": [
+                                        {
+                                            "prefab": "Console_Dialog_FreeGames_Lbl_Button",
+                                            "name": "Console_Dialog_FreeGamesCompleteAll_Lbl_BackToGame",
+                                            "text": "FreeGames_BtnLbl_BackToGame"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

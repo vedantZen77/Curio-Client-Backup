@@ -1,0 +1,95 @@
+[
+    {
+        "name": "Console_Panel",
+        "definition": {
+            "type": "uiPanel",
+            "interactive": true,
+            "invalidateParent": false,
+            "size": {
+                "width": 550,
+                "height": 364
+            },
+            "displayComponents": {
+                "background": "Dialog_Background"
+            },
+            "children": [
+                {
+                    "prefab": "Console_Panel_Title",
+                    "transform": {
+                        "position": {
+                            "x": 65,
+                            "y": 13
+                        }
+                    }
+                },
+                {
+                    "prefab": "Console_Panel_Accent",
+                    "transform": {
+                        "position": {
+                            "x": 215,
+                            "y": 55
+                        }
+                    }
+                },
+                {
+                    "prefab": "Console_Panel_Content",
+                    "transform": {
+                        "position": {
+                            "x": 65,
+                            "y": 75
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Panel_Title",
+        "definition": {
+            "type": "uiLabel",
+            "text": "LOCALIZE ME",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "fitToSize": true,
+            "style": {
+                "fill": "#00a55a",
+                "fontSize": "18pt",
+                "fontWeight": "bold",
+                "align": "center"
+            },
+            "size": {
+                "width": 420,
+                "height": 32
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Panel_Accent",
+        "definition": {
+            "type": "uiPanel",
+            "size": {
+                "width": 120,
+                "height": 3
+            },
+            "displayComponents": {
+                "background": "Panel_Menu_AccentColor"
+            }
+        }
+    },
+    {
+        "name": "Console_Panel_Content",
+        "definition": {
+            "type": "uiPanel",
+            "size": {
+                "width": 420,
+                "height": 270
+            },
+            "displayComponents": {
+                "background": "Dialog_Background"
+            }
+        }
+    }
+]

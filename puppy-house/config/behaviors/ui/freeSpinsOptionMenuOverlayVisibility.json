@@ -1,0 +1,19 @@
+[
+  {
+    "name": "FreeSpinsOptionMenu_Overlay_Visibility",
+    "type": "changePropertiesOnMessage",
+    "definition": {
+      "states": [
+        {
+          "messages": [ "SHOW_FREE_SPINS_OPTION_MENU" ],
+          "properties": { "isVisible": true, "interactive": true }
+        },
+        {
+          "messages": [ "HIDE_FREE_SPINS_OPTION_MENU" ],
+          "properties": { "isVisible": false, "interactive": false }
+        }
+      ]
+    }
+  }
+]
+

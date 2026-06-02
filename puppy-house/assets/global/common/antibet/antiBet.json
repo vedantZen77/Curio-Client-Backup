@@ -1,0 +1,219 @@
+{
+	"skeleton": {
+		"hash": "1DUewkMJ8pAg6s58e9cqVieejHE",
+		"spine": "3.7.94",
+		"width": 187.2,
+		"height": 265.8,
+		"images": "./images/",
+		"audio": "../antiBet/"
+	},
+	"bones": [
+		{
+			"name": "root",
+			"x": 72,
+			"y": 56.5,
+			"scaleX": 0.3,
+			"scaleY": 0.3
+		},
+		{
+			"name": "OnButton",
+			"parent": "root"
+		},
+		{
+			"name": "ButtonBG",
+			"parent": "OnButton"
+		},
+		{
+			"name": "Text",
+			"parent": "OnButton",
+			"x": 105.89,
+			"y": 142.54
+		},
+		{
+			"name": "ToggleButtonGRP",
+			"parent": "root",
+			"x": 106.68,
+			"y": -368.01
+		},
+		{
+			"name": "ToggleButton",
+			"parent": "ToggleButtonGRP"
+		},
+		{
+			"name": "ToggleButtonBg",
+			"parent": "ToggleButtonGRP"
+		}
+	],
+	"slots": [
+		{
+			"name": "OnBg",
+			"bone": "ButtonBG",
+			"attachment": "OnBg"
+		},
+		{
+			"name": "ToggleButtonBg",
+			"bone": "ToggleButtonBg",
+			"attachment": "ToggleButtonBg"
+		},
+		{
+			"name": "Text",
+			"bone": "Text",
+			"attachment": "Text"
+		},
+		{
+			"name": "ToggleButton",
+			"bone": "ToggleButton",
+			"attachment": "ToggleButton"
+		}
+	],
+	"skins": {
+		"default": {
+			"ToggleButton": {
+				"ToggleButton": {
+					"x": 1.45,
+					"y": -1.9,
+					"width": 46,
+					"height": 46
+				}
+			},
+			"ToggleButtonBg": {
+				"ToggleButtonBg": {
+					"x": 0.5,
+					"width": 129,
+					"height": 74
+				}
+			}
+		},
+		"Off": {
+			"OnBg": {
+				"OnBg": {
+					"x": 100,
+					"y": -100,
+					"width": 620,
+					"height": 886
+				}
+			},
+			"Text": {
+				"Text": {
+					"name": "Txt_Bet",
+					"x": -1.89,
+					"y": -3.45,
+					"width": 620,
+					"height": 210
+				}
+			}
+		},
+		"On": {
+			"OnBg": {
+				"OnBg": {
+					"x": 100,
+					"y": -100,
+					"width": 620,
+					"height": 886
+				}
+			},
+			"Text": {
+				"Text": {
+					"name": "Txt_Bet",
+					"x": -1.89,
+					"y": -3.45,
+					"width": 620,
+					"height": 210
+				}
+			}
+		}
+	},
+	"animations": {
+		"Off": {
+			"slots": {
+				"ToggleButton": {
+					"color": [
+						{
+							"time": 0.6667,
+							"color": "ffffffff"
+						}
+					]
+				}
+			},
+			"bones": {
+				"ToggleButton": {
+					"translate": [
+						{
+							"time": 0,
+							"x": -27.09,
+							"y": 1.9
+						}
+					]
+				}
+			}
+		},
+		"OffToOn": {
+			"bones": {
+				"ToggleButton": {
+					"translate": [
+						{
+							"time": 0,
+							"x": -27.09,
+							"y": 1.9
+						},
+						{
+							"time": 0.5,
+							"x": 25.68,
+							"y": 3
+						}
+					]
+				},
+				"Text": {
+					"translate": [
+						{
+							"time": 0,
+							"x": -0.89,
+							"y": -0.54
+						}
+					]
+				}
+			}
+		},
+		"On": {
+			"slots": {
+				"ToggleButton": {
+					"color": [
+						{
+							"time": 0.6667,
+							"color": "ffffffff"
+						}
+					]
+				}
+			},
+			"bones": {
+				"ToggleButton": {
+					"translate": [
+						{
+							"time": 0,
+							"x": 25.68,
+							"y": 3
+						}
+					]
+				}
+			}
+		},
+		"OnToOff": {
+			"bones": {
+				"ToggleButton": {
+					"translate": [
+						{
+							"time": 0,
+							"x": 25.68,
+							"y": 3
+						},
+						{
+							"time": 0.5,
+							"x": -27.09,
+							"y": 1.9
+						}
+					]
+				}
+			}
+		}
+	}
+}

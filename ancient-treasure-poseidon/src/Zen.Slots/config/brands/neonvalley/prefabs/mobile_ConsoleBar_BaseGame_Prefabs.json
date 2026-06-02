@@ -1,0 +1,388 @@
+[
+    {
+        "name": "Mobile_ConsoleBar_Left",
+        "prefab": "ConsoleBar_Left",
+        "type": "uiPanel",
+        "override": "replace",
+        "layout": {
+            "layoutMode": "flow",
+            "horizontalOrigin": "left",
+            "verticalAlignment": "top"
+        },
+        "size": {
+            "width": 1260,
+            "height": 54
+        },
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "size": {
+                        "height": 90
+                    }
+                },
+                "landscape": {
+                    "size": {
+                        "height": 66
+                    }
+                }
+            }
+        },
+        "children": [
+            {
+                "name": "Console_LeftPadding",
+                "prefab": "ConsoleSpinButton_HandedMode_Panel",
+                "deviceOverrides": {
+                    "mobile": {
+                        "landscape": {
+                            "size": {
+                                "width": 140
+                            }
+                        },
+                        "portrait": {
+                            "size": {
+                                "width": 0
+                            }
+                        }
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "name": "Mobile_ConsoleBar_Center",
+        "prefab": "Console_Flow_Container",
+        "type": "uiPanel",
+        "override": "replace",
+        "layout": {
+            "layoutMode": "none",
+            "horizontalOrigin": "center",
+            "verticalAlignment": "top"
+        },
+        "size": {
+            "width": 1280,
+            "height": 54
+        },
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "size": {
+                        "height": 90
+                    }
+                },
+                "landscape": {
+                    "size": {
+                        "height": 66
+                    }
+                }
+            }
+        },
+        "children": [
+            {
+                "prefab": "Mobile_Console_Menu_Buttons_Container",
+                "size": {
+                    "width": 52,
+                    "height": 66
+                },
+                "deviceOverrides": {
+                    "mobile": {
+                        "landscape": {
+                            "margin": {
+                                "left": 0,
+                                "right": 0
+                            }
+                        },
+                        "portrait": {
+                            "margin": {
+                                "left": -20,
+                                "right": 16
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "name": "Conosle_Placeholder_Container",
+                "description": "A container to hold the quick spin button so we can hide the button without disturbing the layout.",
+                "type": "uiPanel",
+                "size": {
+                    "width": 52,
+                    "height": 66
+                },
+                "margin": {
+                    "left": 0,
+                    "right": 0
+                },
+                "deviceOverrides": {
+                    "mobile": {
+                        "landscape": {
+                            "isVisible": true
+                        },
+                        "portrait": {
+                            "isVisible": false
+                        }
+                    }
+                }
+            },
+            {
+                "prefab": "Console_Credits",
+                "displayComponents": [
+                    "Outer_Console_Panel_Small"
+                ],
+                "behaviors": [
+                    "ConsoleElementsFadeOut",
+                    "ConsoleElementsFadeIn"
+                ],
+                "deviceOverrides": {
+                    "mobile": {
+                        "landscape": {
+                            "margin": {
+                                "left": -5,
+                                "top": 0,
+                                "right": 0
+                            },
+                            "size": {
+                                "width": 240,
+                                "height": 66
+                            }
+                        },
+                        "portrait": {
+                            "margin": {
+                                "left": -80,
+                                "top": -55,
+                                "right": 60
+                            },
+                            "size": {
+                                "width": 148,
+                                "height": 40
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "prefab": "Console_Win",
+                "displayComponents": [
+                    "Center_Console_Panel"
+                ],
+                "behaviors": [
+                    "ConsoleElementsFadeOut",
+                    "ConsoleElementsFadeIn"
+                ],
+                "deviceOverrides": {
+                    "mobile": {
+                        "landscape": {
+                            "margin": {
+                                "left": -20,
+                                "top": 0,
+                                "right": 0
+                            },
+                            "size": {
+                                "width": 240,
+                                "height": 66
+                            }
+                        },
+                        "portrait": {
+                            "margin": {
+                                "left": -53,
+                                "top": -55,
+                                "right": -25
+                            },
+                            "size": {
+                                "width": 148,
+                                "height": 90
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "prefab": "Mobile_Console_Bet_Demo_Container",
+                "displayComponents": [
+                    "Outer_Console_Panel_Small_Flipped"
+                ],
+                "behaviors": [
+                    "ConsoleView_Visible_BaseFreeSpinsPicks_RealDemo",
+                    "ConsoleElementsFadeOut",
+                    "ConsoleElementsFadeIn"
+                ],
+                "deviceOverrides": {
+                    "mobile": {
+                        "landscape": {
+                            "margin": {
+                                "left": -35,
+                                "top": 0,
+                                "right": 0
+                            },
+                            "size": {
+                                "width": 240,
+                                "height": 66
+                            }
+                        },
+                        "portrait": {
+                            "size": {
+                                "width": 178,
+                                "height": 90
+                            },
+                            "margin": {
+                                "left": -35,
+                                "top": -55,
+                                "right": 90
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "prefab": "Console_Bet_FreeGames",
+                "displayComponents": [
+                    "Outer_Console_Panel_Small_Flipped"
+                ],
+                "behaviors": [
+                    "ConsoleView_Visible_BaseFreeSpins_FreeGames",
+                    "ConsoleElementsFadeOut",
+                    "ConsoleElementsFadeIn"
+                ],
+                "deviceOverrides": {
+                    "mobile": {
+                        "landscape": {
+                            "margin": {
+                                "left": -35,
+                                "top": 0,
+                                "right": 0
+                            },
+                            "size": {
+                                "width": 240,
+                                "height": 66
+                            }
+                        },
+                        "portrait": {
+                            "size": {
+                                "width": 178,
+                                "height": 90
+                            },
+                            "margin": {
+                                "left": -35,
+                                "top": -55,
+                                "right": 90
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "name": "Conosle_Quick_Spin_Button_Container",
+                "description": "A container to hold the quick spin button so we can hide the button without disturbing the layout.",
+                "type": "uiPanel",
+                "children": [
+                    {
+                        "name": "Console_Quick_Spin_Button",
+                        "prefab": "Console_Quick_Spin_Button",
+                        "description": "Toggles on and off quick spin.  Name used by automation."
+                    }
+                ],
+                "size": {
+                    "width": 52,
+                    "height": 66
+                },
+                "deviceOverrides": {
+                    "mobile": {
+                        "landscape": {
+                            "margin": {
+                                "top": 0,
+                                "left": -30,
+                                "bottom": 0,
+                                "right": 0
+                            }
+                        },
+                        "portrait": {
+                            "margin": {
+                                "top": 0,
+                                "bottom": 0,
+                                "left": -112,
+                                "right": 30
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "name": "Console_Sounds_Button",
+                "prefab": "Console_Sounds_Button",
+                "description": "Toggles on and off sound.  Name used by automation.",
+                "size": {
+                    "width": 52,
+                    "height": 66
+                },
+                "deviceOverrides": {
+                    "mobile": {
+                        "landscape": {
+                            "margin": {
+                                "top": 0,
+                                "left": -40,
+                                "bottom": 0,
+                                "right": 90
+                            }
+                        },
+                        "portrait": {
+                            "margin": {
+                                "top": 0,
+                                "right": 16,
+                                "bottom": 0,
+                                "left": 0
+                            }
+                        }
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "name": "Mobile_ConsoleBar_Right",
+        "prefab": "Console_Flow_Container",
+        "override": "replace",
+        "type": "uiPanel",
+        "layout": {
+            "layoutMode": "flow",
+            "horizontalOrigin": "right",
+            "verticalAlignment": "top"
+        },
+        "size": {
+            "width": 1280,
+            "height": 54
+        },
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "size": {
+                        "height": 90
+                    }
+                },
+                "landscape": {
+                    "size": {
+                        "height": 66
+                    }
+                }
+            }
+        },
+        "children": [
+            {
+                "name": "Console_RightPadding",
+                "prefab": "ConsoleSpinButton_HandedMode_Panel",
+                "deviceOverrides": {
+                    "mobile": {
+                        "landscape": {
+                            "size": {
+                                "width": 140
+                            }
+                        },
+                        "portrait": {
+                            "size": {
+                                "width": 0
+                            }
+                        }
+                    }
+                }
+            }
+        ]
+    }
+]

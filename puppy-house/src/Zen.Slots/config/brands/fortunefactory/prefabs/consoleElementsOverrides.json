@@ -1,0 +1,865 @@
+[
+    {
+        "name": "Portrait_Spin_Button_Container",
+        "override": "replace",
+        "type": "uiPanel",
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "isVisible": true
+                },
+                "landscape": {
+                    "isVisible": false
+                }
+            }
+        },
+        "children": [
+            {
+                "name": "Portrait_Bet_Button",
+                "prefab": "Mobile_Bet_Button",
+                "autoCenterPivot": true
+            },
+            {
+                "name": "Portrait_Autoplay_Buttons_Container",
+                "prefab": "Portrait_Autoplay_Buttons_Container"
+            },
+            {
+                "name": "Tutorial_Panel_Container_Portrait",
+                "prefab": "Tutorial_Panel_Container_Portrait"
+            },
+            {
+                "name": "Portrait_Mobile_Spin_Button_Visibility_Box",
+                "type": "uiPanel",
+                "description": "This extra layer lets the spin button hide in responce to menus opening without interrupting it's visibility use in game.",
+                "behaviors": [
+                    "Console_HideSpinButton_Proxy_Mobile",
+                    "Mobile_SetIsVisible_SpinButton",
+                    "ConsoleStates_FreeSpins_Enable",
+                    "ConsoleStates_Picks_Off"
+                ],
+                "children": [
+                    {
+                        "name": "Portrait_Spin_Button",
+                        "prefab": "Mobile_Spin_Button",
+                        "autoCenterPivot": true
+                    }
+                ]
+            }
+        ],
+        "behaviors": [
+            "UpdateSpinButtonPosition_Portrait",
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn"
+        ],
+        "components": [
+            "debugShape"
+        ]
+    },
+    {
+        "name": "Landscape_Spin_Button_Container",
+        "override": "replace",
+        "type": "uiPanel",
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "isVisible": false
+                },
+                "landscape": {
+                    "isVisible": true
+                }
+            }
+        },
+        "children": [
+            {
+                "name": "Landscape_Bet_Button",
+                "prefab": "Mobile_Bet_Landscape_Button",
+                "autoCenterPivot": true
+            },
+            {
+                "name": "Landscape_Autoplay_Buttons_Container",
+                "type": "uiPanel",
+                "children": [
+                    {
+                        "name": "Landscape_AutoplayStart_Button",
+                        "prefab": "Mobile_AutoplayStart_Landscape_Button",
+                        "autoCenterPivot": true
+                    },
+                    {
+                        "name": "Landscape_AutoplayStop_Button",
+                        "prefab": "Mobile_AutoplayStop_Landscape_Button",
+                        "autoCenterPivot": true
+                    }
+                ]
+            },
+            {
+                "name": "Tutorial_Panel_Container_Landscape",
+                "prefab": "Tutorial_Panel_Container_Landscape"
+            },
+            {
+                "name": "Landscape_Mobile_Spin_Button_Visibility_Box",
+                "description": "This extra layer lets the spin button hide in response to menus opening without interrupting its visibility use in game.",
+                "type": "uiPanel",
+                "behaviors": [
+                    "Console_HideSpinButton_Proxy_Mobile",
+                    "Mobile_SetIsVisible_SpinButton",
+                    "ConsoleStates_FreeSpins_Enable",
+                    "ConsoleStates_Picks_Off"
+                ],
+                "children": [
+                    {
+                        "name": "Landscape_Spin_Button",
+                        "prefab": "Mobile_Spin_Button",
+                        "behaviors": [
+                            "consoleSpinButtonDynamicStateMachine",
+                            "SetIsVisible_SpinButton",
+                            "SetIsEnabled_SpinButton",
+                            "SetDataOnMessage_SpinMethod_ReelTap",
+                            "moveSpinButtonToTarget",
+                            "bindSpinButtonToMessages"
+                        ],
+                        "autoCenterPivot": true
+                    }
+                ]
+            }
+        ],
+        "behaviors": [
+            "UpdateSpinButtonPosition_Landscape",
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn"
+        ]
+    },
+    {
+        "name": "Mobile_Console_Menu_Buttons_Container",
+        "override":"merge",
+        "children": [
+            {
+                "prefab": "Console_Menu_Show_Button",
+                "behaviors": [
+                    "consoleButtonTransitionBehavior",
+                    "showConsoleMenuVisibilityOn_Mobile",
+                    "showConsoleMenuVisibilityOff",
+                    "Mobile_Menu_ClickProxy"
+                ],
+                "deviceOverrides": {
+                    "mobile": {
+                        "portrait": {
+                            "transform": {
+                                "position": {
+                                    "x": 15,
+                                    "y": -108
+                                }
+                            }
+                        },
+                        "landscape": {
+                            "transform": {
+                                "position": {
+                                    "x": 15,
+                                    "y": 26
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "prefab": "Console_Menu_Hide_Button",
+                "behaviors": [
+                    "consoleButtonTransitionBehavior",
+                    "hideConsoleMenuVisibilityOn",
+                    "hideConsoleMenuVisibilityOff_Mobile"
+                ]
+            },
+            {
+                "name": "Console_Sounds_Button",
+                "prefab": "Console_Sounds_Button",
+                "description": "Toggles on and off sound. Name used by automation.",
+                "isVisible": true,
+                "size": {
+                    "width": 52,
+                    "height": 66
+                },
+                "margin": {
+                    "top": 0,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 65
+                },
+                "deviceOverrides": {
+                    "mobile": {
+                        "portrait": {
+                            "isVisible": false
+                        },
+                        "landscape": {
+                            "isVisible": true
+                        }
+                    }
+                },
+                "components": [
+                    "debugShape"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Mobile_ConsoleBar_Right",
+        "override": "replace",
+        "type": "uiPanel",
+        "layout": {
+            "layoutMode": "flow",
+            "horizontalOrigin": "right",
+            "verticalAlignment": "top"
+        },
+        "behaviors": [
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn"
+        ],
+        "margin": {
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": -20
+        },
+        "children": [
+            {
+                "name": "Console_Quick_Spin_Button",
+                "prefab": "Console_Quick_Spin_Button",
+                "description": "Toggles on and off quick spin.  Name used by automation.",
+                "size": {
+                    "width": 52,
+                    "height": 66
+                },
+                "components": [
+                    "debugShape"
+                ],
+                "deviceOverrides": {
+                    "mobile": {
+                        "portrait": {
+                            "margin": {
+                                "top": -135,
+                                "right": 3,
+                                "bottom": 135,
+                                "left": -3
+                            }
+                        },
+                        "landscape": {
+                            "margin": {
+                                "top": 0,
+                                "right": 12,
+                                "bottom": 0,
+                                "left": 0
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "prefab": "ConsoleSpinButton_RightHand_Panel",
+                "components": [
+                    "debugShape"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Mobile_ConsoleBar_Center",
+        "override": "replace",
+        "type": "uiPanel",
+        "layout": {
+            "layoutMode": "none",
+            "flowPriority": "horizontal",
+            "horizontalOrigin": "center"
+        },
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "size": {
+                        "height": 90
+                    }
+                },
+                "landscape": {
+                    "size": {
+                        "height": 66
+                    }
+                }
+            }
+        },
+        "children": [
+            {
+                "prefab": "ConsoleSpinButton_LeftHand_Panel_Center",
+                "components": [
+                    "debugShape"
+                ]
+            },
+            {
+                "prefab": "Console_Credits",
+                "components": [
+                    "RoundedPanelBackground_Landscape",
+                    "debugShape"
+                ]
+            },
+            {
+                "prefab": "Mobile_Console_FreeGames_Landscape",
+                "components": [
+                    "RoundedPanelBackground_Landscape",
+                    "debugShape"
+                ]
+            },
+            {
+                "prefab": "Mobile_Landscape_WinAmount_FreeGames_Container",
+                "components": [
+                    "debugShape"
+                ]
+            },
+            {
+                "prefab": "Mobile_Console_Bet_Demo_Container",
+                "components": [
+                    "RoundedPanelBackground_Landscape",
+                    "debugShape"
+                ]
+            },
+            {
+                "prefab": "Console_Bet_FreeGames",
+                "components": [
+                    "RoundedPanelBackground_Landscape",
+                    "debugShape"
+                ]
+            },
+            {
+                "prefab": "ConsoleSpinButton_RightHand_Panel_Center",
+                "components": [
+                    "debugShape"
+                ]
+            },
+            {
+                "prefab": "Console_Win",
+                "deviceOverrides": {
+                    "mobile": {
+                        "landscape": {
+                            "isVisible": false
+                        },
+                        "portrait": {
+                            "isVisible": true
+                        }
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "name": "Mobile_Landscape_WinAmount_FreeGames_Container",
+        "type": "uiPanel",
+        "definition": {
+            "layout": {
+                "layoutMode": "flow",
+                "flowPriority": "horizontal",
+                "horizontalOrigin": "center",
+                "verticalOrigin": "middle"
+            },
+            "size": {
+                "width": 350,
+                "height": 62
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "isVisible": false
+                    },
+                    "landscape": {
+                        "isVisible": true
+                    }
+                }
+            },
+            "children": [
+                {
+                    "name": "Console_Win_Landscape_Container",
+                    "type": "uiPanel",
+                    "size": {
+                        "width": 350,
+                        "height": 62
+                    },
+                    "children": [
+                        {
+                            "name": "Console_Win_Background_Landscape",
+                            "type": "uiPanel",
+                            "displayComponents": [
+                                "Console_Bet_Background"
+                            ],
+                            "size": {
+                                "width": 350,
+                                "height": 62
+                            },
+                            "autoCenterPivot": false,
+                            "margin": {
+                                "right": -350
+                            },
+                            "behaviors": [
+                                "changeSizeOnFreeGamesLandscape_Background"
+                            ]
+                        },
+                        {
+                            "name": "Console_Win_Value_Label_Landscape",
+                            "prefab": "Console_Value_Label",
+                            "notifyOnTextChanges": true,
+                            "notifyDuringTweens": true,
+                            "text": 0,
+                            "vAlign": "middle",
+                            "style": {
+                                "fill": "#e8e8e8",
+                                "fontSize": "24pt"
+                            },
+                            "size": {
+                                "width": 350,
+                                "height": 42
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "margin": {
+                                            "top": 10
+                                        }
+                                    }
+                                }
+                            },
+                            "transform": {
+                                "position": {
+                                    "y": 0
+                                }
+                            },
+                            "behaviors": [
+                                "setUILabelText_Win",
+                                "Console_Win_Visibility",
+                                "Console_ZeroWin_Proxy",
+                                "winAmountPulseOnMessage",
+                                "LandscapeConsoleFadeOut",
+                                "LandscapeConsoleFadeIn",
+                                "changeSizeOnFreeGamesLandscape",
+                                "turboSpinEarlyWinDisplay"
+                            ],
+                            "components": [
+                                "debugShape"
+                            ]
+                        }
+                    ],
+                    "behaviors": [
+                        "changeSizeOnFreeGamesLandscape"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Console_FreeGames_Landscape",
+        "prefab": "Console_FreeGames_Count",
+        "type": "uiButton",
+        "override": "replace",
+        "layout": {
+            "layoutMode": "flow",
+            "horizontalOrigin": "left",
+            "verticalAlignment": "top",
+            "flowPriority": "vertical"
+        },
+        "postMessages": [
+            "DIALOG_FREEGAMES_RESUME"
+        ],
+        "size": {
+            "width": 200,
+            "height": 62
+        },
+        "children": [
+            {
+                "name": "Mobile_Console_FreeGames_Background",
+                "type": "uiPanel",
+                "displayComponents": [
+                    "Console_Bet_Background"
+                ],
+                "size": {
+                    "width": 200,
+                    "height": 62
+                },
+                "autoCenterPivot": false,
+                "margin": {
+                    "right": -200
+                }
+            },
+            {
+                "name": "FG_Title_Container",
+                "type": "uiPanel",
+                "layout": {
+                    "layoutMode": "flow",
+                    "horizontalOrigin": "center",
+                    "verticalAlignment": "top",
+                    "flowPriority": "vertical"
+                },
+                "size": {
+                    "width": 200,
+                    "height": 30
+                },
+                "children": [
+                    {
+                        "name": "Console_FreeGames_Title_Label",
+                        "prefab": "Console_FreeGames_Title_Label_Landscape"
+                    }
+                ]
+            },
+            {
+                "name": "FG_Value_Container",
+                "type": "uiPanel",
+                "layout": {
+                    "layoutMode": "flow",
+                    "horizontalOrigin": "center",
+                    "verticalAlignment": "top",
+                    "flowPriority": "vertical"
+                },
+                "size": {
+                    "width": 200,
+                    "height": 30
+                },
+                "children": [
+                    {
+                        "name": "Console_FreeGames_Value_Label",
+                        "prefab": "Console_FreeGames_Value_Label_Landscape"
+                    }
+                ]
+            }
+        ],
+        "behaviors": [
+            "consoleButtonTransitionBehavior",
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn",
+            "ConsoleView_Visible_Base_FreeGames_Landscape",
+            "Console_Controls_Enability"
+        ]
+    },
+    {
+        "name": "Console_FreeGames_Title_Label_Landscape",
+        "type": "uiLabel",
+        "definition": {
+            "text": "FreeGames_Lbl_FreeGames",
+            "style": {
+                "fill": "#cdcdcd",
+                "fontFamily": "Helvetica",
+                "fontWeight": "bold",
+                "fontSize": "18pt",
+                "dropShadow": true,
+                "dropShadowDistance": 4,
+                "align": "center"
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "Free_Games_Container_LabelFill_On_Hover",
+                "fitToParent"
+            ]
+        }
+    },
+    {
+        "name": "Console_FreeGames_Value_Label_Landscape",
+        "type": "uiLabel",
+        "definition": {
+            "format": "none",
+            "text": "999/999",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "Helvetica",
+                "fontWeight": "bold",
+                "fontSize": "21pt",
+                "align": "center"
+            },
+            "behaviors": [
+                "setUILabelText_FreeGamesCounts",
+                "fitToParent"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Console_FreeGames_Portrait_Placeholder",
+        "definition": {
+            "type": "uiPanel",
+            "size": {
+                "width": 200,
+                "height": 20
+            },
+            "behaviors": [
+                "ConsoleView_Not_Visible_Base_FreeGames_Portrait",
+                "Console_Controls_Enability"
+            ]
+        }
+    },
+    {
+        "name": "Console_Base_Label",
+        "override": "replace",
+        "type": "uiLabel",
+        "text": "text",
+        "hAlign": "center",
+        "vAlign": "middle",
+        "style": {
+            "fontFamily": "Helvetica",
+            "fontWeight": "bold",
+            "fontSize": "12pt",
+            "fill": "#ffffff",
+            "align": "center"
+        },
+        "fitToSize": true,
+        "components": []
+    },
+    {
+        "name": "Consolebar_Field_Title_Lable",
+        "override": "merge",
+        "style": {
+            "fill": "#cdcdcd",
+            "fontSize": "21pt",
+            "size": {
+                "width": 200,
+                "height": 15
+            }
+        }
+    },
+    {
+        "name": "Consolebar_Field_Value_Lable",
+        "override": "merge",
+        "style": {
+            "fill": "#ffffff",
+            "fontSize": "28pt"
+        }
+    },
+    {
+        "name": "Console_Bet_Down_Fade_Container",
+        "description": "Positions bet down button and fades it in and out.",
+        "override": "replace",
+        "type": "uiPanel",
+        "flowWhenNotVisible": true,
+        "layout": {
+            "horizontalAlignment": "right",
+            "horizontalOrigin": "left"
+        },
+        "size": {
+            "width": 26,
+            "height": 26
+        },
+        "margin": {
+            "top": 2
+        },
+        "children": [
+            {
+                "prefab": "Console_Bet_Down_Button"
+            }
+        ],
+        "behaviors": [
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn"
+        ]
+    },
+    {
+        "name": "Console_Bet_Up_Fade_Container",
+        "description": "Positions bet up button and fades it in and out.",
+        "override": "replace",
+        "type": "uiPanel",
+        "flowWhenNotVisible": true,
+        "size": {
+            "width": 26,
+            "height": 26
+        },
+        "margin": {
+            "top": 2
+        },
+        "children": [
+            {
+                "prefab": "Console_Bet_Up_Button"
+            }
+        ],
+        "behaviors": [
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn"
+        ]
+    },
+    {
+        "name": "Mobile_Console",
+        "override": "replace",
+        "description": "The bar elements that show while in base game, a child of Mobile_ConsoleBar_GameScreens.",
+        "type": "uiPanel",
+        "isVisible": false,
+        "invalidateParent": false,
+        "interactive": true,
+        "size": {
+            "width": 1280
+        },
+        "displayComponents": [],
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "size": {
+                        "height": 90
+                    }
+                },
+                "landscape": {
+                    "size": {
+                        "height": 66
+                    }
+                }
+            }
+        },
+        "postMessages": [
+            "CONSOLE_HIDE_CONSOLE_MENU"
+        ],
+        "behaviors": [
+            "ConsoleVisibility",
+            "Console_Data_Messages",
+            "Console_HidePanels_Proxy",
+            "Bet_Panel_ClickProxy_Mobile",
+            "ReelBet_Panel_ClickProxy_Mobile",
+            "Lobby_Dialog_ClickProxy_Mobile",
+            "Console_Select_Setting_Proxy_Mobile",
+            "handleAutoplayClickMobile",
+            "handleMenuAutoplayClickMobile",
+            "Console_Mode_Changed_Proxy",
+            "FreeGames_AlwaysCustom_Proxy",
+            "Console_Bet_Max_Proxy",
+            "updateBetSize",
+            "Mobile_Menu_Bet_Panel_ClickProxy",
+            "Mobile_Console_Close_Menu"
+        ],
+        "children": [
+            {
+                "prefab": "Mobile_ConsoleBar_MenuContainer",
+                "description": "A persistent menu that sits to the left"
+            },
+            {
+                "prefab": "Mobile_ConsoleBar_BaseGameContainer"
+            },
+            {
+                "prefab": "Mobile_ConsoleBar_FeatureContainer_Active_FortuneFactory"
+            },
+            {
+                "prefab": "Mobile_ConsoleBar_FeatureContainer_Exit"
+            }
+        ]
+    },
+    {
+        "name": "Console_Autoplay_Stop_Label",
+        "override": "merge",
+        "transform": {
+            "position": {
+                "x": 17
+            }
+        },
+        "size": {
+            "width": 53,
+            "height": 14
+        }
+    },
+    {
+        "name": "Console_Max_Bet_Label",
+        "override": "merge",
+        "transform": {
+            "position": {
+                "x": 5
+            }
+        }
+    },
+    {
+        "name": "Mobile_ConsoleBar_FeatureContainer_Active_FortuneFactory",
+        "description": "The bar elements that show while in the feature, a child of Mobile_ConsoleBar_GameScreens.",
+        "type": "uiPanel",
+        "definition": {
+            "isVisible": false,
+            "invalidateParent": false,
+            "size": {
+                "width": 1280
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "height": 90
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "height": 66
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "mobileConsoleBarDistributor_Feature",
+                "SetIsVisible_Consolebar_Feature",
+                "ConsoleElementsFadeOut",
+                "ConsoleElementsFadeIn"
+            ],
+            "children": [
+                {
+                    "name": "Mobile_ConsoleBar_Left_Feature",
+                    "description": "Name used by consoleBarDistributor",
+                    "prefab": "Mobile_ConsoleBar_Left"
+                },
+                {
+                    "name": "Mobile_ConsoleBar_Center_Feature",
+                    "description": "Name used by consoleBarDistributor",
+                    "prefab": "Mobile_ConsoleBar_Center"
+                },
+                {
+                    "name": "Mobile_ConsoleBar_Right_Feature",
+                    "description": "Name used by consoleBarDistributor",
+                    "prefab": "Mobile_ConsoleBar_Right"
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleSpinButton_LeftHand_Panel_Center",
+        "override": "replace",
+        "type": "uiPanel",
+        "description": "Pushes over the content of the console when the spin button would overlap it.",
+        "behaviors": [
+            "mobileConsoleLeftCenterPanelSizing"
+        ]
+    },
+    {
+        "name": "ConsoleSpinButton_RightHand_Panel_Center",
+        "override": "replace",
+        "type": "uiPanel",
+        "description": "Pushes over the content of the console when the spin button would overlap it.",
+        "behaviors": [
+            "mobileConsoleRightCenterPanelSizing"
+        ]
+    },
+    {
+        "name": "Mobile_ConsoleBar_FeatureContainer_Exit",
+        "type": "uiPanel",
+        "override": "merge",
+        "behaviors": [
+            "mobileConsoleBarDistributor_Feature_Exit",
+            "SetIsVisible_Consolebar_Feature_Exit"
+        ],
+        "children": [
+            {
+                "name": "Mobile_ConsoleBar_Left_Feature_Exit",
+                "description": "Name used by consoleBarDistributor",
+                "prefab": "Mobile_ConsoleBar_Left"
+            },
+            {
+                "name": "Mobile_ConsoleBar_Center_Feature_Exit",
+                "description": "Name used by consoleBarDistributor",
+                "prefab": "Console_Flow_Container",
+                "children": [
+                    {
+                        "name": "Console_TapScrim_Container",
+                        "prefab": "Console_Flow_Container",
+                        "layout": {
+                            "layoutMode": "none"
+                        },
+                        "children": [
+                            {
+                                "prefab": "Console_TapToContinue_Label"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Mobile_ConsoleBar_Right_Feature_Exit",
+                "description": "Name used by consoleBarDistributor",
+                "prefab": "Mobile_ConsoleBar_Right"
+            }
+        ]
+    }
+]

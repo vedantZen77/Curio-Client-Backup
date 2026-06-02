@@ -1,0 +1,41 @@
+Secondary_FS_Txt_Local.png
+size: 1724, 1891
+format: png
+filter: Linear, Linear
+repeat: none
+TXT_Free_Spin_Win_Sum
+  rotate: false
+  xy: 1, 1
+  size: 1270, 770
+  orig: 1270, 770
+  offset: 0, 0
+  index: -1
+TXT_Free_Spin_Win
+  rotate: false
+  xy: 1, 773
+  size: 1268, 765
+  orig: 1268, 765
+  offset: 0, 0
+  index: -1
+TXT_Free_Spin_NoWin_Sum
+  rotate: false
+  xy: 1, 1540
+  size: 1140, 350
+  orig: 1140, 350
+  offset: 0, 0
+  index: -1
+TXT_Num_Win
+  rotate: false
+  xy: 1143, 1540
+  size: 580, 145
+  orig: 580, 145
+  offset: 0, 0
+  index: -1
+TXT_Num
+  rotate: false
+  xy: 1271, 773
+  size: 172, 102
+  orig: 172, 102
+  offset: 0, 0
+  index: -1
+

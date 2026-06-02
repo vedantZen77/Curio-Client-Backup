@@ -1,0 +1,57 @@
+[
+    {
+        "name": "logoStatic",
+        "description": "--------------   Game Logo - Static Jackpot  -------------------",
+        "definition": {
+            "assetDependencies": [
+                "C_BaseInitial_Prereq_Local.json"
+            ],
+            "components": [
+                "logoSpriteComponent"
+            ],
+            "behaviors": [
+                "fadeTweenLogo"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 704.5,
+                            "y": 81
+                        },
+                        "scale": {
+                            "x": 0.6,
+                            "y": 0.6
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x":742,
+                                "y":80
+                            },
+                            "scale": {
+                                "x": 0.55,
+                                "y":0.55
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 360,
+                                "y": 104
+                            },
+                            "scale": {
+                                "x": 0.6,
+                                "y": 0.6
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

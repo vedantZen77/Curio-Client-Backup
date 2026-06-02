@@ -1,0 +1,19 @@
+module Zen.Console {
+
+    /**
+     * Represents the configuration for an instance of the DisableOnMinCoinSizeBehavior class.
+     */
+    export class DisableOnMinCoinSizeBehaviorConfig extends TriggerOnMessageBehaviorConfig {
+
+        /**
+         * Populates this behavior's values with those provided in the JSON configuration.
+         * @param jsonConfiguration The JSON configuration.
+         */
+        public populateFromJson( jsonConfiguration: any ): void {
+            super.populateFromJson( jsonConfiguration );
+        }
+    }
+
+    // Register this factory.
+    Zen.BehaviorManager.registerFactory( new Zen.BehaviorFactory( DisableOnMinCoinSizeBehaviorConfig, DisableOnMinCoinSizeBehavior, "disableOnMinCoinSize" ) );
+}

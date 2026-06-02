@@ -1,0 +1,33 @@
+[
+    {
+        "name": "FS_FG_RefreshIntoFreeSpins_TurnOn",
+        "type": "changePropertiesOnMessage",
+        "description": "Turns on FS FG components when refreshing into FS",
+        "definition": {
+            "states": [
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.FREE_SPINS_STARTED}",
+                                "${Game.GameStates.FREE_SPINS}",
+                                "${Game.GameStates.FREE_SPINS_COMPLETE}",
+                                "${Game.GameStates.FREE_SPINS_STARTED}",
+                                "${Game.GameStates.FREE_SPINS}",
+                                "${Game.GameStates.FREE_SPINS_COMPLETE}"
+                            ]
+                        }
+                    },
+                    "messages": [
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true,
+                        "isActive": true
+                    }
+                }
+            ]
+        }
+    },
+]

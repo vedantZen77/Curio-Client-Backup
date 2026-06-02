@@ -1,0 +1,30 @@
+[
+  {
+    "name": "${Zen.Console.SpinButtonStates.STATE_SPIN_INTO_HIDDEN_ANIMATION}",
+    "type": "buttonState",
+    "description": "Animates from ReadyToSpin to invisible and forwards to 'Zen.Console.SpinButtonStates.STATE_DISABLED' state. Call to make the button look like it has been activated in free spins feature.",
+    "definition": {
+      "stateName": "${Zen.Console.SpinButtonStates.STATE_SPIN_INTO_HIDDEN_ANIMATION}",
+      "changeMap": {
+        "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+        "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_SPIN_ANIMATION}"
+      },
+      "enterMessages": [
+        {
+          "postType": "postPriority",
+          "code": "SKIP_SPIN_BUTTON_HIDE"
+        },
+        {
+          "postType": "postPriority",
+          "code": "spinButton_freespin_disable"
+        }
+      ],
+      "exitMessages": [
+        {
+          "postType": "postPriority",
+          "code": "SKIP_SPIN_BUTTON_HIDE"
+        }
+      ]
+    }
+  }
+]

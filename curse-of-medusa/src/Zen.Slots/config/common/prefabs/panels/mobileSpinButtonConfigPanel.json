@@ -1,0 +1,555 @@
+[
+    {
+        "name": "Mobile_Spin_Button_Config_Panel",
+        "definition": {
+            "type": "uiPanel",
+            "isVisible": false,
+            "children": [
+                {
+                    "prefab": "Mobile_Spin_Button_Config_Panel_Portrait"
+                },
+                {
+                    "prefab": "Mobile_Spin_Button_Config_Panel_Landscape"
+                }
+            ],
+            "behaviors": [
+                "tutorialBackgroundShow",
+                "tutorialBackgroundHide"
+            ]
+        }
+    },
+    {
+        "name": "DraggableSpinButton",
+        "type": "draggableSpinButton",
+        "definition": {
+            "hitSourceDisplayComponent": "SpinButton_Spine_Mobile",
+            "displayComponents": [
+                "SpinButton_Spine_Mobile"
+            ],
+            "behaviors": [
+                "moveSpinButtonToTarget",
+                "tutorialBackgroundShow",
+                "tutorialBackgroundHide"
+            ],
+            "size": {
+                "width": 135,
+                "height": 135
+            },
+            "isVisible": false,
+            "autoCenterPivot": true,
+            "forceDragOnVisible": true
+        }
+    },
+    {
+        "name": "Mobile_Console_SpinButton_Target",
+        "definition": {
+            "type": "draggableSpinButtonTarget",
+            "size": {
+                "width": 92,
+                "height": 92
+            },
+            "displayComponents": [
+                "Tutorial_SpinButton_Target"
+            ],
+            "interactive": true,
+            "autoCenterPivot": true
+        }
+    },
+    {
+        "name": "Tutorial_Base_Label",
+        "prefab": "Console_Base_Label",
+        "definition": {
+            "style": {
+                "fill": "#FFFFFF",
+                "fontSize": "34pt",
+                "fontWeight": "bold"
+            },
+            "size": {
+                "width": 92,
+                "height": 92
+            }
+        }
+    },
+    {
+        "name": "Tutorial_Base_Label_Small",
+        "prefab": "Tutorial_Base_Label",
+        "definition": {
+            "style": {
+                "fill": "#e8e8e8",
+                "fontSize": "28pt",
+                "fontWeight": "bold"
+            },
+            "size": {
+                "width": 580,
+                "height": 100
+            },
+            "autoCenterPivot": true
+        }
+    },
+    {
+        "name": "Tutorial_Touch_Background",
+        "definition": {
+            "type": "uiPanel",
+            "interactive": true,
+            "size": {
+                "width": 3840,
+                "height": 3840
+            },
+            "displayComponents": [
+                "Panel_Black_Backing"
+            ],
+            "postMessages": [
+                "HIDE_TUTORIAL_SCREEN"
+            ]
+        }
+    },
+    {
+        "name": "TutorialSpinButton_Portrait",
+        "prefab": "DraggableSpinButton",
+        "definition": {
+            "interactive": true,
+            "targetIndexDataKey": "System.SpinPositionPortrait",
+            "distanceThreshold": 200,
+            "targetPositions": [
+                {
+                    "x": 0.211,
+                    "y": 0.785
+                },
+                {
+                    "x": 0.500,
+                    "y": 0.785
+                },
+                {
+                    "x": 0.789,
+                    "y": 0.785
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Spin_Button_Config_Panel_Portrait",
+        "definition": {
+            "type": "uiPanel",
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "isVisible": false
+                    },
+                    "portrait": {
+                        "isVisible": true
+                    }
+                }
+            },
+            "behaviors": [
+                "fitToParent"
+            ],
+            "children": [
+                {
+                    "name": "Tutorial_Touch_Background_Portrait",
+                    "prefab": "Tutorial_Touch_Background"
+                },
+                {
+                    "name": "consoleSpinButtonPositionLabel_Portrait",
+                    "prefab": "Tutorial_Base_Label",
+                    "text": "Window_SpinButton_Lbl_TitlePosition",
+                    "style": {
+                        "fill": "#d7ecff",
+                        "fontSize": "48pt",
+                        "fontWeight": "bold"
+                    },
+                    "size": {
+                        "width": 580,
+                        "height": 140
+                    },
+                    "autoCenterPivot": true,
+                    "behaviors": [
+                        "simpleLocalizeTextBehavior",
+                        "consoleSpinButtonPositionLabel_Portrait"
+                    ]
+                },
+                {
+                    "name": "consoleSpinButtonPositionLabelSmall_Portrait",
+                    "prefab": "Tutorial_Base_Label_Small",
+                    "text": "Window_SpinButton_Lbl_TapDragPosition",
+                    "autoCenterPivot": true,
+                    "behaviors": [
+                        "simpleLocalizeTextBehavior",
+                        "consoleTapOrDragLabel_Portrait"
+                    ]
+                },
+                {
+                    "name": "consoleTapAnywhereLabel_Portrait",
+                    "prefab": "Tutorial_Base_Label_Small",
+                    "text": "Window_SpinButton_Lbl_TapToExit",
+                    "autoCenterPivot": true,
+                    "behaviors": [
+                        "simpleLocalizeTextBehavior",
+                        "consoleTapAnywhereLabel_Portrait"
+                    ]
+                },
+                {
+                    "name": "consoleSpinButtonTarget1_Portrait",
+                    "prefab": "Mobile_Console_SpinButton_Target",
+                    "index": 0,
+                    "behaviors": [
+                        "consoleSpinButtonTarget1_Portrait"
+                    ],
+                    "children": [
+                        {
+                            "name": "consoleSpinButtonTarget_Portrait_Label",
+                            "prefab": "Tutorial_Base_Label",
+                            "text": "1"
+                        }
+                    ]
+                },
+                {
+                    "name": "consoleSpinButtonTarget2_Portrait",
+                    "prefab": "Mobile_Console_SpinButton_Target",
+                    "index": 1,
+                    "behaviors": [
+                        "consoleSpinButtonTarget2_Portrait"
+                    ],
+                    "children": [
+                        {
+                            "name": "consoleSpinButtonTarget_Portrait_Label",
+                            "prefab": "Tutorial_Base_Label",
+                            "text": "2"
+                        }
+                    ]
+                },
+                {
+                    "name": "consoleSpinButtonTarget3_Portrait",
+                    "prefab": "Mobile_Console_SpinButton_Target",
+                    "index": 2,
+                    "behaviors": [
+                        "consoleSpinButtonTarget3_Portrait"
+                    ],
+                    "children": [
+                        {
+                            "name": "consoleSpinButtonTarget_Portrait_Label",
+                            "prefab": "Tutorial_Base_Label",
+                            "text": "3"
+                        }
+                    ]
+                },
+                {
+                    "name": "TutorialSpinButton_Portrait",
+                    "prefab": "TutorialSpinButton_Portrait"
+                }
+            ]
+        }
+    },
+    {
+        "name": "TutorialSpinButton_Landscape",
+        "prefab": "DraggableSpinButton",
+        "definition": {
+            "interactive": true,
+            "targetIndexDataKey": "System.SpinPositionLandscape",
+            "distanceThreshold": 200,
+            "targetPositions": [
+                {
+                    "x": 0.071,
+                    "y": 0.122,
+                    "conditions": {
+                        "dataKeys": {
+                            "Zen.Slots.ClientData.ALTERNATIVE_MENU_POSITION": false
+                        }
+                    }
+                },
+                {
+                    "x": 0.071,
+                    "y": 0.311
+                },
+                {
+                    "x": 0.071,
+                    "y": 0.500
+                },
+                {
+                    "x": 0.071,
+                    "y": 0.689
+                },
+                {
+                    "x": 0.071,
+                    "y": 0.878
+                },
+                {
+                    "x": 0.929,
+                    "y": 0.122,
+                    "conditions": {
+                        "dataKeys": {
+                            "Zen.Slots.ClientData.ALTERNATIVE_MENU_POSITION": false
+                        }
+                    }
+                },
+                {
+                    "x": 0.929,
+                    "y": 0.311
+                },
+                {
+                    "x": 0.929,
+                    "y": 0.500
+                },
+                {
+                    "x": 0.929,
+                    "y": 0.689
+                },
+                {
+                    "x": 0.929,
+                    "y": 0.878
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Spin_Button_Config_Panel_Landscape",
+        "definition": {
+            "type": "uiPanel",
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "isVisible": true
+                    },
+                    "portrait": {
+                        "isVisible": false
+                    }
+                }
+            },
+            "behaviors": [
+                "fitToParent"
+            ],
+            "children": [
+                {
+                    "name": "Tutorial_Touch_Background_Landscape",
+                    "prefab": "Tutorial_Touch_Background"
+                },
+                {
+                    "name": "consoleSpinButtonPositionLabel_Landscape",
+                    "prefab": "Tutorial_Base_Label",
+                    "text": "Window_SpinButton_Lbl_TitlePosition",
+                    "style": {
+                        "fill": "#d7ecff",
+                        "fontSize": "48pt",
+                        "fontWeight": "bold"
+                    },
+                    "size": {
+                        "width": 580,
+                        "height": 140
+                    },
+                    "autoCenterPivot": true,
+                    "behaviors": [
+                        "simpleLocalizeTextBehavior",
+                        "consoleSpinButtonPositionLabel_Landscape"
+                    ]
+                },
+                {
+                    "name": "consoleSpinButtonPositionLabelSmall_Landscape",
+                    "prefab": "Tutorial_Base_Label_Small",
+                    "text": "Window_SpinButton_Lbl_TapDragPosition",
+                    "autoCenterPivot": true,
+                    "behaviors": [
+                        "simpleLocalizeTextBehavior",
+                        "consoleTapOrDragLabel_Landscape"
+                    ]
+                },
+                {
+                    "name": "consoleTapAnywhereLabel_Landscape",
+                    "prefab": "Tutorial_Base_Label_Small",
+                    "text": "Window_SpinButton_Lbl_TapToExit",
+                    "autoCenterPivot": true,
+                    "behaviors": [
+                        "simpleLocalizeTextBehavior",
+                        "consoleTapAnywhereLabel_Landscape"
+                    ]
+                },
+                {
+                    "name": "consoleSpinButtonTarget1_Landscape",
+                    "prefab": "Mobile_Console_SpinButton_Target",
+                    "index": 0,
+                    "behaviors": [
+                        "consoleSpinButtonTarget1_Landscape"
+                    ],
+                    "children": [
+                        {
+                            "name": "consoleSpinButtonTarget_Landscape_Label",
+                            "prefab": "Tutorial_Base_Label",
+                            "text": "1"
+                        }
+                    ],
+                    "creationConditions": {
+                        "dataKeys": {
+                            "Zen.Slots.ClientData.ALTERNATIVE_MENU_POSITION": false
+                        }
+                    }
+                },
+                {
+                    "name": "consoleSpinButtonTarget2_Landscape",
+                    "prefab": "Mobile_Console_SpinButton_Target",
+                    "index": 1,
+                    "behaviors": [
+                        "consoleSpinButtonTarget2_Landscape"
+                    ],
+                    "children": [
+                        {
+                            "name": "consoleSpinButtonTarget_Landscape_Label",
+                            "prefab": "Tutorial_Base_Label",
+                            "text": "2",
+                            "behaviors": [
+                                "alternateMenuTextRenumber"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "consoleSpinButtonTarget3_Landscape",
+                    "prefab": "Mobile_Console_SpinButton_Target",
+                    "index": 2,
+                    "behaviors": [
+                        "consoleSpinButtonTarget3_Landscape"
+                    ],
+                    "children": [
+                        {
+                            "name": "consoleSpinButtonTarget_Landscape_Label",
+                            "prefab": "Tutorial_Base_Label",
+                            "text": "3",
+                            "behaviors": [
+                                "alternateMenuTextRenumber"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "consoleSpinButtonTarget4_Landscape",
+                    "prefab": "Mobile_Console_SpinButton_Target",
+                    "index": 3,
+                    "behaviors": [
+                        "consoleSpinButtonTarget4_Landscape"
+                    ],
+                    "children": [
+                        {
+                            "name": "consoleSpinButtonTarget_Landscape_Label",
+                            "prefab": "Tutorial_Base_Label",
+                            "text": "4",
+                            "behaviors": [
+                                "alternateMenuTextRenumber"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "consoleSpinButtonTarget5_Landscape",
+                    "prefab": "Mobile_Console_SpinButton_Target",
+                    "index": 4,
+                    "behaviors": [
+                        "consoleSpinButtonTarget5_Landscape"
+                    ],
+                    "children": [
+                        {
+                            "name": "consoleSpinButtonTarget_Landscape_Label",
+                            "prefab": "Tutorial_Base_Label",
+                            "text": "5",
+                            "behaviors": [
+                                "alternateMenuTextRenumber"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "consoleSpinButtonTarget6_Landscape",
+                    "prefab": "Mobile_Console_SpinButton_Target",
+                    "index": 5,
+                    "behaviors": [
+                        "consoleSpinButtonTarget6_Landscape"
+                    ],
+                    "children": [
+                        {
+                            "name": "consoleSpinButtonTarget_Landscape_Label",
+                            "prefab": "Tutorial_Base_Label",
+                            "text": "1"
+                        }
+                    ],
+                    "creationConditions": {
+                        "dataKeys": {
+                            "Zen.Slots.ClientData.ALTERNATIVE_MENU_POSITION": false
+                        }
+                    }
+                },
+                {
+                    "name": "consoleSpinButtonTarget7_Landscape",
+                    "prefab": "Mobile_Console_SpinButton_Target",
+                    "index": 6,
+                    "behaviors": [
+                        "consoleSpinButtonTarget7_Landscape"
+                    ],
+                    "children": [
+                        {
+                            "name": "consoleSpinButtonTarget_Landscape_Label",
+                            "prefab": "Tutorial_Base_Label",
+                            "text": "2",
+                            "behaviors": [
+                                "alternateMenuTextRenumber"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "consoleSpinButtonTarget8_Landscape",
+                    "prefab": "Mobile_Console_SpinButton_Target",
+                    "index": 7,
+                    "behaviors": [
+                        "consoleSpinButtonTarget8_Landscape"
+                    ],
+                    "children": [
+                        {
+                            "name": "consoleSpinButtonTarget_Landscape_Label",
+                            "prefab": "Tutorial_Base_Label",
+                            "text": "3",
+                            "behaviors": [
+                                "alternateMenuTextRenumber"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "consoleSpinButtonTarget9_Landscape",
+                    "prefab": "Mobile_Console_SpinButton_Target",
+                    "index": 8,
+                    "behaviors": [
+                        "consoleSpinButtonTarget9_Landscape"
+                    ],
+                    "children": [
+                        {
+                            "name": "consoleSpinButtonTarget_Landscape_Label",
+                            "prefab": "Tutorial_Base_Label",
+                            "text": "4",
+                            "behaviors": [
+                                "alternateMenuTextRenumber"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "consoleSpinButtonTarget10_Landscape",
+                    "prefab": "Mobile_Console_SpinButton_Target",
+                    "index": 9,
+                    "behaviors": [
+                        "consoleSpinButtonTarget10_Landscape"
+                    ],
+                    "children": [
+                        {
+                            "name": "consoleSpinButtonTarget_Landscape_Label",
+                            "prefab": "Tutorial_Base_Label",
+                            "text": "5",
+                            "behaviors": [
+                                "alternateMenuTextRenumber"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "TutorialSpinButton_Landscape",
+                    "prefab": "TutorialSpinButton_Landscape"
+                }
+            ]
+        }
+    }
+]

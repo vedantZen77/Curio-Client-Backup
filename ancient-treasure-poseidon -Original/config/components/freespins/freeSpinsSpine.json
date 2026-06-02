@@ -1,0 +1,156 @@
+[
+    {
+        "name": "lava_FS_BG_GlowComponent",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_FSLavaFX.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "FSLavaFX.json",
+                    "messages": [
+                        "${Zen.AssetManager.Messages.AssetSetLoaded}:${Game.AssetSetNames.BASE_SECONDARY}"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "FSBG_LavaGlow",
+            "loop": true,
+            "autoPlay": true,
+            "animationAliases": [],
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 71
+                }
+            }
+        }
+    },
+    {
+        "name": "reactionTierCoinPilesComponent",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_CoinReactionTiers.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "CoinReactionTiers.json",
+                    "messages": [
+                        "${Zen.AssetManager.Messages.AssetSetLoaded}:${Game.AssetSetNames.BASE_SECONDARY}"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Static",
+            "loop": false,
+            "autoPlay": true,
+            "blendTargets": [
+                {
+                    "fromAnimationName": "FSCoinPileT1",
+                    "toAnimationName": "FSCoinPileT2",
+                    "duration": 1
+                },
+                {
+                    "fromAnimationName": "FSCoinPileT2",
+                    "toAnimationName": "FSCoinPileT3",
+                    "duration": 1
+                },
+                {
+                    "fromAnimationName": "FSCoinPileT3",
+                    "toAnimationName": "FSCoinPileT4",
+                    "duration": 1
+                },
+                {
+                    "fromAnimationName": "FSCoinPileT1",
+                    "toAnimationName": "FSCoinPileT3",
+                    "duration": 2
+                },
+                {
+                    "fromAnimationName": "FSCoinPileT2",
+                    "toAnimationName": "FSCoinPileT4",
+                    "duration": 2
+                },
+                {
+                    "fromAnimationName": "FSCoinPileT1",
+                    "toAnimationName": "FSCoinPileT4",
+                    "duration": 3
+                },
+                {
+                    "fromAnimationName": "FSCoinPileT2Refresh",
+                    "toAnimationName": "FSCoinPileT3",
+                    "duration": 1
+                },
+                {
+                    "fromAnimationName": "FSCoinPileT2Refresh",
+                    "toAnimationName": "FSCoinPileT4",
+                    "duration": 2
+                },
+                {
+                    "fromAnimationName": "FSCoinPileT3Refresh",
+                    "toAnimationName": "FSCoinPileT4",
+                    "duration": 1
+                }
+            ],
+            "animationAliases": [
+                {
+                    "aliasName": "fsCoinPileFadeOutAlias",
+                    "animationName": "FSCoinPileFadeOut",
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}"
+                    ]
+                },
+                {
+                    "aliasName": "fsCoinPileT1Alias",
+                    "animationName": "FSCoinPileT1",
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+                    ]
+                },
+                {
+                    "aliasName": "fsCoinPileT2Alias",
+                    "animationName": "FSCoinPileT2",
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_COIN_TIER_2",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_COIN_TIER_2"
+                    ]
+                },
+                {
+                    "aliasName": "fsCoinPileT3Alias",
+                    "animationName": "FSCoinPileT3",
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_COIN_TIER_3"
+                    ]
+                },
+                {
+                    "aliasName": "fsCoinPileT4Alias",
+                    "animationName": "FSCoinPileT4",
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_COIN_TIER_4"
+                    ]
+                },
+                {
+                    "aliasName": "fsCoinPileT2RefreshAlias",
+                    "animationName": "FSCoinPileT2Refresh",
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_COIN_TIER_2"
+                    ]
+                },
+                {
+                    "aliasName": "fsCoinPileT3RefreshAlias",
+                    "animationName": "FSCoinPileT3Refresh",
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_COIN_TIER_3"
+                    ]
+                },
+                {
+                    "aliasName": "fsCoinPileT4RefreshAlias",
+                    "animationName": "FSCoinPileT4Refresh",
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_COIN_TIER_4"
+                    ]
+                }
+            ]
+        }
+    }
+]

@@ -1,0 +1,115 @@
+[
+    {
+        "name": "Autoplay_Panel_Content",
+        "definition": {
+            "type": "uiPanel",
+            "interactive": true,
+            "children": [
+                {
+                    "name": "Autoplay_Panel_Panel_Left_Scrollable",
+                    "type": "panelGridAutoplay",
+                    "margin": {
+                        "right": 0
+                    },
+                    "size": {
+                        "width": 420,
+                        "height": 190
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 0
+                        }
+                    },
+                    "layout": {
+                        "layoutMode": "flow",
+                        "flowPriority": "horizontal",
+                        "overflowMode": "clip",
+                        "overflowYMode": "scroll",
+                        "padding": {
+                            "top": 0,
+                            "right": 0,
+                            "bottom": 0,
+                            "left": 0
+                        }
+                    },
+                    "labelConfig": {
+                        "format": "none",
+                        "size": {
+                            "width": 150,
+                            "height": 25
+                        },
+                        "hAlign": "center",
+                        "vAlign": "middle",
+                        "fitToSize": true,
+                        "style": {
+                            "fontFamily": "Helvetica",
+                            "fontWeight": "bold",
+                            "fontSize": "11pt",
+                            "fill": "#e8e8e8",
+                            "align": "center"
+                        },
+                        "components": []
+                    },
+                    "children": [
+                        {
+                            "prefab": "Autoplay_Panel_Spin_Button"
+                        }
+                    ],
+                    "components": [],
+                    "behaviors": []
+                }
+            ],
+            "components": [],
+            "behaviors": []
+        }
+    },
+    {
+        "name": "Autoplay_Panel_Spin_Button",
+        "prefab": "Console_Generic_Button_1",
+        "definition": {
+            "flowWhenNotVisible": true,
+            "alpha": 0.2,
+            "margin": {
+                "top": 14,
+                "right": 0,
+                "left": 40,
+                "bottom": 14
+            },
+            "size": {
+                "width": 150,
+                "height": 25
+            },
+            "postMessages": [
+                "AutoPlay.Configure"
+            ],
+            "children": [
+                {
+                    "name": "Autoplay_Panel_Spin_Label",
+                    "type": "uiLabel",
+                    "text": 0,
+                    "format": "currency",
+                    "style": {
+                        "fontFamily": "Helvetica",
+                        "fontWeight": "bold",
+                        "fontSize": 18,
+                        "fill": "#FFFFFF"
+                    },
+                    "size": {
+                        "width": 140,
+                        "height": 25
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 5
+                        }
+                    }
+                }
+            ],
+            "behaviors": [
+                "consoleButtonTransitionBehavior",
+                "ConsoleView_Enabled_Base_RealDemoFreeGames"
+            ]
+        }
+    }
+]

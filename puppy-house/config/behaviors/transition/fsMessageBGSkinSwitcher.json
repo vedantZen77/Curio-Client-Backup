@@ -1,0 +1,41 @@
+[
+    {
+        "name": "fsMessageBGSkinSwitcher",
+        "type": "changePropertiesOnMessage",
+        "description": "Switches FSMessageBG skin based on intro/outro scenarios",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS",
+                        "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH"
+                    ],
+                    "properties": {
+                        "skin": "fsIntro"
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}"
+                    ],
+                    "properties": {
+                        "skin": "fsOutro"
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                        "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_NO_WIN}"
+                    ],
+                    "properties": {
+                        "skin": "fsOutroNoWin"
+                    }
+                }
+            ]
+        }
+    }
+]
+

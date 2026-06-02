@@ -1,0 +1,824 @@
+[
+    {
+        // Main container holding all feature buy menu screens
+        "name": "featureBuyMenuContainer",
+        "prefab": "reelScaleCenterOffset",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.IS_FEATURE_BUY_ALLOWED}": true
+                }
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 780,
+                            "y": 382
+                        },
+                        "scale": {
+                            "x": 0.7,
+                            "y": 0.7
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 640,
+                                "y": 326
+                            },
+                            "scale": {
+                                "x": 0.8,
+                                "y": 0.8
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 360,
+                                "y": 620
+                            },
+                            "scale": {
+                                "x": 0.65,
+                                "y": 0.7
+                            }
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "prefab": "featureBuyMenu_SelectionDialog"
+                },
+                {
+                    "prefab": "featureBuyMenu_ConfirmationDialog"
+                }
+            ],
+            "behaviors": [
+                "destroyOnFeatureBuyUnavailable",
+                "reparentFeatureBuyMenuToUpperLayer",
+                "featureBuyMenuStateInitializer",
+                "featureBuyKeyboardBehavior",
+                "featureBuySelection_EscapeStackPush",
+                "featureBuySelection_EscapeStackRemove",
+                "featureBuyConfirmation_EscapeStackPush",
+                "featureBuyConfirmation_EscapeStackRemove"
+            ]
+        }
+    },
+    {
+        // This screen shows all available options for feature buy
+        "name": "featureBuyMenu_SelectionDialog",
+        "definition": {
+            // By default we do not want this container to be disabled/inactive
+            // This causes the spine assets to not update to secondary.
+            "alpha": 0,
+            "isVisible": false,
+            "children": [
+                {
+                    // This covers outside the menu area, when clicked it closes the menu
+                    "name": "interactionAreasSelection",
+                    "components": []
+                },
+                {
+                    // Menu background
+                    "name": "menuBKSelectionContainer",
+                    "components": [
+                        "featureBuy_MenuBK_Selection"
+                    ]
+                },
+                {
+                    // Instructions text
+                    "name": "menuSelectionInstructionsContainer",
+                    "components": [
+                        "featureBuySelectionInstructionsTxt"
+                    ],
+                    "transform": {
+                        "position": {
+                            "y": 10
+                        }
+                    }
+                },
+                {
+                    // Container for selections
+                    "name": "menuSelectionBtnContainer",
+                    "deviceOverrides": {
+                        "desktop": {
+                            "isVisible": true,
+                            "transform": {
+                                "position": {
+                                    "x": -33,
+                                    "y": 40
+                                },
+                                "scale": {
+                                    "x": 0.8,
+                                    "y": 0.8
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "isVisible": true,
+                                "transform": {
+                                    "position": {
+                                        "x": 200,
+                                        "y": 40
+                                    },
+                                    "scale": {
+                                        "x": 0.8,
+                                        "y": 0.8
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "isVisible": true,
+                                "transform": {
+                                    "position": {
+                                        "x": 200,
+                                        "y": 40
+                                    },
+                                    "scale": {
+                                        "x": 0.8,
+                                        "y": 0.8
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "behaviors": [
+                        "menuSelectionBtn_States"
+                    ],
+                    "children": [
+                        {
+                            "name": "selectionBtnContainer_0",
+                            "behaviors": [
+                                "selectionBtnContainer_0_Tweens"
+                            ],
+                            "deviceOverrides": {
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": -135,
+                                            "y": 15
+                                        },
+                                        "scale": {
+                                            "x": 1,
+                                            "y": 1
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": -414,
+                                                "y": 28
+                                            },
+                                            "scale": {
+                                                "x": 1,
+                                                "y": 1
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": -425,
+                                                "y": 28
+                                            },
+                                            "scale": {
+                                                "x": 1.1,
+                                                "y": 1.1
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "children": [
+                                {
+                                    "prefab": "featureBuyMenu_SelectionBtn0_UI"
+                                },
+                                {
+                                    // Text for button
+                                    "name": "selectionBtnSubContainer_0",
+                                    "deviceOverrides": {
+                                        "desktop": {
+                                            "transform": {
+                                                "position": {
+                                                    "x": 0,
+                                                    "y": 60
+                                                }
+                                            }
+                                        },
+                                        "mobile": {
+                                            "landscape": {
+                                                "transform": {
+                                                    "position": {
+                                                        "x": 0,
+                                                        "y": 60
+                                                    }
+                                                }
+                                            },
+                                            "portrait": {
+                                                "transform": {
+                                                    "position": {
+                                                        "x": 0,
+                                                        "y": 60
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "components": [
+                                        "selection0_Price",
+                                        "selection0_DisableTxt"
+                                    ]
+                                },
+                                {
+                                    // Buy Text for button
+                                    "name": "selectionBtnSubContainer_BuyText_0",
+                                    "components": [
+                                        "selection0_BuyTxt"
+                                    ]
+                                },
+                                {
+                                    "prefab": "selectionBtnBonusBuyMultiplierContainer"
+                                }
+                            ]
+                        },
+                        {
+                            "name": "selectionBtnContainer_1",
+                            "behaviors": [
+                                "selectionBtnContainer_1_Tweens"
+                            ],
+                            "deviceOverrides": {
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 200,
+                                            "y": 15
+                                        },
+                                        "scale": {
+                                            "x": 1,
+                                            "y": 1
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": -80,
+                                                "y": 28
+                                            },
+                                            "scale": {
+                                                "x": 1,
+                                                "y": 1
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": -86,
+                                                "y": 28
+                                            },
+                                            "scale": {
+                                                "x": 1.1,
+                                                "y": 1.1
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "children": [
+                                {
+                                    "prefab": "featureBuyMenu_SelectionBtn1_UI"
+                                },
+                                {
+                                    "name": "selectionBtnSubContainer_1",
+                                    "deviceOverrides": {
+                                        "desktop": {
+                                            "transform": {
+                                                "position": {
+                                                    "x": 0,
+                                                    "y": 60
+                                                }
+                                            }
+                                        },
+                                        "mobile": {
+                                            "landscape": {
+                                                "transform": {
+                                                    "position": {
+                                                        "x": 0,
+                                                        "y": 60
+                                                    }
+                                                }
+                                            },
+                                            "portrait": {
+                                                "transform": {
+                                                    "position": {
+                                                        "x": 0,
+                                                        "y": 60
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "components": [
+                                        "selection1_Price",
+                                        "selection1_DisableTxt"
+                                    ]
+                                },
+                                {
+                                    // Buy Text for button
+                                    "name": "selectionBtnSubContainer_BuyText_1",
+                                    "components": [
+                                        "selection1_BuyTxt"
+                                    ]
+                                },
+                                {
+                                    "prefab": "selectionBtnBonusBuyMultiplierContainer"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    // Cancel button that closes menu
+                    "name": "selectionBtnContainer_Cancel",
+                    "transform": {
+                        "position": {
+                            "y": 313
+                        },
+                        "scale": {
+                            "x": 1.3,
+                            "y": 1.3
+                        }
+                    },
+                    "children": [
+                        {
+                            "prefab": "featureBuyMenu_CancelBtn_UI"
+                        },
+                        {
+                            "name": "featureBuySelectionCancelTxtContainer",
+                            "components": [
+                                "featureBuySelectionCancelTxt"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "behaviors": [
+                "featureBuyMenuTimeline",
+                "buyMenuStates",
+                "buyMenuTweens",
+                "triggerBuy_Selection0",
+                "triggerBuy_Selection1",
+                "featureBuyMenuMessageConverter",
+                "featureBuyToggleOffMessageProxy",
+                "featureBuySelectionMenuMessageProxy",
+                "selection0MessageProxy",
+                "selection1MessageProxy"
+            ]
+        }
+    },
+    {
+        // Bonus Multiplier
+        "name": "selectionBtnBonusBuyMultiplierContainer",
+        "isActive": true,
+        "definition": {
+            "children": [
+                {
+                    "name": "bonusMultiplierBuy0Container",
+                    "components": [
+                        // "bonusMultiplierBonusChoiceSpine",
+                        // "bonusMultiplierText"
+                    ]
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": -121
+                        },
+                        "scale": {
+                            "x": 0.45,
+                            "y": 0.45
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": -121
+                            },
+                            "scale": {
+                                "x": 0.45,
+                                "y": 0.45
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": -121
+                            },
+                            "scale": {
+                                "x": 0.4,
+                                "y": 0.4
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        // After selecting one of the feature buy options, it pops open this confirmation dialog screen
+        "name": "featureBuyMenu_ConfirmationDialog",
+        "definition": {
+            "alpha": 0,
+            "isEnabled": false,
+            "isActive": true,
+            "isVisible": false,
+            "children": [
+                {
+                    // Menu background
+                    "name": "menuBKConfirmationContainer",
+                    "components": [
+                        "featureBuy_MenuBK_Selection"
+                    ],
+                    "deviceOverrides": {
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "scale": {
+                                        "y": 1
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "scale": {
+                                        "y": 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    // Menu instructions text
+                    "name": "menuConfirmationInstructionsContainer",
+                    "components": [
+                        "featureBuyConfirmationInstructionsTxt"
+                    ]
+                },
+                {
+                    "name": "confirmationBtnContainer_0",
+                    "interactive": false,
+                    "isActive": true,
+                    "isVisible": false,
+                    "alpha": 0,
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": 54
+                                },
+                                "scale": {
+                                    "x": 1,
+                                    "y": 1
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 52
+                                    },
+                                    "scale": {
+                                        "x": 1,
+                                        "y": 1
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 56
+                                    },
+                                    "scale": {
+                                        "x": 1,
+                                        "y": 1
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "behaviors": [
+                        "confirmationBtnContainer_0_Tweens",
+                        "featureBuyConfirmationSelection0_States"
+                    ],
+                    "children": [
+                        {
+                            "prefab": "featureBuyMenu_ConfirmationBtn0_UI"
+                        },
+                        {
+                            "name": "selectionBtnSubContainer_Confirmation_0",
+                            "deviceOverrides": {
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 0,
+                                            "y": 60
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 0,
+                                                "y": 60
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 0,
+                                                "y": 60
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "components": [
+                                "selection0_Price",
+                                "selection0_DisableTxt"
+                            ]
+                        },
+                        {
+                            "name": "selectionBtnSubContainer_Confirmation_OKText_0",
+                            "components": [
+                                "featureBuyConfirmation_OKTxt"
+                            ]
+                        },
+                        {
+                            "prefab": "selectionBtnBonusBuyMultiplierContainer"
+                        }
+                    ]
+                },
+                {
+                    "name": "confirmationBtnContainer_1",
+                    "interactive": false,
+                    "isActive": true,
+                    "isVisible": false,
+                    "alpha": 0,
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": 54
+                                },
+                                "scale": {
+                                    "x": 1,
+                                    "y": 1
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 52
+                                    },
+                                    "scale": {
+                                        "x": 1,
+                                        "y": 1
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 56
+                                    },
+                                    "scale": {
+                                        "x": 1,
+                                        "y": 1
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "behaviors": [
+                        "confirmationBtnContainer_1_Tweens",
+                        "featureBuyConfirmationSelection1_States"
+                    ],
+                    "children": [
+                        {
+                            "prefab": "featureBuyMenu_ConfirmationBtn1_UI"
+                        },
+                        {
+                            "name": "selectionBtnSubContainer_Confirmation_1",
+                            "deviceOverrides": {
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 0,
+                                            "y": 60
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 0,
+                                                "y": 60
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 0,
+                                                "y": 60
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "components": [
+                                "selection1_Price",
+                                "selection1_DisableTxt"
+                            ]
+                        },
+                        {
+                            "name": "selectionBtnSubContainer_Confirmation_OKText_1",
+                            "components": [
+                                "featureBuyConfirmation_OKTxt"
+                            ]
+                        },
+                        {
+                            "prefab": "selectionBtnBonusBuyMultiplierContainer"
+                        }
+                    ]
+                },
+                {
+                    // Menu Cancel button
+                    "name": "confirmationBtnContainer_Cancel",
+                    "transform": {
+                        "position": {
+                            "y": 313
+                        },
+                        "scale": {
+                            "x": 1.3,
+                            "y": 1.3
+                        }
+                    },
+                    "children": [
+                        {
+                            "prefab": "featureBuyMenu_ConfirmationCancelBtn_UI"
+                        },
+                        {
+                            "name": "featureBuySelectionCancelTxtContainer",
+                            "components": [
+                                "featureBuySelectionCancelTxt"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "behaviors": [
+                "featureBuyConfirmationMenuStates",
+                "featureBuy_ConfirmationButton_MessageProxy",
+                "buyFeature_BetControlDisableProxy",
+                "buyFeature_AttemptBetControlEnableProxy",
+                "buyFeature_BetControlEnableConverter"
+            ]
+        }
+    },
+    {
+        "name": "featureBuyMenuScrimPrefab",
+        "definition": {
+             "creationConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.IS_FEATURE_BUY_ALLOWED}": true
+                }
+            },
+            "alpha": 0,
+            "components": [
+                "blackScrim60"
+            ],
+            "behaviors": [
+                "showFeatureBuyScrimDuringMenu",
+                "reparentFeatureBuyScrimToUpperLayer"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 650,
+                            "y": 365
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 650,
+                                "y": 0
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 650,
+                                "y": 642
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    // {
+    //     "name": "featureBuyOuterButtonScrimPrefab",
+    //     "definition": {
+    //         "creationConditions": {
+    //             "dataKeys": {
+    //                 "${Game.General.Data.IS_FEATURE_BUY_ALLOWED}": true
+    //             }
+    //         },
+    //         "alpha": 0,
+    //         "components": [
+    //             "blackScrim60"
+    //         ],
+    //         "behaviors": [
+    //             "showOuterButtonScrimDuringConfirmation",
+    //             "reparentFeatureBuyScrimToUpperLayer"
+    //         ],
+    //         "deviceOverrides": {
+    //             "desktop": {
+    //                 "transform": {
+    //                     "position": {
+    //                         "x": 650,
+    //                         "y": 365
+    //                     }
+    //                 }
+    //             },
+    //             "mobile": {
+    //                 "landscape": {
+    //                     "transform": {
+    //                         "position": {
+    //                             "x": 650,
+    //                             "y": 0
+    //                         }
+    //                     }
+    //                 },
+    //                 "portrait": {
+    //                     "transform": {
+    //                         "position": {
+    //                             "x": 650,
+    //                             "y": 642
+    //                         }
+    //                     }
+    //                 }
+    //             }
+    //         }
+    //     }
+    // }
+]

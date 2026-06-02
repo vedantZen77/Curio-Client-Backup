@@ -1,0 +1,339 @@
+[
+    {
+        // The main lava that exists in the game's foreground and moves up and down in response to wins.
+        // This has three tiered positions that are controlled by miscellaneous messaging behaviors.
+        "name": "foregroundLavaComponent",
+        "type": "spineAnimation",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 0
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": 0
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": 295
+                            },
+                            "scale": {
+                                "x": 0.7,
+                                "y": 0.5
+                            }
+                        }
+                    }
+                }
+            },
+            "assetName": "Initial_LavaReactionTiers.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "LavaReactionTiers.json",
+                    "messages": [
+                        "${Zen.AssetManager.Messages.AssetSetLoaded}:${Game.AssetSetNames.BASE_SECONDARY}"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Static",
+            "loop": false,
+            "autoPlay": true,
+            "animationAliases": [
+                {
+                    "aliasName": "pickBonusFGDeskAlias",
+                    "trackIndex": 1,
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_PICK_BONUS}"
+                    ],
+                    "animationName": "PickLava"
+                },
+                {
+                    "aliasName": "tier1",
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_0",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_0",
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_1",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_1",
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_2",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_2"
+                    ],
+                    "animationName": "LavaT1",
+                    "loop": true,
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "tier2",
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_3",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_3"
+                    ],
+                    "animationName": "LavaT2",
+                    "loop": true,
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "tier3",
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_4",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_4"
+                    ],
+                    "animationName": "LavaT3",
+                    "loop": true,
+                    "trackIndex": 1
+                }
+            ]
+        }
+    },
+    {
+        "name": "foregroundEmbers",
+        "type": "particleEmitter",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "assetDependencies": [
+                "Embers.json"
+            ],
+            "behaviors": [
+                "adjustEmbersForReactionTier"
+            ],
+            "autoEmit": true,
+            "emitStopMessages": [],
+            "artJson": [
+                {
+                    "framerate": 1,
+                    "loop": true,
+                    "textures": [
+                        "Ember_00.jpg"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 1
+                },
+                "scale": {
+                    "start": 0.2,
+                    "end": 0.1,
+                    "minimumScaleMultiplier": 1
+                },
+                "color": {
+                    "start": "#ebd900",
+                    "end": "#ffba00"
+                },
+                "speed": {
+                    "start": 100,
+                    "end": 100,
+                    "minimumSpeedMultiplier": 0.1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 0
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 180,
+                    "max": 400
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 0
+                },
+                "lifetime": {
+                    "min": 1,
+                    "max": 15
+                },
+                "blendMode": "add",
+                "frequency": 0.001,
+                "emitterLifetime": -1,
+                "maxParticles": 8,
+                "pos": {
+                    "x": 1000,
+                    "y": 350
+                },
+                "addAtBack": false,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": -900,
+                    "y": 0,
+                    "w": 900,
+                    "h": 0
+                }
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "configJson": {
+                        "pos": {
+                            "x": 22
+                        }
+                    }
+                },
+                "mobile": {
+                    "configJson": {
+                        "pos": {
+                            "x": 34
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "foregroundCoralComponent",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Initial_Base_FG.png",
+            "behaviors": [
+                "foregroundCoralScaleController"
+            ],
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "scale": {
+                    "x": 8,
+                    "y": 8
+                }
+            },
+            // These blend targets ensure the color changes smoothly regardless of which direction we move
+            // between any two random tiers.
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 640,
+                            "y": 360
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 640,
+                                "y": 360
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 294,
+                                "y": 642
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        // Octopus host component that will be used for Lava and Summary within the Pick Bonus
+        "name": "octopusComponent",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_HostOctopus.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "HostOctopus.json",
+                    "messages": [
+                        "${Zen.AssetManager.Messages.AssetSetLoaded}:${Game.AssetSetNames.BASE_SECONDARY}"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "OctopusLoop",
+            "loop": false,
+            "autoPlay": false,
+            "animationAliases": [
+                {
+                    "aliasName": "octopusLoopAlias",
+                    "trackIndex": 1,
+                    "loop": true,
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_PICK_BONUS}"
+                    ],
+                    "animationName": "OctopusLoop"
+                },
+                {
+                    "aliasName": "octopusFadeOutAlias",
+                    "trackIndex": 1,
+                    "loop": false,
+                    "playMessages": [
+                        "Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO"
+                    ],
+                    "animationName": "OctopusFadeOut"
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": -82,
+                            "y": 366
+                        },
+                        "scale": {
+                            "x": 0.8,
+                            "y": 0.8
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": -2,
+                                "y": 359
+                            },
+                            "scale": {
+                                "x": 0.8,
+                                "y": 0.8
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 94,
+                                "y": 359
+                            },
+                            "scale": {
+                                "x": 0.8,
+                                "y": 0.8
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

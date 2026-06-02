@@ -1,0 +1,36 @@
+{
+    "skeleton": {
+        "hash": "tf7yooKomEIdH2e7XPX8Trt18Eg",
+        "spine": "3.7.94",
+        "width": 1307,
+        "height": 193,
+        "images": "",
+        "audio": "D:/ProjectData/003_5LinonMaxways/Spine/LVLMeter/SpineFile"
+    },
+    "bones": [
+        {
+            "name": "root"
+        }
+    ],
+    "slots": [
+        {
+            "name": "LVLMeterBG",
+            "bone": "root",
+            "attachment": "LVLMeterBG"
+        }
+    ],
+    "skins": {
+        "default": {
+            "LVLMeterBG": {
+                "LVLMeterBG": {
+                    "x": 7.36,
+                    "width": 1307,
+                    "height": 193
+                }
+            }
+        }
+    },
+    "animations": {
+        "Idle": {}
+    }
+}

@@ -1,0 +1,335 @@
+[
+    {
+        "name": "coinFountain_Tier0",
+        "type": "particleEmitter",
+        "description": "----------------------------   Win Presentation   ---   Tier 0   ---   Coin Fountain   ---   TEMPLATE   --------------------------------",
+        "definition": {
+            "autoEmit": false,
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_1x"
+            ],
+            "emitStopMessages": [
+                "Config.Countup.Notifications.ON_HIT_5x",
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}",
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_INTERRUPTED}"
+            ],
+            "artJson": [
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "coin_000.png",
+                        "coin_001.png",
+                        "coin_002.png",
+                        "coin_003.png",
+                        "coin_004.png",
+                        "coin_005.png",
+                        "coin_006.png",
+                        "coin_007.png",
+                        "coin_008.png",
+                        "coin_009.png",
+                        "coin_010.png",
+                        "coin_011.png",
+                        "coin_012.png",
+                        "coin_013.png",
+                        "coin_014.png",
+                        "coin_015.png",
+                        "coin_016.png",
+                        "coin_017.png",
+                        "coin_018.png",
+                        "coin_019.png",
+                        "coin_020.png",
+                        "coin_021.png",
+                        "coin_022.png",
+                        "coin_023.png",
+                        "coin_024.png",
+                        "coin_025.png",
+                        "coin_026.png",
+                        "coin_027.png",
+                        "coin_028.png",
+                        "coin_029.png",
+                        "coin_030.png",
+                        "coin_031.png",
+                        "coin_032.png",
+                        "coin_033.png",
+                        "coin_034.png",
+                        "coin_035.png",
+                        "coin_036.png",
+                        "coin_037.png",
+                        "coin_038.png",
+                        "coin_039.png",
+                        "coin_040.png",
+                        "coin_041.png",
+                        "coin_042.png",
+                        "coin_043.png",
+                        "coin_044.png",
+                        "coin_045.png",
+                        "coin_046.png",
+                        "coin_047.png",
+                        "coin_048.png",
+                        "coin_049.png",
+                        "coin_050.png",
+                        "coin_051.png",
+                        "coin_052.png",
+                        "coin_053.png",
+                        "coin_054.png",
+                        "coin_055.png",
+                        "coin_056.png",
+                        "coin_057.png",
+                        "coin_058.png",
+                        "coin_059.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "list": [
+                        {
+                            "value": 0,
+                            "time": 0
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.1
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.9
+                        },
+                        {
+                            "value": 0,
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false
+                },
+                "scale": {
+                    "start": 1,
+                    "end": 1,
+                    "minimumScaleMultiplier": 1
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 330,
+                    "end": 330,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 0
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 0,
+                    "max": 360
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": -360,
+                    "max": 360
+                },
+                "lifetime": {
+                    "min": 4,
+                    "max": 4
+                },
+                "blendMode": "normal",
+                "frequency": 0.05,
+                "emitterLifetime": -1,
+                "maxParticles": 50,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": true,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 0,
+                    "h": 0
+                }
+            }
+        }
+    },
+    {
+        "name": "coinFountain_Tier1",
+        "template": "coinFountain_Tier0",
+        "description": "----------------------------   Win Presentation   ---   Tier 1   ---   Coin Fountain     --------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_5x"
+            ],
+            "emitStopMessages": [
+                "Config.Countup.Notifications.ON_HIT_10x"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 390,
+                    "end": 390
+                },
+                "lifetime": {
+                    "min": 4.5,
+                    "max": 4.5
+                },
+                "frequency": 0.0388,
+                "maxParticles": 80
+            }
+        }
+    },
+    {
+        "name": "coinFountain_Tier2",
+        "template": "coinFountain_Tier0",
+        "description": "----------------------------   Win Presentation   ---   Tier 2   ---   Coin Fountain     --------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_10x"
+            ],
+            "emitStopMessages": [
+                "Config.Countup.Notifications.ON_HIT_15x"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 450,
+                    "end": 450
+                },
+                "lifetime": {
+                    "min": 4,
+                    "max": 4
+                },
+                "frequency": 0.029,
+                "maxParticles": 110
+            }
+        }
+    },
+    {
+        "name": "coinBurst",
+        "template": "coinFountain_Tier0",
+        "description": "------------------------------   Win Presentation   ---   Value Scale Up Trigger   ---   Coin Burst    ----------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_1x",
+                "Config.Countup.Notifications.ON_HIT_5x",
+                "Config.Countup.Notifications.ON_HIT_10x"
+            ],
+            "duration": 0.5,
+            "configJson": {
+                "speed": {
+                    "start": 330,
+                    "end": 330
+                },
+                "startRotation": {
+                    "min": -30,
+                    "max": -150
+                },
+                "frequency": 0.01,
+                "maxParticles": 50
+            }
+        }
+    },
+    {
+        "name": "coinBurstBigWin",
+        "template": "coinFountain_Tier0",
+        "description": "------------------------------   Win Presentation   ---   Value Scale Up Trigger   ---   Coin Burst    ----------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_15x",
+                "Config.Countup.Notifications.ON_HIT_30x",
+                "Config.Countup.Notifications.ON_HIT_605x"
+            ],
+            "duration": 0.5,
+            "configJson": {
+                "speed": {
+                    "start": 330,
+                    "end": 330
+                },
+                "startRotation": {
+                    "min": -30,
+                    "max": -150
+                },
+                "frequency": 0.01,
+                "maxParticles": 50
+            }
+        }
+    },
+    {
+        "name": "coinFountainBigWin",
+        "template": "coinFountain_Tier0",
+        "description": "----------------------------   Win Presentation   ---   Tier 2   ---   Coin Fountain     --------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_15x"
+            ],
+            "emitStopMessages": [
+                "Config.Countup.Notifications.ON_HIT_30x"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 450,
+                    "end": 450
+                },
+                "lifetime": {
+                    "min": 4,
+                    "max": 4
+                },
+                "frequency": 0.029,
+                "maxParticles": 125
+            }
+        }
+    },
+    {
+        "name": "coinFountainSuperWin",
+        "template": "coinFountain_Tier0",
+        "description": "----------------------------   Win Presentation   ---   Tier 2   ---   Coin Fountain     --------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_30x"
+            ],
+            "emitStopMessages": [
+                "Config.Countup.Notifications.ON_HIT_60x"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 510,
+                    "end": 510
+                },
+                "lifetime": {
+                    "min": 4.5,
+                    "max": 4.5
+                },
+                "frequency": 0.029,
+                "maxParticles": 125
+            }
+        }
+    },
+    {
+        "name": "coinFountainMassiveWin",
+        "template": "coinFountain_Tier0",
+        "description": "----------------------------   Win Presentation   ---   Tier 2   ---   Coin Fountain     --------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_60x"
+            ],
+            "emitStopMessages": [],
+            "configJson": {
+                "speed": {
+                    "start": 570,
+                    "end": 570
+                },
+                "lifetime": {
+                    "min": 5,
+                    "max": 5
+                },
+                "frequency": 0.029,
+                "maxParticles": 125
+            }
+        }
+    }
+]

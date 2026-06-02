@@ -1,0 +1,460 @@
+[
+    {
+        "name": "SymbolTemplate",
+        "type": "spineAnimation",
+        "description": "-----------------------------------   SYMBOL TEMPLATE   -----------------------",
+        "definition": {
+            "assetName": "Symbols.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Symbols.json",
+                    "messages": [
+                        "SYMBOL_SECONDARY_LOADED"
+                    ]
+                },
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Tertiary_Symbols.json",
+                    "messages": [
+                        "SYMBOL_TERTIARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Height4Alias",
+            "animationAliases": [
+                {
+                    "aliasName": "StaticAlias",
+                    "animationName": "Static",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "BlurAlias",
+                    "animationName": "Blur",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "LandAlias",
+                    "animationName": {
+                        "defaultAnimation": "Land",
+                        "bonusReelLand": "Land_Top_Row"
+                    },
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Land_ScatterAlias",
+                    "animationName": "Land_Scatter",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Idle_ScatterAlias",
+                    "animationName": "Idle_Scatter",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Idle_HighsAlias",
+                    "animationName": "Idle_Highs",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "TriggerAlias",
+                    "animationName": "Trigger",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "WinAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win_FS",
+                        "defaultAnimation": "Win"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_LowsAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win_Lows_FS",
+                        "defaultAnimation": "Win_Lows"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_WinAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Turbo_Win_FS",
+                        "defaultAnimation": "Turbo_Win"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_LowsAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Turbo_Win_Lows_FS",
+                        "defaultAnimation": "Turbo_Win_Lows"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height2Alias",
+                    "animationName": "Height2",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height3Alias",
+                    "animationName": "Height3",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height4Alias",
+                    "animationName": "Height4",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height5Alias",
+                    "animationName": "Height5",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height6Alias",
+                    "animationName": "Height6",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height7Alias",
+                    "animationName": "Height7",
+                    "trackIndex": 0
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym0",
+        "template": "SymbolTemplate",
+        "description": "-----------------------------------   SYMBOL 0   -----------------------",
+        "definition": {
+            "skin": "Sym0"
+        }
+    },
+    {
+        "name": "Sym1",
+        "template": "SymbolTemplate",
+        "description": "-----------------------------------   SYMBOL 1   -----------------------",
+        "definition": {
+            "skin": "Sym1"
+        }
+    },
+    {
+        // Template for symbols which have a skin specific to free spins.
+        "name": "SymbolWithFreeSpinsSkins",
+        "template": "SymbolTemplate",
+        "definition": {
+            "behaviors": [
+                "featureBasedSkinBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Sym2",
+        "template": "SymbolWithFreeSpinsSkins",
+        "description": "-----------------------------------   SYMBOL 2   -----------------------",
+        "definition": {
+            "skin": "Sym2",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym2",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym2_FS"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym3",
+        "template": "SymbolWithFreeSpinsSkins",
+        "description": "-----------------------------------   SYMBOL 3   -----------------------",
+        "definition": {
+            "skin": "Sym3",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym3",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym3_FS"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym4",
+        "template": "SymbolWithFreeSpinsSkins",
+        "description": "-----------------------------------   SYMBOL 4   -----------------------",
+        "definition": {
+            "skin": "Sym4",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym4",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym4_FS"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym5",
+        "template": "SymbolWithFreeSpinsSkins",
+        "description": "-----------------------------------   SYMBOL 5   -----------------------",
+        "definition": {
+            "skin": "Sym5",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym5",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym5_FS"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym6",
+        "template": "SymbolWithFreeSpinsSkins",
+        "description": "-----------------------------------   SYMBOL 6   -----------------------",
+        "definition": {
+            "skin": "Sym6",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym6",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym6_FS"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym7",
+        "template": "SymbolWithFreeSpinsSkins",
+        "description": "-----------------------------------   SYMBOL 7   -----------------------",
+        "definition": {
+            "skin": "Sym7",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym7",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym7_FS"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym8",
+        "template": "SymbolWithFreeSpinsSkins",
+        "description": "-----------------------------------   SYMBOL 8   -----------------------",
+        "definition": {
+            "skin": "Sym8",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym8",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym8_FS"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym9",
+        "template": "SymbolWithFreeSpinsSkins",
+        "description": "-----------------------------------   SYMBOL 9   -----------------------",
+        "definition": {
+            "skin": "Sym9",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym9",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym9_FS"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym10",
+        "template": "SymbolWithFreeSpinsSkins",
+        "description": "-----------------------------------   SYMBOL 10   -----------------------",
+        "definition": {
+            "skin": "Sym10",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym10",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym10_FS"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym11_1",
+        "template": "SymbolTemplate",
+        "description": "-----------------------------------   SYMBOL 11 (G)  -----------------------",
+        "definition": {
+            "skin": "Sym11_1",
+            "animationAliases": [
+                {},
+                {},
+                {},
+                {},
+                {
+                    "animationName": "Idle_Scatter"
+                },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                    "aliasName": "Height6Alias",
+                    "animationName": "Height5",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height7Alias",
+                    "animationName": "Height5",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "AnticipationAlias",
+                    "animationName": "Anticipation",
+                    "loop": true,
+                    "trackIndex": 2
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "StaticSequence",
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Static",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Static",
+                            "loop": false
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym11_2",
+        "template": "Sym11_1",
+        "description": "-----------------------------------   SYMBOL 11 (O)  -----------------------",
+        "definition": {
+            "skin": "Sym11_2",
+            "animationAliases": [
+                {},
+                {},
+                {},
+                {},
+                {
+                    "animationName": "Idle_Scatter"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym11_3",
+        "template": "Sym11_1",
+        "description": "-----------------------------------   SYMBOL 11 (L)  -----------------------",
+        "definition": {
+            "skin": "Sym11_3",
+            "animationAliases": [
+                {},
+                {},
+                {},
+                {},
+                {
+                    "animationName": "Idle_Scatter"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym11_4",
+        "template": "Sym11_1",
+        "description": "-----------------------------------   SYMBOL 11 (D)  -----------------------",
+        "definition": {
+            "skin": "Sym11_4",
+            "animationAliases": [
+                {},
+                {},
+                {},
+                {},
+                {
+                    "animationName": "Idle_Scatter"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym11_5",
+        "template": "Sym11_1",
+        "description": "-----------------------------------   SYMBOL 11 (+5)  -----------------------",
+        "definition": {
+            "skin": "Sym11_5",
+            "animationAliases": [
+                {},
+                {},
+                {},
+                {},
+                {
+                    "animationName": "Idle_Scatter"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym11",
+        "template": "SymbolTemplate",
+        "description": "-----------------------------------   SYMBOL 11 (Volcano)   -----------------------",
+        "definition": {
+            "skin": "Sym11_FS",
+            "animationAliases": [
+                {
+                    "playMessages": [
+                        "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}"
+                    ]
+                },
+                {},
+                {},
+                {},
+                {
+                    "animationName": "Trigger_Volcano"
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "LandSequence",
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Land_Top_Row",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Idle_Volcano",
+                            "loop": true
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

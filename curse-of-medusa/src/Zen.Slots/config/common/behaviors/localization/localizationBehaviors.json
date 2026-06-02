@@ -1,0 +1,17 @@
+[
+  {
+    "name": "simpleLocalizeTextBehavior",
+    "type": "localizeText",
+    "description": "Tells anything it is attached to to localize the text in parameter 'string' ",
+    "definition": {
+    }
+  },
+  {
+    "name": "nonImmediateSimpleLocalizeTextBehavior",
+    "type": "localizeText",
+    "description": "Tells anything it is attached to to localize the text in parameter 'string' ",
+    "definition": {
+      "immediate": false
+    }
+  }
+]

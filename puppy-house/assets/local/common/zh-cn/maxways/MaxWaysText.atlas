@@ -1,0 +1,20 @@
+MaxWaysText.png
+size: 1665, 512
+format: png
+filter: Linear, Linear
+repeat: none
+Ultimate_MaxWays_TEXT_Glow
+  rotate: false
+  xy: 1, 1
+  size: 1663, 356
+  orig: 1728, 369
+  offset: 0, 0
+  index: -1
+Ultimate_MaxWays_TEXT
+  rotate: false
+  xy: 1, 359
+  size: 428, 152
+  orig: 1728, 369
+  offset: 650, 109
+  index: -1
+

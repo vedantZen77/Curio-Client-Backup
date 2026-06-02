@@ -1,0 +1,900 @@
+[
+    {
+        "name": "ConsoleView_Visible_BaseFreeSpinsPicks_RealDemo",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE",
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ],
+                    "falseMessages": [],
+                    "initialState": true
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "mode"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleView_Visible_BaseFreeSpins_RealDemo",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE",
+                        "CONSOLE_STATE_FREESPINS"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "mode"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleView_Visible_Base_RealDemo",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "mode"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleView_Visible_PlayForReal",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "PLAY_FOR_REAL_ENABLED"
+                    ],
+                    "falseMessages": [
+                        "PLAY_FOR_REAL_DISABLED"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleView_Visible_BaseFreeSpins_Demo",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE",
+                        "CONSOLE_STATE_FREESPINS"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_FREEGAMES"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "mode"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleView_Visible_BaseFreeSpins_RealDemoFreeGames",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE",
+                        "CONSOLE_STATE_FREESPINS"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO",
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "falseMessages": [],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "mode"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleView_Visible_Picks_RealDemoFreeGames",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_PICKS"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_BASE",
+                        "CONSOLE_STATE_FREESPINS"
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO",
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "falseMessages": [],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "mode"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleView_Visible_BaseFreeSpins_FreeGames",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE",
+                        "CONSOLE_STATE_FREESPINS"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "mode"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleView_Visible_Base_FreeGames",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "mode"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleView_Visible_Base_FreeGames_Landscape",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ]
+                },
+                "orientation": {
+                    "trueMessages": [
+                        "OrientationChanged:landscape"
+                    ],
+                    "falseMessages": [
+                        "OrientationChanged:portrait"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "mode",
+                        "orientation"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleView_Visible_Base_FreeGames_Portrait",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ]
+                },
+                "orientation": {
+                    "trueMessages": [
+                        "OrientationChanged:portrait"
+                    ],
+                    "falseMessages": [
+                        "OrientationChanged:landscape"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "mode",
+                        "orientation"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleView_Enabled_Base_RealDemo",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "enable": {
+                    "trueMessages": [
+                        "ENABLE_CONSOLE_CONTROLS"
+                    ],
+                    "falseMessages": [
+                        "DISABLE_CONSOLE_CONTROLS"
+                    ]
+                },
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "enable",
+                        "state",
+                        "mode"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleView_Enabled_Base_RealDemoFreeGames",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "enable": {
+                    "trueMessages": [
+                        "ENABLE_CONSOLE_CONTROLS"
+                    ],
+                    "falseMessages": [
+                        "DISABLE_CONSOLE_CONTROLS"
+                    ]
+                },
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO",
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "falseMessages": [],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "enable",
+                        "state",
+                        "mode"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Bet_Enability",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "enable": {
+                    "trueMessages": [
+                        "ENABLE_CONSOLE_CONTROLS"
+                    ],
+                    "falseMessages": [
+                        "DISABLE_CONSOLE_CONTROLS"
+                    ]
+                },
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ]
+                },
+                "noAutoplay": {
+                    "trueMessages": [
+                        "AutoPlay.Stop",
+                        "AutoPlay.Interrupt"
+                    ],
+                    "falseMessages": [
+                        "AutoPlay.Start"
+                    ],
+                    "initialState": true
+                },
+                "console": {
+                    "trueMessages": [
+                        "CONSOLE_ON"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_OFF"
+                    ]
+                },
+                "antiBetOff": {
+                    "trueMessages": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_OFF"
+                    ],
+                    "falseMessages": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+                    ],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "enable",
+                        "state",
+                        "mode",
+                        "noAutoplay",
+                        "console",
+                        "antiBetOff"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Autoplay_Enability",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "enable": {
+                    "trueMessages": [
+                        "ENABLE_CONSOLE_CONTROLS"
+                    ],
+                    "falseMessages": [
+                        "DISABLE_CONSOLE_CONTROLS"
+                    ]
+                },
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_FREEGAMES_CUSTOM_AUTOPLAY"
+                    ],
+                    "initialState": true
+                },
+                "noAutoplay": {
+                    "trueMessages": [
+                        "AutoPlay.Stop",
+                        "AutoPlay.Interrupt"
+                    ],
+                    "falseMessages": [
+                        "AutoPlay.Start"
+                    ],
+                    "initialState": true
+                },
+                "console": {
+                    "trueMessages": [
+                        "CONSOLE_ON"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_OFF"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "enable",
+                        "state",
+                        "mode",
+                        "noAutoplay",
+                        "console"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Autoplay_Start_Visibility",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "noAutoplay": {
+                    "trueMessages": [
+                        "AutoPlay.Stop",
+                        "AutoPlay.Interrupt"
+                    ],
+                    "falseMessages": [
+                        "AutoPlay.Start",
+                        "LOC_FORCE_FAKE_AUTOPLAY_STOP"
+                    ],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "noAutoplay"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Autoplay_Stop_Visibility",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE",
+                        "LOC_FORCE_FAKE_AUTOPLAY_STOP"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "autoplay": {
+                    "trueMessages": [
+                        "AutoPlay.Start",
+                        "LOC_FORCE_FAKE_AUTOPLAY_STOP"
+                    ],
+                    "falseMessages": [
+                        "AutoPlay.Stop",
+                        "AutoPlay.Interrupt"
+                    ],
+                    "initialState": false
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "autoplay"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_ReelBet_Enability",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "enable": {
+                    "trueMessages": [
+                        "ENABLE_CONSOLE_CONTROLS"
+                    ],
+                    "falseMessages": [
+                        "DISABLE_CONSOLE_CONTROLS"
+                    ]
+                },
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE",
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ],
+                    "falseMessages": [
+                    ]
+                },
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ]
+                },
+                "noAutoplay": {
+                    "trueMessages": [
+                        "AutoPlay.Stop",
+                        "AutoPlay.Interrupt"
+                    ],
+                    "falseMessages": [
+                        "AutoPlay.Start"
+                    ],
+                    "initialState": true
+                },
+                "console": {
+                    "trueMessages": [
+                        "CONSOLE_ON"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_OFF"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "enable",
+                        "state",
+                        "mode",
+                        "noAutoplay",
+                        "console"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Banking_Enability",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "enable": {
+                    "trueMessages": [
+                        "ENABLE_CONSOLE_CONTROLS"
+                    ],
+                    "falseMessages": [
+                        "DISABLE_CONSOLE_CONTROLS"
+                    ]
+                },
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "noAutoplay": {
+                    "trueMessages": [
+                        "AutoPlay.Stop",
+                        "AutoPlay.Interrupt"
+                    ],
+                    "falseMessages": [
+                        "AutoPlay.Start"
+                    ],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "enable",
+                        "state",
+                        "noAutoplay"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false
+                    }
+                }
+            ]
+        }
+    }
+]

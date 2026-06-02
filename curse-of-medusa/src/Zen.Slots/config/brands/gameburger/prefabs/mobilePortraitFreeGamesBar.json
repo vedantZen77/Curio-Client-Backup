@@ -1,0 +1,155 @@
+[
+    {
+        "name": "Mobile_Console_FreeGames_Portrait",
+        "override": "replace",
+        "type": "uiPanel",
+        "layout": {
+            "layoutMode": "flow",
+            "horizontalOrigin": "center"
+        },
+        "size": {
+            "width": 1280,
+            "height": 40
+        },
+        "displayComponents": [],
+        "children": [
+            {
+                "name": "Mobile_Console_FreeGames_Portrait_Container",
+                "type": "uiButton",
+                "interactive": true,
+                "autoCenterPivot": true,
+                "size": {
+                    "width": 430,
+                    "height": 40
+                },
+                "displayComponents": {
+                    "enabled": "Round_Background_Mobile",
+                    "over": "Round_Background_Mobile",
+                    "down": "Round_Background_Mobile"
+                },
+                "postMessages": [
+                    "DIALOG_FREEGAMES_RESUME"
+                ],
+                "children": [
+                    {
+                        "prefab": "Mobile_Console_FreeGames_Portrait_Chevron",
+                        "deviceOverrides": {
+                            "desktop": {
+                                "transform": {
+                                    "position": {
+                                        "x": 12,
+                                        "y": 6
+                                    }
+                                }
+                            },
+                            "mobile": {
+                                "transform": {
+                                    "position": {
+                                        "x": 24,
+                                        "y": 24
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "prefab": "Mobile_Console_FreeGames_Portrait_Title_Label",
+                        "deviceOverrides": {
+                            "desktop": {
+                                "style": {
+                                    "fill": "#e8e8e8",
+                                    "fontSize": "12pt"
+                                },
+                                "transform": {
+                                    "position": {
+                                        "x": 25,
+                                        "y": 1
+                                    }
+                                }
+                            },
+                            "mobile": {
+                                "style": {
+                                    "fill": "#e8e8e8",
+                                    "fontSize": "18pt"
+                                },
+                                "transform": {
+                                    "position": {
+                                        "x": 50,
+                                        "y": 7
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "prefab": "Mobile_Console_FreeGames_Portrait_Title_Value",
+                        "deviceOverrides": {
+                            "desktop": {
+                                "style": {
+                                    "fill": "#e8e8e8",
+                                    "fontSize": "12pt"
+                                },
+                                "transform": {
+                                    "position": {
+                                        "x": 174,
+                                        "y": 1
+                                    }
+                                }
+                            },
+                            "mobile": {
+                                "style": {
+                                    "fill": "#e8e8e8",
+                                    "fontSize": "18pt"
+                                },
+                                "transform": {
+                                    "position": {
+                                        "x": 280,
+                                        "y": 7
+                                    }
+                                }
+                            }
+                        }
+                    }
+                ],
+                "behaviors": [
+                    "consoleButtonTransitionBehavior",
+                    "Console_Controls_Enability"
+                ],
+                "deviceOverrides": {
+                    "desktop": {
+                        "size": {
+                            "width": 270,
+                            "height": 20
+                        }
+                    },
+                    "mobile": {
+                        "size": {
+                            "width": 430,
+                            "height": 40
+                        }
+                    }
+                }
+            }
+        ],
+        "behaviors": [
+            "ConsoleView_Visible_Base_FreeGames_Portrait",
+            "Console_Controls_Enability",
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn"
+        ],
+        "deviceOverrides": {
+            "desktop": {
+                "size": {
+                    "width": 1280,
+                    "height": 20
+                }
+            },
+            "mobile": {
+                "size": {
+                    "width": 1280,
+                    "height": 40
+                }
+            }
+        }
+    }
+]

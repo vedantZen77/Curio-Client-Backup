@@ -1,0 +1,62 @@
+Initial_BaseBG-0.png
+size: 1220, 1709
+format: png
+filter: Linear, Linear
+repeat: none
+Base_BG
+  rotate: false
+  xy: 4, 4
+  size: 400, 563
+  orig: 400, 563
+  offset: 0, 0
+  index: -1
+Base_BG_FS
+  rotate: false
+  xy: 4, 573
+  size: 400, 563
+  orig: 400, 563
+  offset: 0, 0
+  index: -1
+Base_BG_MaxFS
+  rotate: false
+  xy: 410, 4
+  size: 400, 563
+  orig: 400, 563
+  offset: 0, 0
+  index: -1
+Base_BG_SuperFS
+  rotate: false
+  xy: 4, 1142
+  size: 400, 563
+  orig: 400, 563
+  offset: 0, 0
+  index: -1
+BaseBG_GLOW
+  rotate: false
+  xy: 410, 573
+  size: 400, 563
+  orig: 400, 563
+  offset: 0, 0
+  index: -1
+BaseFS_GLOW
+  rotate: false
+  xy: 816, 4
+  size: 400, 563
+  orig: 400, 563
+  offset: 0, 0
+  index: -1
+BaseMaxFS_GLOW
+  rotate: false
+  xy: 410, 1142
+  size: 400, 563
+  orig: 400, 563
+  offset: 0, 0
+  index: -1
+BaseSuperFS_GLOW
+  rotate: false
+  xy: 816, 573
+  size: 400, 563
+  orig: 400, 563
+  offset: 0, 0
+  index: -1
+

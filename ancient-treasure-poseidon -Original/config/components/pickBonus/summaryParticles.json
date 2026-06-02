@@ -1,0 +1,369 @@
+[
+    // TIER 0 (MEGA) WIN
+    {
+        "name": "pickBonusSummaryGemsTier0",
+        "type": "particleEmitter",
+        "definition": {
+            "autoEmit": false,
+            "assetDependencies": [
+                "Particle_Gem_A.json"
+            ],
+            "emitStartMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_0"
+            ],
+            "emitStopMessages": [
+                "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+            ],
+            "configJson": {
+                "alpha": {
+                    "list": [
+                        {
+                            "value": 0,
+                            "time": 0
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.1
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.9
+                        },
+                        {
+                            "value": 0,
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false
+                },
+                "scale": {
+                    "start": 0.5,
+                    "end": 1,
+                    "minimumScaleMultiplier": 1
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 400,
+                    "end": 400,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 250
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": -60,
+                    "max": -120
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": -360,
+                    "max": 360
+                },
+                "lifetime": {
+                    "min": 4,
+                    "max": 4
+                },
+                "blendMode": "normal",
+                "frequency": 0.12,
+                "emitterLifetime": -1,
+                "maxParticles": 30,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": true,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": -150,
+                    "y": 0,
+                    "w": 300,
+                    "h": 0
+                }
+            },
+            "artJson": [
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A2_00.png",
+                        "Gem_A2_01.png",
+                        "Gem_A2_02.png",
+                        "Gem_A2_03.png",
+                        "Gem_A2_04.png",
+                        "Gem_A2_05.png",
+                        "Gem_A2_06.png",
+                        "Gem_A2_07.png",
+                        "Gem_A2_08.png",
+                        "Gem_A2_09.png",
+                        "Gem_A2_10.png",
+                        "Gem_A2_11.png",
+                        "Gem_A2_12.png",
+                        "Gem_A2_13.png",
+                        "Gem_A2_14.png",
+                        "Gem_A2_15.png",
+                        "Gem_A2_16.png",
+                        "Gem_A2_17.png",
+                        "Gem_A2_18.png",
+                        "Gem_A2_19.png",
+                        "Gem_A2_20.png",
+                        "Gem_A2_21.png",
+                        "Gem_A2_22.png",
+                        "Gem_A2_23.png",
+                        "Gem_A2_24.png",
+                        "Gem_A2_25.png",
+                        "Gem_A2_26.png",
+                        "Gem_A2_27.png",
+                        "Gem_A2_28.png",
+                        "Gem_A2_29.png"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "pickBonusSummaryCoinsTier0",
+        "template": "coinFountain_Tier0",
+        "definition": {
+            "assetDependencies": [
+                "Particle_Coin.json"
+            ],
+            "emitStartMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_0"
+            ],
+            "emitStopMessages": [
+                "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+            ],
+            "configJson": {
+                "alpha": {
+                    "list": [
+                        {
+                            "value": 0,
+                            "time": 0
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.1
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.9
+                        },
+                        {
+                            "value": 0,
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false
+                },
+                "speed": {
+                    "start": 400,
+                    "end": 400
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 250
+                },
+                "lifetime": {
+                    "min": 4,
+                    "max": 4
+                },
+                "frequency": 0.045,
+                "maxParticles": 90
+            }
+        }
+    },
+    // TIER 1 (MAJOR) WIN
+    {
+        "name": "pickBonusSummaryGemsTier1",
+        "template": "pickBonusSummaryGemsTier0",
+        "definition": {
+            "emitStartMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_1"
+            ],
+            "artJson": [
+                {
+                    "textures": [
+                        "Gem_A1_00.png",
+                        "Gem_A1_01.png",
+                        "Gem_A1_02.png",
+                        "Gem_A1_03.png",
+                        "Gem_A1_04.png",
+                        "Gem_A1_05.png",
+                        "Gem_A1_06.png",
+                        "Gem_A1_07.png",
+                        "Gem_A1_08.png",
+                        "Gem_A1_09.png",
+                        "Gem_A1_10.png",
+                        "Gem_A1_11.png",
+                        "Gem_A1_12.png",
+                        "Gem_A1_13.png",
+                        "Gem_A1_14.png",
+                        "Gem_A1_15.png",
+                        "Gem_A1_16.png",
+                        "Gem_A1_17.png",
+                        "Gem_A1_18.png",
+                        "Gem_A1_19.png",
+                        "Gem_A1_20.png",
+                        "Gem_A1_21.png",
+                        "Gem_A1_22.png",
+                        "Gem_A1_23.png",
+                        "Gem_A1_24.png",
+                        "Gem_A1_25.png",
+                        "Gem_A1_26.png",
+                        "Gem_A1_27.png",
+                        "Gem_A1_28.png",
+                        "Gem_A1_29.png"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "pickBonusSummaryCoinsTier1",
+        "template": "pickBonusSummaryCoinsTier0",
+        "definition": {
+            "emitStartMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_1"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 350,
+                    "end": 350
+                },
+                "frequency": 0.05,
+                "maxParticles": 75
+            }
+        }
+    },
+    // TIER 2 (MINOR) WIN
+    {
+        "name": "pickBonusSummaryGemsTier2",
+        "template": "pickBonusSummaryGemsTier0",
+        "definition": {
+            "emitStartMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_2"
+            ],
+            "artJson": [
+                {
+                    "textures": [
+                        "Gem_A3_00.png",
+                        "Gem_A3_01.png",
+                        "Gem_A3_02.png",
+                        "Gem_A3_03.png",
+                        "Gem_A3_04.png",
+                        "Gem_A3_05.png",
+                        "Gem_A3_06.png",
+                        "Gem_A3_07.png",
+                        "Gem_A3_08.png",
+                        "Gem_A3_09.png",
+                        "Gem_A3_10.png",
+                        "Gem_A3_11.png",
+                        "Gem_A3_12.png",
+                        "Gem_A3_13.png",
+                        "Gem_A3_14.png",
+                        "Gem_A3_15.png",
+                        "Gem_A3_16.png",
+                        "Gem_A3_17.png",
+                        "Gem_A3_18.png",
+                        "Gem_A3_19.png",
+                        "Gem_A3_20.png",
+                        "Gem_A3_21.png",
+                        "Gem_A3_22.png",
+                        "Gem_A3_23.png",
+                        "Gem_A3_24.png",
+                        "Gem_A3_25.png",
+                        "Gem_A3_26.png",
+                        "Gem_A3_27.png",
+                        "Gem_A3_28.png",
+                        "Gem_A3_29.png"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "pickBonusSummaryCoinsTier2",
+        "template": "pickBonusSummaryCoinsTier0",
+        "definition": {
+            "emitStartMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_2"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 375,
+                    "end": 375
+                },
+                "frequency": 0.055,
+                "maxParticles": 60
+            }
+        }
+    },
+    // TIER 3 (MINI) WIN
+    {
+        "name": "pickBonusSummaryGemsTier3",
+        "template": "pickBonusSummaryGemsTier0",
+        "definition": {
+            "emitStartMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_3"
+            ],
+            "artJson": [
+                {
+                    "textures": [
+                        "Gem_A4_00.png",
+                        "Gem_A4_01.png",
+                        "Gem_A4_02.png",
+                        "Gem_A4_03.png",
+                        "Gem_A4_04.png",
+                        "Gem_A4_05.png",
+                        "Gem_A4_06.png",
+                        "Gem_A4_07.png",
+                        "Gem_A4_08.png",
+                        "Gem_A4_09.png",
+                        "Gem_A4_10.png",
+                        "Gem_A4_11.png",
+                        "Gem_A4_12.png",
+                        "Gem_A4_13.png",
+                        "Gem_A4_14.png",
+                        "Gem_A4_15.png",
+                        "Gem_A4_16.png",
+                        "Gem_A4_17.png",
+                        "Gem_A4_18.png",
+                        "Gem_A4_19.png",
+                        "Gem_A4_20.png",
+                        "Gem_A4_21.png",
+                        "Gem_A4_22.png",
+                        "Gem_A4_23.png",
+                        "Gem_A4_24.png",
+                        "Gem_A4_25.png",
+                        "Gem_A4_26.png",
+                        "Gem_A4_27.png",
+                        "Gem_A4_28.png",
+                        "Gem_A4_29.png"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "pickBonusSummaryCoinsTier3",
+        "template": "pickBonusSummaryCoinsTier0",
+        "definition": {
+            "emitStartMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_3"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 375,
+                    "end": 375
+                },
+                "frequency": 0.06,
+                "maxParticles": 45
+            }
+        }
+    }
+]

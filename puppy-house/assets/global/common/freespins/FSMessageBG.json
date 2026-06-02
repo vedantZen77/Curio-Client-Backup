@@ -1,0 +1,167 @@
+{
+"skeleton": { "hash": "kyXOdLYBOuFTTKaN/DscHZ3AAnU", "spine": "3.7.94", "width": 696.15, "height": 486, "images": "", "audio": "D:/Test/Free_Spins_Intro_Sum_Opt_v2/Spine" },
+"bones": [
+	{ "name": "root", "scaleX": 0.3, "scaleY": 0.3 },
+	{ "name": "Intro", "parent": "root" },
+	{ "name": "Intro_BG", "parent": "Intro" },
+	{ "name": "Intro_BG_Glow", "parent": "Intro", "scaleX": 4, "scaleY": 4 },
+	{ "name": "Intro_Num_BG", "parent": "Intro" },
+	{ "name": "Intro_Text", "parent": "Intro" },
+	{ "name": "Outro", "parent": "root" },
+	{ "name": "Outro_BG", "parent": "Outro" },
+	{ "name": "Outro_BG_Glow", "parent": "Outro" },
+	{ "name": "Outro_Coins", "parent": "Outro" },
+	{ "name": "Outro_Num_BG", "parent": "Outro" },
+	{ "name": "Outro_Text", "parent": "Outro" },
+	{ "name": "NoWin", "parent": "root" },
+	{ "name": "NoWin_BG", "parent": "NoWin" },
+	{ "name": "NoWin_BG_Glow", "parent": "NoWin" },
+	{ "name": "NoWin_Coins", "parent": "NoWin" },
+	{ "name": "NoWin_Num_BG", "parent": "NoWin" },
+	{ "name": "NoWin_Text", "parent": "NoWin" },
+	{ "name": "NoWin_Particles", "parent": "NoWin" }
+],
+"slots": [
+	{ "name": "Glow", "bone": "Intro_BG_Glow" },
+	{ "name": "Glow2", "bone": "Intro_BG_Glow", "attachment": "Glow" },
+	{ "name": "IBG", "bone": "Intro_BG", "attachment": "IBG" },
+	{ "name": "IBG2", "bone": "Intro_BG", "attachment": "IBG" },
+	{ "name": "NBG", "bone": "NoWin_BG", "attachment": "NBG" },
+	{ "name": "NBG2", "bone": "NoWin_BG", "attachment": "NBG" },
+	{ "name": "OBG", "bone": "Outro_BG" },
+	{ "name": "Int_Text", "bone": "Intro_Text" },
+	{ "name": "NoWin_Text", "bone": "NoWin_Text" },
+	{ "name": "Outro_Text", "bone": "Outro_Text" },
+	{ "name": "Intro_Num_BG", "bone": "Intro_Num_BG", "attachment": "Intro_Num_BG" },
+	{ "name": "Intro_Num_BG2", "bone": "Intro_Num_BG", "attachment": "Intro_Num_BG" },
+	{ "name": "Outro_Num_BG", "bone": "Outro_Num_BG" }
+],
+"skins": {
+	"default": {},
+	"fsIntro": {
+		"Glow": {
+			"Glow": { "name": "BG_GLow", "x": -180, "width": 360, "height": 405 }
+		},
+		"Glow2": {
+			"Glow": { "name": "BG_GLow", "x": 180, "scaleX": -1, "width": 360, "height": 405 }
+		},
+		"IBG": {
+			"IBG": { "name": "BG", "x": -440, "width": 881, "height": 1016 }
+		},
+		"IBG2": {
+			"IBG": { "name": "BG", "x": 440, "scaleX": -1, "width": 881, "height": 1016 }
+		},
+		"Int_Text": {
+			"Int_Text": { "name": "TXT_Free_Spin_Win", "width": 1268, "height": 765 }
+		},
+		"Intro_Num_BG": {
+			"Intro_Num_BG": { "name": "Num_BG", "x": -290, "width": 580, "height": 282 }
+		},
+		"Intro_Num_BG2": {
+			"Intro_Num_BG": { "name": "Num_BG", "x": 290, "scaleX": -1, "width": 580, "height": 282 }
+		}
+	},
+	"fsOutro": {
+		"Glow": {
+			"Glow": { "name": "BG_GLow", "x": -178.98, "width": 360, "height": 405 }
+		},
+		"Glow2": {
+			"Glow": { "name": "BG_GLow", "x": 181, "scaleX": -1, "width": 360, "height": 405 }
+		},
+		"IBG": {
+			"IBG": { "name": "BG", "x": -440, "width": 881, "height": 1016 }
+		},
+		"IBG2": {
+			"IBG": { "name": "BG", "x": 440, "scaleX": -1, "width": 881, "height": 1016 }
+		},
+		"Int_Text": {
+			"Int_Text": { "name": "TXT_Free_Spin_Win_Sum", "width": 1270, "height": 770 }
+		},
+		"Intro_Num_BG": {
+			"Intro_Num_BG": { "name": "Num_BG", "x": -290, "width": 580, "height": 282 }
+		},
+		"Intro_Num_BG2": {
+			"Intro_Num_BG": { "name": "Num_BG", "x": 290, "scaleX": -1, "width": 580, "height": 282 }
+		}
+	},
+	"fsOutroNoWin": {
+		"NBG": {
+			"NBG": { "name": "BG", "x": -440, "width": 881, "height": 1016 }
+		},
+		"NBG2": {
+			"NBG": { "name": "BG", "x": 440, "scaleX": -1, "width": 881, "height": 1016 }
+		},
+		"NoWin_Text": {
+			"Outro_Text": { "name": "TXT_Free_Spin_NoWin_Sum", "width": 1140, "height": 350 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"Glow": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 2.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0, "name": "Glow" }
+				]
+			},
+			"Glow2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 2.2667, "color": "ffffff00" }
+				]
+			},
+			"Int_Text": {
+				"attachment": [
+					{ "time": 0, "name": "Int_Text" }
+				]
+			},
+			"NoWin_Text": {
+				"attachment": [
+					{ "time": 0, "name": "Outro_Text" }
+				]
+			},
+			"OBG": {
+				"attachment": [
+					{ "time": 0, "name": "OGB" }
+				]
+			},
+			"Outro_Num_BG": {
+				"attachment": [
+					{ "time": 0, "name": "Outro_Num_BG" }
+				]
+			},
+			"Outro_Text": {
+				"attachment": [
+					{ "time": 0, "name": "Outro_Text" }
+				]
+			}
+		},
+		"bones": {
+			"Intro_BG_Glow": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": -33.33 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.1, "y": 1.1 }
+				]
+			},
+			"Outro_BG_Glow": {
+				"scale": [
+					{ "time": 0, "x": 1.1, "y": 1.1 }
+				]
+			},
+			"Intro_Num_BG": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": -84.83 }
+				]
+			}
+		}
+	}
+}
+}

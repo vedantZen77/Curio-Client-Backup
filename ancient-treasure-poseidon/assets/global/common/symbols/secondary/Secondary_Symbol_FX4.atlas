@@ -1,0 +1,55 @@
+Secondary_Symbol_FX4.png
+size: 2030, 290
+format: png
+filter: Linear, Linear
+repeat: none
+Sym11_1_Glow
+  rotate: false
+  xy: 1, 1
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym11_2_Glow
+  rotate: false
+  xy: 291, 1
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym11_3_Glow
+  rotate: false
+  xy: 581, 1
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym11_4_Glow
+  rotate: false
+  xy: 871, 1
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym11_5_Glow
+  rotate: false
+  xy: 1161, 1
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym11_FS_Frame
+  rotate: false
+  xy: 1451, 1
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym11_FS_Glow
+  rotate: false
+  xy: 1741, 1
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+

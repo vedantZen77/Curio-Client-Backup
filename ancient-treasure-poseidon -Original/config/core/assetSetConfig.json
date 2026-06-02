@@ -1,0 +1,747 @@
+﻿{
+    "sets": [
+        {
+            "name": "${Zen.Slots.AssetSetNames.COMMON}",
+            "preload": true,
+            "assets": [
+                {
+                    "path": "config/C_Config_{MODULE_ID}.json",
+                    "type": "assetCollection"
+                },
+                {
+                    "path": "assets/global/common/C_Common.json",
+                    "type": "assetCollection"
+                }
+            ]
+        },
+        {
+            "name": "${Zen.Slots.AssetSetNames.CONSOLE}",
+            "preload": true,
+            "assets": [
+                {
+                    "path": "assets/global/{CLIENT_MODE}/C_Console.json",
+                    "type": "assetCollection"
+                }
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.BASE_INITIAL_PREREQ}",
+            "preload": true,
+            "assets": [
+                {
+                    "path": "assets/global/common/C_BaseInitial_Prereq_Global.json",
+                    "type": "assetCollection"
+                },
+                {
+                    "path": "assets/local/common/{LANGUAGE}/C_BaseInitial_Prereq_Local.json",
+                    "type": "assetCollection"
+                },
+                {
+                    "path": "assets/global/common/C_JackpotCommon_Initial_Prereq.json",
+                    "type": "assetCollection"
+                }
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.BASE_INITIAL}",
+            "preload": true,
+            "assets": [
+                {
+                    "path": "assets/global/common/C_BaseInitial.json",
+                    "type": "assetCollection"
+                }
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.JACKPOT_INITIAL}",
+            "preload": true,
+            "assets": [
+                {
+                    "path": "assets/global/common/C_JackpotCommon_Initial.json",
+                    "type": "assetCollection"
+                },
+                {
+                    "path": "assets/local/common/{LANGUAGE}/C_JackpotStatic_Initial.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.IS_PROGRESSIVE}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/local/common/{LANGUAGE}/C_JackpotProgressive_Initial.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.IS_PROGRESSIVE}": true
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/C_MegawaysInitial.json",
+                    "type": "assetCollection"
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.BASE_INITIAL_PREREQ}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.JACKPOT_SECONDARY_PREREQ}",
+            "assets": [
+                {
+                    "path": "assets/local/common/{LANGUAGE}/C_JackpotCommon_Secondary_Prereq_Local.json",
+                    "type": "assetCollection"
+                },
+                {
+                    "path": "assets/local/common/{LANGUAGE}/C_JackpotStatic_Secondary_Prereq_Local.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.IS_PROGRESSIVE}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/C_JackpotCommon_Secondary_Prereq_Global.json",
+                    "type": "assetCollection"
+                },
+                {
+                    "path": "assets/local/common/{LANGUAGE}/C_JackpotProgressive_Secondary_Prereq_Local.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.IS_PROGRESSIVE}": true
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/C_JackpotProgressive_Secondary_Prereq_Global.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.IS_PROGRESSIVE}": true
+                        }
+                    }
+                }
+            ],
+            "dependencies": [
+                "${Zen.Slots.AssetSetNames.COMMON}",
+                "${Game.AssetSetNames.BASE_INITIAL_PREREQ}",
+                "${Game.AssetSetNames.JACKPOT_INITIAL}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.JACKPOT_SECONDARY}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_JackpotCommon_Secondary.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/C_JackpotStatic_Secondary.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.IS_PROGRESSIVE}": false,
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/C_JackpotStatic_Secondary_LowSpec.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.IS_PROGRESSIVE}": false,
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": true
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/C_JackpotProgressive_Secondary.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.IS_PROGRESSIVE}": true,
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/C_JackpotProgressive_Secondary_LowSpec.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.IS_PROGRESSIVE}": true,
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": true
+                        }
+                    }
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.BASE_SECONDARY_PREREQ}",
+                "${Game.AssetSetNames.COMMON_SECONDARY_PREREQ}",
+                "${Game.AssetSetNames.JACKPOT_SECONDARY_PREREQ}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.SYMBOLS_INITIAL}",
+            "preload": true,
+            "assets": [
+                {
+                    "path": "assets/global/common/C_SymbolsInitial.json",
+                    "type": "assetCollection"
+                }
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.COMMON_SECONDARY_PREREQ}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_CommonSecondary_Prereq.json",
+                    "type": "assetCollection"
+                }
+            ],
+            "dependencies": [
+                "${Zen.Slots.AssetSetNames.COMMON}",
+                "${Game.AssetSetNames.BASE_INITIAL_PREREQ}",
+                "${Game.AssetSetNames.BASE_INITIAL}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.BASE_SECONDARY_PREREQ}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_BaseSecondary_Prereq.json",
+                    "type": "assetCollection"
+                },
+                {
+                    "path": "assets/global/{CLIENT_MODE}/C_ConsoleSB.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/{CLIENT_MODE}/C_ConsoleSB_LowSpec.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": true
+                        }
+                    }
+                }
+            ],
+            "dependencies": [
+                "${Zen.Slots.AssetSetNames.COMMON}",
+                "${Game.AssetSetNames.BASE_INITIAL_PREREQ}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.BASE_SECONDARY}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_BaseSecondary.json",
+                    "type": "assetCollection"
+                },
+                {
+                    "path": "assets/global/common/C_BaseSecondary_HighSpec.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    }
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.BASE_SECONDARY_PREREQ}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.PARTICLES}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_Particles.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    }
+                }
+            ],
+            "dependencies": [
+                "${Zen.Slots.AssetSetNames.COMMON}",
+                "${Game.AssetSetNames.BASE_INITIAL_PREREQ}",
+                "${Zen.Slots.AssetSetNames.GAME_STARTED}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.SYMBOLS_SECONDARY_PREREQ}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_SymbolsSecondary_Prereq.json",
+                    "type": "assetCollection"
+                }
+            ],
+            "dependencies": [
+                "${Zen.Slots.AssetSetNames.COMMON}",
+                "${Game.AssetSetNames.BASE_INITIAL_PREREQ}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.SYMBOLS_SECONDARY}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_SymbolsSecondary.json",
+                    "type": "assetCollection"
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.SYMBOLS_SECONDARY_PREREQ}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.SYMBOLS_TERTIARY_PREREQ}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_SymbolsTertiary_Prereq.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    }
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.SYMBOLS_SECONDARY}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.SYMBOLS_TERTIARY}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_SymbolsTertiary.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    }
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.SYMBOLS_TERTIARY_PREREQ}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.FREE_SPINS_PREREQ}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_Freespins_PrereqGlobal.json",
+                    "type": "assetCollection"
+                },
+                {
+                    "path": "assets/local/common/{LANGUAGE}/C_Freespins_Prereq.json",
+                    "type": "assetCollection",
+                    "dependencies": [
+                        "C_Freespins_PrereqGlobal.json"
+                    ]
+                }
+            ],
+            "dependencies": [
+                "${Zen.Slots.AssetSetNames.COMMON}",
+                "${Game.AssetSetNames.BASE_INITIAL}",
+                "${Game.AssetSetNames.BASE_INITIAL_PREREQ}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.FREE_SPINS}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_Freespins.json",
+                    "type": "assetCollection"
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.FREE_SPINS_PREREQ}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.FREE_SPINS_SECONDARY}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_Freespins_Secondary.json",
+                    "type": "assetCollection"
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.FREE_SPINS}",
+                "${Game.AssetSetNames.BASE_SECONDARY_PREREQ}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.PICK_BONUS_INITIAL_PREREQ}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_PickBonusInitial_Prereq.json",
+                    "type": "assetCollection"
+                },
+                {
+                    "path": "assets/local/common/{LANGUAGE}/C_PickBonusStatic_Prereq_Local.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.IS_PROGRESSIVE}": false,
+                            "${Zen.Slots.RegulatoryData.ALLOW_JACKPOT_REFERENCE}": true
+                        }
+                    }
+                },
+                {
+                    "path": "assets/local/common/{LANGUAGE}/C_PickBonusStatic_Prereq_Local_Alt.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.IS_PROGRESSIVE}": false,
+                            "${Zen.Slots.RegulatoryData.ALLOW_JACKPOT_REFERENCE}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/local/common/{LANGUAGE}/C_PickBonusProgressive_Prereq_Local.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.IS_PROGRESSIVE}": true
+                        }
+                    }
+                }
+            ],
+            "dependencies": [
+                "${Zen.Slots.AssetSetNames.COMMON}",
+                "${Game.AssetSetNames.BASE_INITIAL}",
+                "${Game.AssetSetNames.BASE_INITIAL_PREREQ}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.PICK_BONUS_INITIAL}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_PickBonusInitial.json",
+                    "type": "assetCollection"
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.PICK_BONUS_INITIAL_PREREQ}",
+                "${Game.AssetSetNames.JACKPOT_INITIAL}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.PICK_BONUS_PREREQ}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_PickBonus_Prereq.json",
+                    "type": "assetCollection"
+                },
+                {
+                    "path": "assets/global/common/C_PickBonus_Prereq_HighSpec.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    }
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.PICK_BONUS}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_PickBonus.json",
+                    "type": "assetCollection"
+                },
+                {
+                    "path": "assets/global/common/C_PickBonus_HighSpec.json",
+                    "type": "assetCollection",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    }
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.COMMON_SECONDARY_PREREQ}",
+                "${Game.AssetSetNames.BASE_SECONDARY_PREREQ}",
+                "${Game.AssetSetNames.JACKPOT_SECONDARY_PREREQ}",
+                "${Game.AssetSetNames.PICK_BONUS_PREREQ}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.BIG_WIN_PREREQ}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_BigWin_PrereqGlobal.json",
+                    "type": "assetCollection"
+                },
+                {
+                    "path": "assets/local/common/{LANGUAGE}/C_BigWin_Prereq.json",
+                    "type": "assetCollection"
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.SYMBOLS_SECONDARY}",
+                "${Game.AssetSetNames.BASE_SECONDARY}",
+                "${Zen.Slots.AssetSetNames.GAME_STARTED}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.BIG_WIN}",
+            "assets": [
+                {
+                    "path": "assets/global/common/C_BigWin.json",
+                    "type": "assetCollection"
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.BIG_WIN_PREREQ}"
+            ]
+        },
+        {
+            "name": "${Zen.Slots.AssetSetNames.PAYTABLE}",
+            "preload": true,
+            "assets": [
+                {
+                    "path": "paytable/zenPaytable.{LANGUAGE}.css",
+                    "type": "text"
+                },
+                {
+                    "path": "paytable/zenPaytable.{LANGUAGE}.html",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "name": "${Zen.Slots.AssetSetNames.PAYTABLE_IMAGES}",
+            "assets": [
+                {
+                    "path": "paytable/images/Extra_Reel.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Extra_Scatter.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/High1.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/High2.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/High3.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/High4.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Jackpot.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Low1.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Low2.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Low3.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Low4.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Low5.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Low6.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Megaways.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Megaways_BTG_LicenseLine_Paytable.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Retrigger.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Rolling_Reels.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Scatters.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Ways.jpg",
+                    "type": "unused"
+                },
+                {
+                    "path": "paytable/images/Wild.jpg",
+                    "type": "unused"
+                }
+            ],
+            "dependencies": [
+                "${Zen.Slots.AssetSetNames.GAME_STARTED}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.AUDIO_PRIMARY}",
+            "assets": [
+                {
+                    "path": "assets/global/common/audio/{CODEC}/Base_Tally_Loop",
+                    "type": "sound"
+                },
+                {
+                    "path": "assets/global/common/audio/{CODEC}/Game_Sounds_Sprite_Base",
+                    "type": "sound"
+                },
+                {
+                    "path": "assets/global/common/audio/{CODEC}/Game_Sounds_Sprite_Console",
+                    "type": "sound",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_UC}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/audio/{CODEC}/Music_Sprite_Base_Layers1",
+                    "type": "sound"
+                },
+                {
+                    "path": "assets/global/common/audio/{CODEC}/Music_Sprite_Base_Layers2",
+                    "type": "sound",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_UC}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/audio/{CODEC}/Music_Sprite_Base_Layers3",
+                    "type": "sound",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_UC}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/audio/{CODEC}/Music_Sprite_Base_Layers4",
+                    "type": "sound",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_UC}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/audio/{CODEC}/Music_Sprite_Base_Layers5",
+                    "type": "sound",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_UC}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/audio/{CODEC}/Pot_Shake_Loop",
+                    "type": "sound",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_UC}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/audio/{CODEC}/Reel_Lands_Sprite",
+                    "type": "sound"
+                },
+                {
+                    "path": "assets/global/common/audio/{CODEC}/Win_Sounds_Sprite",
+                    "type": "sound"
+                }
+            ],
+            "dependencies": [
+                "${Zen.Slots.AssetSetNames.GAME_STARTED}",
+                "${Zen.Slots.AssetSetNames.COMMON}"
+            ]
+        },
+        {
+            "name": "${Game.AssetSetNames.AUDIO_SECONDARY}",
+            "assets": [
+                {
+                    "path": "assets/global/common/audio/{CODEC}/Music_Free_Spins_Loop",
+                    "type": "sound",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_UC}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/audio/{CODEC}/Bonus_Pick_Sprite",
+                    "type": "sound",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_UC}": false
+                        }
+                    }
+                },
+                {
+                    "path": "assets/global/common/audio/{CODEC}/VO_Sprite",
+                    "type": "sound",
+                    "loadConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_UC}": false,
+                            "${Game.General.Data.VOICE_OVERS_ENABLED}": true
+                        }
+                    }
+                }
+            ],
+            "dependencies": [
+                "${Game.AssetSetNames.AUDIO_PRIMARY}"
+            ]
+        }
+    ]
+}

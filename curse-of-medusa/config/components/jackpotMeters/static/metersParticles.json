@@ -1,0 +1,386 @@
+[
+    {
+        // Red
+        "name": "particlesMeter_Tier0",
+        "type": "particleEmitter",
+        "definition": {
+            "autoEmit": false,
+            "emitStartMessages": [
+                "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_0"
+            ],
+            "killMessages": [],
+            "startDelay": 0,
+            "duration": 1.25,
+            "artJson": [
+                {
+                    "framerate": 25,
+                    "loop": false,
+                    "textures": [
+                        "Bubbles_00.jpg",
+                        "Bubbles_01.jpg",
+                        "Bubbles_02.jpg",
+                        "Bubbles_03.jpg",
+                        "Bubbles_04.jpg",
+                        "Bubbles_05.jpg",
+                        "Bubbles_06.jpg",
+                        "Bubbles_07.jpg",
+                        "Bubbles_08.jpg",
+                        "Bubbles_09.jpg",
+                        "Bubbles_10.jpg",
+                        "Bubbles_11.jpg",
+                        "Bubbles_12.jpg",
+                        "Bubbles_13.jpg",
+                        "Bubbles_14.jpg"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 0.5
+                },
+                "scale": {
+                    "list": [
+                        {
+                            "value": 0.20,
+                            "time": 0
+                        },
+                        {
+                            "value": 0.20,
+                            "time": 0.25
+                        },
+                        {
+                            "value": 0.20,
+                            "time": 0.75
+                        },
+                        {
+                            "value": 0.20,
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false,
+                    "minimumScaleMultiplier": 1.25
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ff0000"
+                },
+                "speed": {
+                    "start": 25,
+                    "end": 5,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": -5
+                },
+                "maxSpeed": 25,
+                "startRotation": {
+                    "min": 0,
+                    "max": 360
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 20
+                },
+                "lifetime": {
+                    "min": 3,
+                    "max": 6
+                },
+                "blendMode": "add",
+                "frequency": 0.5,
+                "emitterLifetime": -1,
+                "maxParticles": 10,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": false,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": -60,
+                    "y": 0,
+                    "w": 150,
+                    "h": 20
+                }
+            }
+        }
+    },
+    {
+        // Green
+        "name": "particlesMeter_Tier1",
+        "template": "particlesMeter_Tier0",
+        "description": "",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_1"
+            ],
+            "artJson": [
+                {
+                    "framerate": 25,
+                    "loop": true,
+                    "textures": [
+                        "Bubbles_00.jpg",
+                        "Bubbles_01.jpg",
+                        "Bubbles_02.jpg",
+                        "Bubbles_03.jpg",
+                        "Bubbles_04.jpg",
+                        "Bubbles_05.jpg",
+                        "Bubbles_06.jpg",
+                        "Bubbles_07.jpg",
+                        "Bubbles_08.jpg",
+                        "Bubbles_09.jpg",
+                        "Bubbles_10.jpg",
+                        "Bubbles_11.jpg",
+                        "Bubbles_12.jpg",
+                        "Bubbles_13.jpg",
+                        "Bubbles_14.jpg"
+                    ]
+                }
+            ],
+            "configJson": {
+                "color": {
+                    "start": "#00ff15",
+                    "end": "#007a18"
+                }
+            }
+        }
+    },
+    {
+        // Purple
+        "name": "particlesMeter_Tier2",
+        "template": "particlesMeter_Tier0",
+        "description": "",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_2"
+            ],
+            "artJson": [
+                {
+                    "framerate": 25,
+                    "loop": true,
+                    "textures": [
+                        "Bubbles_00.jpg",
+                        "Bubbles_01.jpg",
+                        "Bubbles_02.jpg",
+                        "Bubbles_03.jpg",
+                        "Bubbles_04.jpg",
+                        "Bubbles_05.jpg",
+                        "Bubbles_06.jpg",
+                        "Bubbles_07.jpg",
+                        "Bubbles_08.jpg",
+                        "Bubbles_09.jpg",
+                        "Bubbles_10.jpg",
+                        "Bubbles_11.jpg",
+                        "Bubbles_12.jpg",
+                        "Bubbles_13.jpg",
+                        "Bubbles_14.jpg"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 0.5
+                },
+                "scale": {
+                    "list": [
+                        {
+                            "value": 0.20,
+                            "time": 0
+                        },
+                        {
+                            "value": 0.20,
+                            "time": 0.25
+                        },
+                        {
+                            "value": 0.20,
+                            "time": 0.75
+                        },
+                        {
+                            "value": 0.20,
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false,
+                    "minimumScaleMultiplier": 1.25
+                },
+                "color": {
+                    "start": "#ff2929",
+                    "end": "#ae00ff"
+                }
+            }
+        }
+    },
+    {
+        // Blue
+        "name": "particlesMeter_Tier3",
+        "template": "particlesMeter_Tier0",
+        "description": "",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_3"
+            ],
+            "artJson": [
+                {
+                    "framerate": 25,
+                    "loop": true,
+                    "textures": [
+                        "Bubbles_00.jpg",
+                        "Bubbles_01.jpg",
+                        "Bubbles_02.jpg",
+                        "Bubbles_03.jpg",
+                        "Bubbles_04.jpg",
+                        "Bubbles_05.jpg",
+                        "Bubbles_06.jpg",
+                        "Bubbles_07.jpg",
+                        "Bubbles_08.jpg",
+                        "Bubbles_09.jpg",
+                        "Bubbles_10.jpg",
+                        "Bubbles_11.jpg",
+                        "Bubbles_12.jpg",
+                        "Bubbles_13.jpg",
+                        "Bubbles_14.jpg"
+                    ]
+                }
+            ],
+            "configJson": {
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                }
+            }
+        }
+    },
+    {
+        "name": "particleBetUpdate_Tier0",
+        "type": "particleEmitter",
+        "definition": {
+            "autoEmit": false,
+            "emitStartMessages": [
+                "${Zen.Slots.BetMessages.BET_UPDATED}",
+                "${Zen.Slots.FinancialMessage.BET_CHANGED}"
+            ],
+            "emitStopMessages": [],
+            "killMessages": [],
+            "startDelay": 0.15,
+            "duration": 0.15,
+            "artJson": [
+                {
+                    "framerate": 25,
+                    "loop": false,
+                    "textures": [
+                        "Bubbles_00.jpg",
+                        "Bubbles_01.jpg",
+                        "Bubbles_02.jpg",
+                        "Bubbles_03.jpg",
+                        "Bubbles_04.jpg",
+                        "Bubbles_05.jpg",
+                        "Bubbles_06.jpg",
+                        "Bubbles_07.jpg",
+                        "Bubbles_08.jpg",
+                        "Bubbles_09.jpg",
+                        "Bubbles_10.jpg",
+                        "Bubbles_11.jpg",
+                        "Bubbles_12.jpg",
+                        "Bubbles_13.jpg",
+                        "Bubbles_14.jpg"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 0.5
+                },
+                "scale": {
+                    "list": [
+                        {
+                            "value": 0.20,
+                            "time": 0
+                        },
+                        {
+                            "value": 0.20,
+                            "time": 0.25
+                        },
+                        {
+                            "value": 0.20,
+                            "time": 0.75
+                        },
+                        {
+                            "value": 0.20,
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false,
+                    "minimumScaleMultiplier": 1.25
+                },
+                "color": {
+                    "start": "#7dffb8",
+                    "end": "#7dffb8"
+                },
+                "speed": {
+                    "start": 80,
+                    "end": 2,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 80
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 0,
+                    "max": 360
+                },
+                "noRotation": true,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 1
+                },
+                "lifetime": {
+                    "min": 0.5,
+                    "max": 1
+                },
+                "blendMode": "add",
+                "frequency": 0.01,
+                "emitterLifetime": 0,
+                "maxParticles": 15,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": false,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": -75,
+                    "y": -10,
+                    "w": 150,
+                    "h": 20
+                }
+            }
+        }
+    },
+    {
+        "name": "particleBetUpdate_Tier1",
+        "template": "particleBetUpdate_Tier0",
+        "definition": {
+            "startDelay": 0.1
+        }
+    },
+    {
+        "name": "particleBetUpdate_Tier2",
+        "template": "particleBetUpdate_Tier0",
+        "definition": {
+            "startDelay": 0.05
+        }
+    },
+    {
+        "name": "particleBetUpdate_Tier3",
+        "template": "particleBetUpdate_Tier0",
+        "definition": {
+            "startDelay": 0
+        }
+    }
+]

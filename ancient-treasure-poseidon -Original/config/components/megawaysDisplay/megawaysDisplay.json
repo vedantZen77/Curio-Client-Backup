@@ -1,0 +1,41 @@
+[
+    {
+        "name": "megawaysDisplayTitle",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Logo_Megaways.png",
+            "transform": {
+                "position": {
+                    "x": -47,
+                    "y": -20
+                }
+            },
+            "behaviors": [
+                "showMegawaysLogo"
+            ]
+        }
+    },
+    {
+        "name": "megawaysDisplayValue",
+        "description": "Value Showing how many ways",
+        "type": "bitmapText",
+        "definition": {
+            "font": "Fnt_Megaways_Num",
+            "behaviors": [
+                "megawaysNumberDisplay"
+            ],
+            "text": "",
+            "wordWrap": false,
+            "hAlign": "center",
+            "vAlign": "middle",
+            "clientAreaWidth": 225,
+            "clientAreaHeight": 34,
+            "transform": {
+                "position": {
+                    "x": -118,
+                    "y": 2
+                }
+            }
+        }
+    }
+]

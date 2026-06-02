@@ -1,0 +1,444 @@
+[
+  {
+    "name": "Panel_InfoBar_Background",
+    "override": "merge",
+    "deviceOverrides": {
+      "mobile": {
+        "portrait": {
+          "alpha": 1
+        },
+        "landscape": {
+          "alpha": 0
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_Butterfly_Active_Mobile",
+    "override": "merge",
+    "assetName": "Btn_Butterfly_Outer.png"
+  },
+  {
+    "name": "Btn_Butterfly_Active_Mobile_Rotated",
+    "override": "merge",
+    "assetName": "Btn_Butterfly_Outer.png",
+    "transform":{
+      "scale":{
+        "y":-1
+      }
+    },
+    "behaviors":[
+      "mobileButterflyButtonFlipController"
+    ]
+  },
+  {
+    "name": "Btn_Butterfly_Active_Rotated_Mobile",
+    "override": "merge",
+    "assetName": "Btn_Butterfly_Outer.png"
+  },
+  {
+    "name": "Btn_ButterflyMirrored_Active_Mobile",
+    "override": "merge",
+    "assetName": "Btn_Butterfly_Outer.png"
+  },
+  {
+    "name": "Icon_Bet",
+    "override": "merge",
+    "transform": {
+      "position": {
+        "x": 20
+      }
+    }
+  },
+  {
+    "name": "Btn_Butterfly_Outer_Active_Mobile",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Outer.png",
+      "transform": {
+        "position": {
+          "x": 49,
+          "y": 33
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_Butterfly_Outer_Active_Mobile_Rotated",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Outer.png",
+      "transform": {
+        "position": {
+          "x": 33,
+          "y": 49
+        },
+        "rotation": {
+          "z": 90
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_Butterfly_Outer_Active_Rotated_Mobile",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Outer.png",
+      "transform": {
+        "position": {
+          "x": 49,
+          "y": 33
+        },
+        "rotation": {
+          "z": -90
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_ButterflyMirrored_Outer_Active_Mobile",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Outer.png",
+      "transform": {
+        "scale": {
+          "x": -1
+        },
+        "position": {
+          "x": 49,
+          "y": 33
+        }
+      }
+    }
+  },
+  {
+    "name": "Console_Background",
+    "override": "merge",
+    "alpha": 0
+  },
+  {
+    "name": "Console_Menu_Item_Menu",
+    "template": "Console_Menu_Item_Home_Selected",
+    "definition": {
+      "assetName": "Btn_Menu_Back.png"
+    }
+  },
+  {
+    "name": "Outer_Console_Panel_Large",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Panel_Outer_Large.png",
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": 110,
+              "y": 30
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 87,
+                "y": 30
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 87,
+                "y": 30
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Outer_Console_Panel_Small",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Panel_Outer_Small.png",
+      "transform": {
+        "position": {
+          "x": 80,
+          "y": 29
+        }
+      },
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": 80,
+              "y": 25
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 80,
+                "y": 29
+              },
+              "scale": {
+                "x": 1.2,
+                "y": 1.2
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 80,
+                "y": 27
+              },
+              "scale": {
+                "x": 1,
+                "y": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Center_Console_Panel",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Panel_Inner.png",
+      "transform": {
+        "position": {
+          "x": 76,
+          "y": 24
+        }
+      },
+      "deviceOverrides": {
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 90,
+                "y": 24
+              },
+              "scale": {
+                "x": 1.2,
+                "y": 1.2
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 76,
+                "y": 24
+              },
+              "scale": {
+                "x": 1,
+                "y": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Outer_Console_Panel_Large_Flipped",
+    "template": "Outer_Console_Panel_Large",
+    "definition": {
+      "transform": {
+        "scale": {
+          "x": -1
+        }
+      }
+    }
+  },
+  {
+    "name": "Outer_Console_Panel_Small_Flipped",
+    "template": "Outer_Console_Panel_Small",
+    "definition": {
+      "transform": {
+        "scale": {
+          "x": -1
+        }
+      },
+      "deviceOverrides": {
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 80,
+                "y": 29
+              },
+              "scale": {
+                "x": -1.2,
+                "y": 1.2
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 80,
+                "y": 27
+              },
+              "scale": {
+                "x": -1,
+                "y": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Console_Credits_Background",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_ToolTip.png",
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "top": 0,
+      "right": 20,
+      "bottom": 0,
+      "left": 20
+    }
+  },
+  {
+    "name": "Console_Bet_Background",
+    "template": "Console_Credits_Background"
+  },
+  {
+    "name": "Tooltip_Background",
+    "override": "merge",
+    "top": 0,
+    "right": 20,
+    "bottom": 0,
+    "left": 20
+  },
+  {
+    "name": "Round_Background",
+    "type": "nineSlicePlane",
+    "override": "replace",
+    "assetName": "Btn_FreeGames_BG.png",
+    "top": 0,
+    "right": 18,
+    "bottom": 0,
+    "left": 18
+  },
+  {
+    "name": "Round_Background_Over",
+    "type": "nineSlicePlane",
+    "override": "replace",
+    "assetName": "Btn_FreeGames_BG.png",
+    "top": 0,
+    "right": 18,
+    "bottom": 0,
+    "left": 18
+  },
+  {
+    "name": "Round_Background_Mobile",
+    "type": "nineSlicePlane",
+    "override": "replace",
+    "assetName": "Btn_FreeGames_BG.png",
+    "top": 0,
+    "right": 26,
+    "bottom": 0,
+    "left": 26
+  },
+  {
+    "name": "Round_Background_Over_Mobile",
+    "type": "nineSlicePlane",
+    "override": "replace",
+    "assetName": "Btn_FreeGames_BG.png",
+    "top": 0,
+    "right": 26,
+    "bottom": 0,
+    "left": 26
+  },
+  {
+    "name": "Icon_Autoplay_Enabled",
+    "override": "merge",
+    "deviceOverrides": {
+      "desktop": {
+        "transform": {
+          "position": {
+            "x": 45,
+            "y": 22
+          }
+        },
+        "width": 34,
+        "height": 34
+      }
+    }
+  },
+  {
+    "name": "spriteConsoleButtonQuickspins_over",
+    "override": "merge",
+    "deviceOverrides": {
+      "desktop": {
+        "transform": {
+          "position": {
+            "y": 0
+          }
+        }
+      },
+      "mobile": {
+        "landscape": {
+          "transform": {
+            "position": {
+              "y": 0
+            }
+          }
+        },
+        "portrait": {
+          "transform": {
+            "position": {
+              "y": -13.5
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "spriteConsoleButtonQuickspins_overToggle",
+    "override": "merge",
+    "deviceOverrides": {
+      "desktop": {
+        "transform": {
+          "position": {
+            "y": 0
+          }
+        }
+      },
+      "mobile": {
+        "landscape": {
+          "transform": {
+            "position": {
+              "y": 0
+            }
+          }
+        },
+        "portrait": {
+          "transform": {
+            "position": {
+              "y": -13.5
+            }
+          }
+        }
+      }
+    }
+  }
+]

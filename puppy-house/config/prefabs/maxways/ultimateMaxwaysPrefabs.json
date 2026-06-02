@@ -1,0 +1,147 @@
+[
+  {
+    "name": "ultimateMaxwaysContainer",
+    "definition": {
+      "isVisible": false,
+      "alpha": 0,
+      "behaviors": [
+        "ultimateMaxwaysDetectionBehavior",
+        "ultimateMaxwaysVisibilityController",
+        "ultimateMaxwaysAnimationController",
+        "ultimateMaxwaysCompletionBehavior",
+        "reparentUltimateMaxwaysToUpperLayer"
+      ],
+      "children": [
+        {
+          "name": "ultimateMaxwaysScrim",
+          "components": [
+            "blackScrim100"
+          ],
+          "behaviors": [
+            "ultimateMaxwaysScrimVisibilityController"
+          ],
+          "deviceOverrides": {
+            "desktop": {
+              "transform": {
+                "position": {
+                  "x": 0,
+                  "y": 0
+                }
+              }
+            }
+          },
+          "mobile": {
+            "landscape": {
+              "transform": {
+                "position": {
+                  "x": 0,
+                  "y": 0
+                }
+              }
+            },
+            "portrait": {
+              "transform": {
+                "position": {
+                  "x": 0,
+                  "y": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "ultimateMaxwaysAnimContainer",
+          "components": [
+            "ultimateMaxwaysAnimComponent"
+          ],
+          "deviceOverrides": {
+            "desktop": {
+              "transform": {
+                "position": {
+                  "x": 723,
+                  "y": 450
+                },
+                "scale": {
+                  "x": 2.25,
+                  "y": 2.25
+                }
+              }
+            },
+            "mobile": {
+              "landscape": {
+                "transform": {
+                  "position": {
+                    "x": 690,
+                    "y": 400
+                  },
+                  "scale": {
+                    "x": 3,
+                    "y": 3
+                  }
+                }
+              },
+              "portrait": {
+                "transform": {
+                  "position": {
+                    "x": 355.5,
+                    "y": 700
+                  },
+                  "scale": {
+                    "x": 2,
+                    "y": 2
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "ultimateMaxwaysTextContainer",
+          "components": [
+            "ultimateMaxwaysTextComponent"
+          ],
+          "deviceOverrides": {
+            "desktop": {
+              "transform": {
+                "position": {
+                  "x": 75,
+                  "y": 125
+                },
+                "scale": {
+                  "x": 0.4,
+                  "y": 0.6
+                }
+              }
+            },
+            "mobile": {
+              "landscape": {
+                "transform": {
+                  "position": {
+                    "x": 44,
+                    "y": 2
+                  },
+                  "scale": {
+                    "x": 0.4,
+                    "y": 0.6
+                  }
+                }
+              },
+              "portrait": {
+                "transform": {
+                  "position": {
+                    "x": -290,
+                    "y": 400
+                  },
+                  "scale": {
+                    "x": 0.4,
+                    "y": 0.6
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+]

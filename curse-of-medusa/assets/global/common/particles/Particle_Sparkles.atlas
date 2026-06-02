@@ -1,0 +1,13 @@
+Particle_Sparkles.jpg
+size: 85, 68
+format: jpg
+filter: Linear, Linear
+repeat: none
+Sparkle
+  rotate: false
+  xy: 1, 1
+  size: 83, 66
+  orig: 83, 66
+  offset: 0, 0
+  index: -1
+

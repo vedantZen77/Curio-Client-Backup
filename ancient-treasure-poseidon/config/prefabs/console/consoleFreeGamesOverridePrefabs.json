@@ -1,0 +1,130 @@
+[
+    {
+        "name": "Console_Dialog_FreeGamesCompleteAllWins",
+        "override": "merge",
+        "children": [
+            {
+                "name": "Console_Dialog_FreeGamesCompleteAllWins_Container",
+                "children": [
+                    {
+                        "name": "Console_Dialog_FreeGamesCompleteAllWins_TextContainer"
+                    },
+                    {
+                        "name": "Console_Dialog_FreeGamesCompleteAllWins_ButtonContainer"
+                    },
+                    {
+                        "name": "Console_Dialog_FreeGamesCompleteAllWins_FooterContainer",
+                        "transform": {
+                            "position": {
+                                "y": 615
+                            }
+                        },
+                        "deviceOverrides": {
+                            "mobile": {
+                                "landscape": {
+                                    "transform": {
+                                        "position": {
+                                            "y": 615
+                                        }
+                                    }
+                                }
+                            },
+                            "desktop": {
+                                "transform": {
+                                    "position": {
+                                        "y": 615
+                                    }
+                                }
+                            }
+                        },
+                        "children": [
+                            {
+                                "name": "Console_Dialog_FreeGamesCompleteAllWins_Lbl_WinningsAddedCash"
+                            },
+                            {
+                                "name": "Console_Dialog_FreeGamesCompleteAllWins_Lbl_WinningsAddedBonus"
+                            },
+                            {
+                                "name": "Console_Dialog_FreeGamesComplete_Lbl_ID"
+                            },
+                            {
+                                "prefab": "Console_Dialog_FreeGames_Footer",
+                                "name": "Console_Dialog_FreeGamesCompleteAllWins_Lbl_ProgressiveDisclaimer",
+                                "text": "FreeGames_Lbl_ProgressiveDisclaimer",
+                                "behaviors": [
+                                    "progressiveBalanceShow",
+                                    "progressiveBalanceHide",
+                                    "freeGamesReplaceAndLocalizeTextBehavior"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Console_Dialog_FreeGamesCompleteWins",
+        "override": "merge",
+        "children": [
+            {
+                "name": "Console_Dialog_FreeGamesCompleteWins_Container",
+                "children": [
+                    {
+                        "name": "Console_Dialog_FreeGamesCompleteWins_TextContainer"
+                    },
+                    {
+                        "name": "Console_Dialog_FreeGamesCompleteWins_ButtonContainer"
+                    },
+                    {
+                        "name": "Console_Dialog_FreeGamesCompleteWins_FooterContainer",
+                        "transform": {
+                            "position": {
+                                "y": 615
+                            }
+                        },
+                        "deviceOverrides": {
+                            "mobile": {
+                                "landscape": {
+                                    "transform": {
+                                        "position": {
+                                            "y": 615
+                                        }
+                                    }
+                                }
+                            },
+                            "desktop": {
+                                "transform": {
+                                    "position": {
+                                        "y": 615
+                                    }
+                                }
+                            }
+                        },
+                        "children": [
+                            {
+                                "name": "Console_Dialog_FreeGamesCompleteWins_Lbl_WinningsAddedCash"
+                            },
+                            {
+                                "name": "Console_Dialog_FreeGamesCompleteWins_Lbl_WinningsAddedBonus"
+                            },
+                            {
+                                "name": "Console_Dialog_FreeGamesComplete_Lbl_ID"
+                            },
+                            {
+                                "prefab": "Console_Dialog_FreeGames_Footer",
+                                "name": "Console_Dialog_FreeGamesCompleteAllWins_Lbl_ProgressiveDisclaimer",
+                                "text": "FreeGames_Lbl_ProgressiveDisclaimer",
+                                "behaviors": [
+                                    "progressiveBalanceShow",
+                                    "progressiveBalanceHide",
+                                    "freeGamesReplaceAndLocalizeTextBehavior"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,41 @@
+Initial_FS_Txt_Local.png
+size: 637, 1024
+format: png
+filter: Linear, Linear
+repeat: none
+TXT_Free_Spin_Win_Sum
+  rotate: false
+  xy: 1, 1
+  size: 635, 385
+  orig: 635, 385
+  offset: 0, 0
+  index: -1
+TXT_Free_Spin_Win
+  rotate: false
+  xy: 1, 388
+  size: 634, 383
+  orig: 634, 383
+  offset: 0, 0
+  index: -1
+TXT_Free_Spin_NoWin_Sum
+  rotate: false
+  xy: 1, 773
+  size: 570, 175
+  orig: 570, 175
+  offset: 0, 0
+  index: -1
+TXT_Num_Win
+  rotate: false
+  xy: 1, 950
+  size: 290, 73
+  orig: 290, 73
+  offset: 0, 0
+  index: -1
+TXT_Num
+  rotate: false
+  xy: 293, 950
+  size: 86, 51
+  orig: 86, 51
+  offset: 0, 0
+  index: -1
+

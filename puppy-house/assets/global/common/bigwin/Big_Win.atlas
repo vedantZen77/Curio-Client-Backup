@@ -1,0 +1,26 @@
+Big_Win.png
+size: 1955, 1668
+format: png
+filter: Linear, Linear
+repeat: none
+Light_Burst
+  rotate: false
+  xy: 1207, 1
+  size: 360, 337
+  orig: 360, 337
+  offset: 0, 0
+  index: -1
+_Empty
+  rotate: false
+  xy: 1313, 873
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+Crack
+  rotate: false
+  xy: 1313, 873
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1

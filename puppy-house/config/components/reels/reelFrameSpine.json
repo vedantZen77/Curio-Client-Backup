@@ -1,0 +1,153 @@
+[
+    {
+        "name": "reelFrame",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_Reel_Frame.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Reel_Frame.json",
+                    "messages": [
+                        "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "Base",
+            "animationId": "Reels",
+            "loop": true,
+            "autoPlay": true,
+            "isVisible": true,
+            "resetMessages": [
+                "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+            ],
+            "restoreAnimationAfterReset": true,
+            "skinChangeMessages": {
+                "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}": "Base",
+                // "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}": "FS",
+                "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}": "FS",
+                // "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}": "FS",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}": "FS"
+            },
+            "animationAliases": [
+                {
+                    "aliasName": "pickIntroCollapseAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+                    ],
+                    "animationName": "Reels"
+                },
+                {
+                    "aliasName": "reelFameRestore",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_FROM_PICK_BONUS}"
+                    ],
+                    "animationName": "Reels",
+                    "loop": true
+                },
+                {
+                    "aliasName": "reelFrameTierGlow",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.WinPresentation.Notifications.ON_WIN_REACTION_TIER_INCREASE"
+                    ],
+                    "animationName": "Reels",
+                    "loop": true
+                },
+                {
+                    // Tier 1 reel glow that happens during FS.
+                    "aliasName": "fsReelFrameGlow1",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_COIN_TIER_2",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_COIN_TIER_2"
+                    ],
+                    "animationName": "Reels"
+                },
+                {
+                    // Tier 3 reel glow that happens during FS.
+                    "aliasName": "fsReelFrameGlow2",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_COIN_TIER_3"
+                    ],
+                    "animationName": "Reels"
+                },
+                {
+                    // Tier 3 reel glow that happens during FS.
+                    "aliasName": "fsReelFrameGlow3",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_COIN_TIER_4"
+                    ],
+                    "animationName": "Reels"
+                },
+                {
+                    // Tier 2 Refresh State.
+                    "aliasName": "fsGlow2Refresh",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_COIN_TIER_3"
+                    ],
+                    "animationName": "Reels"
+                },
+                {
+                    // Tier 3 Refresh State.
+                    "aliasName": "fsGlow3Refresh",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_COIN_TIER_4"
+                    ],
+                    "animationName": "Reels"
+                },
+                {
+                    // Reel build up animation for the FS intro
+                    "aliasName": "fsReelConstruct",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.Transition.Operations.DO_CONSTRUCT_REEL_FRAME"
+                    ],
+                    "animationName": "Reels"
+                },
+                {
+                    // FS reel frame glow – plays when entering Free Spins
+                    "aliasName": "fsReelFrameGlow",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                        "${Game.Transition.Notifications.ON_TRANSITION_TO_FREE_SPINS_COMPLETED}"
+                    ],
+                    "animationName": "FSGlow",
+                    "loop": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "reelScrimComponent",
+        "type": "sprite",
+        "description": "scrim behind reels",
+        "definition": {
+            "assetName": "Main_Block.jpg",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    },
+    {
+    "name": "reelScrimLineComponent",
+    "type": "sprite",
+    "description": "designed line for reel scrim",
+    "definition": {
+        "assetName": "Line.png",
+        "anchor": {
+            "x": 0.5,
+            "y": 0.5
+        }
+    }
+}
+]

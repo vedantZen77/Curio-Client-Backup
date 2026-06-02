@@ -1,0 +1,60 @@
+[
+    {
+        "name": "demoMode_ProgressiveTextOn",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.IS_PROGRESSIVE}": true
+                }
+            },
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Jackpot.Operations.DO_SHOW_PROGRESSIVE_DEMO_TEXT}"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.Transition.Notifications.ON_TRANSITION_FROM_PICK_BONUS_COMPLETED}"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "demoMode_ProgressiveTextOff",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.IS_PROGRESSIVE}": true
+                }
+            },
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Jackpot.Operations.DO_SHOW_PROGRESSIVE_DEMO_TEXT}"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.Transition.Notifications.ON_TRANSITION_FROM_PICK_BONUS_COMPLETED}"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    }
+]

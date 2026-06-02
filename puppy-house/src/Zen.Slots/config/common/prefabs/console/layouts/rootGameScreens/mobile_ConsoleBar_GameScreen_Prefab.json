@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Mobile_Bottom_Bar",
+    "description": "Appears after the game has fully loaded and the intro screen is closed. Create custom prefabs off of this for custom UI's.",
+    "definition": {
+      "type": "uiPanel",
+      "layout": {
+        "layoutMode": "flow"
+      },
+      "size": {
+        "width": 32,
+        "height": 32
+      },
+      "displayComponents": [],
+      "children": [
+        {
+          "prefab": "Mobile_Console_FreeGames_Portrait"
+        },
+        {
+          "prefab": "Mobile_Console"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Mobile_Console",
+    "description": "The bar elements that show while in base game, a child of Mobile_ConsoleBar_GameScreens.",
+    "type": "uiPanel",
+    "definition": {
+      "isVisible": false,
+      "invalidateParent": false,
+      "interactive": true,
+      "size": {
+        "width": 1280
+      },
+      "displayComponents": [],
+      "deviceOverrides": {
+        "mobile": {
+          "portrait": {
+            "size": {
+              "height": 90
+            }
+          },
+          "landscape": {
+            "size": {
+              "height": 66
+            }
+          }
+        }
+      },
+      "postMessages": ["CONSOLE_HIDE_CONSOLE_MENU"],
+      "behaviors": [
+        "ConsoleVisibility",
+        "Console_Data_Messages",
+        "Console_HidePanels_Proxy",
+        "Bet_Panel_ClickProxy_Mobile",
+        "ReelBet_Panel_ClickProxy_Mobile",
+        "Lobby_Dialog_ClickProxy_Mobile",
+        "Console_Select_Setting_Proxy_Mobile",
+        "handleAutoplayClickMobile",
+        "handleMenuAutoplayClickMobile",
+        "Console_Mode_Changed_Proxy",
+        "FreeGames_AlwaysCustom_Proxy",
+        "Console_Bet_Max_Proxy",
+        "updateBetSize",
+        "Mobile_Menu_Bet_Panel_ClickProxy",
+        "Mobile_Console_Close_Menu",
+        "toggleConsoleBarDuringFreeSpinsOptionMenu"
+      ],
+      "children": [
+        {
+          "prefab": "Mobile_ConsoleBar_MenuContainer",
+          "description": "A persistent menu that sits to the left"
+        },
+        {
+          "prefab": "Mobile_ConsoleBar_BaseGameContainer"
+        },
+        {
+          "prefab": "Mobile_ConsoleBar_FeatureContainer_Active"
+        },
+        {
+          "prefab": "Mobile_ConsoleBar_FeatureContainer_Exit"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,201 @@
+{
+    "skeleton": {
+        "hash": "It8Ad7m35cuJv1kx2ViLkcr0Z/0",
+        "spine": "3.7.94",
+        "width": 125.5,
+        "height": 50,
+        "images": "./images/",
+        "audio": ""
+    },
+    "bones": [
+        {
+            "name": "root",
+            "scaleX": 0.5,
+            "scaleY": 0.5
+        },
+        {
+            "name": "MAIN",
+            "parent": "root"
+        }
+    ],
+    "slots": [
+        {
+            "name": "Btn",
+            "bone": "MAIN",
+            "color": "ffffff00",
+            "attachment": "Btn"
+        },
+        {
+            "name": "Btn_Add",
+            "bone": "MAIN",
+            "color": "ffffff00",
+            "attachment": "Btn_Add",
+            "blend": "additive"
+        }
+    ],
+    "skins": {
+        "default": {},
+        "Buy": {
+            "Btn": {
+                "Btn": {
+                    "name": "Btn_Buy",
+                    "width": 251,
+                    "height": 100
+                }
+            },
+            "Btn_Add": {
+                "Btn_Add": {
+                    "name": "Btn_Buy",
+                    "width": 251,
+                    "height": 100
+                }
+            }
+        },
+        "Cancel": {
+            "Btn": {
+                "Btn": {
+                    "name": "Btn_Cancel",
+                    "x": 0.5,
+                    "y": 0.5,
+                    "width": 321,
+                    "height": 97
+                }
+            },
+            "Btn_Add": {
+                "Btn_Add": {
+                    "name": "Btn_Cancel",
+                    "x": 0.5,
+                    "y": 0.5,
+                    "width": 321,
+                    "height": 97
+                }
+            }
+        }
+    },
+    "animations": {
+        "Active": {
+            "slots": {
+                "Btn": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Btn_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Dep": {
+            "slots": {
+                "Btn": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "abababff"
+                        }
+                    ]
+                },
+                "Btn_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 0.977,
+                            "y": 0.977
+                        }
+                    ]
+                }
+            }
+        },
+        "Disabled": {
+            "slots": {
+                "Btn": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Btn_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Over": {
+            "slots": {
+                "Btn": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Btn_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff9b"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

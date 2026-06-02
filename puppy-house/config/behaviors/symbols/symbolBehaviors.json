@@ -1,0 +1,56 @@
+[
+    {
+        "name": "playLandAnimations",
+        "type": "playLandAnimationsBehavior",
+        "description": "plays the land animations when on message receipt",
+        "definition": {
+            "messages": [
+                "${Zen.Slots.SymbolMessages.ANIMATOR_COMPLETE}"
+            ],
+            "landSymbolAnim": "${Zen.Slots.SymbolAnimationStates.LAND}"
+        }
+    },
+    {
+        "name": "scatterSymbolCounter",
+        "type": "symbolCounter",
+        "description": "Counts the landed bonus symbols and posts messages",
+        "definition": {
+            "messages": [
+                "${Zen.Slots.SymbolMessages.ON_SYMBOL_GROUP_BOUNCE_STARTED}"
+            ],
+            "collapseInQuickSpin": false,
+            "collapseInQuickStop": false,
+            "requiresAlignment": false,
+            "stopOnMissedGroup": false,
+            "firstOnly": false,
+            "patternMatch": [
+                "SuperScatter",
+                "Scatter",
+                "Scatter1",
+                "Scatter2",
+                "Scatter3",
+                "Scatter4",
+                "Scatter5"
+            ],
+            "resetMessages": [
+                "${Zen.Slots.ReelMessage.SPIN_STOP}"
+            ],
+            "messagesOnAllGroups": [
+                "Config.Anticipation.Notifications.ON_SCATTER_SYMBOL_LANDED"
+            ]
+        }
+    },
+    {
+        "name": "featureBasedSkinBehavior",
+        "type": "featureBasedSkin",
+        "definition": {
+            "messages": [
+                "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}",
+                "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+            ]
+        }
+    }
+]

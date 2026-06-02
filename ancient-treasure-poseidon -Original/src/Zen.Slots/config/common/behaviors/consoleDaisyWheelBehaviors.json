@@ -1,0 +1,36 @@
+[
+    {
+        "name": "invisibleOnDaisyWheelOff",
+        "type": "visibilityOnMessage",
+        "description": "Hides the object its attached to when DAISY_WHEEL_OFF message is posted",
+        "definition": {
+            "messages": [
+                "DAISY_WHEEL_OFF"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "visibleOnDaisyWheelOn",
+        "type": "visibilityOnMessage",
+        "description": "Shows the object its attached to when DAISY_WHEEL_ON message is posted",
+        "definition": {
+            "messages": [
+                "DAISY_WHEEL_ON"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "daisyWheelRotation",
+        "type": "rotateOnMessage",
+        "description": "Rotates the daisy wheel when triggered by sending one of the messages below with a boolean parcel - true for rotate and false for not",
+        "definition": {
+            "messages": [
+                "DAISY_WHEEL_ROTATION"
+            ],
+            "rpm": 60,
+            "isActive": false
+        }
+    }
+]

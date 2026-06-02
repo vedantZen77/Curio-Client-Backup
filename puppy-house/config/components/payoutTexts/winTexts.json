@@ -1,0 +1,52 @@
+[
+    {
+        "name": "Payout_Value_Label",
+        "type": "systemText",
+        "definition": {
+            "text": "",
+            "style": {
+                "fill": "#ffffff",
+                "dropShadow": true,
+                "dropShadowDistance": 4
+            },
+            "vAlign": "top",
+            "hAlign": "center",
+            "deviceOverrides": {
+                "desktop": {
+                    "margin": {
+                        "top": 2,
+                        "bottom": 0,
+                        "right": 0,
+                        "left": 20
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 0
+                        }
+                    },
+                    "size": {
+                        "width": 325,
+                        "height": 42
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fontSize": 20
+                        },
+                        "size": {
+                            "width": 148,
+                            "height": 28
+                        }
+                    },
+                    "landscape": {
+                        "style": {
+                            "fontSize": 40
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

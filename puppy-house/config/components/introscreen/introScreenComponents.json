@@ -1,0 +1,333 @@
+[
+  {
+    "name": "introScreenImage1",
+    "type": "sprite",
+    "description": "First carousel image for intro screen",
+    "definition": {
+      "assetName": "introScreen1.png",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "transform": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      "alpha": 1,
+      "isVisible": false
+    }
+  },
+  {
+    "name": "introScreenImage2",
+    "type": "sprite",
+    "description": "Second carousel image for intro screen",
+    "definition": {
+      "assetName": "introScreen2.png",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "transform": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      "alpha": 1,
+      "isVisible": false
+    }
+  },
+  {
+    "name": "introScreenImage3",
+    "type": "sprite",
+    "description": "Third carousel image for intro screen",
+    "definition": {
+      "assetName": "introScreen3.png",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "transform": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      "alpha": 1,
+      "isVisible": false
+    }
+  },
+  {
+    "name": "introScreenText1",
+    "type": "systemText",
+    "description": "First carousel text for intro screen",
+    "definition": {
+      "text": "IntroScreen_Text1",
+      "hAlign": "center",
+      "vAlign": "middle",
+      "alpha": 1,
+      "isVisible": false,
+      "behaviors": [
+        "simpleLocalizeTextBehavior"
+      ],
+      "style": {
+        "fontFamily": "The Last Shuriken",
+        "fontWeight": "bold",
+        "fontSize": "44px",
+        "fill": "#FFFFFF",
+        "align": "center",
+        "stroke": "#880007",
+        "strokeThickness": 6
+      },
+      "deviceOverrides": {
+        "desktop:vi": {
+          "style": {
+            "fontFamily": "Helvetica"
+          }
+        },
+        "mobile:vi": {
+          "landscape": {
+            "style": {
+              "fontFamily": "Helvetica"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "introScreenText2",
+    "type": "systemText",
+    "description": "Second carousel text for intro screen",
+    "definition": {
+      "text": "IntroScreen_Text2",
+      "hAlign": "center",
+      "vAlign": "middle",
+      "alpha": 1,
+      "isVisible": false,
+      "behaviors": [
+        "simpleLocalizeTextBehavior"
+      ],
+      "style": {
+        "fontFamily": "The Last Shuriken",
+        "fontWeight": "bold",
+        "fontSize": "44px",
+        "fill": "#FFFFFF",
+        "align": "center",
+        "stroke": "#880007",
+        "strokeThickness": 6
+      },
+      "deviceOverrides": {
+        "desktop:vi": {
+          "style": {
+            "fontFamily": "Helvetica"
+          }
+        },
+        "mobile:vi": {
+          "landscape": {
+            "style": {
+              "fontFamily": "Helvetica"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "introScreenText3",
+    "type": "systemText",
+    "description": "Third carousel text for intro screen",
+    "definition": {
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 20
+        }
+      },
+      "text": "IntroScreen_Text3",
+      "hAlign": "center",
+      "vAlign": "middle",
+      "alpha": 1,
+      "isVisible": false,
+      "behaviors": [
+        "simpleLocalizeTextBehavior"
+      ],
+      "style": {
+        "fontFamily": "The Last Shuriken",
+        "fontWeight": "bold",
+        "fontSize": "44px",
+        "fill": "#FFFFFF",
+        "align": "center",
+        "stroke": "#880007",
+        "strokeThickness": 6,
+        "wordWrap": true,
+        "wordWrapWidth": 1000
+      },
+      "deviceOverrides": {
+        "desktop:vi": {
+          "style": {
+            "fontFamily": "Helvetica"
+          }
+        },
+        "mobile:vi": {
+          "landscape": {
+            "style": {
+              "fontFamily": "Helvetica"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "introScreenLogo",
+    "type": "sprite",
+    "description": "Logo for intro screen (top right corner)",
+    "definition": {
+      "assetName": "introScreenLogo.png",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    }
+  },
+  {
+    "name": "introScreenClickArea",
+    "type": "graphics",
+    "description": "Full screen click area for intro screen",
+    "definition": {
+      "shapeType": "roundedrectangle",
+      "width": 905,
+      "height": 334,
+      "radius": 150,
+      "alpha": 0,
+      "color": "0x000000",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "interactive": true,
+      "behaviors": [
+        "introScreenClickedInput",
+        "introScreenClickConditional"
+      ]
+    }
+  },
+  {
+    "name": "introScreenSpinButton",
+    "type": "uiSpinButton",
+    "description": "Spin-style button used on the intro screen to close it",
+    "definition": {
+      "autoCenterPivot": false,
+      "hitAreaCornerRadius": 44,
+      "size": {
+        "width": 88,
+        "height": 88
+      },
+      "displayComponents": {
+        "enabled": "SpinButton_Spine_Desktop"
+      },
+      "behaviors": [
+        "postIntroScreenClicked"
+      ]
+    }
+  },
+  {
+    "name": "introSkipConfirmBG",
+    "type": "sprite",
+    "description": "Confirm button background for intro skip button",
+    "definition": {
+      "assetName": "ConfirmBG.png",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "alpha": 0.5,
+      "isVisible": true
+    }
+  },
+  {
+    "name": "introSkipLoadingIcon",
+    "type": "sprite",
+    "description": "Loading icon for intro skip button",
+    "definition": {
+      "assetName": "LoadingIcon.png",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "alpha": 1,
+      "isVisible": true
+    }
+  },
+  {
+    "name": "introSkipTriangle",
+    "type": "sprite",
+    "description": "Triangle icon for enabled intro skip button",
+    "definition": {
+      "assetName": "Triangle.png",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "alpha": 0,
+      "isVisible": false
+    }
+  },
+  {
+    "name": "introCheckboxEmpty",
+    "type": "sprite",
+    "description": "Empty checkbox for intro screen",
+    "definition": {
+      "assetName": "Checkbox.png",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "alpha": 1,
+      "isVisible": true
+    }
+  },
+  {
+    "name": "introCheckboxTicked",
+    "type": "sprite",
+    "description": "Ticked checkbox for intro screen",
+    "definition": {
+      "assetName": "TickIconOn.png",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "alpha": 0,
+      "isVisible": false
+    }
+  },
+  {
+    "name": "introCheckboxHitArea",
+    "type": "graphics",
+    "description": "Hit area for checkbox click detection",
+    "definition": {
+      "shapeType": "rectangle",
+      "width": 172,
+      "height": 153,
+      "alpha": 0,
+      "color": "0x000000",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "interactive": true,
+      "behaviors": [
+        "introCheckboxClickHandler"
+      ]
+    }
+  }
+]

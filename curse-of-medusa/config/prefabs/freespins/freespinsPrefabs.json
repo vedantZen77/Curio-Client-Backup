@@ -1,0 +1,568 @@
+[
+    {
+        "name": "freeSpinsBackground",
+        "description": "Free spins game background",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": -80,
+                            "y": -44
+                        },
+                        "scale": {
+                            "x": 0.6,
+                            "y": 0.6
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": -100,
+                                "y": -28
+                            },
+                            "scale": {
+                                "x": 0.6,
+                                "y": 0.6
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": -162,
+                                "y": 0
+                            },
+                            "scale": {
+                                "x": 0.7,
+                                "y": 0.7
+                            }
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "name": "freeSpinsBackgroundDependency",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "freeSpinsBackgroundSprite",
+                        // "freeSpinsBackgroundSummaryMedusaSprite"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 69,
+                                    "y": 0
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 0
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -60,
+                                        "y": 0
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                // {
+                //     "name": "freeSpinsBackgroundFlickeringMedusa",
+                //     "assetDependencies": [
+                //         "${Game.AssetSetNames.FREE_SPINS}"
+                //     ],
+                //     "components": [
+                //         "freeSpinsBackgroundFlickerMedusaSprite"
+                //     ],
+                //     "deviceOverrides": {
+                //         "desktop": {
+                //             "transform": {
+                //                 "position": {
+                //                     "x": 94,
+                //                     "y": 0
+                //                 },
+                //                 "scale": {
+                //                     "x": 0.9,
+                //                     "y": 0.9
+                //                 }
+                //             }
+                //         },
+                //         "mobile": {
+                //             "landscape": {
+                //                 "transform": {
+                //                     "position": {
+                //                         "x": 23,
+                //                         "y": -13
+                //                     },
+                //                     "scale": {
+                //                         "x": 0.9,
+                //                         "y": 0.9
+                //                     }
+                //                 }
+                //             },
+                //             "portrait": {
+                //                 "transform": {
+                //                     "position": {
+                //                         "x": -38,
+                //                         "y": 4
+                //                     },
+                //                     "scale": {
+                //                         "x": 0.92,
+                //                         "y": 0.92
+                //                     }
+                //                 }
+                //             }
+                //         }
+                //     }
+                // },
+                {
+                    "name": "freeSpinsSummaryMedusaCoinFountain",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.PARTICLES}"
+                    ],
+                    "creationConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    },
+                    "components": [
+                        "freeSpinsSummaryCoinFountain"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 350,
+                                    "y": 50
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 200,
+                                        "y": -100
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 230,
+                                        "y": -95
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "definition": {
+                        "behaviors": [
+                            "summaryMedusaVisibilityController"
+                        ]
+                    }
+                },
+                {
+                    "name": "freeSpinsBackgroundSummaryMedusa",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "freeSpinsBackgroundSummaryMedusaSprite"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 262,
+                                    "y": -165
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 200,
+                                        "y": -100
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 230,
+                                        "y": -95
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "definition": {
+                        "behaviors": [
+                            "summaryMedusaVisibilityController",
+                            "freeSpinsMedusaCharacterFadeIn"
+                        ]
+                    }
+                },           
+                {
+                    "name": "medusaEyeGlow1Container",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "medusaSpriteComponentGlow1"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 300,
+                                    "y": -270
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 234,
+                                        "y": -250
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 184,
+                                        "y": -239
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "medusaEyeGlow2Container",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "medusaSpriteComponentGlow2"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 361,
+                                    "y": -270
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 288,
+                                        "y": -250
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 242,
+                                        "y": -239
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "freeSpinsFog1Container",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "freeSpinsSummaryFogSprite1"
+                    ],
+                    "deviceOverrides": {
+                            "desktop": {
+                                "transform": {
+                                    "position": {
+                                        "x": -1400,
+                                        "y": 0
+                                    },
+                                    "scale": {
+                                        "x": 1.5,
+                                        "y": 1.5
+                                    }
+                                }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": -170,
+                                        "y": -84
+                                    },
+                                    "scale": {
+                                        "x": 1.75,
+                                        "y": 0.8
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -450,
+                                        "y": 250
+                                    },
+                                    "scale": {
+                                        "x": 3,
+                                        "y": 3
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "freeSpinsFog2Container",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "freeSpinsSummaryFogSprite2"
+                    ],
+                    "deviceOverrides": {
+                            "desktop": {
+                                "transform": {
+                                    "position": {
+                                        "x": 2340,
+                                        "y": 0
+                                    },
+                                    "scale": {
+                                        "x": 1.3,
+                                        "y": 1.3
+                                    }
+                                }
+                            },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 1772,
+                                        "y": 8
+                                    },
+                                    "scale": {
+                                        "x": 1.75,
+                                        "y": 0.8
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -560,
+                                        "y": 0
+                                    },
+                                    "scale": {
+                                        "x": 3,
+                                        "y": 3
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "isVisible": false,
+            "alpha": 0,
+            "behaviors": [
+                "freespinTransition_Tweens",
+                "RefreshIntoFreeSpins_TurnOn",
+                "freeSpinsBackgroundCenterTweenBehavior",
+                "orientationChangeDuringSummaryConverter"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsSpinCountMeter",
+        "description": "Free spins spin count meter and value.",
+        "definition": {
+            "isVisible": false,
+            "isActive": false,
+            "alpha": 0,
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "y": 28
+                        },
+                        "scale": {
+                            "y": 1.1
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "y": 28
+                            },
+                            "scale": {
+                                "y": 1.1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "y": 28
+                            },
+                            "scale": {
+                                "y": 1.1
+                            }
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "name": "meterBox",
+                    "components": [
+                        "freeSpinsSpinCountMeterScrim"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -75,
+                            "y": -208.5
+                        },
+                        "scale": {
+                            "x": 0.85,
+                            "y": 0.85
+                        }
+                    }
+                },
+                {
+                    "name": "bubbleParticleMeterFx",
+                    "creationConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    },
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "bubbleRetriggerinMeter"
+                    ]
+                },
+                {
+                    "name": "freeSpinsSpinCountMeterDependency",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "retriggerMeterGlowSprite",
+                        "freeSpinsText",
+                        "freeSpinsSpinCountText"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -485,
+                            "y": -320
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                }
+            ],
+            "behaviors": [
+                "freespinTransition_Tweens",
+                "RefreshIntoFreeSpins_TurnOn",
+                "bonusCompleteFreeSpinsMessageProxy"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsMultiplierMeter",
+        "definition": {
+            "alpha": 0,
+            "transform": {
+                "position": {
+                    "x": 365,
+                    "y": -315
+                },
+                "scale": {
+                    "x": 2,
+                    "y": 2
+                }
+            },
+            "behaviors": [
+                "freespinTransition_Tweens",
+                "RefreshIntoFreeSpins_TurnOn"
+            ],
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 362,
+                                "y": -322
+                            },
+                            "scale": {
+                                "x": 2.4,
+                                "y": 2.4
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 334.5,
+                                "y": -301
+                            },
+                            "scale": {
+                                "x": 1.8,
+                                "y": 1.8
+                            }
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "name": "freeSpinsMultiplierMeterDependencyContainer",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "multiplierMeterGlowSprite",
+                        "freeSpinsMultiplierMeterValue"
+                    ]
+                }
+            ]
+        }
+    }
+]

@@ -1,0 +1,89 @@
+[
+    {
+        "name": "pickCollectTravelParticle",
+        "type": "particleEmitter",
+        "description": "Particle effects that trails from pick items to Jackpot Meters",
+        "definition": {
+            "autoEmit": false,
+            "assetDependencies": [
+                "Bubbles.json"
+            ],
+            "emitStartMessages": [],
+            "emitStopMessages": [],
+            "killMessages": [],
+            "startDelay": 0.01,
+            "duration": 0.5,
+            "artJson": [
+                {
+                    "framerate": 30,
+                    "loop": false,
+                    "textures": [
+                        "Bubbles_00.jpg",
+                        "Bubbles_01.jpg",
+                        "Bubbles_02.jpg",
+                        "Bubbles_03.jpg",
+                        "Bubbles_04.jpg",
+                        "Bubbles_05.jpg",
+                        "Bubbles_06.jpg",
+                        "Bubbles_07.jpg",
+                        "Bubbles_08.jpg",
+                        "Bubbles_09.jpg",
+                        "Bubbles_10.jpg",
+                        "Bubbles_11.jpg",
+                        "Bubbles_12.jpg",
+                        "Bubbles_13.jpg",
+                        "Bubbles_14.jpg"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 1
+                },
+                "scale": {
+                    "start": 1.4,
+                    "end": 0.01,
+                    "minimumScaleMultiplier": 1
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 0,
+                    "end": 0,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 0
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 0,
+                    "max": 0
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 0
+                },
+                "lifetime": {
+                    "min": 1,
+                    "max": 0.2
+                },
+                "blendMode": "add",
+                "frequency": 0.005,
+                "emitterLifetime": -1,
+                "maxParticles": 200,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": false,
+                "spawnType": "point"
+            }
+        }
+    }
+]

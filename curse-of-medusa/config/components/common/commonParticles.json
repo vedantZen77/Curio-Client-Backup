@@ -1,0 +1,190 @@
+[
+    {
+        // The wide lava splashes that happens during the reaction tiers.
+        "name": "foregroundLavaSplashColumn1",
+        "type": "particleEmitter",
+        "definition": {
+            "autoEmit": false,
+            "assetDependencies": [
+                "LavaSplashParticle.json"
+            ],
+            "behaviors": [
+                "lavaSplashPropertyHandler"
+            ],
+            "emitStartMessages": [
+                "Config.Reels.Notifications.ON_REEL_1_LAND",
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.CASCADE_ENDED}",
+                "Config.WinPresentation.Notifications.ON_WIN_REACTION_TIER_INCREASE",
+                "${Game.Multiplier.Operations.DO_PRESENT_MULTIPLIER_INCREMENT}"
+            ],
+            "transform": {
+                "position": {
+                    "y": 45
+                },
+                "scale": {
+                    "x": 0.4
+                }
+            },
+            "duration": 0.50,
+            "artJson": [
+                {
+                    "framerate": 26,
+                    "loop": false,
+                    "textures": [
+                        "LavaSplashWide_00.png",
+                        "LavaSplashWide_01.png",
+                        "LavaSplashWide_02.png",
+                        "LavaSplashWide_03.png",
+                        "LavaSplashWide_04.png",
+                        "LavaSplashWide_05.png",
+                        "LavaSplashWide_06.png",
+                        "LavaSplashWide_07.png",
+                        "LavaSplashWide_08.png",
+                        "LavaSplashWide_09.png",
+                        "LavaSplashWide_10.png",
+                        "LavaSplashWide_11.png",
+                        "LavaSplashWide_12.png",
+                        "LavaSplashWide_13.png",
+                        "LavaSplashWide_14.png",
+                        "LavaSplashWide_15.png",
+                        "LavaSplashWide_16.png",
+                        "LavaSplashWide_17.png",
+                        "LavaSplashWide_18.png",
+                        "LavaSplashWide_19.png",
+                        "LavaSplashWide_20.png",
+                        "LavaSplashWide_21.png",
+                        "LavaSplashWide_22.png",
+                        "LavaSplashWide_23.png",
+                        "LavaSplashWide_24.png",
+                        "LavaSplashWide_25.png",
+                        "LavaSplashWide_26.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 1
+                },
+                "scale": {
+                    "start": 1,
+                    "end": 1,
+                    "minimumScaleMultiplier": 10
+                },
+                "color": {
+                    "start": "#fff191",
+                    "end": "#fff191"
+                },
+                "speed": {
+                    "start": 2,
+                    "end": 2,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 0
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 0,
+                    "max": 0
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 0
+                },
+                "lifetime": {
+                    "min": 1,
+                    "max": 1
+                },
+                "blendMode": "normal",
+                "frequency": 0.05,
+                "emitterLifetime": -1,
+                "maxParticles": 1,
+                "pos": {
+                    "x": 0,
+                    "y": -160
+                },
+                "addAtBack": false,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": 0,
+                    "y": 1,
+                    "w": 90,
+                    "h": 5
+                }
+            }
+        }
+    },
+    {
+        "name": "foregroundLavaSplashColumn2",
+        "template": "foregroundLavaSplashColumn1",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Reels.Notifications.ON_REEL_2_LAND"
+            ],
+            "configJson": {
+                "spawnRect": {
+                    "x": 127
+                }
+            }
+        }
+    },
+    {
+        "name": "foregroundLavaSplashColumn3",
+        "template": "foregroundLavaSplashColumn1",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Reels.Notifications.ON_REEL_3_LAND"
+            ],
+            "configJson": {
+                "spawnRect": {
+                    "x": 254
+                }
+            }
+        }
+    },
+    {
+        "name": "foregroundLavaSplashColumn4",
+        "template": "foregroundLavaSplashColumn1",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Reels.Notifications.ON_REEL_4_LAND"
+            ],
+            "configJson": {
+                "spawnRect": {
+                    "x": 381
+                }
+            }
+        }
+    },
+    {
+        "name": "foregroundLavaSplashColumn5",
+        "template": "foregroundLavaSplashColumn1",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Reels.Notifications.ON_REEL_5_LAND"
+            ],
+            "configJson": {
+                "spawnRect": {
+                    "x": 508
+                }
+            }
+        }
+    },
+    {
+        "name": "foregroundLavaSplashColumn6",
+        "template": "foregroundLavaSplashColumn1",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Reels.Notifications.ON_REEL_6_LAND"
+            ],
+            "configJson": {
+                "spawnRect": {
+                    "x": 635
+                }
+            }
+        }
+    }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "name": "freeSpinsOptionMenuScrimPrefab",
+    "definition": {
+      "alpha": 0,
+      "isVisible": false,
+      "interactive": false,
+      "components": [
+        "baseBgComponent"
+      ],
+      // "children": [
+      //   {
+      //     "name": "fogOverlay",
+      //     "components": [
+      //       "bgFogSprite1FSOptions",
+      //       "bgFogSprite2FSOptions"
+      //     ]
+      //   }
+      // ],
+      "behaviors": [
+        "freeSpinsOptionMenu_ShowHide",
+        "reparentFreeSpinsOptionMenuScrimToUpperLayer",
+        // "bgPulseAnimation"
+      ],
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": 640,
+              "y": 364
+            },
+            "scale": {
+              "x": 4.4,
+              "y": 4.4
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 640,
+                "y": 366
+              },
+              "scale": {
+                "x": 4.4,
+                "y": 4.4
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 360,
+                "y": 64
+              },
+              "scale": {
+                "x": 4.8,
+                "y": 5.4
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+]

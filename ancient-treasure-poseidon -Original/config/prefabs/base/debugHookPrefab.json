@@ -1,0 +1,9 @@
+[
+    {
+        // Purposely left empty.  Override with a prefab of the same name, with "override": "replace"
+        // inside a debugExclude folder, which is ignored by git and won't be checked in.
+        // Attach any personal debug behaviors/components (like message loggers) that are useful to keep around
+        // but should not be included in deployed builds
+        "name": "debugHookPrefab"
+    }
+]

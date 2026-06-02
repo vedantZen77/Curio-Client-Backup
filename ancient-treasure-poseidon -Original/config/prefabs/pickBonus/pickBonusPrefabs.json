@@ -1,0 +1,656 @@
+[
+    {
+        "name": "pickBonusSlidingContainer",
+        "definition": {
+            "children": [
+                {
+                    "prefab": "pickBonusContainer"
+                },
+                {
+                    "prefab": "matchThreePrefab"
+                }
+            ],
+            "isVisible": false,
+            "alpha": 0,
+            "behaviors": [
+                "fadeInDuringPickBonus"
+            ]
+        }
+    },
+    {
+        "name": "pickBonusContainer",
+        "definition": {
+            "children": [
+                {
+                    "prefab": "pickBonusManager"
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 775,
+                            "y": 325
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 750,
+                                "y": 325
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 400,
+                                "y": 725
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "pickBonusManager",
+        "type": "pickBonusManager",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": -287,
+                    "y": 435
+                }
+            },
+            "autoPickDelayBetweenPicks": 1,
+            "autoPickDelayBeforeFirstPick": 0.5,
+            "delayBeforeCompletion": 1.25,
+            "messagesOnPrePick": [
+                "Config.PickBonus.Notifications.ON_PRE_PICK"
+            ],
+            "messagesOnAnyPickResolve": [
+                "Config.PickBonus.Notifications.ON_PICK_RESOLVE"
+            ],
+            "components": [
+                "pickBonusClipArea"
+            ],
+            "messagesOnPickResolve": {
+                "Mini": [
+                    {
+                        "code": "Config.PickBonus.Notifications.ON_MINI_ITEM_PICKED",
+                        "postType": "postPriority"
+                    }
+                ],
+                "Minor": [
+                    {
+                        "code": "Config.PickBonus.Notifications.ON_MINOR_ITEM_PICKED",
+                        "postType": "postPriority"
+                    }
+                ],
+                "Major": [
+                    {
+                        "code": "Config.PickBonus.Notifications.ON_MAJOR_ITEM_PICKED",
+                        "postType": "postPriority"
+                    }
+                ],
+                "Mega": [
+                    {
+                        "code": "Config.PickBonus.Notifications.ON_MEGA_ITEM_PICKED",
+                        "postType": "postPriority"
+                    }
+                ]
+            },
+            "layout": {
+                "type": "pickItemGrid",
+                "itemsPerRow": 4,
+                "gridCellSize": {
+                    "x": 130,
+                    "y": 130
+                },
+                "gridPadding": {
+                    "x": 40,
+                    "y": 40
+                }
+            },
+            "bonusCompleteConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                        "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}",
+                        "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS}",
+                        "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME}"
+                    ]
+                }
+            },
+            "hitComponent": "pickItemHitArea",
+            "pickItemConfig": {
+                "components": [
+                    "pickBonusSelectComponent",
+                    "pickCollectTravelParticle"
+                ]
+            },
+            "pickItemHandlers": [
+                {
+                    "type": "animatedPickHandler",
+                    "resetAnimations": {
+                        "pickBonusSelectComponent": [
+                            "ResetSequence"
+                        ]
+                    },
+                    "unselectedOverAnimations": {
+                        "pickBonusSelectComponent": [
+                            "OverAlias"
+                        ]
+                    },
+                    "unselectedOutAnimations": {
+                        "pickBonusSelectComponent": [
+                            "StaticAlias"
+                        ]
+                    },
+                    "unselectedDownAnimations": {
+                        "pickBonusSelectComponent": [
+                            "DepressedAlias"
+                        ]
+                    },
+                    "prePickAnimations": {
+                        "pickBonusSelectComponent": [
+                            "DepressedSequence"
+                        ]
+                    },
+                    "postPickAnimations": {
+                        "pickBonusSelectComponent": [
+                            "SelectSequence"
+                        ]
+                    },
+                    "pickedItemRefreshAnimations": {
+                        "pickBonusSelectComponent": [
+                            "MegaGlowLoopAlias"
+                        ]
+                    }
+                },
+                {
+                    "type": "poseidonPickHandler",
+                    "initialSkinByComponent": {
+                        "pickBonusSelectComponent": "default"
+                    },
+                    "resultIdMap": {
+                        "Mega": {
+                            "postPickSkinByComponent": {
+                                "pickBonusSelectComponent": "T0"
+                            },
+                            "pipComponentNames": [
+                                "pickBonus_Tier_0_Pips"
+                            ],
+                            "messagesOnComplete": [
+                                "Config.PickBonus.Notifications.ON_WIN_TIER_0"
+                            ],
+                            "messagesOnWin": [
+                                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_0"
+                            ],
+                            "cometTrailColor": "#FF0000"
+                        },
+                        "Major": {
+                            "postPickSkinByComponent": {
+                                "pickBonusSelectComponent": "T1"
+                            },
+                            "pipComponentNames": [
+                                "pickBonus_Tier_1_Pips"
+                            ],
+                            "messagesOnComplete": [
+                                "Config.PickBonus.Notifications.ON_WIN_TIER_1"
+                            ],
+                            "messagesOnWin": [
+                                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_1"
+                            ],
+                            "cometTrailColor": "#A3248E"
+                        },
+                        "Minor": {
+                            "postPickSkinByComponent": {
+                                "pickBonusSelectComponent": "T2"
+                            },
+                            "pipComponentNames": [
+                                "pickBonus_Tier_2_Pips"
+                            ],
+                            "messagesOnComplete": [
+                                "Config.PickBonus.Notifications.ON_WIN_TIER_2"
+                            ],
+                            "messagesOnWin": [
+                                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_2"
+                            ],
+                            "cometTrailColor": "#007BFF"
+                        },
+                        "Mini": {
+                            "postPickSkinByComponent": {
+                                "pickBonusSelectComponent": "T3"
+                            },
+                            "pipComponentNames": [
+                                "pickBonus_Tier_3_Pips"
+                            ],
+                            "messagesOnComplete": [
+                                "Config.PickBonus.Notifications.ON_WIN_TIER_3"
+                            ],
+                            "messagesOnWin": [
+                                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_3"
+                            ],
+                            "cometTrailColor": "#0D9E53"
+                        }
+                    },
+                    "pipBones": [
+                        "JP_PipLeft",
+                        "JP_PipsMid",
+                        "JP_PipsRight"
+                    ],
+                    "pipFillAnimations": [
+                        "pipFill1",
+                        "pipFill2",
+                        "pipFill3"
+                    ],
+                    "cometTrailComponentName": "pickCollectTravelParticle",
+                    "cometTrailTween": {
+                        "delay": 1.25,
+                        "duration": 0.3,
+                        "ease": "linear",
+                        "options": {
+                            "messagesOnStart": [
+                                {
+                                    "code": "Config.PickBonus.Operation.DO_PLAY_PICK_COMET_TRAIL"
+                                }
+                            ],
+                            "messagesOnComplete": [
+                                {
+                                    "code": "Config.PickBonus.Operation.DO_PLAY_PICK_COMET_TRAIL_LAND"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "type": "randomAttractPickHandler",
+                    "attractAnimations": {
+                        "pickBonusSelectComponent": [
+                            "IdleAlias"
+                        ]
+                    },
+                    "minTimeBetweenAttracts": 0.5,
+                    "maxTimeBetweenAttracts": 0.5,
+                    "iterationsBeforeRepeats": 2
+                },
+                {
+                    "type": "daisyWheelOnPick",
+                    "delayBeforeDaisyWheel": 5
+                },
+                {
+                    "type": "analyticsPickHandler"
+                },
+                {
+                    "type": "tweenItemsOnPick",
+                    "tweenItemEntries": {
+                        "onStart": [
+                            {
+                                "itemIds": [
+                                    "0",
+                                    "4",
+                                    "8"
+                                ],
+                                "tween": {
+                                    "duration": 1.25,
+                                    "options": {
+                                        "ease": "ease_out_back",
+                                        "amplitude": 1.5,
+                                        "delay": 0.5,
+                                        "messagesOnStart": [
+                                            {
+                                                "code": "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH_ROW_1",
+                                                "postType": "postPriority"
+                                            },
+                                            {
+                                                "code": "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH",
+                                                "postType": "postPriority"
+                                            }
+                                        ]
+                                    },
+                                    "to": {
+                                        "transform.position.y": "-600"
+                                    }
+                                }
+                            },
+                            {
+                                "itemIds": [
+                                    "1",
+                                    "5",
+                                    "9"
+                                ],
+                                "tween": {
+                                    "duration": 1.25,
+                                    "options": {
+                                        "ease": "ease_out_back",
+                                        "amplitude": 1.5,
+                                        "delay": 0.85,
+                                        "messagesOnStart": [
+                                            {
+                                                "code": "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH_ROW_2",
+                                                "postType": "postPriority"
+                                            },
+                                            {
+                                                "code": "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH",
+                                                "postType": "postPriority"
+                                            }
+                                        ]
+                                    },
+                                    "to": {
+                                        "transform.position.y": "-600"
+                                    }
+                                }
+                            },
+                            {
+                                "itemIds": [
+                                    "2",
+                                    "6",
+                                    "10"
+                                ],
+                                "tween": {
+                                    "duration": 1.25,
+                                    "options": {
+                                        "ease": "ease_out_back",
+                                        "amplitude": 1.5,
+                                        "delay": 1.2,
+                                        "messagesOnStart": [
+                                            {
+                                                "code": "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH_ROW_3",
+                                                "postType": "postPriority"
+                                            },
+                                            {
+                                                "code": "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH",
+                                                "postType": "postPriority"
+                                            }
+                                        ]
+                                    },
+                                    "to": {
+                                        "transform.position.y": "-600"
+                                    }
+                                }
+                            },
+                            {
+                                "itemIds": [
+                                    "3",
+                                    "7",
+                                    "11"
+                                ],
+                                "tween": {
+                                    "duration": 1.25,
+                                    "options": {
+                                        "ease": "ease_out_back",
+                                        "amplitude": 1.5,
+                                        "delay": 1.55,
+                                        "messagesOnStart": [
+                                            {
+                                                "code": "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH_ROW_4",
+                                                "postType": "postPriority"
+                                            },
+                                            {
+                                                "code": "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH",
+                                                "postType": "postPriority"
+                                            }
+                                        ]
+                                    },
+                                    "to": {
+                                        "transform.position.y": "-600"
+                                    }
+                                }
+                            }
+                        ],
+                        "onResume": [
+                            {
+                                "tween": {
+                                    "ease": "linear",
+                                    "duration": 0,
+                                    "to": {
+                                        "transform.position.y": "-600"
+                                    }
+                                }
+                            }
+                        ],
+                        "onReset": [
+                            {
+                                "tween": {
+                                    "ease": "linear",
+                                    "duration": 0,
+                                    "to": {
+                                        "transform.position.y": "600"
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "pickBonusBackground",
+        "description": "Free spins game background",
+        "definition": {
+            "behaviors": [
+                "pickBonusTransition_FadeIn",
+                "pickBonusTransition_FadeOut",
+                "RefreshIntoPickBonus_TurnOn"
+            ],
+            "children": [
+                {
+                    "name": "pickBonusBackgroundDependency",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                    ],
+                    "components": [
+                        "pickBonusBackgroundSprite"
+                    ]
+                }
+            ],
+            "isVisible": false,
+            "alpha": 0
+        }
+    },
+    {
+        "name": "pickBonusFgLavaSplash",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "assetDependencies": [
+                "BaseFGLavaSplash.json"
+            ],
+            "components": [
+                "lavaSplashRow1Component",
+                "lavaSplashRow2Component",
+                "lavaSplashRow3Component",
+                "lavaSplashRow4Component"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 575,
+                            "y": 240
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 575,
+                                "y": 212
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 221,
+                                "y": 675
+                            },
+                            "scale": {
+                                "x": 0.90,
+                                "y": 0.90
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "matchThreePrefab",
+        "description": "Text for PickBonus",
+        "definition": {
+            "assetDependencies": [
+                "${Game.AssetSetNames.PICK_BONUS_INITIAL_PREREQ}"
+            ],
+            "components": [
+                "match3Text"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 755,
+                            "y": 50
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "desktop:ru": {
+                    "transform": {
+                        "position": {
+                            "x": 755,
+                            "y": 50
+                        },
+                        "scale": {
+                            "x": 1.2,
+                            "y": 1.2
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 721,
+                                "y": 50
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 363,
+                                "y": 472
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    }
+                },
+                "mobile:ru": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 721,
+                                "y": 50
+                            },
+                            "scale": {
+                                "x": 1.2,
+                                "y": 1.2
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 363,
+                                "y": 472
+                            },
+                            "scale": {
+                                "x": 1.2,
+                                "y": 1.2
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "pickBonusSummaryPrefab",
+        "description": "Pick Bonus Pick Summary",
+        "definition": {
+            "children": [
+                {
+                    "name": "match3TextPrefab",
+                    "description": "--------------   Text for the Pick Bonus   -------------------",
+                    "components": [
+                        "pickBonusSummary"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 721,
+                                    "y": 47
+                                },
+                                "scale": {
+                                    "x": 0.5,
+                                    "y": 0.5
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 721,
+                                        "y": 47
+                                    },
+                                    "scale": {
+                                        "x": 0.5,
+                                        "y": 0.5
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 363,
+                                        "y": 410
+                                    },
+                                    "scale": {
+                                        "x": 0.5,
+                                        "y": 0.5
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            ],
+            "behaviors": []
+        }
+    }
+]

@@ -1,0 +1,47 @@
+Initial_Symbol_FX3.png
+size: 167, 373
+format: png
+filter: Linear, Linear
+repeat: none
+Burst_05
+  rotate: false
+  xy: 2, 2
+  size: 163, 163
+  orig: 163, 163
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height2_04
+  rotate: false
+  xy: 2, 167
+  size: 78, 119
+  orig: 78, 119
+  offset: 0, 0
+  index: -1
+Sym0_Shine
+  rotate: false
+  xy: 2, 288
+  size: 82, 83
+  orig: 82, 83
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height3_04
+  rotate: false
+  xy: 82, 167
+  size: 78, 84
+  orig: 78, 84
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height5_04
+  rotate: false
+  xy: 86, 253
+  size: 78, 56
+  orig: 78, 56
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_01
+  rotate: false
+  xy: 86, 311
+  size: 54, 55
+  orig: 54, 55
+  offset: 0, 0
+  index: -1

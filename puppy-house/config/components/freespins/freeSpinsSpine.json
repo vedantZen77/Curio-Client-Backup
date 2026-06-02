@@ -1,0 +1,72 @@
+[
+    {
+        "name": "freeSpinsActiveMultiplierCardComponent",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_FSCards.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_FSCards.json",
+                    "skin": "activeMultiplierDisplay",
+                    "messages": [
+                        "${Zen.AssetManager.Messages.AssetSetLoaded}:${Game.AssetSetNames.FREE_SPINS_SECONDARY}"
+                    ]
+                }
+            ],
+            "skin": "activeMultiplierDisplay",
+            "animationId": "Active",
+            "loop": true,
+            "autoPlay": true,
+            "animationAliases": [
+                {
+                    "aliasName": "FreeSpinsCards_Play",
+                    "animationName": "Active",
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                        "${Game.General.Notifications.ON_SUPER_FREE_SPINS_STARTED}",
+                        "${Game.General.Notifications.ON_MAX_FREE_SPINS_STARTED}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+                    ]
+                }
+            ],
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 71
+                }
+            }
+        }
+    },
+    {
+        "name": "freeSpinsLeftCardComponent",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_FSCards.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_FSCards.json",
+                    "messages": [
+                        "${Zen.AssetManager.Messages.AssetSetLoaded}:${Game.AssetSetNames.FREE_SPINS_SECONDARY}"
+                    ]
+                }
+            ],
+            "skin": "fsSpinsLeft",
+            "animationId": "Active",
+            "loop": true,
+            "autoPlay": true,
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 71
+                }
+            },
+            "behaviors": [
+                "freeSpinsCardSkinSwitcher"
+            ]
+        }
+    }
+]

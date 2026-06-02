@@ -1,0 +1,80 @@
+[
+    {
+        "name": "Dialog_Game_Logo",
+        "override": "merge",
+        "type": "sprite",
+        "assetName": "Initial_Medusa_Logo.png",
+        "secondaryAsset": {
+            "assetName": "Logo_Poseidon.png",
+            "messages": [
+                "Config.Loading.Notifications.ON_JACKPOT_SECONDARY_LOADED"
+            ]
+        },
+        "anchor": {
+            "x": 0.5,
+            "y": 0.5
+        },
+        "transform": {
+            "position": {
+                "x": 225,
+                "y": 150
+            },
+            "scale": {
+                "x": 2,
+                "y": 2
+            }
+        },
+        "behaviors": [
+            "logo_SpriteSize"
+        ]
+    },
+    {
+        "name": "logoSpriteComponent",
+        "type": "sprite",
+        "description": "In-game logo",
+        "definition": {
+            "assetName": "Initial_Medusa_Logo.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "scale": {
+                    "x": 2,
+                    "y": 2
+                }
+            },
+            "behaviors": [
+                "logo_SpriteSize"
+            ]
+        }
+    },
+    {
+        "name": "logoSpriteComponentGlow",
+        "type": "sprite",
+        "description": "In-game logo glow sprite",
+        "definition": {
+            "assetName": "Game_Logo_Glow.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": -85
+                },
+                "scale": {
+                    "x": 1.05,
+                    "y": 1.05
+                }
+            },
+            "alpha": 1,
+            "blendMode": "add",
+            "behaviors": [
+                "logo_SpriteGlow",
+                "logoGlow_Pulse"
+            ]
+        }
+    }
+]

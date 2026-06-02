@@ -1,0 +1,123 @@
+[
+    {
+        "name": "Bet_Panel",
+        "prefab": "Console_Panel",
+        "definition": {
+            "type": "betPopupPanel",
+            "betLabelName": "Bet_Panel_Label",
+            "buttonGridName": "Bet_Panel_Scrollable_Content",
+            "scrollUpButtonName": "Bet_Panel_Scroll_Up_Button",
+            "scrollDownButtonName": "Bet_Panel_Scroll_Down_Button",
+            "scrollableContentName": "Bet_Panel_Scrollable_Content",
+            "shadowTopName": "Bet_Panel_Shadow_Top",
+            "shadowBottomName": "Bet_Panel_Shadow_Bottom",
+            "scrollStepAmount": 120,
+            "numBetsNeededForBetScrollDisplay": 11,
+            "numQuickJumpValues": 4,
+            "displayHeight": 310,
+            "size": {
+                "height": 542
+            },
+            "children": [
+                {
+                    "name": "Bet_Panel_Title",
+                    "text": "Console_Bet_Lbl_TitleBet"
+                },
+                {
+                    "name": "Bet_Panel_Accent"
+                },
+                {
+                    "name": "Bet_Panel_Content",
+                    "prefab": "Bet_Panel_Content",
+                    "size": {
+                        "width": 463,
+                        "height": 324
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 100,
+                            "y": 100
+                        }
+                    }
+                },
+                {
+                    "name": "Bet_Panel_Shadow_Top",
+                    "prefab": "Console_Panel_Shadow_Top",
+                    "size": {
+                        "width": 340
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 100,
+                            "y": 99
+                        }
+                    }
+                },
+                {
+                    "name": "Bet_Panel_Shadow_Bottom",
+                    "prefab": "Console_Panel_Shadow_Bottom",
+                    "size": {
+                        "width": 340
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 100,
+                            "y": 385
+                        }
+                    }
+                },
+                {
+                    "prefab": "Bet_Panel_Bet_Max_Button",
+                    "transform": {
+                        "position": {
+                            "x": 165,
+                            "y": 469
+                        }
+                    },
+                    "behaviors": [
+                        "consoleButtonTransitionBehavior",
+                        "ConsoleView_Enabled_Base_RealDemo"
+                    ]
+                }
+            ],
+            "behaviors": [
+                "Panel_Bet_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "Bet_Panel_Scroll_Button",
+        "definition": {
+            "type": "uiButton",
+            "autoCenterPivot": true,
+            "size": {
+                "width": 44,
+                "height": 8
+            },
+            "displayComponents": {
+                "enabled": "Btn_Nav_Active",
+                "over": "Btn_Nav_Over"
+            },
+            "behaviors": [
+                "consoleButtonTransitionBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Bet_Panel_Bet_Max_Button",
+        "prefab": "Console_Generic_Button_2",
+        "definition": {
+            "postMessages": [
+                "Proxy:BetMax",
+                "Analytics:BetLastFromMenuMax"
+            ],
+            "children": [
+                {
+                    "name": "Bet_Panel_Bet_Max_Button_Label",
+                    "text": "Console_Bet_BtnLbl_MaxBet"
+                }
+            ],
+            "behaviors": []
+        }
+    }
+]

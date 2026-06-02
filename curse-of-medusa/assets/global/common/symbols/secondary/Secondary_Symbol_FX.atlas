@@ -1,0 +1,244 @@
+Secondary_Symbol_FX.png
+size: 2008, 1970
+format: png
+filter: Linear, Linear
+repeat: none
+Circle_Blue
+  rotate: false
+  xy: 1, 1
+  size: 432, 432
+  orig: 432, 432
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height2_00
+  rotate: false
+  xy: 435, 1
+  size: 300, 458
+  orig: 300, 458
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height2_01
+  rotate: false
+  xy: 1, 435
+  size: 300, 458
+  orig: 300, 458
+  offset: 0, 0
+  index: -1
+Circle_Orange
+  rotate: false
+  xy: 303, 461
+  size: 432, 432
+  orig: 432, 432
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height2_02
+  rotate: false
+  xy: 737, 1
+  size: 300, 458
+  orig: 300, 458
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height2_03
+  rotate: false
+  xy: 737, 461
+  size: 300, 458
+  orig: 300, 458
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height2_04
+  rotate: false
+  xy: 1, 895
+  size: 300, 458
+  orig: 300, 458
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height3_00
+  rotate: false
+  xy: 303, 895
+  size: 300, 324
+  orig: 300, 324
+  offset: 0, 0
+  index: -1
+Bubbles_00
+  rotate: false
+  xy: 605, 921
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height3_01
+  rotate: false
+  xy: 303, 1221
+  size: 300, 324
+  orig: 300, 324
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height3_02
+  rotate: false
+  xy: 1, 1355
+  size: 300, 324
+  orig: 300, 324
+  offset: 0, 0
+  index: -1
+Burst_00
+  rotate: false
+  xy: 933, 921
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height3_03
+  rotate: false
+  xy: 605, 1233
+  size: 300, 324
+  orig: 300, 324
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height3_04
+  rotate: false
+  xy: 303, 1547
+  size: 300, 324
+  orig: 300, 324
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Glow
+  rotate: false
+  xy: 1, 1681
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym0_Shine
+  rotate: false
+  xy: 1, 1681
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Bubbles_01
+  rotate: false
+  xy: 1039, 1
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Bubbles_02
+  rotate: false
+  xy: 1039, 313
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height5_00
+  rotate: false
+  xy: 1039, 625
+  size: 300, 216
+  orig: 300, 216
+  offset: 0, 0
+  index: -1
+Bubbles_03
+  rotate: false
+  xy: 907, 1235
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Burst_01
+  rotate: false
+  xy: 1235, 1235
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Burst_02
+  rotate: false
+  xy: 907, 1547
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Sym00_Glow
+  rotate: false
+  xy: 605, 1559
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Bubbles_04
+  rotate: false
+  xy: 1341, 625
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Bubbles_05
+  rotate: false
+  xy: 1367, 1
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Bubbles_06
+  rotate: false
+  xy: 1367, 313
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height5_01
+  rotate: false
+  xy: 1247, 937
+  size: 300, 216
+  orig: 300, 216
+  offset: 0, 0
+  index: -1
+Bubbles_07
+  rotate: false
+  xy: 1221, 1549
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Burst_03
+  rotate: false
+  xy: 1549, 937
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Bubbles_08
+  rotate: false
+  xy: 1669, 625
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+Burst_04
+  rotate: false
+  xy: 1695, 1
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Sym01_Glow
+  rotate: false
+  xy: 1695, 315
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Burst_05
+  rotate: false
+  xy: 1549, 1251
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Bubbles_09
+  rotate: false
+  xy: 1549, 1565
+  size: 326, 310
+  orig: 326, 310
+  offset: 0, 0
+  index: -1
+

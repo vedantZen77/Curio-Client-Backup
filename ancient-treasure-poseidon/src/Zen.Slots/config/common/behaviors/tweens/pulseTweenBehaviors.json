@@ -1,0 +1,32 @@
+[
+    {
+        "name": "betAmountPulseOnMessage",
+        "type": "tweenOnMessage",
+        "description": "Pulses the bet amount on selecting max bet",
+        "definition": {
+            "messages": {
+                "start": [
+                    "Proxy:BetMax"
+                ],
+                "reset": []
+            },
+            "tweens": [
+                {
+                    "name": "betAmountPulseUpTween",
+                    "autoRun": false,
+                    "bounce": true,
+                    "duration": 0.15,
+                    "ease": "linear",
+                    "from": {
+                        "transform.scale.x": 1,
+                        "transform.scale.y": 1
+                    },
+                    "to": {
+                        "transform.scale.x": 1.3,
+                        "transform.scale.y": 1.3
+                    }
+                }
+            ]
+        }
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "name": "jackpotMeterAttractParticleTrackerFG",
+        "type": "updateEmitterTransformOnMessage",
+        "definition": {
+            "messages": [
+                "Config.Jackpot.Operations.DO_UPDATE_ATTRACT_EMITTER_FG"
+            ]
+        }
+    },
+    {
+        "name": "jackpotMeterAttractParticleTrackerBK",
+        "type": "updateEmitterTransformOnMessage",
+        "definition": {
+            "messages": [
+                "Config.Jackpot.Operations.DO_UPDATE_ATTRACT_EMITTER_BK"
+            ]
+        }
+    }
+]

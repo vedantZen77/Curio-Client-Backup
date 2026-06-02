@@ -1,0 +1,265 @@
+Secondary_Symbols.png
+size: 1042, 1011
+format: png
+filter: Linear, Linear
+repeat: none
+Block_Low_Height2
+  rotate: false
+  xy: 1, 1
+  size: 155, 254
+  orig: 155, 254
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height2
+  rotate: false
+  xy: 1, 257
+  size: 155, 254
+  orig: 155, 254
+  offset: 0, 0
+  index: -1
+Sym0_Coin
+  rotate: false
+  xy: 158, 1
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym0_Shine
+  rotate: false
+  xy: 158, 183
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym01
+  rotate: false
+  xy: 340, 1
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym02
+  rotate: false
+  xy: 340, 183
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym03
+  rotate: false
+  xy: 522, 1
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym04
+  rotate: false
+  xy: 522, 183
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym05
+  rotate: false
+  xy: 704, 1
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym06
+  rotate: false
+  xy: 704, 183
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym07
+  rotate: false
+  xy: 1, 513
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym08
+  rotate: false
+  xy: 1, 695
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Block_Low_Height3
+  rotate: false
+  xy: 886, 1
+  size: 155, 169
+  orig: 155, 169
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height3
+  rotate: false
+  xy: 886, 172
+  size: 155, 169
+  orig: 155, 169
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_00
+  rotate: false
+  xy: 158, 365
+  size: 129, 132
+  orig: 129, 132
+  offset: 0, 0
+  index: -1
+Sym09
+  rotate: false
+  xy: 289, 365
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym10
+  rotate: false
+  xy: 471, 365
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym11_1
+  rotate: false
+  xy: 653, 365
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_01
+  rotate: false
+  xy: 1, 877
+  size: 129, 132
+  orig: 129, 132
+  offset: 0, 0
+  index: -1
+Sym11_2
+  rotate: false
+  xy: 183, 547
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym11_3
+  rotate: false
+  xy: 365, 547
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym11_4
+  rotate: false
+  xy: 547, 547
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym11_5
+  rotate: false
+  xy: 183, 729
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym11_FS
+  rotate: false
+  xy: 365, 729
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym11_FS_Bkgd
+  rotate: false
+  xy: 547, 729
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Sym11_FS_Frame
+  rotate: false
+  xy: 729, 547
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+Block_Low_Height4
+  rotate: false
+  xy: 729, 729
+  size: 155, 147
+  orig: 155, 147
+  offset: 0, 0
+  index: -1
+Block_Low_Height5
+  rotate: false
+  xy: 835, 365
+  size: 102, 155
+  orig: 155, 102
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height5
+  rotate: false
+  xy: 939, 343
+  size: 102, 155
+  orig: 155, 102
+  offset: 0, 0
+  index: -1
+Block_Low_Height6
+  rotate: false
+  xy: 132, 911
+  size: 155, 84
+  orig: 155, 84
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height6
+  rotate: false
+  xy: 289, 911
+  size: 155, 84
+  orig: 155, 84
+  offset: 0, 0
+  index: -1
+Block_Low_Height7
+  rotate: false
+  xy: 446, 911
+  size: 155, 73
+  orig: 155, 73
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height7
+  rotate: false
+  xy: 603, 911
+  size: 155, 73
+  orig: 155, 73
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_02
+  rotate: false
+  xy: 760, 878
+  size: 129, 132
+  orig: 129, 132
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height4
+  rotate: false
+  xy: 886, 729
+  size: 155, 147
+  orig: 155, 147
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_03
+  rotate: false
+  xy: 891, 878
+  size: 129, 132
+  orig: 129, 132
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_04
+  rotate: false
+  xy: 911, 522
+  size: 129, 132
+  orig: 129, 132
+  offset: 0, 0
+  index: -1
+

@@ -1,0 +1,720 @@
+{
+    "symbolMatrices": [
+        "symbolMatrix"
+    ],
+    "symbolMatrixGroups": {
+        "reels": [
+            {
+                "name": "symbolGroup_0",
+                "groupIndex": 0,
+                "symbolIndices": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9
+                ]
+            },
+            {
+                "name": "symbolGroup_1",
+                "groupIndex": 1,
+                "symbolIndices": [
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19
+                ]
+            },
+            {
+                "name": "symbolGroup_2",
+                "groupIndex": 2,
+                "symbolIndices": [
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25,
+                    26,
+                    27,
+                    28,
+                    29
+                ]
+            },
+            {
+                "name": "symbolGroup_3",
+                "groupIndex": 3,
+                "symbolIndices": [
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39
+                ]
+            },
+            {
+                "name": "symbolGroup_4",
+                "groupIndex": 4,
+                "symbolIndices": [
+                    40,
+                    41,
+                    42,
+                    43,
+                    44,
+                    45,
+                    46,
+                    47,
+                    48,
+                    49
+                ]
+            },
+            {
+                "name": "symbolGroup_5",
+                "groupIndex": 5,
+                "symbolIndices": [
+                    50,
+                    51,
+                    52,
+                    53,
+                    54,
+                    55,
+                    56,
+                    57,
+                    58,
+                    59
+                ]
+            },
+            {
+                "name": "topSymbolGroup_0",
+                "groupIndex": 0,
+                "symbolIndices": [
+                    0,
+                    1,
+                    2,
+                    3
+                ]
+            }
+        ],
+        "visAreaColumns": [
+            {
+                "name": "symbolGroup_visAreaColumn_0",
+                "groupIndex": 0,
+                "symbolIndices": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7
+                ]
+            },
+            {
+                "name": "symbolGroup_visAreaColumn_1",
+                "groupIndex": 1,
+                "symbolIndices": [
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                ]
+            },
+            {
+                "name": "symbolGroup_visAreaColumn_2",
+                "groupIndex": 2,
+                "symbolIndices": [
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23
+                ]
+            },
+            {
+                "name": "symbolGroup_visAreaColumn_3",
+                "groupIndex": 3,
+                "symbolIndices": [
+                    24,
+                    25,
+                    26,
+                    27,
+                    28,
+                    29,
+                    30,
+                    31
+                ]
+            },
+            {
+                "name": "symbolGroup_visAreaColumn_4",
+                "groupIndex": 4,
+                "symbolIndices": [
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39
+                ]
+            },
+            {
+                "name": "symbolGroup_visAreaColumn_5",
+                "groupIndex": 5,
+                "symbolIndices": [
+                    40,
+                    41,
+                    42,
+                    43,
+                    44,
+                    45,
+                    46,
+                    47
+                ]
+            }
+        ],
+        "bonusReel": [
+            {
+                "name": "symbolGroup_bonusReelIndex_0",
+                "groupIndex": 0,
+                "symbolIndices": [
+                    0
+                ]
+            },
+            {
+                "name": "symbolGroup_bonusReelIndex_1",
+                "groupIndex": 1,
+                "symbolIndices": [
+                    1
+                ]
+            },
+            {
+                "name": "symbolGroup_bonusReelIndex_2",
+                "groupIndex": 2,
+                "symbolIndices": [
+                    2
+                ]
+            },
+            {
+                "name": "symbolGroup_bonusReelIndex_3",
+                "groupIndex": 3,
+                "symbolIndices": [
+                    3
+                ]
+            }
+        ]
+    },
+    "symbolMatrixAnimators": [
+        {
+            "name": "default",
+            "type": "symbolMatrixSpinAnimatorConfig",
+            "animatorType": "symbolMatrixDynamicSymbolSizeSpinAnimator",
+            "direction": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "breathe": {
+                "duration": 0.1,
+                "ease": "EASE_OUT",
+                "distance": {
+                    "x": 0,
+                    "y": -15,
+                    "z": 0
+                }
+            },
+            "spin": {
+                "acceleration": 0,
+                "initialSpeed": 2000,
+                "maxSpeed": 2000
+            },
+            "turboSpin": {
+                "acceleration": 0,
+                "initialSpeed": 3600,
+                "maxSpeed": 3600
+            },
+            "bounce": {
+                "duration": 0.25,
+                "ease": "EASE_OUT",
+                "distance": {
+                    "x": 0,
+                    "y": 15,
+                    "z": 0
+                }
+            },
+            "timingModes": {
+                "quickSpin": "quickSpin",
+                "turboSpin": "turboSpin",
+                "quickStop": "quickStop",
+                "anticipation": "anticipation"
+            },
+            "adjustSpeedForConsistentStopTime": false
+        },
+        {
+            "name": "insert:bonusSymbolMatrix",
+            "type": "symbolMatrixInsertAnimatorConfig",
+            "animatorType": "symbolMatrixInsertAnimator",
+            "direction": {
+                "x": -1,
+                "y": 0,
+                "z": 0
+            },
+            "offset": {
+                "x": 505
+            },
+            "defaultLandAnimationKey": "bonusReelLand",
+            "animationStateUponInsertion": "Height4",
+            "onCompleteAnimator": "initialBounce:bonusSymbolMatrix"
+        },
+        {
+            "name": "insertNew",
+            "type": "symbolMatrixInsertAnimatorConfig",
+            "animatorType": "symbolMatrixDynamicSymbolSizeInsertAnimator",
+            "ease": "EASE_IN",
+            "offset": {
+                "y": 0
+            },
+            "onCompleteAnimator": "cascadeBounce:mainSymbolMatrix"
+        },
+        {
+            "name": "insertNew:bonusSymbolMatrix",
+            "type": "symbolMatrixInsertAnimatorConfig",
+            "animatorType": "symbolMatrixInsertAnimator",
+            "offset": {
+                "x": 560
+            },
+            "direction": {
+                "x": -1,
+                "y": 0,
+                "z": 0
+            },
+            "animationStateUponInsertion": "Height4",
+            "defaultLandAnimationKey": "bonusReelLand",
+            "onCompleteAnimator": "cascadeBounce:bonusSymbolMatrix"
+        },
+        {
+            "name": "remove",
+            "type": "symbolMatrixRemoveAnimatorConfig",
+            "animatorType": "symbolMatrixRemoveAnimator",
+            "poolDelay": 0.1
+        },
+        {
+            "name": "cascade",
+            "type": "symbolMatrixCascadeAnimatorConfig",
+            "animatorType": "symbolMatrixDynamicSymbolSizeCascadeAnimator",
+            "ease": "EASE_IN_OUT"
+        },
+        {
+            "name": "cascade:bonusSymbolMatrix",
+            "type": "symbolMatrixCascadeAnimatorConfig",
+            "animatorType": "symbolMatrixCascadeAnimator",
+            "ease": "EASE_OUT",
+            "direction": {
+                "x": -1,
+                "y": 0,
+                "z": 0
+            },
+            "defaultLandAnimationKey": "bonusReelLand"
+        },
+        {
+            "name": "release",
+            "type": "symbolMatrixReleaseAnimatorConfig",
+            "animatorType": "symbolMatrixReleaseAnimator",
+            "ease": "EASE_IN",
+            "offset": {
+                "x": -560,
+                "y": 0,
+                "z": 0
+            }
+        },
+        {
+            "name": "cascadeBounce:mainSymbolMatrix",
+            "type": "symbolMatrixTweenAnimatorConfig",
+            "animatorType": "symbolMatrixTweenAnimator",
+            "duration": 0.125,
+            "ease": "ease_out",
+            "to": {
+                "transform.position.y": "-10"
+            },
+            "options": {
+                "bounce": true
+            },
+            "delayBetweenSymbols": 0
+        },
+        {
+            "name": "initialBounce:bonusSymbolMatrix",
+            "type": "symbolMatrixTweenAnimatorConfig",
+            "animatorType": "symbolMatrixTweenAnimator",
+            "duration": 0.166,
+            "ease": "ease_out",
+            "to": {
+                "transform.position.x": "16"
+            },
+            "options": {
+                "bounce": true
+            },
+            "reverse": false
+        },
+        {
+            "name": "cascadeBounce:bonusSymbolMatrix",
+            "type": "symbolMatrixTweenAnimatorConfig",
+            "animatorType": "symbolMatrixTweenAnimator",
+            "duration": 0.125,
+            "ease": "ease_out",
+            "to": {
+                "transform.position.x": "15"
+            },
+            "options": {
+                "bounce": false
+            },
+            "reverse": false
+        },
+        {
+            "name": "floatingSymbolTweenAnimator",
+            "type": "symbolMatrixTweenAnimatorConfig",
+            "animatorType": "symbolMatrixTweenAnimator",
+            "duration": 0,
+            "ease": "ease_out",
+            "to": {
+                "transform.position.y": "0"
+            },
+            "options": {
+                "delay": 0
+            }
+        }
+    ],
+    "symbolMatrixTimings": {
+        "default": {
+            "start": {
+                "type": "baseSpinningTimingConfig",
+                "groupDelays": [
+                    0,
+                    0.05,
+                    0.1,
+                    0.15,
+                    0.2,
+                    0.25
+                ]
+            },
+            "stop": {
+                "type": "baseSpinningTimingConfig",
+                "groupDelays": [
+                    0.3,
+                    0.6,
+                    0.9,
+                    1.2,
+                    1.5,
+                    1.8
+                ]
+            },
+            "insert": {
+                "type": "symbolGroupCascadingTimingConfig",
+                "ignoreGapsBetweenSymbolGroups": true,
+                "ignoreGapsWithinSymbolGroup": true,
+                "applyDelayFromLastSymbolOfPreviousGroup": false,
+                "maxPreferredTotalDelay": 7,
+                "thresholdDelayForMaxPreferredTotalDelayCompliance": 0.5333,
+                "times": {
+                    "durationOfSymbolAnimation": 0.2,
+                    "delayBeforeFirstValidSymbol": 0,
+                    "delayBetweenSymbolGroups": 0.05,
+                    "delayWithinSymbolGroup": 0
+                },
+                "symbolGroupKey": "bonusReel"
+            },
+            "remove": {
+                "symbolGroupKey": "reels",
+                "type": "symbolGroupCascadingTimingConfig",
+                "times": {
+                    "durationOfSymbolAnimation": 0.2,
+                    "delayBeforeFirstValidSymbol": 0.8,
+                    "delayBetweenSortedSymbols": 0
+                },
+                "sortOrder": [
+                    "+z",
+                    "-y",
+                    "+x"
+                ]
+            },
+            "cascade": {
+                "type": "sortedSymbolCascadingTimingConfig",
+                "times": {
+                    "durationOfSymbolAnimation": 0.4,
+                    "delayBetweenSortedSymbols": 0.05,
+                    "delayBetweenSymbolGroups": 0
+                },
+                "sortOrder": [
+                    "+z",
+                    "-y",
+                    "+x"
+                ]
+            },
+            "release": {
+                "type": "symbolGroupCascadingTimingConfig",
+                "times": {
+                    "durationOfSymbolAnimation": 0.15,
+                    "delayBetweenSymbolGroups": 0.05
+                },
+                "symbolGroupKey": "bonusReel"
+            }
+        },
+        "quickSpin": {
+            "start": {
+                "type": "baseSpinningTimingConfig",
+                "groupDelays": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "stop": {
+                "type": "baseSpinningTimingConfig",
+                "groupDelays": [
+                    0.01,
+                    0.15,
+                    0.3,
+                    0.45,
+                    0.6,
+                    0.75
+                ]
+            },
+            "insert": {
+                "type": "symbolGroupCascadingTimingConfig",
+                "ignoreGapsBetweenSymbolGroups": true,
+                "ignoreGapsWithinSymbolGroup": true,
+                "applyDelayFromLastSymbolOfPreviousGroup": false,
+                "maxPreferredTotalDelay": 6,
+                "thresholdDelayForMaxPreferredTotalDelayCompliance": 0.3333,
+                "times": {
+                    "durationOfSymbolAnimation": 0.15,
+                    "delayBeforeFirstValidSymbol": 0,
+                    "delayBetweenSymbolGroups": 0.025,
+                    "delayWithinSymbolGroup": 0
+                },
+                "symbolGroupKey": "bonusReel"
+            },
+            "remove": {
+                "symbolGroupKey": "reels",
+                "type": "symbolGroupCascadingTimingConfig",
+                "times": {
+                    "durationOfSymbolAnimation": 0.125,
+                    "delayBeforeFirstValidSymbol": 0.8,
+                    "delayBetweenSortedSymbols": 0
+                },
+                "sortOrder": [
+                    "+z",
+                    "-y",
+                    "+x"
+                ]
+            },
+            "cascade": {
+                "type": "sortedSymbolCascadingTimingConfig",
+                "times": {
+                    "durationOfSymbolAnimation": 0.2,
+                    "delayBetweenSortedSymbols": 0.02,
+                    "delayBetweenSymbolGroups": 0
+                },
+                "sortOrder": [
+                    "+z",
+                    "-y",
+                    "+x"
+                ]
+            },
+            "release": {
+                "type": "symbolGroupCascadingTimingConfig",
+                "times": {
+                    "durationOfSymbolAnimation": 0.1,
+                    "delayBetweenSymbolGroups": 0.025
+                },
+                "symbolGroupKey": "bonusReel"
+            }
+        },
+        "turboSpin": {
+            "start": {
+                "type": "baseSpinningTimingConfig",
+                "groupDelays": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "stop": {
+                "type": "baseSpinningTimingConfig",
+                "groupDelays": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "insert": {
+                "type": "symbolGroupCascadingTimingConfig",
+                "ignoreGapsBetweenSymbolGroups": true,
+                "ignoreGapsWithinSymbolGroup": true,
+                "applyDelayFromLastSymbolOfPreviousGroup": false,
+                "maxPreferredTotalDelay": 0,
+                "thresholdDelayForMaxPreferredTotalDelayCompliance": 0,
+                "times": {
+                    "durationOfSymbolAnimation": 0,
+                    "delayBeforeFirstValidSymbol": 0,
+                    "delayBetweenSymbolGroups": 0,
+                    "delayWithinSymbolGroup": 0
+                },
+                "symbolGroupKey": "bonusReel"
+            },
+            "remove": {
+                "symbolGroupKey": "reels",
+                "type": "symbolGroupCascadingTimingConfig",
+                "times": {
+                    "durationOfSymbolAnimation": 0,
+                    "delayBeforeFirstValidSymbol": 0,
+                    "delayBetweenSortedSymbols": 0
+                },
+                "sortOrder": [
+                    "+z",
+                    "-y",
+                    "+x"
+                ]
+            },
+            "cascade": {
+                "type": "sortedSymbolCascadingTimingConfig",
+                "times": {
+                    "durationOfSymbolAnimation": 0.2,
+                    "delayBetweenSortedSymbols": 0.1,
+                    "delayBetweenSymbolGroups": 0
+                },
+                "sortOrder": [
+                    "+z",
+                    "-y",
+                    "+x"
+                ]
+            },
+            "release": {
+                "type": "symbolGroupCascadingTimingConfig",
+                "times": {
+                    "durationOfSymbolAnimation": 0,
+                    "delayBetweenSymbolGroups": 0
+                },
+                "symbolGroupKey": "bonusReel"
+            }
+        },
+        "quickStop": {
+            "start": {
+                "type": "baseSpinningTimingConfig",
+                "groupDelays": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "stop": {
+                "type": "baseSpinningTimingConfig",
+                "groupDelays": [
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1
+                ]
+            },
+            "insert": {
+                "type": "symbolGroupCascadingTimingConfig",
+                "ignoreGapsBetweenSymbolGroups": true,
+                "ignoreGapsWithinSymbolGroup": true,
+                "applyDelayFromLastSymbolOfPreviousGroup": false,
+                "maxPreferredTotalDelay": 6,
+                "thresholdDelayForMaxPreferredTotalDelayCompliance": 0.3333,
+                "times": {
+                    "durationOfSymbolAnimation": 0.15,
+                    "delayBeforeFirstValidSymbol": 0,
+                    "delayBetweenSymbolGroups": 0,
+                    "delayWithinSymbolGroup": 0
+                },
+                "symbolGroupKey": "bonusReel"
+            },
+            "remove": {
+                "symbolGroupKey": "reels",
+                "type": "symbolGroupCascadingTimingConfig",
+                "times": {
+                    "durationOfSymbolAnimation": 0.125,
+                    "delayBeforeFirstValidSymbol": 0.8,
+                    "delayBetweenSortedSymbols": 0
+                },
+                "sortOrder": [
+                    "+z",
+                    "-y",
+                    "+x"
+                ]
+            },
+            "cascade": {
+                "type": "sortedSymbolCascadingTimingConfig",
+                "times": {
+                    "durationOfSymbolAnimation": 0.25,
+                    "delayBetweenSortedSymbols": 0.05,
+                    "delayBetweenSymbolGroups": 0
+                },
+                "sortOrder": [
+                    "+z",
+                    "-y",
+                    "+x"
+                ]
+            },
+            "release": {
+                "type": "symbolGroupCascadingTimingConfig",
+                "times": {
+                    "durationOfSymbolAnimation": 0.1,
+                    "delayBetweenSymbolGroups": 0
+                },
+                "symbolGroupKey": "bonusReel"
+            }
+        },
+        "anticipation": {
+            "stop": {
+                "type": "baseSpinningTimingConfig",
+                "groupDelays": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            }
+        }
+    }
+}

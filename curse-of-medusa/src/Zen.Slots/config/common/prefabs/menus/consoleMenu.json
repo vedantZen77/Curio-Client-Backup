@@ -1,0 +1,727 @@
+[
+    {
+        "name": "Console_Menu_Desktop",
+        "definition": {
+            "isVisible": false,
+            "flowWhenNotVisible": true,
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {},
+                    "landscape": {}
+                }
+            },
+            "initialSize": {
+                "x": 42,
+                "y": 0
+            },
+            "menuCellSize": {
+                "x": 28,
+                "y": 28
+            },
+            "menuItems": [
+                {
+                    "name": "Console_Menu_Item_Home",
+                    "id": "home",
+                    "stringId": "Console_ToolTips_BtnLbl_Lobby",
+                    "system": true,
+                    "dataKey": "Client.HasLobby",
+                    "radioGroup": "Desktop_Console_Menu",
+                    "displayComponents": {
+                        "enabledToggle": "Console_Menu_Item_Home_Selected",
+                        "overToggle": "Console_Menu_Item_Home_Selected_Over",
+                        "downToggle": "Console_Menu_Item_Home_Selected_Down",
+                        "enabled": "Console_Menu_Item_Home_Enabled",
+                        "over": "Console_Menu_Item_Home_Over",
+                        "down": "Console_Menu_Item_Home_Down"
+                    },
+                    "postMessages": [
+                        "LOBBY_CLICKED"
+                    ],
+                    "selectOnMessages": [
+                        "SELECT_MENU_ITEM_LOBBY"
+                    ],
+                    "deselectOnMessages": [
+                        "SELECT_MENU_ITEM_BET",
+                        "SELECT_MENU_ITEM_AUTOPLAY",
+                        "SELECT_MENU_ITEM_SETTINGS",
+                        "SELECT_MENU_ITEM_REELBET",
+                        "CLOSED_EXIT_TO_LOBBY",
+                        "resetConsoleMenuRadioGroup"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Help",
+                    "id": "help",
+                    "stringId": "Console_ToolTips_BtnLbl_Help",
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_Help_Enabled",
+                        "over": "Console_Menu_Item_Help_Over",
+                        "down": "Console_Menu_Item_Help_Down"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:help"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Info",
+                    "id": "info",
+                    "stringId": "Console_ToolTips_BtnLbl_Paytable",
+                    "isEnabled": false,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_Info_Enabled",
+                        "over": "Console_Menu_Item_Info_Over",
+                        "down": "Console_Menu_Item_Info_Down"
+                    },
+                    "postMessages": [
+                        "CLOSE_ALL_DIALOGS",
+                        "HIDE_CONSOLE_MENU",
+                        "AutoPlay.Stop",
+                        "SimplifiedPaytableManager.Open"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior",
+                        "ConsoleEnability"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Settings",
+                    "id": "settings",
+                    "stringId": "Console_ToolTips_BtnLbl_Settings",
+                    "radioGroup": "Desktop_Console_Menu",
+                    "isEnabled": false,
+                    "displayComponents": {
+                        "enabledToggle": "Console_Menu_Item_Settings_Selected",
+                        "overToggle": "Console_Menu_Item_Settings_Selected_Over",
+                        "downToggle": "Console_Menu_Item_Settings_Selected_Down",
+                        "enabled": "Console_Menu_Item_Settings_Enabled",
+                        "over": "Console_Menu_Item_Settings_Over",
+                        "down": "Console_Menu_Item_Settings_Down"
+                    },
+                    "postMessages": [
+                        "MENU_SETTINGS_CLICKED"
+                    ],
+                    "selectOnMessages": [
+                        "SELECT_MENU_ITEM_SETTINGS"
+                    ],
+                    "deselectOnMessages": [
+                        "SELECT_MENU_ITEM_BET",
+                        "SELECT_MENU_ITEM_AUTOPLAY",
+                        "SELECT_MENU_ITEM_LOBBY",
+                        "SELECT_MENU_ITEM_REELBET",
+                        "resetConsoleMenuRadioGroup"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior",
+                        "ConsoleEnability"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Bet",
+                    "id": "bet",
+                    "stringId": "Console_ToolTips_BtnLbl_Bet",
+                    "radioGroup": "Desktop_Console_Menu",
+                    "isEnabled": false,
+                    "excludeOnMobile": true,
+                    "displayComponents": {
+                        "enabledToggle": "Console_Menu_Item_Bet_Selected",
+                        "overToggle": "Console_Menu_Item_Bet_Selected_Over",
+                        "downToggle": "Console_Menu_Item_Bet_Selected_Down",
+                        "enabled": "Console_Menu_Item_Bet_Enabled",
+                        "over": "Console_Menu_Item_Bet_Over",
+                        "down": "Console_Menu_Item_Bet_Down"
+                    },
+                    "postMessages": [
+                        "MENU_BET_CLICKED"
+                    ],
+                    "selectOnMessages": [
+                        "SELECT_MENU_ITEM_BET"
+                    ],
+                    "deselectOnMessages": [
+                        "SELECT_MENU_ITEM_SETTINGS",
+                        "SELECT_MENU_ITEM_AUTOPLAY",
+                        "SELECT_MENU_ITEM_LOBBY",
+                        "SELECT_MENU_ITEM_REELBET",
+                        "resetConsoleMenuRadioGroup"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior",
+                        "Console_Bet_Enability"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Autoplay",
+                    "id": "autoplay",
+                    "stringId": "Console_ToolTips_BtnLbl_Autoplay",
+                    "radioGroup": "Desktop_Console_Menu",
+                    "isEnabled": false,
+                    "excludeOnMobile": true,
+                    "displayComponents": {
+                        "enabledToggle": "Console_Menu_Item_Autoplay_Selected",
+                        "overToggle": "Console_Menu_Item_Autoplay_Selected_Over",
+                        "downToggle": "Console_Menu_Item_Autoplay_Selected_Down",
+                        "enabled": "Console_Menu_Item_Autoplay_Enabled",
+                        "over": "Console_Menu_Item_Autoplay_Over",
+                        "down": "Console_Menu_Item_Autoplay_Down"
+                    },
+                    "postMessages": [
+                        "MENU_AUTOPLAY_CLICKED"
+                    ],
+                    "selectOnMessages": [
+                        "SELECT_MENU_ITEM_AUTOPLAY"
+                    ],
+                    "deselectOnMessages": [
+                        "SELECT_MENU_ITEM_SETTINGS",
+                        "SELECT_MENU_ITEM_BET",
+                        "SELECT_MENU_ITEM_LOBBY",
+                        "SELECT_MENU_ITEM_REELBET",
+                        "resetConsoleMenuRadioGroup"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior",
+                        "Console_Autoplay_Enability",
+                        "ConsoleRuleset_Autoplay"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_ReelBet",
+                    "id": "reelBet",
+                    "stringId": "Console_ToolTips_BtnLbl_ReelBet",
+                    "radioGroup": "Desktop_Console_Menu",
+                    "isEnabled": false,
+                    "displayComponents": {
+                        "enabledToggle": "Console_Menu_Item_ReelBet_Selected",
+                        "overToggle": "Console_Menu_Item_ReelBet_Selected_Over",
+                        "downToggle": "Console_Menu_Item_ReelBet_Selected",
+                        "enabled": "Console_Menu_Item_ReelBet_Enabled",
+                        "over": "Console_Menu_Item_ReelBet_Over",
+                        "down": "Console_Menu_Item_ReelBet_Enabled"
+                    },
+                    "postMessages": [
+                        "MENU_REELBET_CLICKED"
+                    ],
+                    "selectOnMessages": [
+                        "SELECT_MENU_ITEM_REELBET"
+                    ],
+                    "deselectOnMessages": [
+                        "SELECT_MENU_ITEM_SETTINGS",
+                        "SELECT_MENU_ITEM_BET",
+                        "SELECT_MENU_ITEM_LOBBY",
+                        "SELECT_MENU_ITEM_AUTOPLAY",
+                        "resetConsoleMenuRadioGroup"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior",
+                        "Console_ReelBet_Enability",
+                        "ConsoleRuleset_ReelBet"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Banking",
+                    "id": "banking",
+                    "stringId": "Console_ToolTips_BtnLbl_Banking",
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_Banking_Enabled",
+                        "over": "Console_Menu_Item_Banking_Over",
+                        "down": "Console_Menu_Item_Banking_Down"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:banking"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior",
+                        "Console_Banking_Enability"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_CashCheck",
+                    "id": "cashCheck",
+                    "stringId": "Console_ToolTips_BtnLbl_TransactionHistory",
+                    "extended": true,
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_CashCheck_Enabled",
+                        "over": "Console_Menu_Item_CashCheck_Over",
+                        "down": "Console_Menu_Item_CashCheck_Down"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:cashcheck"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_PlayCheck",
+                    "id": "playCheck",
+                    "stringId": "Console_ToolTips_BtnLbl_GameHistory",
+                    "extended": true,
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_PlayCheck_Enabled",
+                        "over": "Console_Menu_Item_PlayCheck_Over",
+                        "down": "Console_Menu_Item_PlayCheck_Down"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:playcheck"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Loyalty",
+                    "id": "loyalty",
+                    "stringId": "Console_ToolTips_BtnLbl_Loyalty",
+                    "extended": true,
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_Loyalty_Enabled",
+                        "over": "Console_Menu_Item_Loyalty_Over",
+                        "down": "Console_Menu_Item_Loyalty_Down"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:loyalty"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_ResponsibleGaming",
+                    "id": "responsibleGaming",
+                    "stringId": "Console_ToolTips_BtnLbl_ResponsibleGaming",
+                    "extended": true,
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_ResponsibleGaming_Enabled",
+                        "over": "Console_Menu_Item_ResponsibleGaming_Over",
+                        "down": "Console_Menu_Item_ResponsibleGaming_Enabled"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:responsiblegaming"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_PlayerProtection",
+                    "id": "playerProtection",
+                    "stringId": "Console_ToolTips_BtnLbl_PlayerProtection",
+                    "extended": true,
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_PlayerProtection_Enabled",
+                        "over": "Console_Menu_Item_PlayerProtection_Over",
+                        "down": "Console_Menu_Item_PlayerProtection_Enabled"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:playerprotection"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Chevron",
+                    "id": "chevron",
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_Chevron_Enabled",
+                        "over": "Console_Menu_Item_Chevron_Over",
+                        "down": "Console_Menu_Item_Chevron_Down"
+                    },
+                    "postMessages": [
+                        "EXPAND_CONSOLE_MENU"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                }
+            ],
+            "behaviors": [
+                "hideConsoleMenuVisibilityOn",
+                "hideConsoleMenuVisibilityOff",
+                "Close_Exit_To_Lobby_Dialog_Proxy"
+            ],
+            "components": []
+        }
+    },
+    {
+        "name": "Console_Menu_Mobile",
+        "definition": {
+            "isVisible": false,
+            "flowWhenNotVisible": true,
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {},
+                    "landscape": {}
+                }
+            },
+            "initialSize": {
+                "x": 42,
+                "y": 0
+            },
+            "menuCellSize": {
+                "x": 28,
+                "y": 28
+            },
+            "menuItems": [
+                {
+                    "name": "Console_Menu_Item_Bet",
+                    "id": "bet",
+                    "stringId": "Console_ToolTips_BtnLbl_Bet",
+                    "radioGroup": "Desktop_Console_Menu",
+                    "isEnabled": false,
+                    "excludeOnMobile": false,
+                    "displayComponents": {
+                        "enabledToggle": "Console_Menu_Item_Bet_Selected",
+                        "overToggle": "Console_Menu_Item_Bet_Selected_Over",
+                        "downToggle": "Console_Menu_Item_Bet_Selected_Down",
+                        "enabled": "Console_Menu_Item_Bet_Enabled",
+                        "over": "Console_Menu_Item_Bet_Over",
+                        "down": "Console_Menu_Item_Bet_Down"
+                    },
+                    "postMessages": [
+                        "MENU_BET_CLICKED"
+                    ],
+                    "selectOnMessages": [
+                        "SELECT_MENU_ITEM_BET"
+                    ],
+                    "deselectOnMessages": [
+                        "SELECT_MENU_ITEM_SETTINGS",
+                        "SELECT_MENU_ITEM_AUTOPLAY",
+                        "SELECT_MENU_ITEM_LOBBY",
+                        "SELECT_MENU_ITEM_REELBET",
+                        "resetConsoleMenuRadioGroup"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior",
+                        "Console_Bet_Enability"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Help",
+                    "id": "help",
+                    "stringId": "Console_ToolTips_BtnLbl_Help",
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_Help_Enabled",
+                        "over": "Console_Menu_Item_Help_Over",
+                        "down": "Console_Menu_Item_Help_Down"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:help"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Info",
+                    "id": "info",
+                    "stringId": "Console_ToolTips_BtnLbl_Paytable",
+                    "isEnabled": false,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_Info_Enabled",
+                        "over": "Console_Menu_Item_Info_Over",
+                        "down": "Console_Menu_Item_Info_Down"
+                    },
+                    "postMessages": [
+                        "CLOSE_ALL_DIALOGS",
+                        "HIDE_CONSOLE_MENU",
+                        "AutoPlay.Stop",
+                        "SimplifiedPaytableManager.Open"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior",
+                        "ConsoleEnability"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Banking",
+                    "id": "banking",
+                    "stringId": "Console_ToolTips_BtnLbl_Banking",
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_Banking_Enabled",
+                        "over": "Console_Menu_Item_Banking_Over",
+                        "down": "Console_Menu_Item_Banking_Down"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:banking"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior",
+                        "Console_Banking_Enability"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Settings",
+                    "id": "settings",
+                    "stringId": "Console_ToolTips_BtnLbl_Settings",
+                    "radioGroup": "Desktop_Console_Menu",
+                    "isEnabled": false,
+                    "displayComponents": {
+                        "enabledToggle": "Console_Menu_Item_Settings_Selected",
+                        "overToggle": "Console_Menu_Item_Settings_Selected_Over",
+                        "downToggle": "Console_Menu_Item_Settings_Selected_Down",
+                        "enabled": "Console_Menu_Item_Settings_Enabled",
+                        "over": "Console_Menu_Item_Settings_Over",
+                        "down": "Console_Menu_Item_Settings_Down"
+                    },
+                    "postMessages": [
+                        "MENU_SETTINGS_CLICKED"
+                    ],
+                    "selectOnMessages": [
+                        "SELECT_MENU_ITEM_SETTINGS"
+                    ],
+                    "deselectOnMessages": [
+                        "SELECT_MENU_ITEM_BET",
+                        "SELECT_MENU_ITEM_AUTOPLAY",
+                        "SELECT_MENU_ITEM_LOBBY",
+                        "SELECT_MENU_ITEM_REELBET",
+                        "resetConsoleMenuRadioGroup"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior",
+                        "ConsoleEnability"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Autoplay",
+                    "id": "autoplay",
+                    "stringId": "Console_ToolTips_BtnLbl_Autoplay",
+                    "radioGroup": "Desktop_Console_Menu",
+                    "isEnabled": false,
+                    "excludeOnMobile": false,
+                    "displayComponents": {
+                        "enabledToggle": "Console_Menu_Item_Autoplay_Selected",
+                        "overToggle": "Console_Menu_Item_Autoplay_Selected_Over",
+                        "downToggle": "Console_Menu_Item_Autoplay_Selected_Down",
+                        "enabled": "Console_Menu_Item_Autoplay_Enabled",
+                        "over": "Console_Menu_Item_Autoplay_Over",
+                        "down": "Console_Menu_Item_Autoplay_Down"
+                    },
+                    "postMessages": [
+                        "MENU_AUTOPLAY_CLICKED"
+                    ],
+                    "selectOnMessages": [
+                        "SELECT_MENU_ITEM_AUTOPLAY"
+                    ],
+                    "deselectOnMessages": [
+                        "SELECT_MENU_ITEM_SETTINGS",
+                        "SELECT_MENU_ITEM_BET",
+                        "SELECT_MENU_ITEM_LOBBY",
+                        "SELECT_MENU_ITEM_REELBET",
+                        "resetConsoleMenuRadioGroup"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior",
+                        "Console_Autoplay_Enability",
+                        "ConsoleRuleset_Autoplay"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_ReelBet",
+                    "id": "reelBet",
+                    "stringId": "Console_ToolTips_BtnLbl_ReelBet",
+                    "radioGroup": "Desktop_Console_Menu",
+                    "isEnabled": false,
+                    "displayComponents": {
+                        "enabledToggle": "Console_Menu_Item_ReelBet_Selected",
+                        "overToggle": "Console_Menu_Item_ReelBet_Selected_Over",
+                        "downToggle": "Console_Menu_Item_ReelBet_Selected",
+                        "enabled": "Console_Menu_Item_ReelBet_Enabled",
+                        "over": "Console_Menu_Item_ReelBet_Over",
+                        "down": "Console_Menu_Item_ReelBet_Enabled"
+                    },
+                    "postMessages": [
+                        "MENU_REELBET_CLICKED"
+                    ],
+                    "selectOnMessages": [
+                        "SELECT_MENU_ITEM_REELBET"
+                    ],
+                    "deselectOnMessages": [
+                        "SELECT_MENU_ITEM_SETTINGS",
+                        "SELECT_MENU_ITEM_BET",
+                        "SELECT_MENU_ITEM_LOBBY",
+                        "SELECT_MENU_ITEM_AUTOPLAY",
+                        "resetConsoleMenuRadioGroup"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior",
+                        "Console_ReelBet_Enability",
+                        "ConsoleRuleset_ReelBet"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_CashCheck",
+                    "id": "cashCheck",
+                    "stringId": "Console_ToolTips_BtnLbl_TransactionHistory",
+                    "extended": true,
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_CashCheck_Enabled",
+                        "over": "Console_Menu_Item_CashCheck_Over",
+                        "down": "Console_Menu_Item_CashCheck_Down"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:cashcheck"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_PlayCheck",
+                    "id": "playCheck",
+                    "stringId": "Console_ToolTips_BtnLbl_GameHistory",
+                    "extended": true,
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_PlayCheck_Enabled",
+                        "over": "Console_Menu_Item_PlayCheck_Over",
+                        "down": "Console_Menu_Item_PlayCheck_Down"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:playcheck"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Loyalty",
+                    "id": "loyalty",
+                    "stringId": "Console_ToolTips_BtnLbl_Loyalty",
+                    "extended": true,
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_Loyalty_Enabled",
+                        "over": "Console_Menu_Item_Loyalty_Over",
+                        "down": "Console_Menu_Item_Loyalty_Down"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:loyalty"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_ResponsibleGaming",
+                    "id": "responsibleGaming",
+                    "stringId": "Console_ToolTips_BtnLbl_ResponsibleGaming",
+                    "extended": true,
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_ResponsibleGaming_Enabled",
+                        "over": "Console_Menu_Item_ResponsibleGaming_Over",
+                        "down": "Console_Menu_Item_ResponsibleGaming_Enabled"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:responsiblegaming"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_PlayerProtection",
+                    "id": "playerProtection",
+                    "stringId": "Console_ToolTips_BtnLbl_PlayerProtection",
+                    "extended": true,
+                    "system": true,
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_PlayerProtection_Enabled",
+                        "over": "Console_Menu_Item_PlayerProtection_Over",
+                        "down": "Console_Menu_Item_PlayerProtection_Enabled"
+                    },
+                    "postMessages": [
+                        "HIDE_CONSOLE_MENU",
+                        "Client.MenuSelected:playerprotection"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Chevron",
+                    "id": "chevron",
+                    "displayComponents": {
+                        "enabled": "Console_Menu_Item_Chevron_Enabled",
+                        "over": "Console_Menu_Item_Chevron_Over",
+                        "down": "Console_Menu_Item_Chevron_Down"
+                    },
+                    "postMessages": [
+                        "EXPAND_CONSOLE_MENU"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                },
+                {
+                    "name": "Console_Menu_Item_Home",
+                    "id": "home",
+                    "stringId": "Console_ToolTips_BtnLbl_Lobby",
+                    "system": true,
+                    "dataKey": "Client.HasLobby",
+                    "radioGroup": "Desktop_Console_Menu",
+                    "displayComponents": {
+                        "enabledToggle": "Console_Menu_Item_Home_Selected",
+                        "overToggle": "Console_Menu_Item_Home_Selected_Over",
+                        "downToggle": "Console_Menu_Item_Home_Selected_Down",
+                        "enabled": "Console_Menu_Item_Home_Enabled",
+                        "over": "Console_Menu_Item_Home_Over",
+                        "down": "Console_Menu_Item_Home_Down"
+                    },
+                    "postMessages": [
+                        "LOBBY_CLICKED"
+                    ],
+                    "selectOnMessages": [
+                        "SELECT_MENU_ITEM_LOBBY"
+                    ],
+                    "deselectOnMessages": [
+                        "SELECT_MENU_ITEM_BET",
+                        "SELECT_MENU_ITEM_AUTOPLAY",
+                        "SELECT_MENU_ITEM_SETTINGS",
+                        "SELECT_MENU_ITEM_REELBET",
+                        "CLOSED_EXIT_TO_LOBBY",
+                        "resetConsoleMenuRadioGroup"
+                    ],
+                    "behaviors": [
+                        "consoleMenuToggleButtonTransitionBehavior"
+                    ]
+                }
+            ],
+            "behaviors": [
+                "hideConsoleMenuVisibilityOn",
+                "hideConsoleMenuVisibilityOff",
+                "Close_Exit_To_Lobby_Dialog_Proxy"
+            ],
+            "components": []
+        }
+    }
+
+]

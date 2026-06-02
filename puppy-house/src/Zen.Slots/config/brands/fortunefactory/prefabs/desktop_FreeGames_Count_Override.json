@@ -1,0 +1,101 @@
+[
+    {
+        "name": "Console_Desktop_FreeGames_Count",
+        "prefab": "Console_Title_Value_Clickable_Container",
+        "definition": {
+            "displayComponents": {
+                "enabled": "Round_Background",
+                "over": "Round_Background_Over",
+                "down": "Round_Background"
+            },
+            "interactive": true,
+            "autoCenterPivot": true,
+            "size": {
+                "width": 148,
+                "height": 42
+            },
+            "postMessages": [
+                "DIALOG_FREEGAMES_REMAINING"
+            ],
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "size": {
+                            "height": 60
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "name": "Console_FreeGames_Title_Label",
+                    "text": "FreeGames_Lbl_FreeGames",
+                    "size": {
+                        "width": 138
+                    },
+                    "margin": {
+                        "left": 5
+                    },
+                    "deviceOverrides": {
+                        "desktop": {
+                            "margin": {
+                                "top": 5
+                            },
+                            "style": {
+                                "dropShadow": true,
+                                "fontSize": "18pt",
+                                "dropShadowDistance": 4,
+                                "fontWeight": "normal"
+                            }
+                        },
+                        "mobile": {
+                            "portrait": {
+                                "margin": {
+                                    "top": 0
+                                },
+                                "size": {
+                                    "width": 138,
+                                    "height": 22
+                                }
+                            },
+                            "landscape": {
+                                "margin": {
+                                    "top": 0
+                                },
+                                "size": {
+                                    "width": 158,
+                                    "height": 27
+                                }
+                            }
+                        }
+                    },
+                    "behaviors": [
+                        "simpleLocalizeTextBehavior",
+                        "Free_Games_Container_LabelFill_On_Hover"
+                    ]
+                },
+                {
+                    "name": "Console_FreeGames_Value_Label",
+                    "format": "none",
+                    "text": "999/999",
+                    "margin": {
+                        "top": 0,
+                        "bottom": 8
+                    },
+                    "size": {
+                        "width": 138,
+                        "size": 20
+                    },
+                    "behaviors": [
+                        "setUILabelText_FreeGamesCounts"
+                    ]
+                }
+            ],
+            "behaviors": [
+                "consoleButtonTransitionBehavior",
+                "ConsoleView_Visible_Base_FreeGames",
+                "Console_Controls_Enability"
+            ]
+        }
+    }
+]

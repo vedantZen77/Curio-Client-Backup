@@ -1,0 +1,58 @@
+[
+    {
+        "name": "SetIsVisible_SpinButton",
+        "type": "changePropertiesOnMessage",
+        "description": "Sets isVisible property on owner when messages are received.  Used to hide the spin button in the hidden state.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "HIDE_SPIN_BUTTON"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "SHOW_SPIN_BUTTON"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "DesktopSpinButtonSizeByConsoleState",
+        "type": "changePropertiesOnMessage",
+        "description": "Reassert desktop spin button size/scale by console state without altering behavior flow.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "properties": {
+                        "size.width": 88,
+                        "size.height": 88,
+                        "transform.scale.x": 0.66,
+                        "transform.scale.y": 0.66
+                    }
+                },
+                {
+                    "messages": [
+                        "CONSOLE_STATE_FREESPINS"
+                    ],
+                    "properties": {
+                        "size.width": 88,
+                        "size.height": 88,
+                        "transform.scale.x": 0.66,
+                        "transform.scale.y": 0.66
+                    }
+                }
+            ]
+        }
+    }
+]

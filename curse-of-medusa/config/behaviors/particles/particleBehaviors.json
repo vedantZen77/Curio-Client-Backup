@@ -1,0 +1,505 @@
+[
+    {
+        "name": "fadeTweenFishParticles",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_PICK_BONUS}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "options": {
+                                "delay": 0.5
+                            },
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}"
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "fishSpawnTimer",
+        "type": "environmentalController",
+        "description": "Spawns fish periodically",
+        "definition": {
+            "minDuration": 30,
+            "maxDuration": 50,
+            "startMessages": [
+                "${Zen.ClientServiceMessage.GAME_READY}"
+            ],
+            "stopMessages": [],
+            "attemptToPostOnStartMessage": true,
+            "timerEndConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.CURRENT_FEATURE}": "!${Game.GameFeature.FREE_SPINS}"
+                }
+            },
+            "onTimerEndMessages": [
+                "Config.Environmental.Operations.DO_SPAWN_FISH"
+            ]
+        }
+    },
+    {
+        "name": "fishSpawnBag",
+        "type": "messageBag",
+        "definition": {
+            "triggerCode": [
+                "Config.Environmental.Operations.DO_SPAWN_FISH"
+            ],
+            "outputMessages": [
+                "Config.Environmental.Operations.DO_SPAWN_FISH_1",
+                "Config.Environmental.Operations.DO_SPAWN_FISH_2",
+                "Config.Environmental.Operations.DO_SPAWN_FISH_3"
+            ]
+        }
+    },
+    {
+        "name": "bubbleAlphaStates",
+        "description": "This fades out the bubble during FS Summary",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Game.Transition.Operations.DO_TRANSITION_TO_BASE"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 1,
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "summaryFogSpawnTimer",
+        "type": "environmentalController",
+        "description": "Spawns summary fog periodically while the free-spins summary is active",
+        "definition": {
+            "minDuration": 0.8,
+            "maxDuration": 1.6,
+            "startMessages": [
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+            ],
+            "stopMessages": [
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+            ],
+            "attemptToPostOnStartMessage": false,
+            "timerEndConditions": {
+                "dataKeys": {}
+            },
+            "onTimerEndMessages": [
+                "Config.Environmental.Operations.DO_SPAWN_SUMMARY_FOG"
+            ]
+        }
+    },
+    {
+        "name": "summaryFogSpawnTween",
+        "type": "tweenOnMessage",
+        "description": "Animates the summary fog sprite rising below the medusa character with horizontal expansion and slight drift",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Environmental.Operations.DO_SPAWN_SUMMARY_FOG_LEFT"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 2.0,
+                            "from": {
+                                "isVisible": true,
+                                "alpha": 0,
+                                "transform.position.x": -420,
+                                "transform.position.y": 240,
+                                "transform.scale.x": 0.4,
+                                "transform.scale.y": 0.6
+                            },
+                            "to": {
+                                "alpha": 1,
+                                "transform.position.x": -40,
+                                "transform.position.y": 120,
+                                "transform.scale.x": 3.0,
+                                "transform.scale.y": 1.3
+                            }
+                        },
+                        {
+                            "ease": "linear",
+                            "duration": 1.2,
+                            "to": {
+                                "alpha": 0,
+                                "transform.position.x": 160,
+                                "transform.position.y": 60
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Environmental.Operations.DO_SPAWN_SUMMARY_FOG_CENTER"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 2.2,
+                            "from": {
+                                "isVisible": true,
+                                "alpha": 0,
+                                "transform.position.x": 0,
+                                "transform.position.y": 240,
+                                "transform.scale.x": 0.6,
+                                "transform.scale.y": 0.6
+                            },
+                            "to": {
+                                "alpha": 0.75,
+                                "transform.position.x": 0,
+                                "transform.position.y": 120,
+                                "transform.scale.x": 3.6,
+                                "transform.scale.y": 1.6
+                            }
+                        },
+                        {
+                            "ease": "linear",
+                            "duration": 1.4,
+                            "to": {
+                                "alpha": 0,
+                                "transform.position.x": 80,
+                                "transform.position.y": 60
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Environmental.Operations.DO_SPAWN_SUMMARY_FOG_RIGHT"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 2.0,
+                            "from": {
+                                "isVisible": true,
+                                "alpha": 0,
+                                "transform.position.x": 420,
+                                "transform.position.y": 240,
+                                "transform.scale.x": 0.4,
+                                "transform.scale.y": 0.6
+                            },
+                            "to": {
+                                "alpha": 0.6,
+                                "transform.position.x": 40,
+                                "transform.position.y": 120,
+                                "transform.scale.x": 3.0,
+                                "transform.scale.y": 1.3
+                            }
+                        },
+                        {
+                            "ease": "linear",
+                            "duration": 1.2,
+                            "to": {
+                                "alpha": 0,
+                                "transform.position.x": -160,
+                                "transform.position.y": 60
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "summaryFogLeftToRightTween",
+        "type": "tweenOnMessage",
+        "description": "Animates fog continuously from left to right during summary",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ],
+                        "stop": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fogLeftToRight",
+                            "autoRun": true,
+                            "ease": "linear",
+                            "duration": 5,
+                            "from": {
+                                "alpha": 0,
+                                "transform.position.x": -600,
+                                "transform.position.y": 0,
+                                "transform.scale.x": 4,
+                                "transform.scale.y": 5
+                            },
+                            "to": {
+                                "alpha": 0.6,
+                                "transform.position.x": 600,
+                                "transform.position.y": 0,
+                                "transform.scale.x": 4,
+                                "transform.scale.y": 5
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "from": {
+                                            "transform.position.x": 307,
+                                            "transform.position.y": 114,
+                                            "transform.scale.x": 4,
+                                            "transform.scale.y": 5
+                                        },
+                                        "to": {
+                                            "transform.position.x": 814,
+                                            "transform.position.y": 114,
+                                            "transform.scale.x": 4,
+                                            "transform.scale.y": 5
+                                        }
+                                    },
+                                    "portrait": {
+                                        "from": {
+                                            "transform.position.x": 0,
+                                            "transform.position.y": 0,
+                                            "transform.scale.x": 3,
+                                            "transform.scale.y": 3
+                                        },
+                                        "to": {
+                                            "transform.position.x": 300,
+                                            "transform.position.y": 0,
+                                            "transform.scale.x": 3,
+                                            "transform.scale.y": 3
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "alpha": 0,
+                                "transform.position.x": -600
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "to": {
+                                            "transform.position.x": 107
+                                        }
+                                    },
+                                    "portrait": {
+                                        "to": {
+                                            "transform.position.x": -178
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "options": {
+                        "loop": true,
+                        "resetOnLoop": true,
+                        "waitForComplete": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "summaryFogRightToLeftTween",
+        "type": "tweenOnMessage",
+        "description": "Animates fog continuously from right to left during summary",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ],
+                        "stop": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fogRightToLeft",
+                            "autoRun": true,
+                            "ease": "linear",
+                            "duration": 5.0,
+                            "from": {
+                                "alpha": 0,
+                                "transform.position.x": 600,
+                                "transform.position.y": 0,
+                                "transform.scale.x": 4,
+                                "transform.scale.y": 5
+                            },
+                            "to": {
+                                "alpha": 0.6,
+                                "transform.position.x": -600,
+                                "transform.position.y": 0,
+                                "transform.scale.x": 4,
+                                "transform.scale.y": 5
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "from": {
+                                            "transform.position.x": -200,
+                                            "transform.position.y": 160,
+                                            "transform.scale.x": 4,
+                                            "transform.scale.y": 5
+                                        },
+                                        "to": {
+                                            "transform.position.x": -707,
+                                            "transform.position.y": 160,
+                                            "transform.scale.x": 4,
+                                            "transform.scale.y": 5
+                                        }
+                                    },
+                                    "portrait": {
+                                        "from": {
+                                            "transform.position.x": 200,
+                                            "transform.position.y": 0,
+                                            "transform.scale.x": 3,
+                                            "transform.scale.y": 3
+                                        },
+                                        "to": {
+                                            "transform.position.x": -560,
+                                            "transform.position.y": 0,
+                                            "transform.scale.x": 3,
+                                            "transform.scale.y": 3
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "alpha": 0,
+                                "transform.position.x": 600
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "to": {
+                                            "transform.position.x": 1400
+                                        }
+                                    },
+                                    "portrait": {
+                                        "to": {
+                                            "transform.position.x": 900
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "options": {
+                        "loop": true,
+                        "resetOnLoop": true,
+                        "waitForComplete": false
+                    }
+                }
+            ]
+        }
+    }
+]

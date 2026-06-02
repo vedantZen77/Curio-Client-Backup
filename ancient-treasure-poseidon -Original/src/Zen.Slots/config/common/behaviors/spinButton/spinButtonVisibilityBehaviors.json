@@ -1,0 +1,27 @@
+[
+    {
+        "name": "SetIsVisible_SpinButton",
+        "type": "changePropertiesOnMessage",
+        "description": "Sets isVisible property on owner when messages are received.  Used to hide the spin button in the hidden state.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "HIDE_SPIN_BUTTON"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "SHOW_SPIN_BUTTON"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    }
+]

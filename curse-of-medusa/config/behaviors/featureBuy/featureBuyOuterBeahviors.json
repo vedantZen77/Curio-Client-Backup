@@ -1,0 +1,206 @@
+[
+  {
+    "name": "featureBuyCarousel_SpinEnabilityController",
+    "type": "changePropertiesOnMessage",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            // when a spin starts or console enters freegames -> disable carousel
+            "${Zen.Slots.ReelMessage.SPIN_START}",
+            "${Zen.Console.ConsoleStateMessage.CONSOLE_MODE_FREEGAMES}",
+            "${Zen.Slots.FreeGamesMessage.LAST_SPIN_IN_FREEGAME}"
+          ],
+          "properties": {
+            "isEnabled": false,
+            "interactive": false,
+            "isActive": false
+          }
+        },
+        {
+          "messages": [
+            // when win presentation ends / feature completes / console back to real mode -> enable carousel
+            "${Zen.Slots.ReelMessage.WIN_PRESENTATION_END}",
+            "${Zen.Slots.GameplayMessage.FEATURE_COMPLETE}",
+            "${Zen.Console.ConsoleStateMessage.CONSOLE_MODE_REAL}",
+            "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED"
+          ],
+          "properties": {
+            "isEnabled": true,
+            "interactive": true,
+            "isActive": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "featureBuyCarouselMenuEnableController",
+    "type": "changePropertiesOnMessage",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "${Zen.Console.ConsoleStateMessage.CONSOLE_MODE_FREEGAMES}"
+          ],
+          "properties": {
+            "alpha": 0,
+            "isVisible": false,
+            "isActive": false
+          }
+        },
+        {
+          "messages": [
+            "${Zen.Console.ConsoleStateMessage.CONSOLE_MODE_DEMO}",
+            "${Zen.Console.ConsoleStateMessage.CONSOLE_MODE_REAL}"
+          ],
+          "conditions": {
+            "dataKeys": {
+              "${Zen.Slots.GameServiceData.GAME_STATE}": "BASE_GAME"
+            }
+          },
+          "properties": {
+            "alpha": 1,
+            "isVisible": true,
+            "isActive": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "featureBuy_OuterButton_EnabilityController",
+    "type": "changePropertiesOnState",
+    "definition": {
+      "flags": {
+        "bigWinNotActive": {
+          "trueMessages": [
+            "${Game.Transition.Notifications.ON_TRANSITION_TO_BASE_COMPLETED}",
+            "Config.Countup.Notifications.ON_BIG_WIN_LINGER_COMPLETED",
+            "${Zen.Slots.ReelMessage.SPIN_START}",
+            "${Zen.Slots.BetMessages.BET_UPDATED}",
+            "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+            "${Game.Countup.Notifications.ON_LINGER_COMPLETED}"
+          ],
+          "falseMessages": [
+            "Config.CountUp.Notifications.ON_HIT_15X",
+            "Config.CountUp.Notifications.ON_HIT_30X",
+            "Config.CountUp.Notifications.ON_HIT_60X"
+          ],
+          "initialState": true
+        },
+        "notFinalFreeGame": {
+          "trueMessages": [
+            "${Zen.Slots.FreeGamesMessage.CLOSE_ALL_DIALOGS}"
+          ],
+          "falseMessages": [
+            "${Zen.Slots.FreeGamesMessage.LAST_SPIN_IN_FREEGAME}"
+          ],
+          "initialState": true
+        },
+        "notTransitioning": {
+          "trueMessages": [
+            "${Zen.Slots.GameplayMessage.FEATURE_COMPLETE}",
+            "${Zen.ClientServiceMessage.INSUFFICIENT_FUNDS_ERROR}"
+          ],
+          "falseMessages": [
+            "${Zen.Slots.GameplayMessage.FEATURE_STARTED}",
+            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_BONUS_CHOICE}",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+            "Config.Transition.BaseToFreeSpins.Notifications.ON_TRANSITION_STARTED",
+            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+          ],
+          "initialState": true
+        },
+        "notshowingSelectionMenu": {
+          "trueMessages": [
+            "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED",
+            "HIDE_CONSOLE_MENU"
+          ],
+          "falseMessages": [
+            "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_OPENED"
+          ],
+          "initialState": true
+        },
+        "notSpinning": {
+          "trueMessages": [
+            // Win Presentation
+            "${Zen.Slots.ReelMessage.WIN_PRESENTATION_END}"
+          ],
+          "falseMessages": [
+            // Spinning Reels
+            "${Zen.Slots.ReelMessage.SPIN_START}"
+          ],
+          "initialState": true
+        },
+        "daisyWheelOff": {
+          "trueMessages": [
+            "${Zen.DaisyWheelMessages.DAISY_WHEEL_OFF}"
+          ],
+          "falseMessages": [
+            "${Zen.DaisyWheelMessages.DAISY_WHEEL_ON}"
+          ],
+          "initialState": true
+        },
+        "AutoPlayOff": {
+          "trueMessages": [
+            "AutoPlay.Stop",
+            "AutoPlay.Interrupt",
+            "${Zen.Slots.AutoPlayMessage.COMPLETE}"
+          ],
+          "falseMessages": [
+            "AutoPlay.Start"
+          ],
+          "initialState": true
+        },
+        "buyChoice0Active": {
+          "trueMessages": [
+            "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION0_BUTTON"
+          ],
+          "falseMessages": [
+            "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION0_BUTTON"
+          ],
+          "initialState": false
+        },
+        "showingConfirmationMenu": {
+          "trueMessages": [
+            "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+            "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+          ],
+          "falseMessages": [
+            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+          ],
+          "initialState": true
+        }
+      },
+      "modifiers": [
+        {
+          "whenFlags": [
+            "bigWinNotActive",
+            "notFinalFreeGame",
+            "notTransitioning",
+            "notshowingSelectionMenu",
+            "showingConfirmationMenu",
+            "notSpinning",
+            "daisyWheelOff",
+            "AutoPlayOff",
+            "buyChoice0Active"
+          ],
+          "allTrue": {
+            "isEnabled": true,
+            "interactive": true
+          },
+          "anyFalse": {
+            "isEnabled": false,
+            "interactive": false
+          }
+        }
+      ]
+    }
+  }
+]

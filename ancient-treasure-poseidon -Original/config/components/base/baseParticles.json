@@ -1,0 +1,766 @@
+[
+    {
+        "name": "bk_Bubbles",
+        "type": "particleEmitter",
+        "definition": {
+            "autoEmit": true,
+            "emitStartMessages": [],
+            "emitStopMessages": [],
+            "artJson": [
+                {
+                    "framerate": 15,
+                    "loop": true,
+                    "textures": [
+                        "Bubbles_00.jpg",
+                        "Bubbles_01.jpg",
+                        "Bubbles_02.jpg",
+                        "Bubbles_03.jpg",
+                        "Bubbles_04.jpg",
+                        "Bubbles_05.jpg",
+                        "Bubbles_06.jpg",
+                        "Bubbles_07.jpg",
+                        "Bubbles_08.jpg",
+                        "Bubbles_09.jpg",
+                        "Bubbles_10.jpg",
+                        "Bubbles_11.jpg",
+                        "Bubbles_12.jpg",
+                        "Bubbles_13.jpg",
+                        "Bubbles_14.jpg"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 0.5
+                },
+                "scale": {
+                    "list": [
+                        {
+                            "value": 0.20,
+                            "time": 0
+                        },
+                        {
+                            "value": 0.10,
+                            "time": 0.25
+                        },
+                        {
+                            "value": 0.05,
+                            "time": 0.75
+                        },
+                        {
+                            "value": 0.0,
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false,
+                    "minimumScaleMultiplier": 1.25
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 25,
+                    "end": 0,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 0
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 267,
+                    "max": 273
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 400
+                },
+                "lifetime": {
+                    "min": 5,
+                    "max": 30
+                },
+                "blendMode": "add",
+                "frequency": 0.005,
+                "emitterLifetime": -1,
+                "maxParticles": 40,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": false,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": -1000,
+                    "y": 500,
+                    "w": 3840,
+                    "h": 0
+                }
+            }
+        }
+    },
+    {
+        "name": "bubbleStreamR",
+        "type": "particleEmitter",
+        "definition": {
+            "autoEmit": true,
+            "assetDependencies": [
+                "Bubbles.json"
+            ],
+            "emitStartMessages": [
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}"
+            ],
+            "emitStopMessages": [
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+            ],
+            "artJson": [
+                {
+                    "framerate": 25,
+                    "loop": true,
+                    "textures": [
+                        "SofterBubbles_00.jpg",
+                        "SofterBubbles_01.jpg",
+                        "SofterBubbles_02.jpg",
+                        "SofterBubbles_03.jpg",
+                        "SofterBubbles_04.jpg",
+                        "SofterBubbles_05.jpg",
+                        "SofterBubbles_06.jpg",
+                        "SofterBubbles_07.jpg",
+                        "SofterBubbles_08.jpg",
+                        "SofterBubbles_09.jpg",
+                        "SofterBubbles_10.jpg",
+                        "SofterBubbles_11.jpg",
+                        "SofterBubbles_12.jpg",
+                        "SofterBubbles_13.jpg",
+                        "SofterBubbles_14.jpg"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 0.90
+                },
+                "scale": {
+                    "start": 0.1,
+                    "end": 0.001,
+                    "minimumScaleMultiplier": 0.50
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 10,
+                    "end": 25,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 0
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 267,
+                    "max": 273
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 400
+                },
+                "lifetime": {
+                    "min": 5,
+                    "max": 30
+                },
+                "blendMode": "add",
+                "frequency": 0.05,
+                "emitterLifetime": -1,
+                "maxParticles": 75,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": false,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 50,
+                    "h": 0
+                }
+            }
+        }
+    },
+    {
+        "name": "bubbleStreamL",
+        "type": "particleEmitter",
+        "definition": {
+            "autoEmit": true,
+            "assetDependencies": [
+                "Bubbles.json"
+            ],
+            "emitStartMessages": [
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}"
+            ],
+            "emitStopMessages": [
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+            ],
+            "artJson": [
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "SofterBubbles_00.jpg",
+                        "SofterBubbles_01.jpg",
+                        "SofterBubbles_02.jpg",
+                        "SofterBubbles_03.jpg",
+                        "SofterBubbles_04.jpg",
+                        "SofterBubbles_05.jpg",
+                        "SofterBubbles_06.jpg",
+                        "SofterBubbles_07.jpg",
+                        "SofterBubbles_08.jpg",
+                        "SofterBubbles_09.jpg",
+                        "SofterBubbles_10.jpg",
+                        "SofterBubbles_11.jpg",
+                        "SofterBubbles_12.jpg",
+                        "SofterBubbles_13.jpg",
+                        "SofterBubbles_14.jpg"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 0.90
+                },
+                "scale": {
+                    "start": 0.09,
+                    "end": 0.009,
+                    "minimumScaleMultiplier": 0.25
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 10,
+                    "end": 25,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 0
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 267,
+                    "max": 273
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 400
+                },
+                "lifetime": {
+                    "min": 5,
+                    "max": 30
+                },
+                "blendMode": "add",
+                "frequency": 0.05,
+                "emitterLifetime": -1,
+                "maxParticles": 75,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": false,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 50,
+                    "h": 0
+                }
+            }
+        }
+    },
+    {
+        "name": "bubbleStreamSpin",
+        "type": "particleEmitter",
+        "definition": {
+            "autoEmit": false,
+            "emitStartMessages": [
+                "SPINE_EVENT:BubbleStart"
+            ],
+            "duration": 0.1,
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "assetDependencies": [
+                "${Game.AssetSetNames.PARTICLES}"
+            ],
+            "emitStopMessages": [],
+            "artJson": [
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Bubbles_00.jpg",
+                        "Bubbles_01.jpg",
+                        "Bubbles_02.jpg",
+                        "Bubbles_03.jpg",
+                        "Bubbles_04.jpg",
+                        "Bubbles_05.jpg",
+                        "Bubbles_06.jpg",
+                        "Bubbles_07.jpg",
+                        "Bubbles_08.jpg",
+                        "Bubbles_09.jpg",
+                        "Bubbles_10.jpg",
+                        "Bubbles_11.jpg",
+                        "Bubbles_12.jpg",
+                        "Bubbles_13.jpg",
+                        "Bubbles_14.jpg"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 1
+                },
+                "scale": {
+                    "list": [
+                        {
+                            "value": 0,
+                            "time": 0
+                        },
+                        {
+                            "value": 0.14,
+                            "time": 0.15
+                        },
+                        {
+                            "value": 0.0,
+                            "time": 1.5
+                        }
+                    ],
+                    "isStepped": false,
+                    "minimumScaleMultiplier": 2
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 100,
+                    "end": 250,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 0
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 267,
+                    "max": 273
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 400
+                },
+                "lifetime": {
+                    "min": 0.8,
+                    "max": 1
+                },
+                "blendMode": "add",
+                "frequency": 0.001,
+                "emitterLifetime": -1,
+                "maxParticles": 20,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": true,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 50,
+                    "h": 0
+                }
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "configJson": {
+                        "pos": {
+                            "x": 22
+                        }
+                    }
+                },
+                "mobile": {
+                    "configJson": {
+                        "pos": {
+                            "x": 34
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "bubbleRetrigger",
+        "type": "particleEmitter",
+        "definition": {
+            "autoEmit": false,
+            "duration": 1,
+            "emitStartMessages": [
+                "Config.Transition.Operations.PLAY_RETRIGGER_HIT_EFFECTS"
+            ],
+            "assetDependencies": [
+                "${Game.AssetSetNames.PARTICLES}"
+            ],
+            "emitStopMessages": [],
+            "artJson": [
+                {
+                    "framerate": 1,
+                    "loop": true,
+                    "textures": [
+                        "Big_Bubble.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 1
+                },
+                "scale": {
+                    "start": 1,
+                    "end": 0.09,
+                    "minimumScaleMultiplier": 0.5
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 200,
+                    "end": 50,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 0
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 0,
+                    "max": 360
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 10
+                },
+                "lifetime": {
+                    "min": 2,
+                    "max": 2
+                },
+                "blendMode": "add",
+                "frequency": 0.016,
+                "emitterLifetime": -1,
+                "maxParticles": 40,
+                "pos": {
+                    "x": 0,
+                    "y": 30
+                },
+                "addAtBack": false,
+                "spawnType": "burst",
+                "particlesPerWave": 1,
+                "particleSpacing": 0,
+                "angleStart": 0
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "configJson": {
+                        "pos": {
+                            "x": 22
+                        }
+                    }
+                },
+                "mobile": {
+                    "configJson": {
+                        "pos": {
+                            "x": 34
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "bubbleRetriggerinMeter",
+        "type": "particleEmitter",
+        "definition": {
+            "autoEmit": false,
+            "duration": 1,
+            "emitStartMessages": [
+                "${Game.FreeSpin.Operations.DO_PULSE_TOTAL_SPINS_METER}"
+            ],
+            "assetDependencies": [
+                "${Game.AssetSetNames.PARTICLES}"
+            ],
+            "emitStopMessages": [],
+            "artJson": [
+                {
+                    "framerate": 1,
+                    "loop": true,
+                    "textures": [
+                        "Big_Bubble.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 1
+                },
+                "scale": {
+                    "start": 0.25,
+                    "end": 0.09,
+                    "minimumScaleMultiplier": 1
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 50,
+                    "end": 75,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 0
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 0,
+                    "max": 360
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 10
+                },
+                "lifetime": {
+                    "min": 1,
+                    "max": 1
+                },
+                "blendMode": "add",
+                "frequency": 0.016,
+                "emitterLifetime": -1,
+                "maxParticles": 40,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": false,
+                "spawnType": "burst",
+                "particlesPerWave": 1,
+                "particleSpacing": 0,
+                "angleStart": 0
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "configJson": {
+                        "pos": {
+                            "x": 60,
+                            "y": -220
+                        }
+                    }
+                },
+                "mobile": {
+                    "configJson": {
+                        "pos": {
+                            "x": 60,
+                            "y": -220
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "fishParticlesComponent1",
+        "type": "particleEmitter",
+        "definition": {
+            "autoEmit": false,
+            "emitStartMessages": [
+                "Config.Environmental.Operations.DO_SPAWN_FISH_1"
+            ],
+            "emitStopMessages": [],
+            "duration": 3,
+            "artJson": [
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Fish_00.png",
+                        "Fish_01.png",
+                        "Fish_02.png",
+                        "Fish_03.png",
+                        "Fish_04.png",
+                        "Fish_05.png",
+                        "Fish_06.png",
+                        "Fish_07.png",
+                        "Fish_08.png",
+                        "Fish_09.png",
+                        "Fish_10.png",
+                        "Fish_11.png",
+                        "Fish_12.png",
+                        "Fish_13.png",
+                        "Fish_14.png",
+                        "Fish_15.png",
+                        "Fish_16.png",
+                        "Fish_17.png",
+                        "Fish_18.png",
+                        "Fish_19.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "list": [
+                        {
+                            "value": 0,
+                            "time": 0
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.0625
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.875
+                        },
+                        {
+                            "value": 0.0,
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false
+                },
+                "scale": {
+                    "start": 1,
+                    "end": 0.25,
+                    "minimumScaleMultiplier": 0.3
+                },
+                "color": {
+                    "list": [
+                        {
+                            "value": "#ffffff",
+                            "time": 0
+                        },
+                        {
+                            "value": "#ffffff",
+                            "time": 0.5
+                        },
+                        {
+                            "value": "#001242",
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false
+                },
+                "speed": {
+                    "start": 50,
+                    "end": 0,
+                    "minimumSpeedMultiplier": 1.25
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 2
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 0,
+                    "max": 0
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 0
+                },
+                "lifetime": {
+                    "min": 14,
+                    "max": 16
+                },
+                "blendMode": "normal",
+                "frequency": 0.15,
+                "emitterLifetime": -1,
+                "maxParticles": 25,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": true,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 0,
+                    "h": 100
+                }
+            }
+        }
+    },
+    {
+        "name": "fishParticlesComponent2",
+        "template": "fishParticlesComponent1",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Environmental.Operations.DO_SPAWN_FISH_2"
+            ],
+            "configJson": {
+                "acceleration": {
+                    "y": -0.75
+                }
+            }
+        }
+    },
+    {
+        "name": "fishParticlesComponent3",
+        "template": "fishParticlesComponent1",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Environmental.Operations.DO_SPAWN_FISH_3"
+            ],
+            "configJson": {
+                "acceleration": {
+                    "y": 0
+                },
+                "lifetime": {
+                    "min": 10,
+                    "max": 10
+                },
+                "spawnRect": {
+                    "h": 250
+                }
+            }
+        }
+    }
+]

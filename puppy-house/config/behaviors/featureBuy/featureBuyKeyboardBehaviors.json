@@ -1,0 +1,16 @@
+[
+    {
+        "name": "featureBuyKeyboardBehavior",
+        "type": "featureBuyKeyboardBehavior",
+        "definition": {
+            "scaleMultiplier": 1.03,
+            "scaleAnimationDuration": 0.3
+        }
+    },
+    {
+        "name": "featureBuyMenuStateInitializer",
+        "type": "featureBuyMenuStateInitializer",
+        "definition": {}
+    }
+]
+

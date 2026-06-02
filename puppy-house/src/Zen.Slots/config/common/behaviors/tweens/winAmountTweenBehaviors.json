@@ -1,0 +1,33 @@
+[
+    {
+        "name": "winAmountTweenOnMessage",
+        "type": "tweenOnMessage",
+        "description": "Pulses the win amount when triggered.",
+        "definition": {
+            "messages": {
+                "start": [
+                    "PulseWinAmount"
+                ],
+                "reset": []
+            },
+            "tweens": [
+                {
+                    "name": "winAmountPulseUpTween",
+                    "autoRun": false,
+                    "bounce": true,
+                    "delay": 0.9,
+                    "duration": 0.15,
+                    "ease": "linear",
+                    "from": {
+                        "transform.scale.x": 1,
+                        "transform.scale.y": 1
+                    },
+                    "to": {
+                        "transform.scale.x": 1.3,
+                        "transform.scale.y": 1.3
+                    }
+                }
+            ]
+        }
+    }
+]

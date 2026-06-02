@@ -1,0 +1,53 @@
+[
+    {
+        "name": "spinBaseMessageController",
+        "type": "Game.SpinBaseMessageBehavior",
+        "definition": {
+            "labelComponentName": "spinBaseMessageText_HoldSpace",
+            "goodLuckComponentName": "spinBaseMessageText_GoodLuck",
+            "labelComponentNames": [
+                "spinBaseMessageText_HoldSpace",
+                "spinBaseMessageText_SpinToWin",
+                "spinBaseMessageText_PlaceYourBets"
+            ],
+            "idleMessageKeys": [
+                "Console_Message_HoldSpace",
+                "Console_Message_SpinToWin",
+                "Console_Message_PlaceYourBets"
+            ],
+            "goodLuckMessageKey": "Console_Message_GoodLuck",
+            "spinStartMessages": [
+                "${Zen.Slots.ReelMessage.SPIN_START}"
+            ],
+            "spinStopMessages": [
+                "${Zen.Slots.ReelMessage.SPIN_STOP}"
+            ],
+            "baseOnMessages": [
+                "CONSOLE_STATE_BASE"
+            ],
+            "nonBaseMessages": [
+                "CONSOLE_STATE_FREESPINS",
+                "CONSOLE_STATE_PICKS"
+            ],
+            "overlayShowMessages": [
+                "SHOW_CONSOLE_MENU",
+                "SHOW_SETTINGS_PANEL",
+                "SHOW_AUTOPLAY_PANEL",
+                "SHOW_BET_PANEL",
+                "SHOW_REELBET_PANEL",
+                "SimplifiedPaytableManager.Open",
+                "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+            ],
+            "overlayHideMessages": [
+                "HIDE_CONSOLE_MENU",
+                "SimplifiedPaytableManager.Close",
+                "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+            ],
+            "messageCycleOrder": [
+                "Console_Message_HoldSpace",
+                "Console_Message_SpinToWin",
+                "Console_Message_PlaceYourBets"
+            ]
+        }
+    }
+]

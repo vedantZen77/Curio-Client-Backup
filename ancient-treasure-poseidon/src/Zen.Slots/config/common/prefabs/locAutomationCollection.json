@@ -1,0 +1,19 @@
+[
+    {
+        "name": "LocAutomation_ProxyBehavior_Collection",
+        "definition": {
+            "behaviors": [
+                "LocView_Restore_Proxy",
+                "LocView_Base_Proxy",
+                "LocView_FreeSpins_Proxy",
+                "LocView_Picks_Proxy",
+                "LocView_PicksStop_Proxy",
+                "LocView_Demo_Proxy",
+                "LocView_FreeGames_Proxy",
+                "LocView_Feature_Proxy",
+                "LocView_BackToGame_Proxy",
+                "LocView_ClickAnywhere_Proxy"
+            ]
+        }
+    }
+]

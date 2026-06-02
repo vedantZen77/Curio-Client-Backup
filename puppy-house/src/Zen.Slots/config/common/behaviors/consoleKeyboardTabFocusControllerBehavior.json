@@ -1,0 +1,23 @@
+[
+    {
+        "name": "consoleKeyboardTabFocusController",
+        "type": "consoleKeyboardTabFocusController",
+        "definition": {
+            "spinButtonName": "Console_Spin_Button",
+            "buyButtonName": "featureBuyMainButton",
+            "buyEnabledDataKey": "Game.General.Data.IS_FEATURE_BUY_ALLOWED",
+            "buyActionMessage": "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_BUTTON_PRESSED",
+            "focusIndicatorClass": "focused",
+            "focusScale": 1.15,
+            "toggleKeyCodes": [18],
+            "buyButtonFallbackNames": [
+                "featureBuyButtonContainer",
+                "featureBuyPositionContainer",
+                "featureBuy_MainButton",
+                "FeatureBuy_MainButton"
+            ],
+            "enableHeuristicBuyLookup": true
+        }
+    }
+]
+

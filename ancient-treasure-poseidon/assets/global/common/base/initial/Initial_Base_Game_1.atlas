@@ -1,0 +1,76 @@
+Initial_Base_Game_1.png
+size: 509, 252
+format: png
+filter: Linear, Linear
+repeat: none
+ReelNeon
+  rotate: false
+  xy: 3, 3
+  size: 190, 246
+  orig: 190, 246
+  offset: 0, 0
+  index: -1
+Reel_Tube
+  rotate: false
+  xy: 197, 3
+  size: 190, 29
+  orig: 190, 29
+  offset: 0, 0
+  index: -1
+Reel_BK_End
+  rotate: false
+  xy: 391, 3
+  size: 58, 234
+  orig: 58, 234
+  offset: 0, 0
+  index: -1
+Reel_BK_Pattern
+  rotate: false
+  xy: 453, 3
+  size: 53, 229
+  orig: 53, 229
+  offset: 0, 0
+  index: -1
+Reel_BG_Gradient
+  rotate: false
+  xy: 453, 236
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+whiteSquare
+  rotate: false
+  xy: 465, 236
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+_empty
+  rotate: false
+  xy: 477, 236
+  size: 0, 0
+  orig: 0, 0
+  offset: 0, 0
+  index: -1
+Reel_BK_end_Glow1
+  rotate: false
+  xy: 197, 36
+  size: 58, 53
+  orig: 58, 53
+  offset: 0, 0
+  index: -1
+Reel_Tube_Cover
+  rotate: false
+  xy: 197, 93
+  size: 190, 29
+  orig: 190, 29
+  offset: 0, 0
+  index: -1
+Reel_Tube_Single
+  rotate: false
+  xy: 197, 126
+  size: 190, 29
+  orig: 190, 29
+  offset: 0, 0
+  index: -1
+

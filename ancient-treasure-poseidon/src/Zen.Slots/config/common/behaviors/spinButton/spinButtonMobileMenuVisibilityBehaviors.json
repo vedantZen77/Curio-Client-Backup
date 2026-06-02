@@ -1,0 +1,52 @@
+[
+    {
+        "name": "Mobile_SetIsVisible_SpinButton",
+        "type": "changePropertiesOnMessage",
+        "description": "Sets isVisible property on owner when messages are received.  Used to hide the spin button when the console menu opens.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SHOW_CONSOLE_MENU",
+                        "HIDE_SPIN_BUTTON_FOR_MENU"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "SHOW_SPIN_BUTTON_FOR_MENU",
+                        "BET_CLICKED",
+                        "HIDE_CONSOLE_MENU"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_HideSpinButton_Proxy_Mobile",
+        "type": "messageProxy",
+        "description": "Show/Hide spin button when console states change unless menu is currently displayed.",
+        "definition": {
+            "inputs": [
+                "CONSOLE_STATES_FREESPINS",
+                "CONSOLE_STATES_BASE"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "Console:IsShowingMenu": false
+                }
+            },
+            "outputs": [
+                "SHOW_SPIN_BUTTON_FOR_MENU"
+            ],
+            "outputsOnFailure": [
+                "HIDE_SPIN_BUTTON_FOR_MENU"
+            ]
+        }
+    }
+]

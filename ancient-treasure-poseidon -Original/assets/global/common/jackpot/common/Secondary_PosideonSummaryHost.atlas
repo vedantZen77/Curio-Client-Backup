@@ -1,0 +1,298 @@
+Secondary_PosideonSummaryHost-0.png
+size: 2045, 2046
+format: png8
+filter: Linear, Linear
+repeat: none
+STrident
+  rotate: false
+  xy: 2, 2
+  size: 332, 1690
+  orig: 332, 1690
+  offset: 0, 0
+  index: -1
+SHead
+  rotate: false
+  xy: 2, 1694
+  size: 202, 343
+  orig: 202, 343
+  offset: 0, 0
+  index: -1
+SHair front
+  rotate: false
+  xy: 206, 1694
+  size: 231, 341
+  orig: 231, 341
+  offset: 0, 0
+  index: -1
+Trident
+  rotate: false
+  xy: 336, 2
+  size: 1634, 573
+  orig: 1634, 573
+  offset: 0, 0
+  index: -1
+Tail_End
+  rotate: false
+  xy: 336, 577
+  size: 748, 930
+  orig: 748, 930
+  offset: 0, 0
+  index: -1
+Chest
+  rotate: false
+  xy: 439, 1509
+  size: 437, 524
+  orig: 437, 524
+  offset: 0, 0
+  index: -1
+SFingers_L
+  rotate: false
+  xy: 336, 1509
+  size: 80, 96
+  orig: 80, 96
+  offset: 0, 0
+  index: -1
+STail_End
+  rotate: false
+  xy: 1086, 577
+  size: 930, 653
+  orig: 930, 653
+  offset: 0, 0
+  index: -1
+STorso
+  rotate: false
+  xy: 1086, 1232
+  size: 523, 806
+  orig: 523, 806
+  offset: 0, 0
+  index: -1
+SHand_Bottom_R
+  rotate: false
+  xy: 878, 1509
+  size: 203, 306
+  orig: 203, 306
+  offset: 0, 0
+  index: -1
+SShoulder Pad_L
+  rotate: false
+  xy: 878, 1817
+  size: 180, 226
+  orig: 180, 226
+  offset: 0, 0
+  index: -1
+Arm_Top_R
+  rotate: false
+  xy: 1611, 1232
+  size: 431, 168
+  orig: 431, 168
+  offset: 0, 0
+  index: -1
+Arm_Top_L
+  rotate: false
+  xy: 1611, 1402
+  size: 427, 335
+  orig: 427, 335
+  offset: 0, 0
+  index: -1
+SArm_Top_L
+  rotate: false
+  xy: 1611, 1739
+  size: 291, 291
+  orig: 291, 291
+  offset: 0, 0
+  index: -1
+Fist_L
+  rotate: false
+  xy: 1904, 1739
+  size: 139, 153
+  orig: 139, 153
+  offset: 0, 0
+  index: -1
+SFist_R
+  rotate: false
+  xy: 1904, 1894
+  size: 112, 150
+  orig: 112, 150
+  offset: 0, 0
+  index: -1
+
+Secondary_PosideonSummaryHost-1.png
+size: 2029, 1933
+format: png8
+filter: Linear, Linear
+repeat: none
+Tail
+  rotate: false
+  xy: 2, 2
+  size: 1183, 909
+  orig: 1183, 909
+  offset: 0, 0
+  index: -1
+STail_Back
+  rotate: false
+  xy: 2, 913
+  size: 971, 695
+  orig: 971, 695
+  offset: 0, 0
+  index: -1
+STail_Front
+  rotate: false
+  xy: 1187, 2
+  size: 592, 817
+  orig: 592, 817
+  offset: 0, 0
+  index: -1
+Arm_Low_R
+  rotate: false
+  xy: 2, 1610
+  size: 319, 321
+  orig: 319, 321
+  offset: 0, 0
+  index: -1
+STail_Middle
+  rotate: false
+  xy: 975, 913
+  size: 656, 609
+  orig: 656, 609
+  offset: 0, 0
+  index: -1
+Head
+  rotate: false
+  xy: 323, 1610
+  size: 395, 288
+  orig: 395, 288
+  offset: 0, 0
+  index: -1
+SFin_4_Bottom
+  rotate: false
+  xy: 975, 1524
+  size: 509, 332
+  orig: 509, 332
+  offset: 0, 0
+  index: -1
+Arm_Low_L
+  rotate: false
+  xy: 720, 1610
+  size: 253, 212
+  orig: 253, 212
+  offset: 0, 0
+  index: -1
+SFin_3
+  rotate: false
+  xy: 1781, 2
+  size: 213, 316
+  orig: 213, 316
+  offset: 0, 0
+  index: -1
+SHand_Top
+  rotate: false
+  xy: 1781, 320
+  size: 195, 312
+  orig: 195, 312
+  offset: 0, 0
+  index: -1
+SFin_2
+  rotate: false
+  xy: 1486, 1524
+  size: 185, 318
+  orig: 185, 318
+  offset: 0, 0
+  index: -1
+Fin_1
+  rotate: false
+  xy: 1781, 634
+  size: 235, 231
+  orig: 235, 231
+  offset: 0, 0
+  index: -1
+CrownBack
+  rotate: false
+  xy: 1633, 821
+  size: 129, 245
+  orig: 129, 245
+  offset: 0, 0
+  index: -1
+Shoulder_Pad_L
+  rotate: false
+  xy: 1764, 867
+  size: 260, 209
+  orig: 260, 209
+  offset: 0, 0
+  index: -1
+Crown
+  rotate: false
+  xy: 1633, 1078
+  size: 220, 251
+  orig: 220, 251
+  offset: 0, 0
+  index: -1
+SCrown
+  rotate: false
+  xy: 1855, 1078
+  size: 172, 201
+  orig: 172, 201
+  offset: 0, 0
+  index: -1
+Hair_1
+  rotate: false
+  xy: 1633, 1331
+  size: 264, 118
+  orig: 264, 118
+  offset: 0, 0
+  index: -1
+Necklace
+  rotate: false
+  xy: 1673, 1451
+  size: 190, 238
+  orig: 190, 238
+  offset: 0, 0
+  index: -1
+SNecklase
+  rotate: false
+  xy: 1673, 1691
+  size: 183, 235
+  orig: 183, 235
+  offset: 0, 0
+  index: -1
+SArm_Lower_L
+  rotate: false
+  xy: 1858, 1691
+  size: 169, 206
+  orig: 169, 206
+  offset: 0, 0
+  index: -1
+Hair_2
+  rotate: false
+  xy: 720, 1824
+  size: 196, 104
+  orig: 196, 104
+  offset: 0, 0
+  index: -1
+SHair_Back
+  rotate: false
+  xy: 1899, 1281
+  size: 77, 257
+  orig: 77, 257
+  offset: 0, 0
+  index: -1
+SFist_L
+  rotate: false
+  xy: 1865, 1540
+  size: 77, 125
+  orig: 77, 125
+  offset: 0, 0
+  index: -1
+
+Secondary_PosideonSummaryHost-2.png
+size: 492, 659
+format: png8
+filter: Linear, Linear
+repeat: none
+Tail_Mid
+  rotate: false
+  xy: 2, 2
+  size: 488, 655
+  orig: 488, 655
+  offset: 0, 0
+  index: -1
+

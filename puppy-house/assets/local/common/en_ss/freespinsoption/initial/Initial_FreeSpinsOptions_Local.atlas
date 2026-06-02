@@ -1,0 +1,145 @@
+Initial_FreeSpinsOptions_Local-0.png
+size: 1000, 248
+format: png
+filter: Linear, Linear
+repeat: none
+Txt_FeatureBuy_Menu_FREEGAMES
+  rotate: false
+  xy: 4, 4
+  size: 992, 112
+  orig: 992, 112
+  offset: 0, 0
+  index: -1
+Txt_FreeSpin_2Line
+  rotate: false
+  xy: 4, 120
+  size: 150, 70
+  orig: 150, 70
+  offset: 0, 0
+  index: -1
+Num_Multi_Myst
+  rotate: false
+  xy: 4, 194
+  size: 150, 50
+  orig: 150, 50
+  offset: 0, 0
+  index: -1
+Num_Multi_10
+  rotate: false
+  xy: 158, 120
+  size: 150, 65
+  orig: 150, 65
+  offset: 0, 0
+  index: -1
+Num_Header_20
+  rotate: false
+  xy: 158, 189
+  size: 50, 35
+  orig: 50, 35
+  offset: 0, 0
+  index: -1
+Num_Header_13
+  rotate: false
+  xy: 212, 189
+  size: 45, 35
+  orig: 45, 35
+  offset: 0, 0
+  index: -1
+Num_Header_10
+  rotate: false
+  xy: 261, 189
+  size: 40, 35
+  orig: 40, 35
+  offset: 0, 0
+  index: -1
+Num_Header_15
+  rotate: false
+  xy: 305, 189
+  size: 40, 35
+  orig: 40, 35
+  offset: 0, 0
+  index: -1
+Txt_FreeSpin_1Line
+  rotate: false
+  xy: 312, 120
+  size: 250, 60
+  orig: 250, 60
+  offset: 0, 0
+  index: -1
+Num_Multi_07
+  rotate: false
+  xy: 349, 184
+  size: 125, 60
+  orig: 125, 60
+  offset: 0, 0
+  index: -1
+Num_Multi_13
+  rotate: false
+  xy: 478, 184
+  size: 115, 60
+  orig: 115, 60
+  offset: 0, 0
+  index: -1
+Num_Multi_15
+  rotate: false
+  xy: 566, 120
+  size: 110, 60
+  orig: 110, 60
+  offset: 0, 0
+  index: -1
+Num_Multi_20
+  rotate: false
+  xy: 597, 184
+  size: 100, 60
+  orig: 100, 60
+  offset: 0, 0
+  index: -1
+Num_Multi_25
+  rotate: false
+  xy: 680, 120
+  size: 85, 60
+  orig: 85, 60
+  offset: 0, 0
+  index: -1
+Num_Multi_05
+  rotate: false
+  xy: 701, 184
+  size: 130, 56
+  orig: 130, 56
+  offset: 0, 0
+  index: -1
+Num_Header_Myst
+  rotate: false
+  xy: 835, 120
+  size: 150, 30
+  orig: 150, 30
+  offset: 0, 0
+  index: -1
+Num_Header_25
+  rotate: false
+  xy: 769, 120
+  size: 47, 30
+  orig: 47, 30
+  offset: 0, 0
+  index: -1
+Num_Header_07
+  rotate: false
+  xy: 835, 154
+  size: 30, 35
+  orig: 30, 35
+  offset: 0, 0
+  index: -1
+Num_Header_05
+  rotate: false
+  xy: 835, 193
+  size: 30, 33
+  orig: 30, 33
+  offset: 0, 0
+  index: -1
+Txt_Btn_BONUSBUY
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

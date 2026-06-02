@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "2.2",
+  "gameName": "ancientTreasurePoseidon",
+  "gameProvider": "mgs",
+  "gameTitle": "Ancient Treasure: Poseidon",
+  "engineName": "Zen",
+  "engineVersion": "1.0",
+  "gameType": "slot",
+  "supportedResolutions": ["1024x768", "1136x640x2"],
+  "filtermap": "AdvancedSlotsFilter",
+  "supportedLanguages": [
+    "bg",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "en",
+    "en_ss",
+    "en-us",
+    "es",
+    "es-ar",
+    "fi",
+    "fr",
+    "hi",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "nl",
+    "no",
+    "pl",
+    "pt",
+    "pt-br",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sv",
+    "th",
+    "tr",
+    "vi",
+    "zh-cn"
+  ],
+  "manifests": [],
+  "launch": {
+    "stylesheets": ["css/game.css"],
+    "scripts": [
+      {
+        "src": "lib/preloader.js",
+        "mode": "async"
+      }
+    ],
+    "html": ["Game.html"],
+    "startMethod": "onTitanStart",
+    "readyMethod": "onTitanReady"
+  },
+  "preloader": [
+    {
+      "type": "game",
+      "landscapeImagePath": "images/en/Game_Logo_%mid%.jpg"
+    },
+    {
+      "lang": "ko",
+      "type": "game",
+      "landscapeImagePath": "images/ko/Game_Logo_%mid%.jpg"
+    },
+    {
+      "lang": "th",
+      "type": "game",
+      "landscapeImagePath": "images/th/Game_Logo_%mid%.jpg"
+    },
+    {
+      "lang": "vi",
+      "type": "game",
+      "landscapeImagePath": "images/vi/Game_Logo_%mid%.jpg"
+    },
+    {
+      "lang": "zh-cn",
+      "type": "game",
+      "landscapeImagePath": "images/zh-cn/Game_Logo_%mid%.jpg"
+    }
+    // {
+    //   "type": "disclaimer",
+    //   "landscapeImagePath": "images/branding/Maxways_BTG_LicenseLine.png"
+    // }
+  ]
+}

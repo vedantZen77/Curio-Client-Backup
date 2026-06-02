@@ -1,0 +1,510 @@
+Secondary_Symbols.png
+size: 1979, 1764
+format: png
+filter: Linear, Linear
+repeat: none
+Sym14
+  rotate: false
+  xy: 4, 4
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym14_00
+  rotate: false
+  xy: 4, 4
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym05
+  rotate: false
+  xy: 4, 346
+  size: 288, 378
+  orig: 288, 378
+  offset: 0, 0
+  index: -1
+Sym12
+  rotate: false
+  xy: 4, 730
+  size: 323, 323
+  orig: 323, 323
+  offset: 0, 0
+  index: -1
+Sym13
+  rotate: false
+  xy: 298, 346
+  size: 323, 323
+  orig: 323, 323
+  offset: 0, 0
+  index: -1
+Sym0_Shine
+  rotate: false
+  xy: 298, 675
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_00
+  rotate: false
+  xy: 298, 684
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_01
+  rotate: false
+  xy: 298, 684
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_02
+  rotate: false
+  xy: 298, 684
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_03
+  rotate: false
+  xy: 298, 684
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_04
+  rotate: false
+  xy: 298, 684
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+Sym0_Coin
+  rotate: false
+  xy: 346, 4
+  size: 294, 323
+  orig: 294, 323
+  offset: 0, 0
+  index: -1
+Sym01
+  rotate: false
+  xy: 4, 1059
+  size: 268, 387
+  orig: 268, 387
+  offset: 0, 0
+  index: -1
+Block_Low_Height3_Frame_Purple
+  rotate: false
+  xy: 4, 1452
+  size: 214, 235
+  orig: 214, 235
+  offset: 0, 0
+  index: -1
+Block_Low_Height3
+  rotate: false
+  xy: 224, 1452
+  size: 214, 214
+  orig: 214, 214
+  offset: 0, 0
+  index: -1
+Block_Low_Height8
+  rotate: false
+  xy: 224, 1672
+  size: 214, 88
+  orig: 214, 88
+  offset: 0, 0
+  index: -1
+Sym03
+  rotate: false
+  xy: 278, 1059
+  size: 268, 387
+  orig: 268, 387
+  offset: 0, 0
+  index: -1
+Block_Low_Height3_Frame_Blue
+  rotate: false
+  xy: 444, 1452
+  size: 214, 214
+  orig: 214, 214
+  offset: 0, 0
+  index: -1
+Block_Low_Height8_Frame_Blue
+  rotate: false
+  xy: 444, 1672
+  size: 214, 88
+  orig: 214, 88
+  offset: 0, 0
+  index: -1
+Block_Low_Height2
+  rotate: false
+  xy: 333, 675
+  size: 214, 353
+  orig: 214, 353
+  offset: 0, 0
+  index: -1
+Block_Low_Height2_Frame_Blue
+  rotate: false
+  xy: 552, 1034
+  size: 214, 353
+  orig: 214, 353
+  offset: 0, 0
+  index: -1
+Block_Low_Height2_Frame_Green
+  rotate: false
+  xy: 664, 1393
+  size: 214, 353
+  orig: 214, 353
+  offset: 0, 0
+  index: -1
+Block_Low_Height2_Frame_Orange
+  rotate: false
+  xy: 553, 675
+  size: 214, 353
+  orig: 214, 353
+  offset: 0, 0
+  index: -1
+Block_Low_Height2_Frame_Pink
+  rotate: false
+  xy: 772, 1034
+  size: 214, 353
+  orig: 214, 353
+  offset: 0, 0
+  index: -1
+Block_Low_Height2_Frame_Purple
+  rotate: false
+  xy: 884, 1393
+  size: 214, 353
+  orig: 214, 353
+  offset: 0, 0
+  index: -1
+Sym02
+  rotate: false
+  xy: 627, 333
+  size: 215, 321
+  orig: 215, 321
+  offset: 0, 0
+  index: -1
+Sym06
+  rotate: false
+  xy: 646, 4
+  size: 211, 323
+  orig: 211, 323
+  offset: 0, 0
+  index: -1
+Block_Low_Height2_Frame_Red
+  rotate: false
+  xy: 773, 660
+  size: 214, 353
+  orig: 214, 353
+  offset: 0, 0
+  index: -1
+Sym07
+  rotate: false
+  xy: 992, 1019
+  size: 211, 323
+  orig: 211, 323
+  offset: 0, 0
+  index: -1
+Sym08
+  rotate: false
+  xy: 1104, 1348
+  size: 211, 323
+  orig: 211, 323
+  offset: 0, 0
+  index: -1
+Sym04
+  rotate: false
+  xy: 848, 333
+  size: 199, 313
+  orig: 199, 313
+  offset: 0, 0
+  index: -1
+Sym09
+  rotate: false
+  xy: 993, 652
+  size: 211, 323
+  orig: 211, 323
+  offset: 0, 0
+  index: -1
+Sym10
+  rotate: false
+  xy: 1209, 981
+  size: 211, 323
+  orig: 211, 323
+  offset: 0, 0
+  index: -1
+Sym11
+  rotate: false
+  xy: 1321, 1310
+  size: 211, 323
+  orig: 211, 323
+  offset: 0, 0
+  index: -1
+Block_Low_Height6
+  rotate: false
+  xy: 1321, 1639
+  size: 214, 118
+  orig: 214, 118
+  offset: 0, 0
+  index: -1
+Block_Low_Height3_Frame_Green
+  rotate: false
+  xy: 863, 4
+  size: 214, 214
+  orig: 214, 214
+  offset: 0, 0
+  index: -1
+Block_Low_Height7
+  rotate: false
+  xy: 863, 224
+  size: 214, 101
+  orig: 214, 101
+  offset: 0, 0
+  index: -1
+Block_Low_Height3_Frame_Orange
+  rotate: false
+  xy: 1053, 331
+  size: 214, 214
+  orig: 214, 214
+  offset: 0, 0
+  index: -1
+Block_Low_Height8_Frame_Green
+  rotate: false
+  xy: 1053, 551
+  size: 214, 88
+  orig: 214, 88
+  offset: 0, 0
+  index: -1
+Block_Low_Height3_Frame_Pink
+  rotate: false
+  xy: 1210, 645
+  size: 214, 214
+  orig: 214, 214
+  offset: 0, 0
+  index: -1
+Block_Low_Height7_Frame_Blue
+  rotate: false
+  xy: 1210, 865
+  size: 214, 101
+  orig: 214, 101
+  offset: 0, 0
+  index: -1
+Block_Low_Height3_Frame_Red
+  rotate: false
+  xy: 1426, 972
+  size: 214, 214
+  orig: 214, 214
+  offset: 0, 0
+  index: -1
+Block_Low_Height7_Frame_Green
+  rotate: false
+  xy: 1426, 1192
+  size: 214, 101
+  orig: 214, 101
+  offset: 0, 0
+  index: -1
+Block_Low_Height4
+  rotate: false
+  xy: 1538, 1299
+  size: 214, 176
+  orig: 214, 176
+  offset: 0, 0
+  index: -1
+Block_Low_Height5
+  rotate: false
+  xy: 1538, 1481
+  size: 214, 141
+  orig: 214, 141
+  offset: 0, 0
+  index: -1
+Block_Low_Height6_Frame_Blue
+  rotate: false
+  xy: 1541, 1628
+  size: 214, 118
+  orig: 214, 118
+  offset: 0, 0
+  index: -1
+Block_Low_Height4_Frame_Blue
+  rotate: false
+  xy: 1083, 4
+  size: 214, 176
+  orig: 214, 176
+  offset: 0, 0
+  index: -1
+Block_Low_Height6_Frame_Green
+  rotate: false
+  xy: 1083, 186
+  size: 214, 118
+  orig: 214, 118
+  offset: 0, 0
+  index: -1
+Block_Low_Height4_Frame_Green
+  rotate: false
+  xy: 1273, 310
+  size: 214, 176
+  orig: 214, 176
+  offset: 0, 0
+  index: -1
+Block_Low_Height5_Frame_Blue
+  rotate: false
+  xy: 1273, 492
+  size: 214, 141
+  orig: 214, 141
+  offset: 0, 0
+  index: -1
+Block_Low_Height4_Frame_Orange
+  rotate: false
+  xy: 1430, 639
+  size: 214, 176
+  orig: 214, 176
+  offset: 0, 0
+  index: -1
+Block_Low_Height5_Frame_Green
+  rotate: false
+  xy: 1430, 821
+  size: 214, 141
+  orig: 214, 141
+  offset: 0, 0
+  index: -1
+Block_Low_Height4_Frame_Pink
+  rotate: false
+  xy: 1646, 968
+  size: 214, 176
+  orig: 214, 176
+  offset: 0, 0
+  index: -1
+Block_Low_Height5_Frame_Orange
+  rotate: false
+  xy: 1646, 1150
+  size: 214, 141
+  orig: 214, 141
+  offset: 0, 0
+  index: -1
+Block_Low_Height4_Frame_Purple
+  rotate: false
+  xy: 1758, 1297
+  size: 214, 176
+  orig: 214, 176
+  offset: 0, 0
+  index: -1
+Block_Low_Height5_Frame_Pink
+  rotate: false
+  xy: 1758, 1479
+  size: 214, 141
+  orig: 214, 141
+  offset: 0, 0
+  index: -1
+Block_Low_Height6_Frame_Orange
+  rotate: false
+  xy: 1761, 1626
+  size: 214, 118
+  orig: 214, 118
+  offset: 0, 0
+  index: -1
+Block_Low_Height4_Frame_Red
+  rotate: false
+  xy: 1303, 4
+  size: 214, 176
+  orig: 214, 176
+  offset: 0, 0
+  index: -1
+Block_Low_Height6_Frame_Pink
+  rotate: false
+  xy: 1303, 186
+  size: 214, 118
+  orig: 214, 118
+  offset: 0, 0
+  index: -1
+Block_Low_Height5_Frame_Purple
+  rotate: false
+  xy: 1493, 310
+  size: 214, 141
+  orig: 214, 141
+  offset: 0, 0
+  index: -1
+Block_Low_Height5_Frame_Red
+  rotate: false
+  xy: 1493, 457
+  size: 214, 141
+  orig: 214, 141
+  offset: 0, 0
+  index: -1
+Block_Low_Height6_Frame_Purple
+  rotate: false
+  xy: 1650, 604
+  size: 214, 118
+  orig: 214, 118
+  offset: 0, 0
+  index: -1
+Block_Low_Height6_Frame_Red
+  rotate: false
+  xy: 1650, 728
+  size: 214, 118
+  orig: 214, 118
+  offset: 0, 0
+  index: -1
+Block_Low_Height7_Frame_Orange
+  rotate: false
+  xy: 1650, 852
+  size: 214, 101
+  orig: 214, 101
+  offset: 0, 0
+  index: -1
+Block_Low_Height7_Frame_Pink
+  rotate: false
+  xy: 1523, 4
+  size: 214, 101
+  orig: 214, 101
+  offset: 0, 0
+  index: -1
+Block_Low_Height7_Frame_Purple
+  rotate: false
+  xy: 1523, 111
+  size: 214, 101
+  orig: 214, 101
+  offset: 0, 0
+  index: -1
+Sym0_Wild
+  rotate: false
+  xy: 1523, 218
+  size: 215, 84
+  orig: 215, 84
+  offset: 0, 0
+  index: -1
+Block_Low_Height7_Frame_Red
+  rotate: false
+  xy: 1743, 4
+  size: 214, 101
+  orig: 214, 101
+  offset: 0, 0
+  index: -1
+Block_Low_Height8_Frame_Orange
+  rotate: false
+  xy: 1743, 111
+  size: 214, 88
+  orig: 214, 88
+  offset: 0, 0
+  index: -1
+Block_Low_Height8_Frame_Pink
+  rotate: false
+  xy: 1713, 308
+  size: 214, 88
+  orig: 214, 88
+  offset: 0, 0
+  index: -1
+Block_Low_Height8_Frame_Purple
+  rotate: false
+  xy: 1744, 205
+  size: 214, 88
+  orig: 214, 88
+  offset: 0, 0
+  index: -1
+Block_Low_Height8_Frame_Red
+  rotate: false
+  xy: 1713, 402
+  size: 214, 88
+  orig: 214, 88
+  offset: 0, 0
+  index: -1
+

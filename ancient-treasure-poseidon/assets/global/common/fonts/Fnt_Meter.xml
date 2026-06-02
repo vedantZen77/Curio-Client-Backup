@@ -1,0 +1,26 @@
+<font>
+	<info face="Fnt_Meter" size="128" />
+	<common lineHeight="128" pages="1" scaleH="1024" scaleW="2048" />
+	<pages>
+		<page file="Fnt_Meter.png" id="0" />
+	</pages>
+	<chars count="15">
+		<char chnl="0" height="345" id="48" letter="0" page="0" width="300" x="0" xadvance="230" xoffset="0" y="200" yoffset="0" />
+		<char chnl="0" height="345" id="49" letter="1" page="0" width="300" x="302" xadvance="230" xoffset="71" y="200" yoffset="0" />
+		<char chnl="0" height="345" id="50" letter="2" page="0" width="300" x="604" xadvance="230" xoffset="36" y="200" yoffset="0" />
+		<char chnl="0" height="345" id="51" letter="3" page="0" width="300" x="906" xadvance="230" xoffset="42" y="200" yoffset="0" />
+		<char chnl="0" height="345" id="52" letter="4" page="0" width="300" x="1208" xadvance="230" xoffset="23" y="200" yoffset="0" />
+		<char chnl="0" height="345" id="53" letter="5" page="0" width="300" x="1510" xadvance="230" xoffset="42" y="200" yoffset="0" />
+		<char chnl="0" height="345" id="54" letter="6" page="0" width="300" x="0" xadvance="230" xoffset="10" y="558" yoffset="0" />
+		<char chnl="0" height="345" id="55" letter="7" page="0" width="300" x="302" xadvance="230" xoffset="35" y="558" yoffset="0" />
+		<char chnl="0" height="345" id="56" letter="8" page="0" width="300" x="604" xadvance="230" xoffset="18" y="558" yoffset="0" />
+		<char chnl="0" height="345" id="57" letter="9" page="0" width="300" x="906" xadvance="230" xoffset="10" y="558" yoffset="0" />
+		<char chnl="0" height="345" id="120" letter="x" page="0" width="300" x="1208" xadvance="230" xoffset="33" y="558" yoffset="0" />
+		<char chnl="0" height="425" id="47" letter="/" page="0" width="300" x="1510" xadvance="230" xoffset="40" y="558" yoffset="-20" />
+		<char chnl="0" height="345" id="43" letter="+" page="0" width="300" x="0" xadvance="230" xoffset="38" y="916" yoffset="50" />
+		<char chnl="0" height="0" id="32" letter=" " page="0" width="0" x="0" xadvance="47" xoffset="0" y="413" yoffset="0" />
+		<char chnl="0" height="0" id="9" letter=" " page="0" width="0" x="0" xadvance="230" xoffset="0" y="413" yoffset="0" />
+	</chars>
+	<kernings count="0">
+	</kernings>
+</font>

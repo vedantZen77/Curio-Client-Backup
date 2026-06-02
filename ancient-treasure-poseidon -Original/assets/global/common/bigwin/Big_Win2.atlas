@@ -1,0 +1,12 @@
+Big_Win2.jpg
+size: 1002, 939
+format: jpg
+filter: Linear, Linear
+repeat: none
+Light_Burst
+  rotate: false
+  xy: 1, 1
+  size: 1000, 937
+  orig: 1000, 937
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,14 @@
+[
+    {
+        "name": "InfobarBackgroundComponent",
+        "type": "graphics",
+        "definition": {
+            "shapeType": "roundedrectangle",
+            "width": 1280,
+            "height": 20,
+            "radius": 10,
+            "alpha": 0.55,
+            "color": "0x000000"
+        }
+    }
+]

@@ -1,0 +1,24 @@
+[
+    {
+        "name": "Mobile_Bottom_Bar",
+        "description": "Appears after the game has fully loaded and the intro screen is closed. Create custom prefabs off of this for custom UI's.",
+        "override": "replace",
+        "type": "uiPanel",
+        "layout": {
+            "layoutMode": "flow"
+        },
+        "size": {
+            "width": 32,
+            "height": 32
+        },
+        "displayComponents": [],
+        "children": [
+            {
+                "prefab": "Mobile_Console"
+            },
+            {
+                "prefab": "Mobile_Console_FreeGames_Portrait"
+            }
+        ]
+    }
+]

@@ -1,0 +1,499 @@
+[
+    {
+        "name": "changeSizeOnFreeGamesLandscape",
+        "type": "changePropertiesOnMessage",
+        "description": "",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "properties": {
+                        "size": {
+                            "width": 350
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "properties": {
+                        "size": {
+                            "width": 400
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "changeSizeOnFreeGamesLandscape_Background",
+        "type": "changePropertiesOnMessage",
+        "description": "",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "properties": {
+                        "margin": {
+                            "right": -350
+                        },
+                        "size": {
+                            "width": 350
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "properties": {
+                        "margin": {
+                            "right": -400
+                        },
+                        "size": {
+                            "width": 400
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "changeSizeOnFreeGames",
+        "type": "changePropertiesOnMessage",
+        "description": "",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "landscape",
+                                "desktop"
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "size": {
+                            "width": 250,
+                            "height": 42
+                        },
+                        "margin": {
+                            "left": 5
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "landscape",
+                                "desktop"
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "size": {
+                            "width": 350,
+                            "height": 42
+                        },
+                        "margin": {
+                            "left": -20
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "changeSizeOnFreeGamesParent",
+        "type": "changePropertiesOnMessage",
+        "description": "",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "landscape",
+                                "desktop"
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "size": {
+                            "width": 250,
+                            "height": 42
+                        },
+                        "margin": {
+                            "top": 4
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "landscape",
+                                "desktop"
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "size": {
+                            "width": 350,
+                            "height": 42
+                        },
+                        "margin": {
+                            "top": 0
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "hideOnFreeGames",
+        "type": "changePropertiesOnMessage",
+        "description": "",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "showOnFreeGames",
+        "type": "changePropertiesOnMessage",
+        "description": "",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "changeWinSizeOnFreeGames",
+        "type": "changePropertiesOnMessage",
+        "description": "",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "properties": {
+                        "size": {
+                            "width": 225,
+                            "height": 42
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "properties": {
+                        "size": {
+                            "width": 325,
+                            "height": 42
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "PortraitConsoleFadeOut",
+        "type": "tweenOnMessage",
+        "description": "Decreases the alpha over time when the 'FADE_OUT_CONSOLE' message is posted.",
+        "definition": {
+            "messages": {
+                "onTweenComplete": "FADE_OUT_CONSOLE_COMPLETE",
+                "start": [
+                    "FADE_OUT_CONSOLE"
+                ],
+                "reset": []
+            },
+            "tweens": [
+                {
+                    "name": "fadeOut",
+                    "autoRun": false,
+                    "ease": "linear",
+                    "delay": 0,
+                    "duration": 0.5,
+                    "from": {
+                        "isVisible": true
+                    },
+                    "to": {
+                        "alpha": 0.0,
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "PortraitConsoleFadeIn",
+        "type": "tweenOnMessage",
+        "description": "Decreases the alpha over time when the 'FADE_IN_CONSOLE' message is posted.",
+        "definition": {
+            "messages": {
+                "onTweenComplete": "FADE_IN_CONSOLE_COMPLETE",
+                "start": [
+                    "FADE_IN_CONSOLE"
+                ],
+                "reset": []
+            },
+            "tweens": [
+                {
+                    "name": "fadeIn",
+                    "autoRun": false,
+                    "ease": "linear",
+                    "delay": 0,
+                    "duration": 0.5,
+                    "from": {
+                        "isVisible": true
+                    },
+                    "to": {
+                        "alpha": 1.0,
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "LandscapeConsoleFadeOut",
+        "type": "tweenOnMessage",
+        "description": "Decreases the alpha over time when the 'FADE_OUT_CONSOLE' message is posted.",
+        "definition": {
+            "messages": {
+                "onTweenComplete": "FADE_OUT_CONSOLE_COMPLETE",
+                "start": [
+                    "FADE_OUT_CONSOLE"
+                ],
+                "reset": []
+            },
+            "tweens": [
+                {
+                    "name": "fadeOut",
+                    "autoRun": false,
+                    "ease": "linear",
+                    "delay": 0,
+                    "duration": 0.5,
+                    "to": {
+                        "alpha": 0.0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "LandscapeConsoleFadeIn",
+        "type": "tweenOnMessage",
+        "description": "Decreases the alpha over time when the 'FADE_IN_CONSOLE' message is posted.",
+        "definition": {
+            "messages": {
+                "onTweenComplete": "FADE_IN_CONSOLE_COMPLETE",
+                "start": [
+                    "FADE_IN_CONSOLE"
+                ],
+                "reset": []
+            },
+            "tweens": [
+                {
+                    "name": "fadeIn",
+                    "autoRun": false,
+                    "ease": "linear",
+                    "delay": 0,
+                    "duration": 0.5,
+                    "to": {
+                        "alpha": 1.0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "mobileConsoleRightCenterPanelSizing",
+        "type": "changePropertiesOnMessage",
+        "description": "Modifys the size of the right center panel dependent of the spin button position",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SHOW_RIGHT_HAND_SPIN_BUTTON"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "size": {
+                            "width": 120,
+                            "height": 66
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "HIDE_RIGHT_HAND_SPIN_BUTTON"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "size": {
+                            "width": 0,
+                            "height": 0
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "mobileConsoleLeftCenterPanelSizing",
+        "type": "changePropertiesOnMessage",
+        "description": "Modifys the size of the left center panel dependent of the spin button position",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SHOW_LEFT_HAND_SPIN_BUTTON"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "size": {
+                            "width": 120,
+                            "height": 66
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "HIDE_LEFT_HAND_SPIN_BUTTON"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "size": {
+                            "width": 0,
+                            "height": 0
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name":"mobileButterflyButtonFlipController",
+        "type":"changePropertiesOnMessage",
+        "description":"Controls which side is orientated towards the game, this is important for buttons with gradients",
+        "definition":{
+            "states": [
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "System.SpinPositionLandscape": [
+                                0,
+                                1,
+                                2,
+                                3,
+                                4
+                            ],
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": "landscape"
+                        }
+                    },
+                    "messages": [
+                        "SHOW_TUTORIAL_SCREEN",
+                        "OrientationChanged:landscape",
+                        "DraggableSpinButton:SpinButtonPositionChanged:TutorialSpinButton_Landscape"
+                    ],
+                    "properties": {
+                        "transform": {
+                            "scale": {
+                                "y": 1
+                            }
+                        }
+                    }
+                },
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "System.SpinPositionLandscape": [
+                                5,
+                                6,
+                                7,
+                                8,
+                                9
+                            ],
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": "landscape"
+                        }
+                    },
+                    "messages": [
+                        "SHOW_TUTORIAL_SCREEN",
+                        "OrientationChanged:landscape",
+                        "DraggableSpinButton:SpinButtonPositionChanged:TutorialSpinButton_Landscape"
+                    ],
+                    "properties": {
+                        "transform": {
+                            "scale": {
+                                "y": -1
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    }
+]

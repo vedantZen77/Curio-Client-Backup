@@ -1,0 +1,125 @@
+Tertiary_Symbol_FX4.png
+size: 1884, 942
+format: png
+filter: Linear, Linear
+repeat: none
+Crack_13
+  rotate: false
+  xy: 1, 1
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_14
+  rotate: false
+  xy: 1, 315
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_15
+  rotate: false
+  xy: 1, 629
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_16
+  rotate: false
+  xy: 315, 1
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_17
+  rotate: false
+  xy: 315, 315
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_18
+  rotate: false
+  xy: 315, 629
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_19
+  rotate: false
+  xy: 629, 1
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_20
+  rotate: false
+  xy: 629, 315
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_21
+  rotate: false
+  xy: 629, 629
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_22
+  rotate: false
+  xy: 943, 1
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_23
+  rotate: false
+  xy: 943, 315
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_24
+  rotate: false
+  xy: 943, 629
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_25
+  rotate: false
+  xy: 1257, 1
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_26
+  rotate: false
+  xy: 1571, 1
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_27
+  rotate: false
+  xy: 1257, 315
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_28
+  rotate: false
+  xy: 1257, 629
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_29
+  rotate: false
+  xy: 1571, 315
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+

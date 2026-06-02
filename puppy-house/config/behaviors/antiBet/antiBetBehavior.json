@@ -1,0 +1,488 @@
+[
+    {
+        "name": "antiBetToggleStateMachine",
+        "type": "messageConverter",
+        "definition": {
+            "inputCode": "Config.AntiBet.Notifications.ON_ANTIBET_TOGGLE",
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+                    ],
+                    "outputMessage": {
+                        "code": "Config.AntiBet.Operations.DO_TOGGLE_TO_OFF"
+                    }
+                },
+                {
+                    "codes": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_OFF"
+                    ],
+                    "outputMessage": {
+                        "code": "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+                    }
+                },
+                {
+                    "isDefault": true,
+                    "codes": [],
+                    "outputMessage": {
+                        "code": "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "antiBetOnLogger",
+        "type": "messageLogger",
+        "definition": {
+            "codes": [
+                "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+            ],
+            "label": "AntiBet On"
+        }
+    },
+    {
+        "name": "antiBetOffLogger",
+        "type": "messageLogger",
+        "definition": {
+            "codes": [
+                "Config.AntiBet.Operations.DO_TOGGLE_TO_OFF"
+            ],
+            "label": "AntiBet Off"
+        }
+    },
+    {
+        "name": "antiBetModeData",
+        "type": "setDataOnMessage",
+        "definition": {
+            "dataOnMessages": [
+                {
+                    "message": "Config.AntiBet.Operations.DO_TOGGLE_TO_ON",
+                    "dataKey": "${Game.General.Data.ANTIBET_MODE}",
+                    "value": 1
+                },
+                {
+                    "message": "Config.AntiBet.Operations.DO_TOGGLE_TO_OFF",
+                    "dataKey": "${Game.General.Data.ANTIBET_MODE}",
+                    "value": 0
+                }
+            ]
+        }
+    },
+    {
+        "name": "antiBet_Button_EnabilityController",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "bigWinNotActive": {
+                    "trueMessages": [
+                        "${Game.Transition.Notifications.ON_TRANSITION_TO_BASE_COMPLETED}",
+                        "Config.Countup.Notifications.ON_BIG_WIN_LINGER_COMPLETED",
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE",
+                        "${Game.BigWin.Operations.DO_FADE_OUT}",
+                        "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY",
+                        "${Zen.Slots.ReelMessage.SPIN_START}",
+                        "${Zen.Slots.BetMessages.BET_UPDATED}",
+                        "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                        "${Game.Countup.Notifications.ON_LINGER_COMPLETED}"
+                    ],
+                    "falseMessages": [
+                        "Config.Countup.Notifications.ON_HIT_15x",
+                        "Config.Countup.Notifications.ON_HIT_30x",
+                        "Config.Countup.Notifications.ON_HIT_60x",
+                        "Config.Countup.Notifications.ON_HIT_90x",
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START"
+                    ],
+                    "initialState": true
+                },
+                "notFinalFreeGame": {
+                    "trueMessages": [
+                        "${Zen.Slots.FreeGamesMessage.CLOSE_ALL_DIALOGS}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+                        "${Zen.Slots.GameplayMessage.FEATURE_COMPLETE}"
+                    ],
+                    "falseMessages": [
+                        "${Zen.Slots.FreeGamesMessage.LAST_SPIN_IN_FREEGAME}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}",
+                        "${Zen.Slots.GameplayMessage.FEATURE_STARTED}"
+                    ],
+                    "initialState": true
+                },
+                "notTransitioning": {
+                    "trueMessages": [
+                        "${Zen.Slots.GameplayMessage.FEATURE_COMPLETE}",
+                        "${Zen.ClientServiceMessage.INSUFFICIENT_FUNDS_ERROR}"
+                    ],
+                    "falseMessages": [
+                        "${Zen.Slots.GameplayMessage.FEATURE_STARTED}",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BONUS_CHOICE}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                        "Config.Transition.BaseToFreeSpins.Notifications.ON_TRANSITION_STARTED",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+                    ],
+                    "initialState": true
+                },
+                "notshowingSelectionMenu": {
+                    "trueMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED",
+                        "HIDE_CONSOLE_MENU"
+                    ],
+                    "falseMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_OPENED"
+                    ],
+                    "initialState": true
+                },
+                "notSpinning": {
+                    "trueMessages": [
+                        "${Zen.Slots.ReelMessage.WIN_PRESENTATION_END}"
+                    ],
+                    "falseMessages": [
+                        "${Zen.Slots.ReelMessage.SPIN_START}"
+                    ],
+                    "initialState": true
+                },
+                "daisyWheelOff": {
+                    "trueMessages": [
+                        "${Zen.DaisyWheelMessages.DAISY_WHEEL_OFF}"
+                    ],
+                    "falseMessages": [
+                        "${Zen.DaisyWheelMessages.DAISY_WHEEL_ON}"
+                    ],
+                    "initialState": true
+                },
+                "AutoPlayOff": {
+                    "trueMessages": [
+                        "AutoPlay.Stop",
+                        "AutoPlay.Interrupt",
+                        "${Zen.Slots.AutoPlayMessage.COMPLETE}"
+                    ],
+                    "falseMessages": [
+                        "AutoPlay.Start"
+                    ],
+                    "initialState": true
+                },
+                "notShowingAnyBuyMenu": {
+                    "trueMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+                    ],
+                    "falseMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_OPENED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+                    ],
+                    "initialState": true
+                },
+                "buttonAllowed": {
+                    "trueMessages": [
+                        "Game.AntiBet.Notifications.BUTTON_ALLOWED"
+                    ],
+                    "falseMessages": [
+                        "Game.AntiBet.Notifications.BUTTON_BLOCKED"
+                    ],
+                    "initialState": true
+                },
+                "antiBetOn": {
+                    "trueMessages": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+                    ],
+                    "falseMessages": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_OFF"
+                    ],
+                    "initialState": false
+                },
+                "notFreeGamesActive": {
+                    "trueMessages": [
+                        "Game.AntiBet.Notifications.FREE_GAMES_INACTIVE",
+                        "${Zen.Slots.FreeGamesMessage.REMOVE_OFFER}",
+                        "${Zen.Slots.FreeGamesMessage.CLOSE_ALL_DIALOGS}"
+                    ],
+                    "falseMessages": [
+                        "Game.AntiBet.Notifications.FREE_GAMES_ACTIVE",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}"
+                    ],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "bigWinNotActive",
+                        "notFinalFreeGame",
+                        "notTransitioning",
+                        "notShowingAnyBuyMenu",
+                        "notSpinning",
+                        "daisyWheelOff",
+                        "AutoPlayOff",
+                        "buttonAllowed",
+                        "notFreeGamesActive"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true,
+                        "interactive": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false,
+                        "interactive": false
+                    }
+                },
+                {
+                    "whenFlags": [
+                        "antiBetOn"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true,
+                        "interactive": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "antiBetValueUpdater",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Game.AntiBet.Notifications.UPDATE_ANTIBET_VALUE"
+                    ],
+                    "properties": {},
+                    "getPropertiesFromParcel": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "antiBetValueVisibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Game.AntiBet.Notifications.FREE_GAMES_INACTIVE"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    },
+                    "isDefault": true
+                },
+                {
+                    "messages": [
+                        "Game.AntiBet.Notifications.FREE_GAMES_ACTIVE"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "antiBetValueFontSizeBehavior",
+        "type": "antiBetValueFontSizeBehavior",
+        "definition": {
+            "baseFontSize": 35,
+            "maxDigitsBeforeScale": 5,
+            "minFontSize": 20,
+            "textComponentName": "antiBetValue"
+        }
+    },
+    {
+        "name": "antiBetFreeGamesVisibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Game.AntiBet.Notifications.FREE_GAMES_ACTIVE"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Game.AntiBet.Notifications.FREE_GAMES_INACTIVE"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    },
+                    "isDefault": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "antiBetToggleAlphaController",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+                    ],
+                    "properties": {
+                        "alpha": 1
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_OFF"
+                    ],
+                    "properties": {
+                        "alpha": 0.7
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "anteBetFadeTweenDuringFs",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_PICK_BONUS}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.ANTIBET_MODE}": [
+                                1
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "options": {
+                                "delay": 0.5
+                            },
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.ANTIBET_MODE}": [
+                                0
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "options": {
+                                "delay": 0.5
+                            },
+                            "to": {
+                                "alpha": 0.7
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}"
+                            ],
+                            "${Game.General.Data.ANTIBET_MODE}": [
+                                1
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}"
+                            ],
+                            "${Game.General.Data.ANTIBET_MODE}": [
+                                0
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 0.7
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

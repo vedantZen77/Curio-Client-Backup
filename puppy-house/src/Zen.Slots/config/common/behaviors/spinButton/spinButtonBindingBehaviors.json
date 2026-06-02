@@ -1,0 +1,88 @@
+[
+    {
+        "name": "bindSpinButtonToSpaceKey",
+        "type": "bindKeyToUIControl",
+        "description": "Pressing the space button will activate the owning control with keyboard as the input source",
+        "definition": {
+            "keyCode": 32,
+            "conditions": {
+                "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                "${Zen.Console.ConsoleOptions.SPACE_TO_SPIN_AVAILABLE}": true,
+                "${Zen.Slots.SystemSettingData.SPACE_TO_SPIN}": true,
+                "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                "${Zen.Slots.ClientData.IS_UI_BLOCKED}": false,
+                "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false,
+                "${Game.General.Data.INTRO_SCREEN_ACTIVE}": false
+            },
+            "activationMessages": [
+                "SpinActivation:SpaceToSpin"
+            ]
+        }
+    },
+    {
+        "name": "bindSpinButtonToEnterKey",
+        "type": "bindKeyToUIControl",
+        "description": "Pressing the enter key will activate the owning control with keyboard as the input source",
+        "definition": {
+            "keyCode": 13,
+            "conditions": {
+                "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                "${Zen.Console.ConsoleOptions.SPACE_TO_SPIN_AVAILABLE}": true,
+                "${Zen.Slots.SystemSettingData.ENTER_TO_SPIN}": true,
+                "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                "${Zen.Slots.ClientData.IS_UI_BLOCKED}": false,
+                "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false,
+                "${Game.General.Data.INTRO_SCREEN_ACTIVE}": false,
+                "${Game.General.Data.FEATURE_BUY_MENU_ACTIVE}": false,
+                "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": false,
+                "${Game.FreeSpinsOptionMenu.Data.ACTIVE}": false
+            },
+            "activationMessages": [
+                "SpinActivation:SpaceToSpin"
+            ]
+        }
+    },
+    {
+        "name": "bindSpinButtonToMessages",
+        "type": "bindMessageToUIControl",
+        "description": "Sending messages will control the spin button as though it were being clicked",
+        "definition": {
+            "clickedInputMessage": "${Zen.Console.SpinButtonMessages.TAP_TO_SPIN}",
+            "downInputMessage": "${Zen.Console.SpinButtonMessages.DOWN_TAP_TO_SPIN}",
+            "upInputMessage": "${Zen.Console.SpinButtonMessages.UP_TAP_TO_SPIN}",
+            "sourceName": "message",
+            "conditions": {
+                "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                "${Zen.Slots.ClientData.IS_UI_BLOCKED}": false,
+                "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false
+            }
+        }
+    },
+    {
+        "name": "SetDataOnMessage_SpinMethod_ReelTap",
+        "type": "setDataOnMessage",
+        "definition": {
+            "dataOnMessages": [
+                {
+                    "message": "${Zen.Console.SpinButtonMessages.TAP_TO_SPIN}",
+                    "dataKey": "${Zen.Console.ConsoleOptions.SPIN_ACTIVATION_METHOD}",
+                    "value": "${Zen.Slots.SpinMethod.REEL_TAP}"
+                }
+            ]
+        }
+    },
+    {
+        "name": "SetDataOnMessage_SpinMethod_SpaceToSpin",
+        "type": "setDataOnMessage",
+        "description": "Updates the spin activation method needed by the spin request packet (this is different from telemetry)",
+        "definition": {
+            "dataOnMessages": [
+                {
+                    "message": "SpinActivation:SpaceToSpin",
+                    "dataKey": "${Zen.Console.ConsoleOptions.SPIN_ACTIVATION_METHOD}",
+                    "value": "${Zen.Slots.SpinMethod.SPACE_TO_SPIN}"
+                }
+            ]
+        }
+    }
+]

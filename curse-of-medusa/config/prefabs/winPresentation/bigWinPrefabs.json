@@ -1,0 +1,180 @@
+[
+    {
+        "name": "bigWinContainer",
+        "definition": {
+            "assetDependencies": [
+                "${Game.AssetSetNames.BIG_WIN}",
+                "${Game.AssetSetNames.PARTICLES}",
+                "${Game.AssetSetNames.BASE_SECONDARY_PREREQ}"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 782,
+                            "y": 320
+                        },
+                        "scale": {
+                            "x": 0.9,
+                            "y": 0.9
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 720,
+                                "y": 335
+                            },
+                            "scale": {
+                                "x": 0.9,
+                                "y": 0.9
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 360,
+                                "y": 660
+                            },
+                            "scale": {
+                                "x": 0.65,
+                                "y": 0.65
+                            }
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "name": "bigWinController",
+                    "alpha": 0,
+                    "children": [
+                        {
+                            "name": "bigWinDisplayContainer",
+                            "components": [
+                                "coinFountainBigWin",
+                                "coinFountainSuperWin",
+                                "coinFountainMagmaWin",
+                                "coinBurstBigWin",
+                                "gemFountain_A",
+                                "gemFountain_B",
+                                "gemFountain_C",
+                                "gemBurst",
+                                "bigWinLavaParticles",
+                                "superWinLavaParticles",
+                                "magmaWinLavaParticles",
+                                "bigWinLavaParticlesFront",
+                                "superWinLavaParticlesFront",
+                                "magmaWinLavaParticlesFront"
+                            ],
+                            "children": [
+                                {
+                                    "name": "bigWinComponentWrapper",
+                                    "components": [
+                                        "bigWinComponent"
+                                    ],
+                                    "transform": {
+                                        "position": {
+                                            "x": 19,
+                                            "y": 0
+                                        },
+                                        "scale": {
+                                            "x": 1,
+                                            "y": 1
+                                        }
+                                    }
+                                },
+                                {
+                                    "name": "bigWinClickOverlay",
+                                    "components": [
+                                        "bigWinClickOverlay"
+                                    ],
+                                    "behaviors": [
+                                        "bigWinBannerClickOverlayVisibleWhenTurbo"
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "behaviors": [
+                        "completeBigWinMessageConverter",
+                        "completeBigWinImmediatelyMessageConverter",
+                        "fadeInDuringBigWin",
+                        "pauseContinuousSpinOnBigWin",
+                        "bigWinTurboScrimClickedFadeOut",
+                        "bigWinForcedTurboScrimClickedFadeOut"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "bigWinScrimContainer",
+        "definition": {
+            "alpha": 0,
+            "assetDependencies": [
+                "${Game.AssetSetNames.BIG_WIN}"
+            ],
+            "components": [
+                "blackScrim60"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                     "transform": {
+                         "position": {
+                             "x": 650,
+                             "y": 365
+                         },
+                         "scale": {
+                             "x": 1,
+                             "y": 1
+                         }
+                     }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 650,
+                                "y": 0
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    },
+                    "portrait":{
+                        "transform": {
+                            "position": {
+                                "x": 650,
+                                "y": 642
+                            },
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            }
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "fadeInDuringBigWin"
+            ],
+            "children": [
+                {
+                    "name": "bigWinScrimClickOverlay",
+                    "components": [
+                        "bigWinScrimClickOverlay"
+                    ],
+                    "behaviors": [
+                        "bigWinScrimClickOverlayInteractiveWhenTurbo"
+                    ]
+                }
+            ]
+        }
+    }
+]

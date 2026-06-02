@@ -1,0 +1,66 @@
+[
+    {
+        "name": "clickGameAreaZone",
+        "type": "graphics",
+        "definition": {
+            "shapeType": "rectangle",
+            "x": -1920,
+            "y": -1920,
+            "width": 3840,
+            "height": 3840,
+            "alpha": 0,
+            "isVisible": true,
+            "interactive": true,
+            "behaviors": [
+                "winPresentationTapped",
+                "winPresentationClicked",
+                "VisAreaTapped",
+                "VisAreaClicked"
+            ]
+        }
+    },
+    {
+        "name": "bigWinScrimClickOverlay",
+        "type": "graphics",
+        "description": "Full-screen transparent overlay on big win scrim; posts SCRIM_CLICKED when clicked (turbo only via visibility behavior).",
+        "definition": {
+            "shapeType": "rectangle",
+            "x": -1920,
+            "y": -1920,
+            "width": 3840,
+            "height": 3840,
+            "alpha": 0,
+            "isVisible": false,
+            "interactive": false,
+            "behaviors": [
+                "bigWinScrimVisAreaClicked",
+                "postBigWinScrimClicked"
+            ]
+        }
+    },
+    {
+        "name": "clickReelViz",
+        "type": "graphics",
+        "definition": {
+            "shapeType": "rectangle",
+            "x": -398,
+            "y": -213,
+            "width": 760,
+            "height": 420,
+            "alpha": 0,
+            "isVisible": false,
+            "interactive": false,
+            "behaviors": [
+                "GameVisAreaInteraction",
+                "ReelVisAreaClickableController",
+                "KeyPressToQuickStopBehavior",
+                "EnableTapOrSpaceBarToQuickStopOnSpinMessageProxy",
+                "EnableTapOrSpaceBarToQuickStopOnAnticipationMessageProxy",
+                "DisableTapOrSpaceBarToQuickStopMessageProxy",
+                "DisableSpinButtonOnQuickStopMessageProxy",
+                "EnableSpinButtonOnAnticipationMessageProxy",
+                "destroyOnQuickStopDisabled"
+            ]
+        }
+    }
+]

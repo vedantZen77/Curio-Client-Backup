@@ -1,0 +1,276 @@
+{
+    "skeleton": {
+        "hash": "DWJMRuAAuZ6BBVClHKpRxUZeK6k",
+        "spine": "3.7.94",
+        "width": 400,
+        "height": 281.38,
+        "fps": 25,
+        "images": "./images/",
+        "audio": "D:/Test/Background_Opt_v2/Spine_v2"
+    },
+    "bones": [
+        {
+            "name": "root",
+            "scaleX": 0.25,
+            "scaleY": 0.25
+        },
+        {
+            "name": "Main_Background",
+            "parent": "root"
+        },
+        {
+            "name": "Background",
+            "parent": "Main_Background",
+            "x": -400
+        },
+        {
+            "name": "Left",
+            "parent": "Background",
+            "x": 400
+        },
+        {
+            "name": "BG_Left",
+            "parent": "Left"
+        },
+        {
+            "name": "BG_Overlay_Left",
+            "parent": "Left",
+            "x": -400
+        },
+        {
+            "name": "Right",
+            "parent": "Background",
+            "x": 400,
+            "scaleX": -1
+        },
+        {
+            "name": "BG_Right",
+            "parent": "Right"
+        },
+        {
+            "name": "BG_Overlay_Right",
+            "parent": "Right",
+            "x": -400
+        }
+    ],
+    "slots": [
+        {
+            "name": "Base_BG",
+            "bone": "BG_Left",
+            "attachment": "Base_BG"
+        },
+        {
+            "name": "Base_BG2",
+            "bone": "BG_Right",
+            "attachment": "Base_BG"
+        },
+        {
+            "name": "BG_Overlay_Left",
+            "bone": "BG_Overlay_Left",
+            "attachment": "BG_Overlay_Left",
+            "blend": "multiply"
+        },
+        {
+            "name": "BG_Overlay_Right",
+            "bone": "BG_Overlay_Right",
+            "attachment": "BG_Overlay_Right",
+            "blend": "multiply"
+        }
+    ],
+    "skins": {
+        "default": {},
+        "BaseBG": {
+            "BG_Overlay_Left": {
+                "BG_Overlay_Left": {
+                    "name": "BaseBG_GLOW",
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "BG_Overlay_Right": {
+                "BG_Overlay_Right": {
+                    "name": "BaseBG_GLOW",
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG": {
+                "Base_BG": {
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG2": {
+                "Base_BG": {
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            }
+        },
+        "FSBG": {
+            "BG_Overlay_Left": {
+                "BG_Overlay_Left": {
+                    "name": "BaseFS_GLOW",
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "BG_Overlay_Right": {
+                "BG_Overlay_Right": {
+                    "name": "BaseFS_GLOW",
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG": {
+                "Base_BG": {
+                    "name": "Base_BG_FS",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG2": {
+                "Base_BG": {
+                    "name": "Base_BG_FS",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            }
+        },
+        "MaxFSAnim": {
+            "BG_Overlay_Left": {
+                "BG_Overlay_Left": {
+                    "name": "BaseMaxFS_GLOW",
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "BG_Overlay_Right": {
+                "BG_Overlay_Right": {
+                    "name": "BaseMaxFS_GLOW",
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG": {
+                "Base_BG": {
+                    "name": "Base_BG_MaxFS",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG2": {
+                "Base_BG": {
+                    "name": "Base_BG_MaxFS",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            }
+        },
+        "SuperFS": {
+            "BG_Overlay_Left": {
+                "BG_Overlay_Left": {
+                    "name": "BaseSuperFS_GLOW",
+                    "y": 0.5,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "BG_Overlay_Right": {
+                "BG_Overlay_Right": {
+                    "name": "BaseSuperFS_GLOW",
+                    "y": 0.5,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG": {
+                "Base_BG": {
+                    "name": "Base_BG_SuperFS",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            },
+            "Base_BG2": {
+                "Base_BG": {
+                    "name": "Base_BG_SuperFS",
+                    "x": -400,
+                    "width": 800,
+                    "height": 1125
+                }
+            }
+        }
+    },
+    "animations": {
+        "BaseAnim": {
+            "slots": {
+                "BG_Overlay_Left": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 1.2,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.4,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "BG_Overlay_Right": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 1.2,
+                            "color": "ffffff00",
+                            "curve": [
+                                0.18,
+                                0.11,
+                                0.52,
+                                1
+                            ]
+                        },
+                        {
+                            "time": 2.4,
+                            "color": "ffffffff"
+                        }
+                    ]
+                }
+            }
+        },
+        "FSAnim": {},
+        "MaxFSAnim": {},
+        "SuperFSAnim": {}
+    }
+}

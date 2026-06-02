@@ -1,0 +1,162 @@
+[
+    {
+        "name": "fadeInDuringBigWin",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Countup.Notifications.ON_HIT_15x"
+                        ],
+                        "skip": [
+                            "Config.BigWin.Notifications.ON_BIG_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_SUPER_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_MAGMA_WIN_INTERRUPT"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Console.SpinData.IN_MOTION}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.125,
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.BigWin.Operations.DO_FADE_OUT}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1
+                            }
+                        },
+                        {
+                            "ease": "linear",
+                            "duration": 0.15,
+                            "options": {
+                                "delay": 0.4
+                            },
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "delay": 0,
+                            "duration": 0.2,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                            "${Zen.Slots.BetMessages.BET_UPDATED}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "completeBigWinMessageConverter",
+        "type": "messageConverter",
+        "description": "Listens for messages that should complete big win, fading out the entire big win container",
+        "definition": {
+            "inputCodes": [
+                "GAME_START_ROUND"
+            ],
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "${Game.BigWin.Operations.DO_FADE_OUT}",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE",
+                        "${Game.BigWin.Operations.DO_FADE_OUT}"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "completeBigWinImmediatelyMessageConverter",
+        "type": "messageConverter",
+        "definition": {
+            "inputCodes": [
+                "GAME_START_ROUND",
+                "${Game.General.Notifications.ON_GAME_AREA_CLICKED}",
+                "Config.Jackpot.Notifications.ON_JACKPOT_TRIGGER",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                "${Game.Transition.Operations.DO_FREE_SPINS_RETRIGGER}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}"
+            ],
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START",
+                        "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY",
+                        "${Game.BigWin.Operations.DO_FADE_OUT}"
+                    ]
+                }
+            ]
+        }
+    }
+]

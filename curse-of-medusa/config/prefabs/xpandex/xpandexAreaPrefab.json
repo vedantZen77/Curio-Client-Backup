@@ -1,0 +1,19 @@
+[
+    {
+        "name": "xpandexArea",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 0
+                }
+            },
+            "components": [
+                "xpandex_clipAreaComponent"
+            ],
+            "behaviors": [
+                "xpandexCompatibility"
+            ]
+        }
+    }
+]

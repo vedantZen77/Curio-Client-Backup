@@ -1,0 +1,42 @@
+{
+  "x-dimensions": {
+    "engine": [
+      "oblivionStudios"
+    ],
+    "site": [
+      "zensardev02"
+    ]
+  },
+  "plugins": {
+    "preloader": {
+      "enabled": false
+    },
+    "progressIndicator": {
+      "enabled": false
+    },
+    "progressMonitor": {
+      "enabled": false
+    },
+    "simpleProgressIndicator": {
+      "enabled": false
+    },
+    "universalPreloader": {
+      "enabled": true
+    },
+    "userClient": {
+      "enabled": false,
+      "userClientRootUrl": "https://api5-rhel1-zensardev02.axiom.bigasia.info/casino/userclient/public/v1"
+    },
+    "userPublic": {
+      "enabled": true,
+      "userPublicRootUrl": "https://api5-rhel1-zensardev02.axiom.bigasia.info/casino/user/public/v1"
+    },
+    "veyron": {
+      "enabled": true,
+      "veyronBaseUrl": "https://api5-rhel1-zensardev02.axiom.bigasia.info/casino/play/public/v1"
+    },
+    "veyronHttpGames": {
+      "veyronBaseUrl": "https://api5-rhel1-zensardev02.axiom.bigasia.info/casino/play/public/v1"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="panel.css">
+</head>
+
+<body>
+    <div id="app">
+        <aside id="sidebar">
+            <div class="sidebar-header">
+                <span class="title">Filters</span>
+                <button id="btn-toggle-sidebar" title="Collapse Sidebar">◀</button>
+            </div>
+            <div class="sidebar-content">
+                <input type="text" id="ns-search" placeholder="Filter namespaces...">
+                <div id="ns-list">
+                    <div class="ns-item all active" data-ns="all">All Messages</div>
+                </div>
+            </div>
+        </aside>
+
+        <main id="main-content">
+            <header id="toolbar">
+                <button id="btn-expand-sidebar" class="hidden">▶ Filters</button>
+                <div class="logo">🎰 Slot Logs</div>
+                <div id="status-tag" class="tag">Waiting for Game...</div>
+                <button type="button" id="btn-toolbar-export" class="btn btn-toolbar">Export</button>
+                <button type="button" id="btn-toolbar-ai" class="btn btn-toolbar-ai">AI</button>
+                <div class="spacer"></div>
+                <div id="stats" class="stats-box">
+                    <span id="cnt-filtered">0</span> / <span id="cnt-total">0</span> msgs
+                </div>
+                <span id="toolbar-toast" class="toolbar-toast hidden"></span>
+                <div class="actions">
+                    <button id="btn-scroll-lock" class="btn active">⇣ Auto-scroll</button>
+                    <button id="btn-pause" class="btn">⏸ Pause</button>
+                    <button id="btn-clear" class="btn danger">🗑 Clear</button>
+                </div>
+            </header>
+
+            <div id="search-bar">
+                <input type="text" id="msg-search" placeholder="🔍 Search message code or content..."
+                    autocomplete="off">
+                <select id="sort-select">
+                    <option value="time">Sort: Time ↓</option>
+                    <option value="code">Sort: Code A→Z</option>
+                </select>
+                <label class="toggle-chip">
+                    <input type="checkbox" id="group-similar">
+                    Group similar
+                </label>
+                <label class="toggle-chip">
+                    <input type="checkbox" id="only-with-data">
+                    Data only
+                </label>
+                <label class="toggle-chip">
+                    <input type="checkbox" id="important-only">
+                    Important only
+                </label>
+            </div>
+
+            <div id="ai-filter-banner" class="ai-filter-banner hidden">
+                <span>Log filtered to <strong id="ai-filter-count">0</strong> message(s) from AI reply.</span>
+                <code id="ai-filter-codes" class="ai-filter-codes"></code>
+                <button type="button" id="btn-ai-filter-clear" class="btn btn-banner-clear">Clear AI filter</button>
+            </div>
+
+            <div id="render-hint" class="render-hint hidden">Rendering messages...</div>
+
+            <div id="log-viewport">
+                <table id="log-table">
+                    <thead>
+                        <tr>
+                            <th class="col-ts">Time</th>
+                            <th class="col-cat">Cat</th>
+                            <th class="col-ns">Namespace</th>
+                            <th class="col-code">Code</th>
+                            <th class="col-from">From</th>
+                            <th class="col-count">Count</th>
+                            <th class="col-parcel">Data</th>
+                        </tr>
+                    </thead>
+                    <tbody id="log-body">
+                    </tbody>
+                </table>
+
+                <div id="empty-state">
+                    <div class="icon">📡</div>
+                    <p>Waiting for messages from the game...<br>
+                        (Ensure the game is running on localhost and you have interacted with it)</p>
+                </div>
+            </div>
+
+            <footer id="statusbar">
+                <span>Channel: <b id="sb-channel">Chrome Broadcast</b></span>
+                <span>Buffer: <b id="sb-buffer">0</b></span>
+            </footer>
+        </main>
+    </div>
+
+    <div id="pause-overlay">PAUSED</div>
+
+    <div id="ai-drawer" class="ai-drawer hidden" aria-hidden="true">
+        <div class="ai-drawer-backdrop" id="ai-drawer-backdrop"></div>
+        <div class="ai-drawer-panel" role="dialog" aria-label="AI chat">
+            <header class="ai-drawer-header">
+                <span class="ai-drawer-title">Ask about messages</span>
+                <button type="button" id="btn-ai-drawer-close" class="ai-close" title="Close">×</button>
+            </header>
+            <div id="ai-chat-messages" class="ai-chat-messages"></div>
+            <details class="ai-settings">
+                <summary>Model &amp; API</summary>
+                <div class="ai-settings-body">
+                    <label class="ai-field">Provider
+                        <select id="ai-provider" class="ai-input">
+                            <option value="gemini">Gemini</option>
+                            <option value="ollama">Ollama (local)</option>
+                        </select>
+                    </label>
+                    <div id="gemini-settings" class="ai-provider-block">
+                        <label class="ai-field">API key
+                            <input type="password" id="gemini-api-key" class="ai-input" placeholder="Google AI Studio" autocomplete="off">
+                        </label>
+                        <label class="ai-field">Model
+                            <select id="gemini-model" class="ai-input">
+                                <option value="gemini-2.5-flash-lite" selected>gemini-2.5-flash-lite</option>
+                                <option value="gemini-2.5-flash">gemini-2.5-flash</option>
+                                <option value="gemini-2.5-pro">gemini-2.5-pro</option>
+                                <option value="gemini-1.5-flash">gemini-1.5-flash</option>
+                                <option value="gemini-1.5-pro">gemini-1.5-pro</option>
+                                <option value="gemini-2.0-flash">gemini-2.0-flash</option>
+                            </select>
+                        </label>
+                    </div>
+                    <div id="ollama-settings" class="ai-provider-block hidden">
+                        <label class="ai-field">URL
+                            <input type="text" id="ollama-url" class="ai-input" placeholder="http://127.0.0.1:11434" autocomplete="off">
+                        </label>
+                        <label class="ai-field">Model
+                            <input type="text" id="ollama-model" class="ai-input" placeholder="llama3.2" autocomplete="off">
+                        </label>
+                    </div>
+                    <button type="button" id="btn-ai-copy-log" class="btn btn-secondary btn-block">Copy log for external chat</button>
+                </div>
+            </details>
+            <div class="ai-compose">
+                <textarea id="ai-chat-input" class="ai-chat-input" rows="2" placeholder="e.g. Which messages relate to ante bet?" spellcheck="false"></textarea>
+                <button type="button" id="btn-ai-chat-send" class="btn-ai-send">Send</button>
+            </div>
+            <p id="ai-chat-status" class="ai-chat-status" aria-live="polite"></p>
+        </div>
+    </div>
+
+    <script src="panel.js"></script>
+</body>
+
+</html>

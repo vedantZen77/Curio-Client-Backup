@@ -1,0 +1,24 @@
+[
+    {
+        // Feature buy menu - Selection Screen
+        "name": "featureBuy_MenuBK_Selection",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_FeatureBuy_Menu_BK.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_FeatureBuy_Menu_BK.json",
+                    "autoUpdate": true,
+                    "additionalFramesBeforeSecondarySwap": 3
+                }
+            ],
+            "skin": "Selection",
+            "animationId": "Static",
+            "loop": false,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true
+        }
+    }
+]

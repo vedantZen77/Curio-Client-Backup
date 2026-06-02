@@ -1,0 +1,202 @@
+Initial_PickItems.png
+size: 77, 1650
+format: png
+filter: Linear, Linear
+repeat: none
+Empty
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+BlueGlow_10
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Coin_Rotation_00
+  rotate: false
+  xy: 4, 1
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_01
+  rotate: false
+  xy: 1, 67
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_02
+  rotate: false
+  xy: 1, 133
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_03
+  rotate: false
+  xy: 1, 199
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_04
+  rotate: false
+  xy: 1, 265
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_05
+  rotate: false
+  xy: 1, 331
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_06
+  rotate: false
+  xy: 1, 397
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_07
+  rotate: false
+  xy: 1, 463
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_08
+  rotate: false
+  xy: 1, 529
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_09
+  rotate: false
+  xy: 1, 595
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_10
+  rotate: false
+  xy: 1, 661
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_11
+  rotate: false
+  xy: 1, 727
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_12
+  rotate: false
+  xy: 1, 793
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_13
+  rotate: false
+  xy: 1, 859
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Coin_Rotation_14
+  rotate: false
+  xy: 1, 925
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+CoinIdle00
+  rotate: false
+  xy: 1, 991
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+CoinIdle01
+  rotate: false
+  xy: 1, 1057
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+CoinIdle02
+  rotate: false
+  xy: 1, 1123
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Gold_Frame_Pip
+  rotate: false
+  xy: 1, 1189
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+Ring
+  rotate: false
+  xy: 1, 1189
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+GoldFrame_Mega_Pip
+  rotate: false
+  xy: 1, 1266
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+Ring2
+  rotate: false
+  xy: 1, 1266
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+Major
+  rotate: false
+  xy: 1, 1343
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+Mega
+  rotate: false
+  xy: 1, 1420
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+Mini
+  rotate: false
+  xy: 1, 1497
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+Minor
+  rotate: false
+  xy: 1, 1574
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+

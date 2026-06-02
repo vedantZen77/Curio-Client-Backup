@@ -1,0 +1,20 @@
+[
+    {
+        "name": "modalComponent",
+        "type": "sprite",
+        "description": "welcome screen modal - Free Spins GOLD Unlimited Win Multipliers",
+        "definition": {
+            "assetName": "Modal.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "scale":{
+                    "x": 0.5,
+                    "y": 0.5
+                }
+            }
+        }
+    }
+]

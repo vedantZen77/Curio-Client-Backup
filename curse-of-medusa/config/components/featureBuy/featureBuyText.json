@@ -1,0 +1,1616 @@
+[
+    {
+        // Feature Buy selection screen intstructions text
+        "name": "featureBuySelectionInstructionsTxt",
+        "type": "systemText",
+        "definition": {
+            "text": "BonusBuy_MenuInstructions",
+            "hAlign": "center",
+            "style": {
+                "align": "center",
+                "fill": "white",
+                "fontFamily": "Helvetica",
+                "fontSize": 26,
+                "fontWeight": "bolder",
+                "letterSpacing": 0,
+                "wordWrap": false,
+                "wordWrapWidth": 1070
+            },
+            "clientAreaWidth": 650,
+            "clientAreaHeight": 45,
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": -190
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    // Buy Text vvv
+    {
+        "name": "featureBuy_BuyTxt_Template",
+        "type": "systemText",
+        "definition": {
+            "text": "FeatureBuy_BuyOption",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "wordWrap": false,
+                "fill": "white",
+                "fontFamily": "Helvetica",
+                "fontSize": 40,
+                "fontWeight": "bolder",
+                "lineJoin": "round",
+                "miterLimit": 2,
+                "padding": 29,
+                "stroke": "#006800",
+                "strokeThickness": 3,
+                "trim": true
+            },
+            "clientAreaWidth": 110,
+            "clientAreaHeight": 27,
+            "transform": {
+                "position": {
+                    "y": 172
+                },
+                "scale": {
+                    "x": 0.8,
+                    "y": 0.8
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "selection0_BuyTxt",
+        "template": "featureBuy_BuyTxt_Template",
+        "definition": {
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "changeFeatureBuy_Selection0_Price_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "selection1_BuyTxt",
+        "template": "featureBuy_BuyTxt_Template",
+        "definition": {
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "changeFeatureBuy_Selection1_Price_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "selection2_BuyTxt",
+        "template": "featureBuy_BuyTxt_Template",
+        "definition": {
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "changeFeatureBuy_Selection2_Price_Visibility"
+            ]
+        }
+    },
+    // Buy Text ^^^
+    // --------
+    // Confirmation OK Text vvv
+    {
+        "name": "featureBuyConfirmation_OKTxt",
+        "template": "featureBuy_BuyTxt_Template",
+        "definition": {
+            "text": "Free_Games_Press_accept"
+        }
+    },
+    // Confirmation OK Text ^^^
+    // --------
+    // Prices vvv
+    {
+        "name": "featureBuyPriceText_Template",
+        "type": "bitmapText",
+        "definition": {
+            "text": "",
+            "font": "70px Fnt_Win",
+            "wordWrap": false,
+            "hAlign": "center",
+            "vAlign": "middle",
+            "clientAreaWidth": 180, //114
+            "clientAreaHeight": 100,
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 40
+                },
+                "scale": {
+                    "x": 2.5,
+                    "y": 4
+                }
+            }
+        }
+    },
+    {
+        "name": "featureBuyPriceText_Outer_Template",
+        "type": "bitmapText",
+        "definition": {
+            "text": "",
+            "font": "70px Fnt_Win",
+            "wordWrap": false,
+            "hAlign": "center",
+            "vAlign": "middle",
+            "clientAreaWidth":180,
+            "clientAreaHeight": 90,
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 40
+                }
+            }
+        }
+    },
+    {
+        "name": "selection0_Price",
+        "template": "featureBuyPriceText_Template",
+        "definition": {
+            "text": "",
+            "behaviors": [
+                "featureBuy_Selection0_TextSetter",
+                "changeFeatureBuy_Selection0_Price_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "selection_Outer_Price",
+        "template": "featureBuyPriceText_Outer_Template",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": -13.5,
+                            "y": 45.5
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": -14.5,
+                                "y": 48
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": -18,
+                                "y": 60
+                            }
+                        }
+                    }
+                }
+            },
+            "text": "",
+            "behaviors": [
+                "featureBuy_Selection2_TextSetter",
+                "changeFeatureBuy_Selection2_Price_Visibility",
+                "dynamicPriceScaler_Outer"
+            ]
+        }
+    },
+    {
+        "name": "selection1_Price",
+        "template": "featureBuyPriceText_Template",
+        "definition": {
+            "text": "",
+            "behaviors": [
+                "featureBuy_Selection1_TextSetter",
+                "changeFeatureBuy_Selection1_Price_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "selection2_Price",
+        "template": "featureBuyPriceText_Template",
+        "definition": {
+            "text": "",
+            "behaviors": [
+                "featureBuy_Selection2_TextSetter",
+                "changeFeatureBuy_Selection2_Price_Visibility"
+            ]
+        }
+    },
+    // Prices ^^^
+    // --------
+    // Cancel vvv
+    {
+        "name": "featureBuySelectionCancelTxt",
+        "type": "systemText",
+        "definition": {
+            "text": "FeatureBuy_CancelOption",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "wordWrap": false,
+                "fill": "white",
+                "fontFamily": "Helvetica",
+                "fontSize": 24,
+                "fontWeight": "bolder",
+                "lineJoin": "round",
+                "miterLimit": 2,
+                "padding": 29,
+                "stroke": "#660000",
+                "strokeThickness": 3,
+                "trim": true
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "deviceOverrides": {
+                "desktop:en": {
+                    "clientAreaWidth": 100,
+                    "clientAreaHeight": 20
+                },
+                "desktop:id": {
+                    "clientAreaWidth": 120,
+                    "clientAreaHeight": 22
+                },
+                "desktop:ja": {
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 23
+                },
+                "desktop:ko": {
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 23
+                },
+                "desktop:th": {
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 23
+                },
+                "desktop:pt-br": {
+                    "clientAreaWidth": 110,
+                    "clientAreaHeight": 22
+                },
+                "desktop:ru": {
+                    "clientAreaWidth": 100,
+                    "clientAreaHeight": 20
+                },
+                "desktop:tr": {
+                    "clientAreaWidth": 120,
+                    "clientAreaHeight": 24
+                },
+                "desktop:vi": {
+                    "clientAreaWidth": 120,
+                    "clientAreaHeight": 24
+                },
+                "desktop:zh-cn": {
+                    "clientAreaWidth": 115,
+                    "clientAreaHeight": 23
+                },
+                "mobile:en": {
+                    "landscape": {
+                        "clientAreaWidth": 100,
+                        "clientAreaHeight": 20
+                    },
+                    "portrait": {
+                        "clientAreaWidth": 100,
+                        "clientAreaHeight": 20
+                    }
+                },
+                "mobile:ja": {
+                    "landscape": {
+                        "clientAreaWidth": 120,
+                        "clientAreaHeight": 22
+                    }
+                },
+                "mobile:pt-br": {
+                    "landscape": {
+                        "clientAreaWidth": 110,
+                        "clientAreaHeight": 22
+                    },
+                    "portrait": {
+                        "clientAreaWidth": 110,
+                        "clientAreaHeight": 22
+                    }
+                },
+                "mobile:ru": {
+                    "landscape": {
+                        "clientAreaWidth": 100,
+                        "clientAreaHeight": 20
+                    },
+                    "portrait": {
+                        "clientAreaWidth": 100,
+                        "clientAreaHeight": 20
+                    }
+                },
+                "mobile:tr": {
+                    "landscape": {
+                        "clientAreaWidth": 120,
+                        "clientAreaHeight": 24
+                    },
+                    "portrait": {
+                        "clientAreaWidth": 120,
+                        "clientAreaHeight": 24
+                    }
+                },
+                "mobile:vi": {
+                    "landscape": {
+                        "clientAreaWidth": 120,
+                        "clientAreaHeight": 24
+                    },
+                    "portrait": {
+                        "clientAreaWidth": 120,
+                        "clientAreaHeight": 24
+                    }
+                },
+                "mobile:zh-cn": {
+                    "landscape": {
+                        "clientAreaWidth": 115,
+                        "clientAreaHeight": 23
+                    },
+                    "portrait": {
+                        "clientAreaWidth": 115,
+                        "clientAreaHeight": 23
+                    }
+                }
+            }
+        }
+    },
+    // Cancel ^^^
+    // --------
+    // Confirmation Instructions Text vvv
+    {
+        "name": "featureBuyConfirmationInstructionsTxt",
+        "type": "systemText",
+        "definition": {
+            "text": "FeatureBuy_Confirm",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "align": "center",
+                "fill": "white",
+                "fontFamily": "Helvetica",
+                "fontSize": 26,
+                "fontWeight": "bolder",
+                "letterSpacing": 0,
+                "wordWrap": true,
+                "wordWrapWidth": 1070
+            },
+            "clientAreaWidth": 650,
+            "clientAreaHeight": 45,
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": -170
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    // Confirmation Instructions Text ^^^
+    // --------
+    // Disabled Text vvv
+    {
+        "name": "featureBuy_DisableTxt_Template",
+        "type": "systemText",
+        "definition": {
+            "text": "FeatureBuy_DisableText",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "fill": "#ffffff",
+            "alpha": 0,
+            "style": {
+                "dropShadow": true,
+                "dropShadowAlpha": 0.5,
+                "dropShadowBlur": 5,
+                "dropShadowDistance": 0,
+                "align": "center",
+                "fill": "white",
+                "fontFamily": "Helvetica",
+                "fontSize": 36,
+                "fontWeight": "bolder",
+                "lineJoin": "round",
+                "miterLimit": 3,
+                "wordWrap": true,
+                "wordWrapWidth": 170
+            },
+            "clientAreaWidth": 130,
+            "clientAreaHeight": 90,
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 58
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "selection_Outer_DisableTxt",
+        "template": "featureBuy_DisableTxt_Template",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 17
+                        },
+                        "scale": {
+                            "x": 0.68,
+                            "y": 0.73
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": 24
+                            },
+                            "scale": {
+                                "x": 0.73,
+                                "y": 0.73
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": -3,
+                                "y": 19
+                            },
+                            "scale": {
+                                "x": 0.73,
+                                "y": 0.73
+                            }
+                        }
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 140, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 26.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 90, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 450, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 20
+                        }
+                    }
+                },
+                "desktop:id": {
+                    "style": {
+                        "fontSize": 40, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 170, // Reduce width to force two lines
+                        "breakWords": false
+                    },
+                    "clientAreaWidth": 196,
+                    "clientAreaHeight": 100, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 19
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "fontSize": 45, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 170, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        // "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 220, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 20
+                        }
+                    }
+                },
+                "desktop:th": {
+                    "style": {
+                        "fontSize": 150, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 26.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 20
+                        }
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 240,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 22.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 20
+                        }
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 84,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 22.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 20
+                        }
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "fontSize": 120, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 22.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontSize": 72, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 20
+                        }
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        "fontSize": 170, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 22.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 20
+                        }
+                    }
+                },
+                "desktop:vi": {
+                    "style": {
+                        "fontSize": 125, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 22.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:vi": {
+                    "style": {
+                        "fontSize": 80, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 20
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "featureBuy_Selection2_DisableText_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "selection0_DisableTxt",
+        "template": "featureBuy_DisableTxt_Template",
+        "definition": {
+            "deviceOverrides": {
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 40
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+ "desktop:id": {
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "y": 60
+                        }
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "fontSize": 50, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 210
+                },
+                "desktop:th": {
+                    "style": {
+                        "fontSize": 150, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 38
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 240,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": -1.5,
+                            "y": 37.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 35
+                        }
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 84,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": -1.5,
+                            "y": 37.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 35
+                        }
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        "fontSize": 170, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 38
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "fontSize": 120, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 43
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontSize": 72, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 44
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "featureBuy_Selection0_DisableText_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "selection1_DisableTxt",
+        "template": "featureBuy_DisableTxt_Template",
+        "definition": {
+            "deviceOverrides": {
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 40
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+ "desktop:id": {
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "y": 60
+                        }
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "fontSize": 50, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 210
+                },
+                "desktop:th": {
+                    "style": {
+                        "fontSize": 150, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 38
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 240,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": -1.5,
+                            "y": 37.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 35
+                        }
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 84,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": -1.5,
+                            "y": 37.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 35
+                        }
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "fontSize": 120, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 43
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontSize": 72, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        "fontSize": 170, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 38
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "featureBuy_Selection1_DisableText_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "selection2_DisableTxt",
+        "template": "featureBuy_DisableTxt_Template",
+        "definition": {
+            "deviceOverrides": {
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 40
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+ "desktop:id": {
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "y": 60
+                        }
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "fontSize": 50, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 210
+                },
+                "desktop:th": {
+                    "style": {
+                        "fontSize": 150, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 38
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 240,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": -1.5,
+                            "y": 37.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 35
+                        }
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 84,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": -1.5,
+                            "y": 37.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 35
+                        }
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "fontSize": 120, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 43
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontSize": 72, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        "fontSize": 170, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 38
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "featureBuy_Selection2_DisableText_Visibility"
+            ]
+        }
+    }
+]

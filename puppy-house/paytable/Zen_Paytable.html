@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/zen_paytable.css">
+  <link rel="stylesheet" href="css/zen_paytable_game.css">
+</head>
+
+<body>
+  <!-- HTML_START -->
+  <div class="zenPaytable">
+
+    <div class="scrollContainer">
+      <div class="innerContainer">
+
+        <div id="paddingTop" style="padding-top:{{Padding_Top}}px"></div>
+
+        <!-- ====================== TITLE ====================== -->
+        <div class="container">
+          <h1 id="Paytable_Title">{{Paytable_Title}}</h1>
+        </div>
+        <hr class="hrMargin">
+
+        <!-- ====================== WAYS TO WIN ====================== -->
+        <div class="container">
+          <h2 class="sectionTitle">{{Paytable_Ways_Title}}</h2>
+          <!-- <img draggable="false" src="images/Ways.jpg"> -->
+          <img draggable="false" src="images/Ways.png">
+          <p>{{Ways_0}}</p>
+          <p>{{Ways_1}}</p>
+          <p>{{Ways_2}}</p>
+        </div>
+        <hr>
+
+        <!-- ====================== TUMBLE FEATURE ====================== -->
+        <div class="container">
+          <h2 class="sectionTitle">{{Paytable_Cascading_Title}}</h2>
+          <!-- <img draggable="false" src="images/Tumble.jpg"> -->
+          <p>{{Tumble_0}}</p>
+          <p>{{Tumble_1}}</p>
+          <p>{{Tumble_2}}</p>
+          <p>{{Tumble_3}}</p>
+          <p>{{Tumble_4}}</p>
+        </div>
+        <hr>
+
+        <!-- ====================== WILD ====================== -->
+        <div class="container">
+          <h2 class="sectionTitle">{{Paytable_Wild_Title}}</h2>
+          <img draggable="false" src="images/Wild.png">
+          <p>{{Game_Rules_Wild_0}}</p>
+          <p>{{Game_Rules_Wild_1}}</p>
+        </div>
+        <hr>
+
+        <!-- ====================== WILD MULTIPLIER ====================== -->
+        <div class="container">
+          <h2 class="sectionTitle">{{Paytable_Wild_Multiplier_Title}}</h2>
+          <!-- <img draggable="false" src="images/WildMultiplier.jpg"> -->
+          <p>{{Wild_Multiplier_0}}</p>
+          <p>{{Wild_Multiplier_1}}</p>
+        </div>
+        <hr>
+
+        <!-- ====================== FREE SPINS ====================== -->
+        <div class="container">
+          <h2 class="sectionTitle">{{Paytable_Free_Spins_Title}}</h2>
+          <img draggable="false" src="images/Scatter1.png" class="scatterGoldImage">
+          <img draggable="false" src="images/Scatter2.png" class="scatterGoldImage">
+          <h4 class="scatterLabel">{{Paytable_Scatter_Title}}</h4>
+
+          <p>{{Scatter_Pay_0}}</p>
+          <p>{{Scatter_Pay_1}}</p>
+          <p>{{Scatter_Pay_2}}</p>
+          <p>{{Scatter_Pay_3}}</p>
+          <p>{{Scatter_0}}</p>
+          <p>{{Scatter_1}}</p>
+          <p>{{Scatter_2}}</p>
+
+          <p>{{Free_Spins_0}}</p>
+          <p>{{Free_Spins_1}}</p>
+          <p>{{Free_Spins_2}}</p>
+
+          <!-- Free Spins Choice Options (2 columns) -->
+          <div class="flex freeSpinsOptions" style="margin:40px 0; align-items: flex-start;">
+            <div class="w50" style="display: flex; flex-direction: column; align-items: center; vertical-align: top;">
+              <div class="freeSpinOption" style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%;"><img draggable="false" class="optionImg" src="images/fs1.png" style="display: block; margin: 0 auto;"><p style="margin: 0; padding-top: 5px;">{{Free_Spins_Option_1}}</p></div>
+              <div class="freeSpinOption" style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%;"><img draggable="false" class="optionImg" src="images/fs2.png" style="display: block; margin: 0 auto;"><p style="margin: 0; padding-top: 5px;">{{Free_Spins_Option_2}}</p></div>
+              <div class="freeSpinOption" style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%;"><img draggable="false" class="optionImg" src="images/fs3.png" style="display: block; margin: 0 auto;"><p style="margin: 0; padding-top: 5px;">{{Free_Spins_Option_3}}</p></div>
+              <div class="freeSpinOption" style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%;"><img draggable="false" class="optionImg" src="images/fs4.png" style="display: block; margin: 0 auto;"><p style="margin: 0; padding-top: 5px;">{{Free_Spins_Option_4}}</p></div>
+            </div>
+            <div class="w50" style="display: flex; flex-direction: column; align-items: center; vertical-align: top;">
+              <div class="freeSpinOption" style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%;"><img draggable="false" class="optionImg" src="images/fs5.png" style="display: block; margin: 0 auto;"><p style="margin: 0; padding-top: 5px;">{{Free_Spins_Option_5}}</p></div>
+              <div class="freeSpinOption" style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%;"><img draggable="false" class="optionImg" src="images/fs6.png" style="display: block; margin: 0 auto;"><p style="margin: 0; padding-top: 5px;">{{Free_Spins_Option_6}}</p></div>
+              <div class="freeSpinOption" style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%;"><img draggable="false" class="optionImg" src="images/fs7.png" style="display: block; margin: 0 auto;"><p style="margin: 0; padding-top: 5px;">{{Free_Spins_Option_7}}</p></div>
+              <div class="freeSpinOption" style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%;"><img draggable="false" class="optionImg" src="images/fs8.png" style="display: block; margin: 0 auto;"><p style="margin: 0; padding-top: 5px;">{{Free_Spins_Option_8}}</p></div>
+            </div>
+          </div>
+
+          <p>{{Free_Spins_3}}</p>
+          <p>{{Free_Spins_Super_0}}</p>
+          <p>{{Free_Spins_Super_1}}</p>
+        </div>
+        <hr>
+
+        <!-- ====================== LEVEL UP COIN & MAX FREE SPINS ====================== -->
+        <div class="container">
+          <h2 class="sectionTitle">{{Paytable_Level_Up_Title}}</h2>
+          <img draggable="false" src="images/LevelUpCoin.png">
+          <p>{{Level_Up_0}}</p>
+          <p>{{Level_Up_1}}</p>
+          <p>{{Level_Up_2}}</p>
+          <p>{{Level_Up_3}}</p>
+
+          <h2 style="margin-top:50px;">MAX FREE SPINS</h2>
+          <p>{{Free_Spins_Max_0}}</p>
+          <p>{{Free_Spins_Max_1}}</p>
+          <p>{{Free_Spins_Max_2}}</p>
+        </div>
+        <hr>
+
+       <!-- ====================== SYMBOL PAYTABLE – 11 SYMBOLS (5 High + 6 Low) ====================== -->
+<div class="container">
+  <h2 class="sectionTitle">{{Paytable_Symbols_Title}}</h2>
+
+  <!-- TOP PAYING SYMBOL – Full width -->
+  <div class="flex" style="justify-content:center; margin:30px 0;">
+    <div class="symbolContainer" style="width:100%; max-width:650px;">
+      <div class="symbolImage">
+        <img draggable="false" class="fillSpace" src="images/High1.png">
+      </div>
+      <div class="symbolValues">
+        <p>6&nbsp;&#8194;&#8201;{{High1.6}}</p>
+        <p>5&nbsp;&#8194;&#8201;{{High1.5}}</p>
+        <p>4&nbsp;&#8194;&#8201;{{High1.4}}</p>
+        <p>3&nbsp;&#8194;&#8201;{{High1.3}}</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- REMAINING 10 SYMBOLS – Responsive grid -->
+  <div class="flex bottomTable" style="flex-wrap:wrap; justify-content:center; gap:25px 15px; margin-top:20px;">
+
+    <!-- ROW 1: High2 + High3 -->
+    <div class="symbolContainer" style="flex:1 1 280px; max-width:380px;">
+      <div class="symbolImage"><img draggable="false" class="fillSpace" src="images/High2.png"></div>
+      <div class="symbolValues">
+        <p>6&nbsp;&#8194;&#8201;{{High2.6}}</p>
+        <p>5&nbsp;&#8194;&#8201;{{High2.5}}</p>
+        <p>4&nbsp;&#8194;&#8201;{{High2.4}}</p>
+        <p>3&nbsp;&#8194;&#8201;{{High2.3}}</p>
+      </div>
+    </div>
+
+    <div class="symbolContainer" style="flex:1 1 280px; max-width:380px;">
+      <div class="symbolImage"><img draggable="false" class="fillSpace" src="images/High3.png"></div>
+      <div class="symbolValues">
+        <p>6&nbsp;&#8194;&#8201;{{High3.6}}</p>
+        <p>5&nbsp;&#8194;&#8201;{{High3.5}}</p>
+        <p>4&nbsp;&#8194;&#8201;{{High3.4}}</p>
+        <p>3&nbsp;&#8194;&#8201;{{High3.3}}</p>
+      </div>
+    </div>
+
+    <!-- ROW 2: High4 + High5 + Low1 -->
+    <div class="symbolContainer" style="flex:1 1 240px; max-width:340px;">
+      <div class="symbolImage"><img draggable="false" class="fillSpace" src="images/High4.png"></div>
+      <div class="symbolValues">
+        <p>6&nbsp;&#8194;&#8201;{{High4.6}}</p>
+        <p>5&nbsp;&#8194;&#8201;{{High4.5}}</p>
+        <p>4&nbsp;&#8194;&#8201;{{High4.4}}</p>
+        <p>3&nbsp;&#8194;&#8201;{{High4.3}}</p>
+      </div>
+    </div>
+
+    <div class="symbolContainer" style="flex:1 1 240px; max-width:340px;">
+      <div class="symbolImage"><img draggable="false" class="fillSpace" src="images/High5.png"></div>
+      <div class="symbolValues">
+        <p>6&nbsp;&#8194;&#8201;{{High5.6}}</p>
+        <p>5&nbsp;&#8194;&#8201;{{High5.5}}</p>
+        <p>4&nbsp;&#8194;&#8201;{{High5.4}}</p>
+        <p>3&nbsp;&#8194;&#8201;{{High5.3}}</p>
+      </div>
+    </div>
+
+    <div class="symbolContainer" style="flex:1 1 240px; max-width:340px;">
+      <div class="symbolImage"><img draggable="false" class="fillSpace" src="images/Low1.png"></div>
+      <div class="symbolValues">
+        <p>6&nbsp;&#8194;&#8201;{{Low1.6}}</p>
+        <p>5&nbsp;&#8194;&#8201;{{Low1.5}}</p>
+        <p>4&nbsp;&#8194;&#8201;{{Low1.4}}</p>
+        <p>3&nbsp;&#8194;&#8201;{{Low1.3}}</p>
+      </div>
+    </div>
+
+    <!-- ROW 3: Low2 + Low3 + Low4 -->
+    <div class="symbolContainer" style="flex:1 1 240px; max-width:340px;">
+      <div class="symbolImage"><img draggable="false" class="fillSpace" src="images/Low2.png"></div>
+      <div class="symbolValues">
+        <p>6&nbsp;&#8194;&#8201;{{Low2.6}}</p>
+        <p>5&nbsp;&#8194;&#8201;{{Low2.5}}</p>
+        <p>4&nbsp;&#8194;&#8201;{{Low2.4}}</p>
+        <p>3&nbsp;&#8194;&#8201;{{Low2.3}}</p>
+      </div>
+    </div>
+
+    <div class="symbolContainer" style="flex:1 1 240px; max-width:340px;">
+      <div class="symbolImage"><img draggable="false" class="fillSpace" src="images/Low3.png"></div>
+      <div class="symbolValues">
+        <p>6&nbsp;&#8194;&#8201;{{Low3.6}}</p>
+        <p>5&nbsp;&#8194;&#8201;{{Low3.5}}</p>
+        <p>4&nbsp;&#8194;&#8201;{{Low3.4}}</p>
+        <p>3&nbsp;&#8194;&#8201;{{Low3.3}}</p>
+      </div>
+    </div>
+
+    <div class="symbolContainer" style="flex:1 1 240px; max-width:340px;">
+      <div class="symbolImage"><img draggable="false" class="fillSpace" src="images/Low4.png"></div>
+      <div class="symbolValues">
+        <p>6&nbsp;&#8194;&#8201;{{Low4.6}}</p>
+        <p>5&nbsp;&#8194;&#8201;{{Low4.5}}</p>
+        <p>4&nbsp;&#8194;&#8201;{{Low4.4}}</p>
+        <p>3&nbsp;&#8194;&#8201;{{Low4.3}}</p>
+      </div>
+    </div>
+
+    <!-- ROW 4: Low5 + Low6 -->
+    <div class="symbolContainer" style="flex:1 1 280px; max-width:380px;">
+      <div class="symbolImage"><img draggable="false" class="fillSpace" src="images/Low5.png"></div>
+      <div class="symbolValues">
+        <p>6&nbsp;&#8194;&#8201;{{Low5.6}}</p>
+        <p>5&nbsp;&#8194;&#8201;{{Low5.5}}</p>
+        <p>4&nbsp;&#8194;&#8201;{{Low5.4}}</p>
+        <p>3&nbsp;&#8194;&#8201;{{Low5.3}}</p>
+      </div>
+    </div>
+
+    <div class="symbolContainer" style="flex:1 1 280px; max-width:380px;">
+      <div class="symbolImage"><img draggable="false" class="fillSpace" src="images/Low6.png"></div>
+      <div class="symbolValues">
+        <p>6&nbsp;&#8194;&#8201;{{Low6.6}}</p>
+        <p>5&nbsp;&#8194;&#8201;{{Low6.5}}</p>
+        <p>4&nbsp;&#8194;&#8201;{{Low6.4}}</p>
+        <p>3&nbsp;&#8194;&#8201;{{Low6.3}}</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+<hr>
+
+        
+
+        <!-- ====================== MAX WIN ====================== -->
+        <div class="container">
+          <h2 class="sectionTitle">{{Paytable_Max_Win_Title}}</h2>
+          <!-- <img draggable="false" src="images/MaxWin.jpg"> -->
+          <p>{{Max_Win_0}}</p>
+          <p>{{Max_Win_1}}</p>
+        </div>
+        <hr>
+
+        <!-- ====================== ANTE BET ====================== -->
+        <div class="container">
+          <h2 class="sectionTitle">{{Paytable_Ante_Bet_Title}}</h2>
+          <!-- <img draggable="false" src="images/AnteBet.jpg"> -->
+          <p>{{Ante_Bet_0}}</p>
+          <!-- <p>{{Ante_Bet_1}}</p> -->
+          <!-- <p>{{Ante_Bet_2}}</p> -->
+        </div>
+        <hr>
+
+        <!-- ====================== BUY FEATURE ====================== -->
+        <!-- <div class="container">
+          <h2 class="sectionTitle">{{Paytable_Buy_Feature_Title}}</h2>
+
+          <p>{{Buy_0}}</p>
+          <p>{{Buy_1}}</p>
+          <p>{{Buy_2}}</p>
+          <p>{{Buy_3}}</p>
+        </div>
+        <hr> -->
+
+        <!-- ====================== RTP & VOLATILITY ======================
+        <div class="container">
+          <h2 class="sectionTitle">{{Paytable_RTP_Title}}</h2>
+          <p>{{RTP_0}}</p>
+          <p>{{RTP_1}}</p>
+          <p>{{RTP_2}}</p>
+          <p>{{RTP_3}}</p>
+          <p>{{RTP_4}}</p>
+          <p>{{RTP_5}}</p>
+          <p>{{RTP_6}}</p>
+          <p style="margin-top:30px;">{{Paytable_Bet_Range}}</p>
+        </div>
+        <hr> -->
+
+        <!-- ====================== FINAL LINES ====================== -->
+        <!-- <div class="container">
+          <p>{{Paytable_Malfunction}}</p>
+        </div> -->
+
+        <!-- RESPONSIBLE_GAMING -->
+        <!-- <div class="paytableResponsibleGaming">
+          <a draggable="false" href="#">{{Paytable_Responsible_Gaming}}</a>
+        </div> -->
+        <!-- /RESPONSIBLE_GAMING -->
+
+        <div id="paddingBottom" style="padding-bottom: {{Padding_Bottom}}px"></div>
+      </div>
+    </div>
+
+    <!-- Back Button -->
+    <div class="paytableBackButton" id="Paytable_Back_Button" style="margin-top:{{Padding_Top}}px">
+      <div class="backArrow"></div>
+    </div>
+
+  </div>
+  <!-- HTML_END -->
+
+  <script>
+    (function () {
+      if (window.__zenPaytableEscHandlerInstalled) return;
+      window.__zenPaytableEscHandlerInstalled = true;
+      var escHandler = function (e) {
+        if (e.key === "Escape" || e.key === "Esc" || e.keyCode === 27) {
+          e.preventDefault();
+          var btn = document.getElementById("Paytable_Back_Button");
+          if (btn) btn.click();
+        }
+      };
+      document.addEventListener("keydown", escHandler);
+      window.__zenPaytableRemoveEscHandler = function () {
+        document.removeEventListener("keydown", escHandler);
+        window.__zenPaytableEscHandlerInstalled = false;
+      };
+    })();
+  </script>
+</body>
+</html>

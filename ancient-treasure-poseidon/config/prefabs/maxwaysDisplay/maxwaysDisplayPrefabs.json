@@ -1,0 +1,25 @@
+[
+  {
+    "name": "maxwaysDisplayExternalContainer",
+    "definition": {
+      "transform": {
+        "position": {
+          "y": -379
+        }
+      },
+      "children": [
+        {
+          "prefab": "maxwaysDisplayContainer",
+          "description": "Mega ways Display"
+        }
+      ]
+    }
+  },
+  {
+    // Maxways Version
+    "name": "maxwaysDisplayContainer",
+    "definition": {
+      "components": ["maxwaysDisplayTitle", "maxwaysDisplayValue"]
+    }
+  }
+]

@@ -1,0 +1,136 @@
+[
+    {
+        "name": "consoleSpinButtonTarget1_Portrait",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.25,
+            "y": 0.805
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget2_Portrait",
+        "override": "merge",
+        "normalizedPosition": {
+            "y": 0.805
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget3_Portrait",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.75,
+            "y": 0.805
+        }
+    },
+    {
+        "name": "Bet_Container_LabelFill_On_Hover",
+        "override": "merge",
+        "states": [
+            {
+                "messages": [
+                    "DISABLE_CONSOLE_CONTROLS",
+                    "UIControl:onOut:Console_Bet"
+                ],
+                "properties": {
+                    "fill": "#cfcfcf"
+                }
+            },
+            {
+                "messages": [
+                    "UIControl:onOver:Console_Bet"
+                ],
+                "properties": {
+                    "fill": "#ffffff"
+                }
+            }
+        ]
+    },
+    {
+        "name": "handlePosition5LeftSpinButton",
+        "type": "changePropertiesOnMessage",
+        "description": "",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "OrientationChanged:landscape",
+                        "LandscapeSpinButtonPositionChanged"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "System.SpinPositionLandscape": [
+                                4
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "transform": {
+                            "scale": {
+                                "x": 0.9,
+                                "y": 1
+                            },
+                            "position": {
+                                "x": 112
+                            }
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "OrientationChanged:landscape",
+                        "LandscapeSpinButtonPositionChanged"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "System.SpinPositionLandscape": [
+                                9
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "transform": {
+                            "scale": {
+                                "x": 0.85,
+                                "y": 1
+                            },
+                            "position": {
+                                "x": 0
+                            }
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "OrientationChanged:landscape",
+                        "LandscapeSpinButtonPositionChanged"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "System.SpinPositionLandscape": [
+                                0,
+                                1,
+                                2,
+                                3,
+                                5,
+                                6,
+                                7,
+                                8
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "transform": {
+                            "scale": {
+                                "x": 1,
+                                "y": 1
+                            },
+                            "position": {
+                                "x": 0
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    }
+]

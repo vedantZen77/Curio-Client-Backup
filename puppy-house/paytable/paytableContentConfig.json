@@ -1,0 +1,52 @@
+﻿{
+  "languages": [
+    "bg",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "en",
+    "en-us",
+    "en_ss",
+    "es",
+    "es-ar",
+    "fi",
+    "fr",
+    "hi",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "nl",
+    "no",
+    "pl",
+    "pt-br",
+    "pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sv",
+    "th",
+    "tr",
+    "vi",
+    "zh-cn"
+  ],
+  "sourceHtmlFile": "Zen_Paytable.html",
+  "cssFiles": [
+    "css/zen_paytable.css",
+    "css/local/{{LANGUAGE}}/zen_paytable_game.css"
+  ],
+  "baseStringFile": "config/{{LANGUAGE}}/Paytable_Strings_Config.json",
+  "paths": [
+    "images"
+  ],
+  "outputFilenames": {
+    "html": "zenPaytable.{{LANGUAGE}}.html",
+    "css": "zenPaytable.{{LANGUAGE}}.css"
+  }
+}

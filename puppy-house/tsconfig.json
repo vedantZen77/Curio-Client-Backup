@@ -1,0 +1,46 @@
+{
+  "compilerOptions": {
+    "target": "es5",
+    "module": "amd",
+    "allowJs": true,
+    "checkJs": false,
+    "outFile": "./dist/lib/lions.js",
+    "outDir": "./dist/",
+    "rootDir": "./src/",
+    "noEmitOnError": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noImplicitAny": false,
+    "strictNullChecks": false,
+    "strictFunctionTypes": true,
+    "strictPropertyInitialization": false,
+    "noImplicitThis": true,
+    "alwaysStrict": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": []
+  },
+  /* Excluded Files */
+  "exclude": ["./dist/*.*"],
+  "include": [
+    "src/Zen/**/*.ts",
+    "src/Zen.Adapters.Pixi/**/*.ts",
+    "src/Zen.CasinoSystemAdapter.TitanClient/**/*.ts",
+    "src/Zen.CasinoSystemAdapter.TitanWinHistory/**/*.ts",
+    "src/Zen.GameServiceAdapter.ASF/**/*.ts",
+    "src/Zen.GameServiceAdapter.Anvil/**/*.ts",
+    "src/Zen.Slots/**/*.ts",
+    "src/Zen.Slots.Jackpot/**/*.ts",
+    "src/Zen.Slots.SymbolMatrix/**/*.ts",
+    "src/Zen.Slots.Maxways/**/*.ts",
+    "src/Zen.Paytable.Simplified/**/*.ts",
+    "src/Zen.PickBonus/**/*.ts",
+    "src/Zen.Hotfixes/**/*.ts",
+    "src/Zen.Games.Poseidon.Source/**/*.ts",
+    "src/index.ts"
+  ]
+}

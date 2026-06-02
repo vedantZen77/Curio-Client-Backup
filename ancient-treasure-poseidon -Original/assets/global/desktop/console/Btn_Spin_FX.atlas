@@ -1,0 +1,426 @@
+Btn_Spin_FX.png
+size: 1104, 460
+format: png
+filter: Linear, Linear
+repeat: none
+Idle_Button_00
+  rotate: false
+  xy: 1, 1
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_01
+  rotate: false
+  xy: 1, 93
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_02
+  rotate: false
+  xy: 1, 185
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_03
+  rotate: false
+  xy: 1, 277
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_04
+  rotate: false
+  xy: 1, 369
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_05
+  rotate: false
+  xy: 93, 1
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_06
+  rotate: false
+  xy: 93, 93
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_07
+  rotate: false
+  xy: 93, 185
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_08
+  rotate: false
+  xy: 93, 277
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_09
+  rotate: false
+  xy: 93, 369
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_10
+  rotate: false
+  xy: 185, 1
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_11
+  rotate: false
+  xy: 185, 93
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_12
+  rotate: false
+  xy: 185, 185
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_13
+  rotate: false
+  xy: 185, 277
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_14
+  rotate: false
+  xy: 185, 369
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_15
+  rotate: false
+  xy: 277, 1
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_16
+  rotate: false
+  xy: 277, 93
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_17
+  rotate: false
+  xy: 277, 185
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_18
+  rotate: false
+  xy: 277, 277
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_19
+  rotate: false
+  xy: 277, 369
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_20
+  rotate: false
+  xy: 369, 1
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_21
+  rotate: false
+  xy: 369, 93
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_22
+  rotate: false
+  xy: 369, 185
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_23
+  rotate: false
+  xy: 369, 277
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_24
+  rotate: false
+  xy: 369, 369
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_25
+  rotate: false
+  xy: 461, 1
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_26
+  rotate: false
+  xy: 461, 93
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_27
+  rotate: false
+  xy: 461, 185
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_28
+  rotate: false
+  xy: 461, 277
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_29
+  rotate: false
+  xy: 461, 369
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_30
+  rotate: false
+  xy: 553, 1
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_31
+  rotate: false
+  xy: 553, 93
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_32
+  rotate: false
+  xy: 553, 185
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_33
+  rotate: false
+  xy: 553, 277
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_34
+  rotate: false
+  xy: 553, 369
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_35
+  rotate: false
+  xy: 645, 1
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_36
+  rotate: false
+  xy: 645, 93
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_37
+  rotate: false
+  xy: 645, 185
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_38
+  rotate: false
+  xy: 645, 277
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_39
+  rotate: false
+  xy: 645, 369
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_40
+  rotate: false
+  xy: 737, 1
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_41
+  rotate: false
+  xy: 737, 93
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_42
+  rotate: false
+  xy: 737, 185
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_43
+  rotate: false
+  xy: 737, 277
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_44
+  rotate: false
+  xy: 737, 369
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_45
+  rotate: false
+  xy: 829, 1
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_46
+  rotate: false
+  xy: 829, 93
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_47
+  rotate: false
+  xy: 829, 185
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_48
+  rotate: false
+  xy: 829, 277
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_49
+  rotate: false
+  xy: 829, 369
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_50
+  rotate: false
+  xy: 921, 1
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_51
+  rotate: false
+  xy: 921, 93
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_52
+  rotate: false
+  xy: 921, 185
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_53
+  rotate: false
+  xy: 921, 277
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_54
+  rotate: false
+  xy: 921, 369
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_55
+  rotate: false
+  xy: 1013, 1
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_56
+  rotate: false
+  xy: 1013, 93
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_57
+  rotate: false
+  xy: 1013, 185
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_58
+  rotate: false
+  xy: 1013, 277
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+Idle_Button_59
+  rotate: false
+  xy: 1013, 369
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
+

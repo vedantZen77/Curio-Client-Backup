@@ -1,0 +1,56 @@
+[
+    {
+        "name": "TutorialSpinButton_Portrait",
+        "override": "merge",
+        "targetPositions": [
+            {
+                "x": 0.25,
+                "y": 0.825
+            },
+            {
+                "x": 0.500,
+                "y": 0.825
+            },
+            {
+                "x": 0.75,
+                "y": 0.825
+            }
+        ]
+    },
+    {
+        "name": "TutorialSpinButton_Landscape",
+        "override": "merge",
+        "targetPositions": [
+            {
+                "y": 0.122
+            },
+            {
+                "y": 0.311
+            },
+            {
+                "y": 0.500
+            },
+            {
+                "y": 0.689
+            },
+            {
+                "y": 0.878
+            },
+            {
+                "y": 0.122
+            },
+            {
+                "y": 0.311
+            },
+            {
+                "y": 0.500
+            },
+            {
+                "y": 0.689
+            },
+            {
+                "y": 0.878
+            }
+        ]
+    }
+]

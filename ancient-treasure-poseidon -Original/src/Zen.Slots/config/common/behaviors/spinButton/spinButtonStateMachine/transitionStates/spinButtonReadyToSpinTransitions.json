@@ -1,0 +1,77 @@
+[
+  {
+    "name": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_SPIN_ANIMATION}",
+    "type": "buttonState",
+    "description": "Snaps directly into the ReadyToSpin visual and forwards to 'Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN' state. Set as needed in the change map of true states to call the proper animation for the transition.",
+    "definition": {
+      "stateName": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_SPIN_ANIMATION}",
+      "changeMap": {
+        "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+        "${Zen.Console.SpinButtonStates.STATE_DISABLED}": "${Zen.Console.SpinButtonStates.TRANSITION_SPIN_INTO_DISABLED_ANIMATION}"
+      },
+      "enterMessages": [
+        {
+          "postType": "postPriority",
+          "code": "spinButton_spin_idle"
+        },
+        {
+          "postType": "postPriority",
+          "code": "SPIN_BUTTON_CHANGE_STATE",
+          "parcel": {
+            "newState": "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "${Zen.Console.SpinButtonStates.TRANSITION_DISABLED_SPIN_TO_READY_TO_SPIN_ANIMATION}",
+    "type": "buttonState",
+    "description": "Plays the animation from VisuallyDisabled to ReadyToSpin and forwards to 'Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN' state. Set as needed in the change map of true states to call the proper animation for the transition.",
+    "definition": {
+      "stateName": "${Zen.Console.SpinButtonStates.TRANSITION_DISABLED_SPIN_TO_READY_TO_SPIN_ANIMATION}",
+      "changeMap": {
+        "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+        "${Zen.Console.SpinButtonStates.STATE_DISABLED}": "${Zen.Console.SpinButtonStates.TRANSITION_SPIN_INTO_DISABLED_ANIMATION}"
+      },
+      "enterMessages": [
+        {
+          "postType": "postPriority",
+          "code": "spinButton_disabledSpin_to_spin"
+        },
+        {
+          "postType": "postPriority",
+          "code": "SPIN_BUTTON_CHANGE_STATE",
+          "parcel": {
+            "newState": "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "${Zen.Console.SpinButtonStates.TRANSITION_READY_TO_STOP_TO_READY_TO_SPIN_ANIMATION}",
+    "type": "buttonState",
+    "description": "Animates from ReadyToStop to ReadyToSpin and forwards to 'Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN' state. Set as needed in the change map of true states to call the proper animation for the transition.",
+    "definition": {
+      "stateName": "${Zen.Console.SpinButtonStates.TRANSITION_READY_TO_STOP_TO_READY_TO_SPIN_ANIMATION}",
+      "changeMap": {
+        "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+        "${Zen.Console.SpinButtonStates.STATE_DISABLED}": "${Zen.Console.SpinButtonStates.TRANSITION_SPIN_INTO_DISABLED_ANIMATION}"
+      },
+      "enterMessages": [
+        {
+          "postType": "postPriority",
+          "code": "spinButton_stop_to_spin"
+        },
+        {
+          "postType": "postPriority",
+          "code": "SPIN_BUTTON_CHANGE_STATE",
+          "parcel": {
+            "newState": "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}"
+          }
+        }
+      ]
+    }
+  }
+]

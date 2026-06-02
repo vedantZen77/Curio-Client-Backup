@@ -1,0 +1,187 @@
+[
+    {
+        "name": "blackScrim100",
+        "type": "graphics",
+        "description": "-----------------------------   100% Black Scrim    -----------------------------",
+        "definition": {
+            "shapeType": "rectangle",
+            "width": 3840,
+            "height": 3840,
+            "alpha": 1,
+            "color": 0,
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": -1920,
+                    "y": -1920
+                }
+            }
+        }
+    },
+    {
+        "name": "blackScrim90",
+        "template": "blackScrim100",
+        "description": "-----------------------------   90% Black Scrim    -----------------------------",
+        "definition": {
+            "alpha": 0.9,
+            "interactive": false
+        }
+    },
+    {
+        "name": "blackScrim60",
+        "template": "blackScrim100",
+        "description": "-----------------------------   60% Black Scrim    -----------------------------",
+        "definition": {
+            "alpha": 0.6,
+            "interactive": false
+        }
+    },
+    {
+        "name": "blackScrim70",
+        "template": "blackScrim100",
+        "description": "-----------------------------   70% Black Scrim    -----------------------------",
+        "definition": {
+            "alpha": 0.7,
+            "interactive": false
+        }
+    },
+    {
+        "name": "blackScrim80",
+        "template": "blackScrim100",
+        "description": "-----------------------------   80% Black Scrim    -----------------------------",
+        "definition": {
+            "alpha": 0.8,
+            "interactive": false
+        }
+    },
+    {
+        "name": "blackScrim50",
+        "template": "blackScrim100",
+        "description": "-----------------------------   50% Black Scrim    -----------------------------",
+        "definition": {
+            "alpha": 0.5,
+            "interactive": false
+        }
+    },
+    {
+        "name": "whiteQuickStopScrim",
+        "type": "graphics",
+        "description": "-----------------------------   White scrim to flash in quick stop    -----------------------------",
+        "definition": {
+            "shapeType": "rectangle",
+            "width": 760,
+            "height": 420,
+            "alpha": 1,
+            "color": "0xFFFFFF",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": -398,
+                    "y": -211
+                }
+            },
+            "behaviors": [
+                "tweenWhiteScrimOnQuickStop"
+            ]
+        }
+    },
+    {
+        "name": "anticipationFlashScrim",
+        "template": "whiteQuickStopScrim",
+        "description": "The colored scrim to flash during anticipation.",
+        "definition": {
+            "color": "0xa6f6f7",
+            "behaviors": [
+                "tweenScrimOnAnticipation"
+            ]
+        }
+    },
+    {
+        "name": "whiteQuickStopScrimTop",
+        "type": "graphics",
+        "description": "-----------------------------   White scrim to flash in quick stop    -----------------------------",
+        "definition": {
+            "shapeType": "rectangle",
+            "width": 510,
+            "height": 120,
+            "alpha": 1,
+            "color": "0xFFFFFF",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": -270,
+                    "y": -350
+                }
+            },
+            "behaviors": [
+                "tweenWhiteScrimTopOnQuickStop"
+            ]
+        }
+    },
+    {
+        "name": "anticipationFlashScrimTop",
+        "template": "whiteQuickStopScrimTop",
+        "description": "The colored scrim on the top reel to flash during anticipation.",
+        "definition": {
+            "color": "0xfce74e",
+            "behaviors": [
+                "tweenScrimTopOnAnticipation"
+            ]
+        }
+    },
+    {
+        "name": "keyboardFocusSpinFlickerScrim",
+        "type": "graphics",
+        "description": "White scrim used to highlight the spin button via keyboard focus.",
+        "definition": {
+            "shapeType": "circle",
+            "width": 120,
+            "height": 120,
+            "radius": 60,
+            "alpha": 0,
+            "isVisible": false,
+            "color": "0xffffff",
+            "blendMode": "ADD",
+            "interactive": false,
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "behaviors": [
+                "keyboardFocusSpinScrimTween"
+            ]
+        }
+    },
+    {
+        "name": "keyboardFocusBuyFlickerScrim",
+        "type": "graphics",
+        "description": "White scrim used to highlight the feature buy button via keyboard focus.",
+        "definition": {
+            "shapeType": "roundedrectangle",
+            "width": 232,
+            "height": 457,
+            "radius": 30,
+            "alpha": 0,
+            "isVisible": false,
+            "color": "0xffffff",
+            "blendMode": "ADD",
+            "interactive": false,
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "behaviors": [
+                "keyboardFocusBuyScrimTween"
+            ]
+        }
+    }
+]

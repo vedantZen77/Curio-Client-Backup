@@ -1,0 +1,21 @@
+[
+    {
+        "name": "fitConsoleToScreen",
+        "override": "merge",
+        "consoleChildren": [
+            "Mobile_ConsoleBar_Full_Portrait",
+            "Mobile_ConsoleBar_Full_Landscape",
+            "Mobile_ConsoleBar_Left",
+            "Mobile_ConsoleBar_Right",
+            "Mobile_ConsoleBar_Center",
+            "Mobile_ConsoleBar_Full_Portrait_Feature",
+            "Mobile_ConsoleBar_Full_Landscape_Feature",
+            "Mobile_ConsoleBar_Left_Feature",
+            "Mobile_ConsoleBar_Right_Feature",
+            "Mobile_ConsoleBar_Center_Feature",
+            "Mobile_ConsoleBar_Left_Feature_Exit",
+            "Mobile_ConsoleBar_Right_Feature_Exit",
+            "Mobile_ConsoleBar_Center_Feature_Exit"
+        ]
+    }
+]

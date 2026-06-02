@@ -1,0 +1,114 @@
+[
+    {
+        "name": "Console_SummaryScreens",
+        "description": "The desktop console game object for the summary screens (back to game; tap/click anywhere).",
+        "definition": {
+            "type": "uiPanel",
+            "isVisible": false,
+            "invalidateParent": false,
+            "size": {
+                "width": 1260,
+                "height": 54
+            },
+            "transform": {
+                "position": {
+                    "x": 10,
+                    "y": 656
+                }
+            },
+            "displayComponents": [
+                "Console_Background"
+            ],
+            "children": [
+                {
+                    "name": "Console_Left",
+                    "prefab": "Desktop_Console_Flow_Container",
+                    "layout": {
+                        "horizontalOrigin": "left"
+                    },
+                    "children": [
+                        {
+                            "name": "Console_Menu_Buttons_Container",
+                            "prefab": "Console_Container",
+                            "size": {
+                                "width": 36,
+                                "height": 54
+                            },
+                            "margin": {
+                                "left": 26
+                            },
+                            "children": [
+                                {
+                                    "prefab": "Console_Menu_Show_Button"
+                                },
+                                {
+                                    "prefab": "Console_Menu_Hide_Button"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Console_Summary_Center",
+                    "type": "uiPanel",
+                    "layout": {
+                        "layoutMode": "flow",
+                        "horizontalOrigin": "center",
+                        "verticalAlignment": "middle",
+                        "verticalOrigin": "middle"
+                    },
+                    "size": {
+                        "width": 1260,
+                        "height": 54
+                    },
+                    "children": [
+                        {
+                            "prefab": "Console_BackToGame_Button",
+                            "behaviors": [
+                                "consoleButtonTransitionBehavior",
+                                "BackToGameVisibility"
+                            ]
+                        },
+                        {
+                            "prefab": "Console_Continue_Button",
+                            "behaviors": [
+                                "ClickAnywhereVisibility"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Console_Summary_Right",
+                    "type": "uiPanel",
+                    "layout": {
+                        "layoutMode": "flow",
+                        "horizontalOrigin": "right",
+                        "verticalAlignment": "middle",
+                        "verticalOrigin": "middle"
+                    },
+                    "size": {
+                        "width": 1260,
+                        "height": 54
+                    },
+                    "children": [
+                        {
+                            "name": "Console_Right",
+                            "margin": {
+                                "right": 16,
+                                "left": 6
+                            },
+                            "prefab": "Console_Sounds_Button",
+                            "behaviors": [
+                                "consoleToggleButtonTransitionBehavior"
+                            ]
+                        }
+                    ],
+                    "components": []
+                }
+            ],
+            "behaviors": [
+                "SummaryScreenVisibility"
+            ]
+        }
+    }
+]

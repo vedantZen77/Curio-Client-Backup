@@ -1,0 +1,138 @@
+[
+    {
+        "name": "Console_Dialog_FreeGamesDiscard",
+        "prefab": "Console_Dialog_FreeGames",
+        "definition": {
+            "children": [
+                {
+                    "name": "Console_Dialog_FreeGamesDiscard_Container",
+                    "children": [
+                        {
+                            "name": "Console_Dialog_FreeGamesDiscard_TextContainer",
+                            "layout": {
+                                "layoutMode": "flow",
+                                "horizontalOrigin": "center",
+                                "hAlign": "center"
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 0,
+                                                "y": 300
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": -212,
+                                                "y": 230
+                                            },
+                                            "scale": {
+                                                "x": 1.5,
+                                                "y": 1.5
+                                            }
+                                        }
+                                    }
+                                },
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 0,
+                                            "y": 300
+                                        },
+                                        "scale": {
+                                            "x": 1.0,
+                                            "y": 1.0
+                                        }
+                                    }
+                                }
+                            },
+                            "children": [
+                                {
+                                    "prefab": "Console_Dialog_FreeGames_Subtitle",
+                                    "name": "Console_Dialog_FreeGamesDiscard_Lbl_DiscardOffer",
+                                    "text": "FreeGames_Lbl_DiscardOffer",
+                                    "margin": {
+                                        "bottom": 15
+                                    }
+                                },
+                                {
+                                    "prefab": "Console_Dialog_FreeGames_Body",
+                                    "name": "Console_Dialog_FreeGamesDiscard_Lbl_DiscardQuery",
+                                    "text": "FreeGames_Lbl_DiscardQuery"
+                                },
+                                {
+                                    "prefab": "Console_Dialog_FreeGames_Body",
+                                    "name": "Console_Dialog_FreeGamesDiscard_Lbl_CannotUndo",
+                                    "text": "FreeGames_Lbl_CannotUndo",
+                                    "margin": {
+                                        "top": 10
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGamesDiscard_ButtonContainer",
+                            "children": [
+                                {
+                                    "prefab": "Console_Generic_Button_3",
+                                    "name": "Console_Dialog_FreeGamesDiscard_KeepItButton",
+                                    "postMessages": [
+                                        "CLOSE_ALL_DIALOGS",
+                                        "FREE_GAMES_KEEP_CLICKED",
+                                        "HIDE_CONSOLE_MENU"
+                                    ],
+                                    "children": [
+                                        {
+                                            "prefab": "Console_Dialog_FreeGames_Lbl_Button",
+                                            "name": "Console_Dialog_FreeGamesDiscard_Lbl_KeepIt",
+                                            "text": "FreeGames_BtnLbl_KeepIt"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "prefab": "Console_Generic_Button_3",
+                                    "name": "Console_Dialog_FreeGamesDiscard_DiscardButton",
+                                    "postMessages": [
+                                        "CLOSE_ALL_DIALOGS",
+                                        "FREE_GAMES_DISCARD_CLICKED",
+                                        "HIDE_CONSOLE_MENU"
+                                    ],
+                                    "transform": {
+                                        "position": {
+                                            "x": 423
+                                        }
+                                    },
+                                    "children": [
+                                        {
+                                            "prefab": "Console_Dialog_FreeGames_Lbl_Button",
+                                            "name": "Console_Dialog_FreeGamesDiscard_Lbl_Discard",
+                                            "text": "FreeGames_BtnLbl_Discard"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGamesDiscard_FooterContainer",
+                            "children": [
+                                {
+                                    "prefab": "Console_Dialog_FreeGames_Footer",
+                                    "name": "Console_Dialog_FreeGamesDiscard_Lbl_FreeGameID",
+                                    "text": "ID ${FreeGames_ID}"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

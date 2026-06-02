@@ -1,0 +1,13 @@
+Secondary_antiBet_Local.png
+size: 628, 218
+format: png
+filter: Linear, Linear
+repeat: none
+Txt_Bet
+  rotate: false
+  xy: 4, 4
+  size: 620, 210
+  orig: 620, 210
+  offset: 0, 0
+  index: -1
+

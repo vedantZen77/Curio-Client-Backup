@@ -1,0 +1,111 @@
+Initial_Jackpot.png
+size: 218, 455
+format: png
+filter: Linear, Linear
+repeat: none
+FS_CoinPile
+  rotate: false
+  xy: 2, 2
+  size: 190, 76
+  orig: 190, 76
+  offset: 0, 0
+  index: -1
+Chest_Base
+  rotate: false
+  xy: 2, 80
+  size: 170, 89
+  orig: 170, 89
+  offset: 0, 0
+  index: -1
+OctopusFace
+  rotate: false
+  xy: 2, 171
+  size: 108, 128
+  orig: 108, 128
+  offset: 0, 0
+  index: -1
+OctopusFGLeft
+  rotate: false
+  xy: 2, 301
+  size: 90, 98
+  orig: 90, 98
+  offset: 0, 0
+  index: -1
+Chest_Lid_Open
+  rotate: false
+  xy: 2, 401
+  size: 122, 52
+  orig: 122, 52
+  offset: 0, 0
+  index: -1
+OctopusFGRight
+  rotate: false
+  xy: 112, 171
+  size: 101, 68
+  orig: 101, 68
+  offset: 0, 0
+  index: -1
+CoinPile
+  rotate: false
+  xy: 112, 241
+  size: 104, 59
+  orig: 104, 59
+  offset: 0, 0
+  index: -1
+Chest_Lid_Closed
+  rotate: false
+  xy: 94, 302
+  size: 120, 77
+  orig: 120, 77
+  offset: 0, 0
+  index: -1
+OctopusLidBG
+  rotate: false
+  xy: 126, 381
+  size: 39, 50
+  orig: 39, 50
+  offset: 0, 0
+  index: -1
+OctopusFGBottomRightTip
+  rotate: false
+  xy: 167, 381
+  size: 41, 26
+  orig: 41, 26
+  offset: 0, 0
+  index: -1
+OctopusLidFG
+  rotate: false
+  xy: 167, 409
+  size: 35, 25
+  orig: 35, 25
+  offset: 0, 0
+  index: -1
+Coin_1_00
+  rotate: false
+  xy: 174, 80
+  size: 31, 30
+  orig: 31, 30
+  offset: 0, 0
+  index: -1
+Coin_2_00
+  rotate: false
+  xy: 174, 112
+  size: 31, 27
+  orig: 31, 27
+  offset: 0, 0
+  index: -1
+OctopusFGTopRight
+  rotate: false
+  xy: 174, 141
+  size: 29, 28
+  orig: 29, 28
+  offset: 0, 0
+  index: -1
+ReelGlow
+  rotate: false
+  xy: 210, 381
+  size: 4, 22
+  orig: 4, 22
+  offset: 0, 0
+  index: -1
+

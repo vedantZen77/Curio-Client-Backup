@@ -1,0 +1,1114 @@
+[
+  {
+    "name": "freespinTransition_Tweens",
+    "type": "tweenOnMessage",
+    "description": "Fades in/out various free spin elements",
+    "definition": {
+      "tweenEntries": [
+        {
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}"
+            ]
+          },
+          "tweens": [
+            {
+              "name": "fadeIn",
+              "autoRun": false,
+              "ease": "linear",
+              "duration": 1,
+              "from": {
+                "isVisible": true,
+                "alpha": 0,
+                "isActive": true
+              },
+              "to": {
+                "isVisible": true,
+                "alpha": 1,
+                "isActive": true
+              }
+            }
+          ]
+        },
+        {
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+            ]
+          },
+          "triggerConditions": {
+            "dataKeys": {
+              "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS}",
+                "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME}"
+              ]
+            }
+          },
+          "tweens": [
+            {
+              "name": "fadeIn",
+              "autoRun": false,
+              "ease": "linear",
+              "duration": 1,
+              "to": {
+                "isVisible": true,
+                "alpha": 1,
+                "isActive": true
+              }
+            }
+          ]
+        },
+        {
+          "messages": {
+            "start": [
+              // Removed DO_PLAY_FREE_SPINS_SUMMARY messages - keep free spins background visible during summary
+              // Background will fade out only when transitioning to base game (DO_TRANSITION_TO_BASE)
+            ]
+          },
+          "tweens": [
+            {
+              "name": "fadeOut",
+              "autoRun": false,
+              "ease": "linear",
+              "duration": 1,
+              "to": {
+                "isVisible": false,
+                "alpha": 0,
+                "isActive": false
+              }
+            }
+          ]
+        },
+        {
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+              "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+              "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+            ]
+          },
+          "tweens": [
+            {
+              "name": "fadeOut",
+              "autoRun": false,
+              "ease": "linear",
+              "duration": 1,
+              "to": {
+                "isVisible": false,
+                "alpha": 0,
+                "isActive": false
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "RefreshIntoFreeSpins_TurnOn",
+    "type": "changePropertiesOnMessage",
+    "description": "Turns on FS level components when refreshing into FS",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+          ],
+          "properties": {
+            "alpha": 1,
+            "isVisible": true,
+            "isActive": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "baseGameTransition_Tweens",
+    "type": "tweenOnMessage",
+    "description": "Fades in/out various base game elements",
+    "definition": {
+      "tweenEntries": [
+        {
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}"
+            ]
+          },
+          "tweens": [
+            {
+              "name": "fadeOut",
+              "autoRun": false,
+              "ease": "linear",
+              "duration": 1,
+              "from": {
+                "isVisible": true,
+                "alpha": 1
+              },
+              "to": {
+                "isVisible": false,
+                "alpha": 0
+              }
+            }
+          ]
+        },
+        {
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}"
+            ]
+          },
+          "tweens": [
+            {
+              "name": "fadeIn",
+              "autoRun": false,
+              "ease": "linear",
+              "duration": 1,
+              "from": {
+                "isVisible": true,
+                "alpha": 0
+              },
+              "to": {
+                "isVisible": true,
+                "alpha": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "RefreshIntoFreeSpins_TurnOff",
+    "type": "changePropertiesOnMessage",
+    "description": "Turns off base level components when refreshing into FS",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+          ],
+          "properties": {
+            "alpha": 0.0,
+            "isVisible": false
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "TweenOutAlpha_Transition_OnSkip",
+    "type": "tweenOnMessage",
+    "description": "Fades out the transition when it is being skipped",
+    "definition": {
+      "messages": {
+        "start": [
+          "SKIP_TRANSITION"
+        ],
+        "reset": []
+      },
+      "tweens": [
+        {
+          "name": "tweenOutTransition",
+          "autoRun": false,
+          "ease": "linear",
+          "delay": 0.0,
+          "duration": 0.4,
+          "from": {
+            "alpha": 1.0
+          },
+          "to": {
+            "alpha": 0.0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "pickBonusTransition_FadeIn",
+    "type": "tweenOnMessage",
+    "description": "Fades in various Pick Bonus elements",
+    "definition": {
+      "tweenEntries": [
+        {
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+            ]
+          },
+          "tweens": [
+            {
+              "name": "fadeIn",
+              "autoRun": false,
+              "ease": "linear",
+              "duration": 1,
+              "to": {
+                "isVisible": true,
+                "alpha": 1,
+                "isActive": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "pickBonusTransition_FadeOut",
+    "type": "tweenOnMessage",
+    "description": "Fades out various Pick Bonus elements",
+    "definition": {
+      "tweenEntries": [
+        {
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+            ]
+          },
+          "tweens": [
+            {
+              "name": "fadeOut",
+              "autoRun": false,
+              "ease": "linear",
+              "duration": 1,
+              "to": {
+                "isVisible": false,
+                "alpha": 0,
+                "isActive": false
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "pickBonusToFS_FadeOut",
+    "type": "tweenOnMessage",
+    "description": "Fades out elements when the pick bonus outros to FS only.",
+    "definition": {
+      "tweenEntries": [
+        {
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+            ]
+          },
+          "triggerConditions": {
+            "dataKeys": {
+              "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS}",
+                "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME}"
+              ]
+            }
+          },
+          "tweens": [
+            {
+              "name": "fadeOut",
+              "autoRun": false,
+              "ease": "linear",
+              "duration": 1,
+              "from": {
+                "isVisible": true,
+                "alpha": 1,
+                "isActive": true
+              },
+              "to": {
+                "isVisible": false,
+                "alpha": 0,
+                "isActive": false
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "RefreshIntoPickBonus_TurnOn",
+    "type": "changePropertiesOnMessage",
+    "description": "Turns on Pick level components when refreshing into Pick",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "${Game.Transition.Operations.DO_REFRESH_TO_PICK_BONUS}"
+          ],
+          "properties": {
+            "alpha": 1,
+            "isVisible": true,
+            "isActive": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "rotateBubbles",
+    "type": "tweenOnMessage",
+    "description": "rotates bubbles in water vortex",
+    "definition": {
+      "messages": {
+        "start": [
+          "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+          "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}"
+        ],
+        "reset": []
+      },
+      "tweens": [
+        {
+          "name": "rotateBubbles",
+          "autoRun": true,
+          "ease": "linear",
+          "delay": 0.0,
+          "duration": 4,
+          "from": {
+            "transform": {
+              "rotation": {
+                "z": 0
+              }
+            }
+          },
+          "to": {
+            "transform": {
+              "rotation": {
+                "z": 720
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "freeSpinsStartedSpinOutProxy",
+    "type": "messageProxy",
+    "definition": {
+      "inputs": [
+        "GAME_START_ROUND"
+      ],
+      "conditions": {
+        "dataKeys": {
+          "${Zen.Slots.GameServiceData.GAME_STATE}": [
+            "FREE_SPINS_STARTED",
+            "FREE_SPINS"
+          ]
+        }
+      },
+      "outputs": [
+        {
+          "code": "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+          "postType": "postPriority"
+        }
+      ]
+    }
+  },
+  {
+    "name": "superFreeSpinsStartedSpinOutProxy",
+    "type": "messageProxy",
+    "definition": {
+      "inputs": [
+        "GAME_START_ROUND"
+      ],
+      "conditions": {
+        "dataKeys": {
+          "${Zen.Slots.GameServiceData.GAME_STATE}": [
+            "SUPER_FREE_SPINS_STARTED",
+            "SUPER_FREE_SPINS"
+          ]
+        }
+      },
+      "outputs": [
+        {
+          "code": "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+          "postType": "postPriority"
+        }
+      ]
+    }
+  },
+  {
+    "name": "maxFreeSpinsStartedSpinOutProxy",
+    "type": "messageProxy",
+    "definition": {
+      "inputs": [
+        "GAME_START_ROUND"
+      ],
+      "conditions": {
+        "dataKeys": {
+          "${Zen.Slots.GameServiceData.GAME_STATE}": [
+            "MAX_FREE_SPINS_STARTED",
+            "MAX_FREE_SPINS"
+          ]
+        }
+      },
+      "outputs": [
+        {
+          "code": "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+          "postType": "postPriority"
+        }
+      ]
+    }
+  },
+  {
+    "name": "freeSpinsStartedRefreshProxy",
+    "type": "messageProxy",
+    "definition": {
+      "inputs": [
+        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+      ],
+      "conditions": {
+        "dataKeys": {
+          "${Zen.Slots.GameServiceData.GAME_STATE}": "FREE_SPINS_STARTED"
+        }
+      },
+      "outputs": [
+        {
+          "code": "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH",
+          "postType": "post"
+        }
+      ]
+    }
+  },
+  {
+    "name": "superFreeSpinsStartedRefreshProxy",
+    "type": "messageProxy",
+    "definition": {
+      "inputs": [
+        "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}"
+      ],
+      "conditions": {
+        "dataKeys": {
+          "${Zen.Slots.GameServiceData.GAME_STATE}": "SUPER_FREE_SPINS_STARTED"
+        }
+      },
+      "outputs": [
+        {
+          "code": "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH",
+          "postType": "post"
+        },
+        {
+          "code": "${Game.General.Notifications.ON_SUPER_FREE_SPINS_STARTED}",
+          "postType": "postPriority"
+        }
+      ]
+    }
+  },
+  {
+    "name": "superFreeSpinsActiveRefreshProxy",
+    "type": "messageProxy",
+    "definition": {
+      "inputs": [
+        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+        "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}"
+      ],
+      "conditions": {
+        "dataKeys": {
+          "${Zen.Slots.GameServiceData.GAME_STATE}": "SUPER_FREE_SPINS"
+        }
+      },
+      "outputs": [
+        {
+          "code": "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH",
+          "postType": "post"
+        },
+        {
+          "code": "${Game.General.Notifications.ON_SUPER_FREE_SPINS_STARTED}",
+          "postType": "postPriority"
+        }
+      ]
+    }
+  },
+  {
+    "name": "maxFreeSpinsStartedRefreshProxy",
+    "type": "messageProxy",
+    "definition": {
+      "inputs": [
+        "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+      ],
+      "conditions": {
+        "dataKeys": {
+          "${Zen.Slots.GameServiceData.GAME_STATE}": "MAX_FREE_SPINS_STARTED"
+        }
+      },
+      "outputs": [
+        {
+          "code": "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH",
+          "postType": "post"
+        },
+        {
+          "code": "${Game.General.Notifications.ON_MAX_FREE_SPINS_STARTED}",
+          "postType": "postPriority"
+        }
+      ]
+    }
+  },
+  {
+    "name": "maxFreeSpinsActiveRefreshProxy",
+    "type": "messageProxy",
+    "definition": {
+      "inputs": [
+        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+        "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+      ],
+      "conditions": {
+        "dataKeys": {
+          "${Zen.Slots.GameServiceData.GAME_STATE}": "MAX_FREE_SPINS"
+        }
+      },
+      "outputs": [
+        {
+          "code": "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH",
+          "postType": "post"
+        },
+        {
+          "code": "${Game.General.Notifications.ON_MAX_FREE_SPINS_STARTED}",
+          "postType": "postPriority"
+        }
+      ]
+    }
+  },
+  {
+    "name": "baseToFSTransitionFades",
+    "type": "tweenOnMessage",
+    "description": "fades transition on",
+    "definition": {
+      "tweenEntries": [
+        {
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}"
+            ]
+          },
+          "tweens": [
+            {
+              "ease": "linear",
+              "duration": 0.25,
+              "from": {
+                "alpha": 0
+              },
+              "to": {
+                "alpha": 1
+              }
+            },
+            {
+              "ease": "linear",
+              "delay": 2.25,
+              "duration": 0.25,
+              "from": {
+                "alpha": 1
+              },
+              "to": {
+                "alpha": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "description": "Fades owner in during FS transition/refresh and back out on first FS spin.",
+    "name": "visibleDuringFreeSpinsStarted",
+    "type": "tweenOnMessage",
+    "definition": {
+      "tweenEntries": [
+        {
+          "messages": {
+            "start": [
+              "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS"
+            ],
+            "skip": [
+              "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_REFRESH"
+            ],
+            "triggerConditions": {
+              "dataKeys": {
+                "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                  "${Game.GameStates.FREE_SPINS_STARTED}",
+                  "${Game.GameStates.SUPER_FREE_SPINS_STARTED}",
+                  "${Game.GameStates.MAX_FREE_SPINS_STARTED}"
+                ]
+              }
+            }
+          },
+          "tweens": [
+            {
+              "ease": "linear",
+              "duration": 1,
+              "to": {
+                "alpha": 1,
+                "isVisible": true
+              }
+            }
+          ]
+        },
+        {
+          "messages": {
+            "start": [
+              "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+              "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+            ]
+          },
+          "tweens": [
+            {
+              "ease": "linear",
+              "duration": 0.333,
+              "to": {
+                "alpha": 0,
+                "isVisible": false
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "hideMaxwaysOnFreeSpinsChoiceRefresh",
+    "type": "changePropertiesOnMessage",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}",
+            "Game.FreeSpinsOptionMenu.Operations.SHOW"
+          ],
+          "properties": {
+            "alpha": 0,
+            "isVisible": false
+          }
+        },
+        {
+          "messages": [
+            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_SUPER_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_MAX_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+          ],
+          "properties": {
+            "alpha": 1,
+            "isVisible": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "hiddenDuringFreeSpinsStarted",
+    "description": "Fades owner out when FS transition/resume occurs and restores after first spin.",
+    "template": "visibleDuringFreeSpinsStarted",
+    "definition": {
+      "tweenEntries": [
+        {
+          "messages": {
+            "start": [
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}"
+            ]
+          },
+          "tweens": [
+            {
+              "duration": 0.5,
+              "to": {
+                "alpha": 0,
+                "isVisible": false
+              }
+            }
+          ]
+        },
+        {
+          "tweens": [
+            {
+              "ease": "linear",
+              "duration": 0.1,
+              "to": {
+                "alpha": 1,
+                "isVisible": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "description": "Sets the free spins awarded text on demand.",
+    "name": "freeSpinsAwardedValueSetter",
+    "type": "changePropertiesOnMessage",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "${Game.FreeSpin.Operations.DO_SET_SPINS_AWARDED}"
+          ],
+          "getPropertiesFromParcel": true
+        }
+      ]
+    }
+  },
+  {
+    "name": "flashToggleController",
+    "type": "changePropertiesOnMessage",
+    "description": "makes white flash visible when entering free spins",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}"
+          ],
+          "properties": {
+            "isVisible": true
+          }
+        },
+        {
+          "messages": [
+            "TURN_OFF_FLASH"
+          ],
+          "properties": {
+            "isVisible": false
+          }
+        }
+      ]
+    }
+  },
+  {
+    "description": "Darkens the reel scrim during free spins.",
+    "name": "reelScrimAlphaController",
+    "type": "changePropertiesOnMessage",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+          ],
+          "properties": {
+            "alpha": 0.7
+          }
+        },
+        {
+          "messages": [
+            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+          ],
+          "properties": {
+            "alpha": 0.15
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "shiftMaxwaysDisplayOnFreeSpins",
+    "type": "changePropertiesOnMessage",
+    "description": "Shifts the maxways display slightly when transitioning into any free spins variant, and restores it on return to base.",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_SUPER_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_MAX_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+          ],
+          "properties": {
+            "transform": {
+              "position": {
+                "x": 1141,
+                "y": 17
+              },
+              "scale": {
+                "x": 0.65,
+                "y": 0.65
+              }
+            }
+          }
+        },
+        {
+          "messages": [
+            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+          ],
+          "properties": {
+            "transform": {
+              "position": {
+                "x": 984,
+                "y": -11
+              },
+              "scale": {
+                "x": 0.75,
+                "y": 0.75
+              }
+            }
+          }
+        }
+      ],
+      "deviceOverrides": {
+        "mobile": {
+          "landscape": {
+            "states": [
+              {
+                "messages": [
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_SUPER_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_MAX_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+                ],
+                "properties": {
+                  "transform": {
+                    "position": {
+                      "x": 1109,
+                      "y": -43
+                    },
+                    "scale": {
+                      "x": 0.75,
+                      "y": 0.75
+                    }
+                  }
+                }
+              },
+              {
+                "messages": [
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                ],
+                "properties": {
+                  "transform": {
+                    "position": {
+                      "x": 1009,
+                      "y": -56
+                    },
+                    "scale": {
+                      "x": 0.75,
+                      "y": 0.75
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "portrait": {
+            "states": [
+              {
+                "messages": [
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_SUPER_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_MAX_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+                ],
+                "properties": {
+                  "transform": {
+                    "position": {
+                      // "x": 546,
+                      // "y": -178
+                      "x": 387,
+                      "y": -141
+                    }
+                  }
+                }
+              },
+              {
+                "messages": [
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                ],
+                "properties": {
+                  "transform": {
+                    "position": {
+                      "x": 385,
+                      "y": -141.5
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "shiftMultiplierDisplayOnFreeSpins",
+    "type": "changePropertiesOnMessage",
+    "description": "Shifts the multiplier display container slightly when transitioning into any free spins variant, and restores it on return to base.",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_SUPER_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_MAX_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+          ],
+          "properties": {
+            "transform": {
+              "position": {
+                "x": 150,
+                "y": 16
+              },
+              "scale": {
+                "x": 0.23,
+                "y": 0.23
+              }
+            }
+          }
+        },
+        {
+          "messages": [
+            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+          ],
+          "properties": {
+            "transform": {
+              "position": {
+                "x": 258,
+                "y": 1.5
+              },
+              "scale": {
+                "x": 0.23,
+                "y": 0.23
+              }
+            }
+          }
+        }
+      ],
+      "deviceOverrides": {
+        "mobile": {
+          "landscape": {
+            "states": [
+              {
+                "messages": [
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_SUPER_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_MAX_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+                ],
+                "properties": {
+                  "transform": {
+                    "position": {
+                      "x": 216.5,
+                      "y": -1.5
+                    },
+                    "scale": {
+                      "x": 0.25,
+                      "y": 0.25
+                    }
+                  }
+                }
+              },
+              {
+                "messages": [
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                ],
+                "properties": {
+                  "transform": {
+                    "position": {
+                      "x": 295,
+                      "y": -1.5
+                    },
+                    "scale": {
+                      "x": 0.25,
+                      "y": 0.25
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "portrait": {
+            "states": [
+              {
+                "messages": [
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_SUPER_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_REFRESH_TO_SUPER_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_MAX_FREE_SPINS}",
+                  "${Game.Transition.Operations.DO_REFRESH_TO_MAX_FREE_SPINS}"
+                ],
+                "properties": {
+                  "transform": {
+                   "position": {
+                      "x": 60,
+                      "y": 180
+                    },
+                    "scale": {
+                      "x": 0.21,
+                      "y": 0.21
+                    }
+                  }
+                }
+              },
+              {
+                "messages": [
+                  "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                ],
+                "properties": {
+                  "transform": {
+                    "position": {
+                      "x": 60,
+                      "y": 180
+                    },
+                    "scale": {
+                      "x": 0.21,
+                      "y": 0.21
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "introScreenVisibilityController",
+    "type": "changePropertiesOnMessage",
+    "description": "Shows the free spins intro screen when free spins start (pre-first-spin) or on resume to pre-first-spin; hides it after the first spin or when summary/transition occurs.",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "Config.Transition.Operations.DO_FADE_IN_FREE_SPINS_STARTED_ELEMENTS",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}"
+          ],
+          "properties": {
+            "isVisible": true,
+            "alpha": 1
+          }
+        },
+        {
+          "messages": [
+            "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT",
+            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+            "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+          ],
+          "properties": {
+            "isVisible": false,
+            "alpha": 0
+          }
+        }
+      ]
+    }
+  }
+]

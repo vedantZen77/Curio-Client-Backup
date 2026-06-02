@@ -1,0 +1,12 @@
+Anticipation_Rays.jpg
+size: 64, 64
+format: jpg
+filter: Linear, Linear
+repeat: none
+Light_Ray
+  rotate: false
+  xy: 0, 0
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1

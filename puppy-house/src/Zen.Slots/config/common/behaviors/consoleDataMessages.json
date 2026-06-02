@@ -1,0 +1,150 @@
+[
+    {
+        "name": "Console_Data_Messages",
+        "type": "setDataOnMessage",
+        "definition": {
+            "dataOnMessages": [
+                {
+                    "message": "SHOW_CONSOLE_BALANCE",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "balance"
+                },
+                {
+                    "message": "SHOW_BET_PANEL",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "bet"
+                },
+                {
+                    "message": "SHOW_REELBET_PANEL",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "reelbet"
+                },
+                {
+                    "message": "SHOW_AUTOPLAY_PANEL",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "autoplay"
+                },
+                {
+                    "message": "SHOW_SETTINGS_PANEL",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "settings"
+                },
+                {
+                    "message": "DIALOG_EXIT_TO_LOBBY",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "home"
+                },
+                {
+                    "message": "CLOSED_EXIT_TO_LOBBY",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "none"
+                },
+                {
+                    "message": "HIDE_CONSOLE_MENU",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "none"
+                },
+                {
+                    "message": "CONSOLE_MODE_REAL",
+                    "dataKey": "Console:CurrentMode",
+                    "value": "real"
+                },
+                {
+                    "message": "CONSOLE_MODE_DEMO",
+                    "dataKey": "Console:CurrentMode",
+                    "value": "demo"
+                },
+                {
+                    "message": "CONSOLE_MODE_FREEGAMES",
+                    "dataKey": "Console:CurrentMode",
+                    "value": "free"
+                },
+                {
+                    "message": "SHOW_CONSOLE_MENU",
+                    "dataKey": "Console:IsShowingMenu",
+                    "value": true
+                },
+                {
+                    "message": "HIDE_CONSOLE_MENU",
+                    "dataKey": "Console:IsShowingMenu",
+                    "value": false
+                },
+                {
+                    "message": "SimplifiedPaytableManager.Open",
+                    "dataKey": "Console:PayTableOpen",
+                    "value": true
+                },
+                {
+                    "message": "SimplifiedPaytableManager.Close",
+                    "dataKey": "Console:PayTableOpen",
+                    "value": false
+                },
+                {
+                    "message": "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "none"
+                },
+                {
+                    "message": "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU",
+                    "dataKey": "Console:IsShowingMenu",
+                    "value": true
+                },
+                {
+                    "message": "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_SELECTION_MENU_OPEN",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "none"
+                },
+                {
+                    "message": "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_SELECTION_MENU_OPEN",
+                    "dataKey": "Console:IsShowingMenu",
+                    "value": true
+                },
+                {
+                    "message": "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "none"
+                },
+                {
+                    "message": "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                    "dataKey": "Console:IsShowingMenu",
+                    "value": true
+                },
+                {
+                    "message": "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED",
+                    "dataKey": "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}",
+                    "value": "none"
+                },
+                {
+                    "message": "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED",
+                    "dataKey": "Console:IsShowingMenu",
+                    "value": false
+                },
+                {
+                    "message": "${Zen.ClientServiceMessage.INSUFFICIENT_FUNDS_ERROR}",
+                    "dataKey": "${Game.General.Data.ERROR_ACTIVE}",
+                    "value": true
+                },
+                {
+                    "message": "${Zen.ClientServiceMessage.FATAL_ERROR}",
+                    "dataKey": "${Game.General.Data.ERROR_ACTIVE}",
+                    "value": true
+                },
+                {
+                    "message": "${Zen.ClientServiceMessage.SHOW_SERVER_DIALOG}",
+                    "dataKey": "${Game.General.Data.ERROR_ACTIVE}",
+                    "value": true
+                },
+                {
+                    "message": "CLOSE_ALL_DIALOGS",
+                    "dataKey": "${Game.General.Data.ERROR_ACTIVE}",
+                    "value": false
+                },
+                {
+                    "message": "${Zen.ClientServiceMessage.MENU_CLOSED}",
+                    "dataKey": "${Game.General.Data.ERROR_ACTIVE}",
+                    "value": false
+                }
+            ]
+        }
+    }
+]

@@ -1,0 +1,27 @@
+Common_Fx.jpg
+size: 254, 429
+format: jpg
+filter: Linear, Linear
+repeat: none
+MiniRays
+  rotate: false
+  xy: 2, 2
+  size: 250, 250
+  orig: 250, 250
+  offset: 0, 0
+  index: -1
+BlueGlow_10
+  rotate: false
+  xy: 2, 254
+  size: 241, 138
+  orig: 241, 138
+  offset: 0, 0
+  index: -1
+Sparkle
+  rotate: false
+  xy: 2, 394
+  size: 42, 33
+  orig: 42, 33
+  offset: 0, 0
+  index: -1
+

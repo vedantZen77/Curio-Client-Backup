@@ -1,0 +1,2420 @@
+[
+    {
+        "name": "SymbolTemplate",
+        "type": "spineAnimation",
+        "description": "-----------------------------------   SYMBOL TEMPLATE   -----------------------",
+        "definition": {
+            "assetName": "Initial_Symbols.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Symbols.json",
+                    "messages": [
+                        "SYMBOL_SECONDARY_LOADED"
+                    ]
+                },
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Tertiary_Symbols.json",
+                    "messages": [
+                        "SYMBOL_TERTIARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Height4Alias",
+            "animationAliases": [
+                {
+                    "aliasName": "StaticAlias",
+                    "animationName": "Static",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "AnticipationAlias",
+                    "animationName": "Anticipation",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "BlurAlias",
+                    "animationName": "Blur",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "LandAlias",
+                    "animationName": {
+                        "defaultAnimation": "Land",
+                        "bonusReelLand": "Land_Top_Row"
+                    },
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Land_ScatterAlias",
+                    "animationName": "Land_Scatter",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Idle_ScatterAlias",
+                    "animationName": "Idle_Scatter",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Idle_HighsAlias",
+                    "animationName": "Idle_Highs",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "TriggerAlias",
+                    "animationName": "Trigger",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "WinAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win",
+                        "defaultAnimation": "Win"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H2Alias",
+                    "animationName": "Win_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H3Alias",
+                    "animationName": "Win_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H4Alias",
+                    "animationName": "Win_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H5Alias",
+                    "animationName": "Win_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H6Alias",
+                    "animationName": "Win_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H7Alias",
+                    "animationName": "Win_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H8Alias",
+                    "animationName": "Win_Height8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height2Alias",
+                    "animationName": "Turbo_Win_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height3Alias",
+                    "animationName": "Turbo_Win_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height4Alias",
+                    "animationName": "Turbo_Win_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height5Alias",
+                    "animationName": "Turbo_Win_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height6Alias",
+                    "animationName": "Turbo_Win_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height7Alias",
+                    "animationName": "Turbo_Win_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height8Alias",
+                    "animationName": "Turbo_Win_Height8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_LowsAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win_Lows",
+                        "defaultAnimation": "Win_Lows"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height2Alias",
+                    "animationName": "Height2",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height3Alias",
+                    "animationName": "Height3",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height4Alias",
+                    "animationName": "Height4",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height5Alias",
+                    "animationName": "Height5",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height6Alias",
+                    "animationName": "Height6",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height7Alias",
+                    "animationName": "Height7",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height8Alias",
+                    "animationName": "Height8",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height2_BlurAlias",
+                    "animationName": "Height2_Blur",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height3_BlurAlias",
+                    "animationName": "Height3_Blur",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height4_BlurAlias",
+                    "animationName": "Height4_Blur",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height5_BlurAlias",
+                    "animationName": "Height5_Blur",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height6_BlurAlias",
+                    "animationName": "Height6_Blur",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height7_BlurAlias",
+                    "animationName": "Height7_Blur",
+                    "trackIndex": 0
+                },
+                {
+                    "aliasName": "Height8_BlurAlias",
+                    "animationName": "Height8_Blur",
+                    "trackIndex": 0
+                }
+            ]
+        }
+    },
+    {
+        "name": "Symbol0Template",
+        "type": "spineAnimation",
+        "description": "-----------------------------------   SYMBOL0 TEMPLATE   -----------------------",
+        "definition": {
+            "assetName": "Initial_Symbols_Symbol0.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Symbols0.json",
+                    "messages": [
+                        "SYMBOL_SECONDARY_LOADED"
+                    ]
+                },
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Tertiary_Symbols0.json",
+                    "messages": [
+                        "SYMBOL_TERTIARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Sym0Height4Alias",
+            "animationAliases": [
+                {
+                    "aliasName": "StaticAlias",
+                    "animationName": "Static",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "BlurAlias",
+                    "animationName": "Blur",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "LandAlias",
+                    "animationName": {
+                        "defaultAnimation": "Land",
+                        "bonusReelLand": "Land_Top_Row"
+                    },
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Land_ScatterAlias",
+                    "animationName": "Land_Scatter",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Idle_ScatterAlias",
+                    "animationName": "Idle_Scatter",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Idle_HighsAlias",
+                    "animationName": "Idle_Highs",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "TriggerAlias",
+                    "animationName": "Trigger",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "WinAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win",
+                        "defaultAnimation": "sym0_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_LowsAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win_Lows",
+                        "defaultAnimation": "sym0_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Blur2Alias",
+                    "animationName": "sym0_Blur2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Blur3Alias",
+                    "animationName": "sym0_Blur3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Blur4Alias",
+                    "animationName": "sym0_Blur4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Blur5Alias",
+                    "animationName": "sym0_Blur5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Blur6Alias",
+                    "animationName": "sym0_Blur6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Blur7Alias",
+                    "animationName": "sym0_Blur7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Blur8Alias",
+                    "animationName": "sym0_Blur8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Height2Alias",
+                    "animationName": "sym0_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Height3Alias",
+                    "animationName": "sym0_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Height4Alias",
+                    "animationName": "sym0_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Height5Alias",
+                    "animationName": "sym0_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Height6Alias",
+                    "animationName": "sym0_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Height7Alias",
+                    "animationName": "sym0_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym0Height8Alias",
+                    "animationName": "sym0_Height8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H2Alias",
+                    "animationName": "sym0_Win_H2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H3Alias",
+                    "animationName": "sym0_Win_H3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H4Alias",
+                    "animationName": "sym0_Win_H4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H5Alias",
+                    "animationName": "sym0_Win_H5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H6Alias",
+                    "animationName": "sym0_Win_H6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H7Alias",
+                    "animationName": "sym0_Win_H7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H8Alias",
+                    "animationName": "sym0_Win_H8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height2Alias",
+                    "animationName": "Turbo_Win_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height3Alias",
+                    "animationName": "Turbo_Win_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height4Alias",
+                    "animationName": "Turbo_Win_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height5Alias",
+                    "animationName": "Turbo_Win_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height6Alias",
+                    "animationName": "Turbo_Win_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height7Alias",
+                    "animationName": "Turbo_Win_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height8Alias",
+                    "animationName": "Turbo_Win_Height8",
+                    "trackIndex": 1
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym0",
+        "template": "Symbol0Template",
+        "description": "-----------------------------------   SYMBOL 0   -----------------------",
+        "definition": {
+            "skin": "Sym0"
+        }
+    },
+    {
+        "name": "Symbol1Template",
+        "type": "spineAnimation",
+        "description": "-----------------------------------   SYMBOL1 TEMPLATE   -----------------------",
+        "definition": {
+            "assetName": "Initial_Symbols_Symbol1.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Symbols1.json",
+                    "messages": [
+                        "SYMBOL_SECONDARY_LOADED"
+                    ]
+                },
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Tertiary_Symbols1.json",
+                    "messages": [
+                        "SYMBOL_TERTIARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Sym1Height4Alias",
+            "animationAliases": [
+                {
+                    "aliasName": "StaticAlias",
+                    "animationName": "Static",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "BlurAlias",
+                    "animationName": "Blur",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "LandAlias",
+                    "animationName": {
+                        "defaultAnimation": "Land",
+                        "bonusReelLand": "Land_Top_Row"
+                    },
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Land_ScatterAlias",
+                    "animationName": "Land_Scatter",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Idle_ScatterAlias",
+                    "animationName": "Idle_Scatter",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Idle_HighsAlias",
+                    "animationName": "Idle_Highs",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "TriggerAlias",
+                    "animationName": "Trigger",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "WinAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win",
+                        "defaultAnimation": "Sym1_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_LowsAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win_Lows",
+                        "defaultAnimation": "Sym1_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Blur2Alias",
+                    "animationName": "Sym1_Blur2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Blur3Alias",
+                    "animationName": "Sym1_Blur3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Blur4Alias",
+                    "animationName": "Sym1_Blur4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Blur5Alias",
+                    "animationName": "Sym1_Blur5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Blur6Alias",
+                    "animationName": "Sym1_Blur6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Blur7Alias",
+                    "animationName": "Sym1_Blur7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Blur8Alias",
+                    "animationName": "Sym1_Blur8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Height2Alias",
+                    "animationName": "Sym1_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Height3Alias",
+                    "animationName": "Sym1_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Height4Alias",
+                    "animationName": "Sym1_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Height5Alias",
+                    "animationName": "Sym1_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Height6Alias",
+                    "animationName": "Sym1_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Height7Alias",
+                    "animationName": "Sym1_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym1Height8Alias",
+                    "animationName": "Sym1_Height8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H2Alias",
+                    "animationName": "Sym1_Win_H2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H3Alias",
+                    "animationName": "Sym1_Win_H3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H4Alias",
+                    "animationName": "Sym1_Win_H4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H5Alias",
+                    "animationName": "Sym1_Win_H5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H6Alias",
+                    "animationName": "Sym1_Win_H6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H7Alias",
+                    "animationName": "Sym1_Win_H7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H8Alias",
+                    "animationName": "Sym1_Win_H8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height2Alias",
+                    "animationName": "Turbo_Win_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height3Alias",
+                    "animationName": "Turbo_Win_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height4Alias",
+                    "animationName": "Turbo_Win_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height5Alias",
+                    "animationName": "Turbo_Win_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height6Alias",
+                    "animationName": "Turbo_Win_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height7Alias",
+                    "animationName": "Turbo_Win_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height8Alias",
+                    "animationName": "Turbo_Win_Height8",
+                    "trackIndex": 1
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym1",
+        "template": "Symbol1Template",
+        "description": "-----------------------------------   SYMBOL 1   -----------------------",
+        "definition": {
+            "skin": "Sym1"
+        }
+    },
+    {
+        // Template for symbols which have a skin specific to free spins.
+        "name": "SymbolWithFreeSpinsSkins",
+        "template": "SymbolTemplate",
+        "definition": {
+            "behaviors": [
+                "featureBasedSkinBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Symbol2Template",
+        "type": "spineAnimation",
+        "description": "-----------------------------------   SYMBOL2 TEMPLATE   -----------------------",
+        "definition": {
+            "assetName": "Initial_Symbols_Symbol2.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Symbols2.json",
+                    "messages": [
+                        "SYMBOL_SECONDARY_LOADED"
+                    ]
+                },
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Tertiary_Symbols2.json",
+                    "messages": [
+                        "SYMBOL_TERTIARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Sym2Height4Alias",
+            "animationAliases": [
+                {
+                    "aliasName": "StaticAlias",
+                    "animationName": "Static",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "BlurAlias",
+                    "animationName": "Blur",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "LandAlias",
+                    "animationName": {
+                        "defaultAnimation": "Land",
+                        "bonusReelLand": "Land_Top_Row"
+                    },
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Land_ScatterAlias",
+                    "animationName": "Land_Scatter",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Idle_ScatterAlias",
+                    "animationName": "Idle_Scatter",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Idle_HighsAlias",
+                    "animationName": "Idle_Highs",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "TriggerAlias",
+                    "animationName": "Trigger",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "WinAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win",
+                        "defaultAnimation": "Sym2_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_LowsAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win_Lows",
+                        "defaultAnimation": "Sym2_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Blur2Alias",
+                    "animationName": "Sym2_Blur2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Blur3Alias",
+                    "animationName": "Sym2_Blur3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Blur4Alias",
+                    "animationName": "Sym2_Blur4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Blur5Alias",
+                    "animationName": "Sym2_Blur5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Blur6Alias",
+                    "animationName": "Sym2_Blur6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Blur7Alias",
+                    "animationName": "Sym2_Blur7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Blur8Alias",
+                    "animationName": "Sym2_Blur8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Height2Alias",
+                    "animationName": "Sym2_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Height3Alias",
+                    "animationName": "Sym2_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Height4Alias",
+                    "animationName": "Sym2_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Height5Alias",
+                    "animationName": "Sym2_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Height6Alias",
+                    "animationName": "Sym2_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Height7Alias",
+                    "animationName": "Sym2_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym2Height8Alias",
+                    "animationName": "Sym2_Height8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H2Alias",
+                    "animationName": "Sym2_Win_H2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H3Alias",
+                    "animationName": "Sym2_Win_H3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H4Alias",
+                    "animationName": "Sym2_Win_H4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H5Alias",
+                    "animationName": "Sym2_Win_H5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H6Alias",
+                    "animationName": "Sym2_Win_H6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H7Alias",
+                    "animationName": "Sym2_Win_H7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H8Alias",
+                    "animationName": "Sym2_Win_H8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height2Alias",
+                    "animationName": "Turbo_Win_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height3Alias",
+                    "animationName": "Turbo_Win_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height4Alias",
+                    "animationName": "Turbo_Win_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height5Alias",
+                    "animationName": "Turbo_Win_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height6Alias",
+                    "animationName": "Turbo_Win_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height7Alias",
+                    "animationName": "Turbo_Win_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height8Alias",
+                    "animationName": "Turbo_Win_Height8",
+                    "trackIndex": 1
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym2",
+        "template": "Symbol2Template",
+        "description": "-----------------------------------   SYMBOL 2   -----------------------",
+        "definition": {
+            "skin": "Sym2",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym2",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym2"
+                }
+            }
+        }
+    },
+    {
+        "name": "Symbol3Template",
+        "type": "spineAnimation",
+        "description": "-----------------------------------   SYMBOL3 TEMPLATE   -----------------------",
+        "definition": {
+            "assetName": "Initial_Symbols_Symbol3.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Symbols3.json",
+                    "messages": [
+                        "SYMBOL_SECONDARY_LOADED"
+                    ]
+                },
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Tertiary_Symbols3.json",
+                    "messages": [
+                        "SYMBOL_TERTIARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Sym3Height4Alias",
+            "animationAliases": [
+                {
+                    "aliasName": "StaticAlias",
+                    "animationName": "Static",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "BlurAlias",
+                    "animationName": "Blur",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "LandAlias",
+                    "animationName": {
+                        "defaultAnimation": "Land",
+                        "bonusReelLand": "Land_Top_Row"
+                    },
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Land_ScatterAlias",
+                    "animationName": "Land_Scatter",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Idle_ScatterAlias",
+                    "animationName": "Idle_Scatter",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Idle_HighsAlias",
+                    "animationName": "Idle_Highs",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "TriggerAlias",
+                    "animationName": "Trigger",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "WinAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win",
+                        "defaultAnimation": "Sym3_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_LowsAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win_Lows",
+                        "defaultAnimation": "Sym3_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Blur2Alias",
+                    "animationName": "Sym3_Blur2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Blur3Alias",
+                    "animationName": "Sym3_Blur3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Blur4Alias",
+                    "animationName": "Sym3_Blur4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Blur5Alias",
+                    "animationName": "Sym3_Blur5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Blur6Alias",
+                    "animationName": "Sym3_Blur6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Blur7Alias",
+                    "animationName": "Sym3_Blur7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Blur8Alias",
+                    "animationName": "Sym3_Blur8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Height2Alias",
+                    "animationName": "Sym3_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Height3Alias",
+                    "animationName": "Sym3_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Height4Alias",
+                    "animationName": "Sym3_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Height5Alias",
+                    "animationName": "Sym3_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Height6Alias",
+                    "animationName": "Sym3_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Height7Alias",
+                    "animationName": "Sym3_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym3Height8Alias",
+                    "animationName": "Sym3_Height8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H2Alias",
+                    "animationName": "Sym3_Win_H2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H3Alias",
+                    "animationName": "Sym3_Win_H3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H4Alias",
+                    "animationName": "Sym3_Win_H4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H5Alias",
+                    "animationName": "Sym3_Win_H5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H6Alias",
+                    "animationName": "Sym3_Win_H6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H7Alias",
+                    "animationName": "Sym3_Win_H7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H8Alias",
+                    "animationName": "Sym3_Win_H8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height2Alias",
+                    "animationName": "Turbo_Win_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height3Alias",
+                    "animationName": "Turbo_Win_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height4Alias",
+                    "animationName": "Turbo_Win_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height5Alias",
+                    "animationName": "Turbo_Win_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height6Alias",
+                    "animationName": "Turbo_Win_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height7Alias",
+                    "animationName": "Turbo_Win_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height8Alias",
+                    "animationName": "Turbo_Win_Height8",
+                    "trackIndex": 1
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym3",
+        "template": "Symbol3Template",
+        "description": "-----------------------------------   SYMBOL 3   -----------------------",
+        "definition": {
+            "skin": "Sym3",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym3",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym3"
+                }
+            }
+        }
+    },
+    {
+        "name": "Symbol4Template",
+        "type": "spineAnimation",
+        "description": "-----------------------------------   SYMBOL4 TEMPLATE   -----------------------",
+        "definition": {
+            "assetName": "Initial_Symbols_Symbol4.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Symbols4.json",
+                    "messages": [
+                        "SYMBOL_SECONDARY_LOADED"
+                    ]
+                },
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Tertiary_Symbols4.json",
+                    "messages": [
+                        "SYMBOL_TERTIARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Sym4Height4Alias",
+            "animationAliases": [
+                {
+                    "aliasName": "StaticAlias",
+                    "animationName": "Static",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "BlurAlias",
+                    "animationName": "Blur",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "LandAlias",
+                    "animationName": {
+                        "defaultAnimation": "Land",
+                        "bonusReelLand": "Land_Top_Row"
+                    },
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Land_ScatterAlias",
+                    "animationName": "Land_Scatter",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Idle_ScatterAlias",
+                    "animationName": "Idle_Scatter",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Idle_HighsAlias",
+                    "animationName": "Idle_Highs",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "TriggerAlias",
+                    "animationName": "Trigger",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "WinAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win",
+                        "defaultAnimation": "Sym4_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_LowsAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win_Lows",
+                        "defaultAnimation": "Sym4_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Blur2Alias",
+                    "animationName": "Sym4_Blur2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Blur3Alias",
+                    "animationName": "Sym4_Blur3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Blur4Alias",
+                    "animationName": "Sym4_Blur4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Blur5Alias",
+                    "animationName": "Sym4_Blur5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Blur6Alias",
+                    "animationName": "Sym4_Blur6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Blur7Alias",
+                    "animationName": "Sym4_Blur7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Blur8Alias",
+                    "animationName": "Sym4_Blur8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Height2Alias",
+                    "animationName": "Sym4_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Height3Alias",
+                    "animationName": "Sym4_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Height4Alias",
+                    "animationName": "Sym4_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Height5Alias",
+                    "animationName": "Sym4_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Height6Alias",
+                    "animationName": "Sym4_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Height7Alias",
+                    "animationName": "Sym4_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym4Height8Alias",
+                    "animationName": "Sym4_Height8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H2Alias",
+                    "animationName": "Sym4_Win_H2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H3Alias",
+                    "animationName": "Sym4_Win_H3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H4Alias",
+                    "animationName": "Sym4_Win_H4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H5Alias",
+                    "animationName": "Sym4_Win_H5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H6Alias",
+                    "animationName": "Sym4_Win_H6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H7Alias",
+                    "animationName": "Sym4_Win_H7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H8Alias",
+                    "animationName": "Sym4_Win_H8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height2Alias",
+                    "animationName": "Turbo_Win_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height3Alias",
+                    "animationName": "Turbo_Win_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height4Alias",
+                    "animationName": "Turbo_Win_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height5Alias",
+                    "animationName": "Turbo_Win_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height6Alias",
+                    "animationName": "Turbo_Win_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height7Alias",
+                    "animationName": "Turbo_Win_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height8Alias",
+                    "animationName": "Turbo_Win_Height8",
+                    "trackIndex": 1
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym4",
+        "template": "Symbol4Template",
+        "description": "-----------------------------------   SYMBOL 4   -----------------------",
+        "definition": {
+            "skin": "Sym4",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym4",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym4"
+                }
+            }
+        }
+    },
+    {
+        "name": "Symbol5Template",
+        "type": "spineAnimation",
+        "description": "-----------------------------------   SYMBOL5 TEMPLATE   -----------------------",
+        "definition": {
+            "assetName": "Initial_Symbols_Symbol5.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Symbols5.json",
+                    "messages": [
+                        "SYMBOL_SECONDARY_LOADED"
+                    ]
+                },
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Tertiary_Symbols5.json",
+                    "messages": [
+                        "SYMBOL_TERTIARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Sym5Height4Alias",
+            "animationAliases": [
+                {
+                    "aliasName": "StaticAlias",
+                    "animationName": "Static",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "BlurAlias",
+                    "animationName": "Blur",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "LandAlias",
+                    "animationName": {
+                        "defaultAnimation": "Land",
+                        "bonusReelLand": "Land_Top_Row"
+                    },
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Land_ScatterAlias",
+                    "animationName": "Land_Scatter",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Idle_ScatterAlias",
+                    "animationName": "Idle_Scatter",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Idle_HighsAlias",
+                    "animationName": "Idle_Highs",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "TriggerAlias",
+                    "animationName": "Trigger",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "WinAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win",
+                        "defaultAnimation": "Sym5_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_LowsAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win_Lows",
+                        "defaultAnimation": "Sym5_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Blur2Alias",
+                    "animationName": "Sym5_Blur2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Blur3Alias",
+                    "animationName": "Sym5_Blur3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Blur4Alias",
+                    "animationName": "Sym5_Blur4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Blur5Alias",
+                    "animationName": "Sym5_Blur5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Blur6Alias",
+                    "animationName": "Sym5_Blur6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Blur7Alias",
+                    "animationName": "Sym5_Blur7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Blur8Alias",
+                    "animationName": "Sym5_Blur8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Height2Alias",
+                    "animationName": "Sym5_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Height3Alias",
+                    "animationName": "Sym5_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Height4Alias",
+                    "animationName": "Sym5_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Height5Alias",
+                    "animationName": "Sym5_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Height6Alias",
+                    "animationName": "Sym5_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Height7Alias",
+                    "animationName": "Sym5_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Sym5Height8Alias",
+                    "animationName": "Sym5_Height8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H2Alias",
+                    "animationName": "Sym5_Win_H2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H3Alias",
+                    "animationName": "Sym5_Win_H3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H4Alias",
+                    "animationName": "Sym5_Win_H4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H5Alias",
+                    "animationName": "Sym5_Win_H5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H6Alias",
+                    "animationName": "Sym5_Win_H6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H7Alias",
+                    "animationName": "Sym5_Win_H7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H8Alias",
+                    "animationName": "Sym5_Win_H8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height2Alias",
+                    "animationName": "Turbo_Win_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height3Alias",
+                    "animationName": "Turbo_Win_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height4Alias",
+                    "animationName": "Turbo_Win_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height5Alias",
+                    "animationName": "Turbo_Win_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height6Alias",
+                    "animationName": "Turbo_Win_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height7Alias",
+                    "animationName": "Turbo_Win_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height8Alias",
+                    "animationName": "Turbo_Win_Height8",
+                    "trackIndex": 1
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym5",
+        "template": "Symbol5Template",
+        "description": "-----------------------------------   SYMBOL 3   -----------------------",
+        "definition": {
+            "skin": "Sym5",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym5",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym5"
+                }
+            }
+        }
+    },
+    {
+        "name": "LevelUpCoinTemplate",
+        "type": "spineAnimation",
+        "description": "-----------------------------------   LEVEL UP COIN TEMPLATE   -----------------------",
+        "definition": {
+            "assetName": "Initial_Symbols_LvL_Coin.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Symbols_LvL_Coin.json",
+                    "messages": [
+                        "SYMBOL_SECONDARY_LOADED"
+                    ]
+                },
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Tertiary_Symbols_LvL_Coin.json",
+                    "messages": [
+                        "SYMBOL_TERTIARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Height4Alias",
+            "animationAliases": [
+                {
+                    "aliasName": "StaticAlias",
+                    "animationName": "Static",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "BlurAlias",
+                    "animationName": "Blur",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "LandAlias",
+                    "animationName": {
+                        "defaultAnimation": "Land",
+                        "bonusReelLand": "Land_Top_Row"
+                    },
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Land_ScatterAlias",
+                    "animationName": "Land_Scatter",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Idle_ScatterAlias",
+                    "animationName": "Idle_Scatter",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Idle_HighsAlias",
+                    "animationName": "Idle_Highs",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "TriggerAlias",
+                    "animationName": "Trigger",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "WinAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win",
+                        "defaultAnimation": "Win_Height4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_LowsAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win_Lows",
+                        "defaultAnimation": "Win_Height4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height2Alias",
+                    "animationName": "Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height3Alias",
+                    "animationName": "Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height4Alias",
+                    "animationName": "Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height5Alias",
+                    "animationName": "Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height6Alias",
+                    "animationName": "Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height7Alias",
+                    "animationName": "Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height8Alias",
+                    "animationName": "Height8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H2Alias",
+                    "animationName": "Win_Height2",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Win_H3Alias",
+                    "animationName": "Win_Height3",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Win_H4Alias",
+                    "animationName": "Win_Height4",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Win_H5Alias",
+                    "animationName": "Win_Height5",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Win_H6Alias",
+                    "animationName": "Win_Height6",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Win_H7Alias",
+                    "animationName": "Win_Height7",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Win_H8Alias",
+                    "animationName": "Win_Height8",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "AnticipationAlias",
+                    "animationName": "Anticipation",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Turbo_Win_Height2Alias",
+                    "animationName": "Turbo_Win_Height2",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Turbo_Win_Height3Alias",
+                    "animationName": "Turbo_Win_Height3",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Turbo_Win_Height4Alias",
+                    "animationName": "Turbo_Win_Height4",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Turbo_Win_Height5Alias",
+                    "animationName": "Turbo_Win_Height5",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Turbo_Win_Height6Alias",
+                    "animationName": "Turbo_Win_Height6",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Turbo_Win_Height7Alias",
+                    "animationName": "Turbo_Win_Height7",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Turbo_Win_Height8Alias",
+                    "animationName": "Turbo_Win_Height8",
+                    "trackIndex": 1,
+                    "loop": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "LevelUpCoin",
+        "template": "LevelUpCoinTemplate",
+        "description": "-----------------------------------   LEVEL UP COIN (Free Spins Only)   -----------------------",
+        "definition": {
+            "skin": "Sym14",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym14",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym14"
+                }
+            },
+            "animationAliases": [
+                {},
+                {},
+                {},
+                {},
+                {
+                    "animationName": "Idle_Scatter"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym6",
+        "template": "SymbolTemplate",
+        "description": "-----------------------------------   SYMBOL 6   -----------------------",
+        "definition": {
+            "skin": "Sym6",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym6",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym6"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym7",
+        "template": "SymbolTemplate",
+        "description": "-----------------------------------   SYMBOL 7   -----------------------",
+        "definition": {
+            "skin": "Sym7",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym7",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym7"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym8",
+        "template": "SymbolTemplate",
+        "description": "-----------------------------------   SYMBOL 8   -----------------------",
+        "definition": {
+            "skin": "Sym8",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym8",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym8"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym9",
+        "template": "SymbolTemplate",
+        "description": "-----------------------------------   SYMBOL 9   -----------------------",
+        "definition": {
+            "skin": "Sym9",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym9",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym9"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym10",
+        "template": "SymbolTemplate",
+        "description": "-----------------------------------   SYMBOL 10   -----------------------",
+        "definition": {
+            "skin": "Sym10",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym10",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym10"
+                }
+            }
+        }
+    },
+    {
+        "name": "Sym11",
+        "template": "SymbolTemplate",
+        "description": "-----------------------------------   SYMBOL 11 (9 low symbol)   -----------------------",
+        "definition": {
+            "skin": "Sym11",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym11",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym11"
+                }
+            }
+        }
+    },
+    {
+        "name": "SuperScatterSymbolTemplate",
+        "type": "spineAnimation",
+        "description": "-----------------------------------   SYMBOL12 TEMPLATE   -----------------------",
+        "definition": {
+            "assetName": "Initial_SuperScatterSymbol.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_SuperScatterSymbol.json",
+                    "messages": [
+                        "SYMBOL_SECONDARY_LOADED"
+                    ]
+                },
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Tertiary_SuperScatterSymbol.json",
+                    "messages": [
+                        "SYMBOL_TERTIARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Height4Alias",
+            "animationAliases": [
+                {
+                    "aliasName": "StaticAlias",
+                    "animationName": "Static",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "BlurAlias",
+                    "animationName": "Blur",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "LandAlias",
+                    "animationName": {
+                        "defaultAnimation": "Land",
+                        "bonusReelLand": "Land_Top_Row"
+                    },
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Land_ScatterAlias",
+                    "animationName": "Land_Scatter",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Idle_ScatterAlias",
+                    "animationName": "Idle_Scatter",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Idle_HighsAlias",
+                    "animationName": "Idle_Highs",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "TriggerAlias",
+                    "animationName": "Trigger",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "WinAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win",
+                        "defaultAnimation": "Sym12_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_LowsAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win_Lows",
+                        "defaultAnimation": "Sym12_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height2Alias",
+                    "animationName": "Sym12_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height3Alias",
+                    "animationName": "Sym12_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height4Alias",
+                    "animationName": "Sym12_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height5Alias",
+                    "animationName": "Sym12_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height6Alias",
+                    "animationName": "Sym12_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height7Alias",
+                    "animationName": "Sym12_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height8Alias",
+                    "animationName": "Sym12_Height8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H2Alias",
+                    "animationName": "Sym12_Win_H2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H3Alias",
+                    "animationName": "Sym12_Win_H3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H4Alias",
+                    "animationName": "Sym12_Win_H4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H5Alias",
+                    "animationName": "Sym12_Win_H5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H6Alias",
+                    "animationName": "Sym12_Win_H6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H7Alias",
+                    "animationName": "Sym12_Win_H7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H8Alias",
+                    "animationName": "Sym12_Win_H8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height2Alias",
+                    "animationName": "Turbo_Win_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height3Alias",
+                    "animationName": "Turbo_Win_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height4Alias",
+                    "animationName": "Turbo_Win_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height5Alias",
+                    "animationName": "Turbo_Win_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height6Alias",
+                    "animationName": "Turbo_Win_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height7Alias",
+                    "animationName": "Turbo_Win_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height8Alias",
+                    "animationName": "Turbo_Win_Height8",
+                    "trackIndex": 1
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym12",
+        "template": "SuperScatterSymbolTemplate",
+        "description": "-----------------------------------   SYMBOL 12 (Super Scatter - Golden Yinyang)   -----------------------",
+        "definition": {
+            "skin": "Sym12",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym12",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym12"
+                }
+            }
+        }
+    },
+    {
+        "name": "ScatterSymbolTemplate",
+        "type": "spineAnimation",
+        "description": "-----------------------------------   SYMBOL13 TEMPLATE   -----------------------",
+        "definition": {
+            "assetName": "Initial_ScatterSymbol.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_ScatterSymbol.json",
+                    "messages": [
+                        "SYMBOL_SECONDARY_LOADED"
+                    ]
+                },
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Tertiary_ScatterSymbol.json",
+                    "messages": [
+                        "SYMBOL_TERTIARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Height4Alias",
+            "animationAliases": [
+                {
+                    "aliasName": "StaticAlias",
+                    "animationName": "Static",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "BlurAlias",
+                    "animationName": "Blur",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "LandAlias",
+                    "animationName": {
+                        "defaultAnimation": "Land",
+                        "bonusReelLand": "Land_Top_Row"
+                    },
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Land_ScatterAlias",
+                    "animationName": "Land_Scatter",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "Idle_ScatterAlias",
+                    "animationName": "Idle_Scatter",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "Idle_HighsAlias",
+                    "animationName": "Idle_Highs",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "TriggerAlias",
+                    "animationName": "Trigger",
+                    "trackIndex": 1,
+                    "loop": true
+                },
+                {
+                    "aliasName": "WinAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win",
+                        "defaultAnimation": "Sym13_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_LowsAlias",
+                    "animationName": {
+                        "${Game.GameFeature.FREE_SPINS}": "Win_Lows",
+                        "defaultAnimation": "Sym13_Win_H4"
+                    },
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height2Alias",
+                    "animationName": "Sym13_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height3Alias",
+                    "animationName": "Sym13_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height4Alias",
+                    "animationName": "Sym13_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height5Alias",
+                    "animationName": "Sym13_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height6Alias",
+                    "animationName": "Sym13_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height7Alias",
+                    "animationName": "Sym13_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Height8Alias",
+                    "animationName": "Sym13_Height8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H2Alias",
+                    "animationName": "Sym13_Win_H2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H3Alias",
+                    "animationName": "Sym13_Win_H3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H4Alias",
+                    "animationName": "Sym13_Win_H4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H5Alias",
+                    "animationName": "Sym13_Win_H5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H6Alias",
+                    "animationName": "Sym13_Win_H6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H7Alias",
+                    "animationName": "Sym13_Win_H7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Win_H8Alias",
+                    "animationName": "Sym13_Win_H8",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height2Alias",
+                    "animationName": "Turbo_Win_Height2",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height3Alias",
+                    "animationName": "Turbo_Win_Height3",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height4Alias",
+                    "animationName": "Turbo_Win_Height4",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height5Alias",
+                    "animationName": "Turbo_Win_Height5",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height6Alias",
+                    "animationName": "Turbo_Win_Height6",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height7Alias",
+                    "animationName": "Turbo_Win_Height7",
+                    "trackIndex": 1
+                },
+                {
+                    "aliasName": "Turbo_Win_Height8Alias",
+                    "animationName": "Turbo_Win_Height8",
+                    "trackIndex": 1
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sym13",
+        "template": "ScatterSymbolTemplate",
+        "description": "-----------------------------------   SYMBOL 12 (Yin Yang Scatter)   -----------------------",
+        "definition": {
+            "skin": "Sym13",
+            "userData": {
+                "skinByFeature": {
+                    "${Game.GameFeature.BASE_GAME}": "Sym13",
+                    "${Game.GameFeature.FREE_SPINS}": "Sym13"
+                }
+            }
+        }
+    }
+]

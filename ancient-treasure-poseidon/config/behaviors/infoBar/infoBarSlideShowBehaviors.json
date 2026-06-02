@@ -1,0 +1,160 @@
+[
+    {
+        "name": "InfobarNotificationDisplay",
+        "type": "slideShow",
+        "description": "The slide show that controls the display of the info bar notification messages.",
+        "definition": {
+            "messages": {
+                "changeDeck": {
+                    "mini": [
+                        "Config.InfoBar.Operations.DO_SHOW_INFOBAR_DISPLAY_3"
+                    ],
+                    "minor": [
+                        "Config.InfoBar.Operations.DO_SHOW_INFOBAR_DISPLAY_2"
+                    ],
+                    "major": [
+                        "Config.InfoBar.Operations.DO_SHOW_INFOBAR_DISPLAY_1"
+                    ],
+                    "mega": [
+                        "Config.InfoBar.Operations.DO_SHOW_INFOBAR_DISPLAY_0"
+                    ]
+                }
+            },
+            "slideDecks": {
+                "blank": [
+                    {
+                        "name": "BLANK_SLIDE"
+                    }
+                ],
+                "mini": [
+                    {
+                        "name": "BLANK_SLIDE"
+                    },
+                    {
+                        "name": "SomeoneWonMiniLabel"
+                    },
+                    {
+                        "name": "BLANK_SLIDE"
+                    }
+                ],
+                "minor": [
+                    {
+                        "name": "BLANK_SLIDE"
+                    },
+                    {
+                        "name": "SomeoneWonMinorLabel"
+                    },
+                    {
+                        "name": "BLANK_SLIDE"
+                    }
+                ],
+                "major": [
+                    {
+                        "name": "BLANK_SLIDE"
+                    },
+                    {
+                        "name": "SomeoneWonMajorLabel"
+                    },
+                    {
+                        "name": "BLANK_SLIDE"
+                    }
+                ],
+                "mega": [
+                    {
+                        "name": "BLANK_SLIDE"
+                    },
+                    {
+                        "name": "SomeoneWonMegaLabel"
+                    },
+                    {
+                        "name": "BLANK_SLIDE"
+                    }
+                ]
+            },
+            "initialDeck": "blank",
+            "initialSlideIndex": 0,
+            "transitionDelay": 2,
+            "useRandomOrder": false,
+            "introTweenConfig": {
+                "name": "introTween",
+                "duration": 0.5,
+                "to": {
+                    "alpha": 1
+                }
+            },
+            "outroTweenConfig": {
+                "name": "outroTween",
+                "duration": 0.5,
+                "to": {
+                    "alpha": 0
+                }
+            },
+            "doIntroOnStart": true,
+            "doOutroOnStop": false,
+            "autoplay": false,
+            "loop": false,
+            "canTransitionToSameDeck": true,
+            "useDeckQueue": true
+        }
+    },
+    {
+        "name": "InfobarMessageOperationProxy",
+        "type": "messageProxy",
+        "description": "Listens for infobar update parcels and sends associated messages based on the target ID.",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.ProgressiveMessage.DO_CHANGE_INFOBAR_DISPLAY}"
+            ],
+            "stopOnFirstPassingCase": true,
+            "cases": [
+                {
+                    "conditions": {
+                        "context": {
+                            "displayId": "Jackpot_3"
+                        }
+                    },
+                    "outputs": [
+                        "Config.InfoBar.Operations.DO_SHOW_INFOBAR_DISPLAY_3"
+                    ]
+                },
+                {
+                    "conditions": {
+                        "context": {
+                            "displayId": "Jackpot_2"
+                        }
+                    },
+                    "outputs": [
+                        "Config.InfoBar.Operations.DO_SHOW_INFOBAR_DISPLAY_2"
+                    ]
+                },
+                {
+                    "conditions": {
+                        "context": {
+                            "displayId": "Jackpot_1"
+                        }
+                    },
+                    "outputs": [
+                        "Config.InfoBar.Operations.DO_SHOW_INFOBAR_DISPLAY_1"
+                    ]
+                },
+                {
+                    "conditions": {
+                        "context": {
+                            "displayId": "Jackpot_0"
+                        }
+                    },
+                    "outputs": [
+                        "Config.InfoBar.Operations.DO_SHOW_INFOBAR_DISPLAY_0"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "fitConsoleToScreen",
+        "type": "fitConsoleToScreen",
+        "override": "merge",
+        "bottomBarHeightPortrait": 90,
+        "bottomBarHeightLandscape": 90
+    }
+]

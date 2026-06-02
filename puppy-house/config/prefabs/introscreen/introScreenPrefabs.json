@@ -1,0 +1,506 @@
+[
+    {
+        "name": "introScreenPrefab",
+        "description": "Intro screen with carousel images and logo",
+        "definition": {
+            "alpha": 0,
+            "isVisible": false,
+            "behaviors": [
+                "introScreenSequencer",
+                "introScreenShowTween",
+                "introScreenHideTween",
+                "introSkipPreferenceHandler"
+            ],
+            "children": [
+                {
+                    "name": "introScreenBackground",
+                    "components": [
+                        "baseBgComponent"
+                    ],
+                    "children": [
+                        {
+                            "name": "fogOverlay",
+                            "components": [
+                                "bgFogSprite1",
+                                "bgFogSprite2"
+                            ]
+                        }
+                    ],
+                    // "behaviors": [
+                    //     "bgPulseAnimation"
+                    // ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 640,
+                                    "y": 363
+                                },
+                                "scale": {
+                                    "x": 4.4,
+                                    "y": 4.4
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 640,
+                                        "y": 366
+                                    },
+                                    "scale": {
+                                        "x": 4.8,
+                                        "y": 4.8
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 362,
+                                        "y": 662
+                                    },
+                                    "scale": {
+                                        "x": 5,
+                                        "y": 6.4
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "introSkipButton",
+                    "prefab": "Intro_Skip_Display",
+                    "alpha": 1,
+                    "isVisible": true,
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 1093,
+                                    "y": 478.5
+                                },
+                                "scale": {
+                                    "x": 0.3364,
+                                    "y": 0.3318
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 1061.5,
+                                        "y": 492.5
+                                    },
+                                    "scale": {
+                                        "x": 0.3,
+                                        "y": 0.3
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 350,
+                                        "y": 1020
+                                    },
+                                    "scale": {
+                                        "x": 0.35,
+                                        "y": 0.35
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "size": {
+                        "width": 88,
+                        "height": 88
+                    }
+                },
+                {
+                    "name": "carouselContainer",
+                    "components": [
+                        "introScreenImage1",
+                        "introScreenImage2",
+                        "introScreenImage3"
+                    ],
+                    "behaviors": [
+                        "introCarouselCycler"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 430,
+                                    "y": 290
+                                },
+                                "scale": {
+                                    "x": 0.85,
+                                    "y": 0.85
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 349.5,
+                                        "y": 300
+                                    },
+                                    "scale": {
+                                        "x": 0.8,
+                                        "y": 0.8
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 358,
+                                        "y": 625
+                                    },
+                                    "scale": {
+                                        "x": 0.75,
+                                        "y": 0.75
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "carouselTextContainer",
+                    "components": [
+                        "introScreenText1",
+                        "introScreenText2",
+                        "introScreenText3"
+                    ],
+                    "behaviors": [
+                        "introCarouselCycler"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 442.5,
+                                    "y": 593.5
+                                },
+                                "scale": {
+                                    "x": 0.8,
+                                    "y": 0.8
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 358,
+                                        "y": 600
+                                    },
+                                    "scale": {
+                                        "x": 0.8,
+                                        "y": 0.8
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 358,
+                                        "y": 900
+                                    },
+                                    "scale": {
+                                        "x": 0.6,
+                                        "y": 0.6
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "logoContainer",
+                    "components": [
+                        "introScreenLogo"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 1109,
+                                    "y": 221.33
+                                },
+                                "scale": {
+                                    "x": 0.6373,
+                                    "y": 0.6424
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 1075,
+                                        "y": 198
+                                    },
+                                    "scale": {
+                                        "x": 0.6,
+                                        "y": 0.6
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 362.5,
+                                        "y": 213
+                                    },
+                                    "scale": {
+                                        "x": 0.6,
+                                        "y": 0.6
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "dontShowPanel",
+                    "type": "uiPanel",
+                    "interactive": false,
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 875,
+                                    "y": 590
+                                },
+                                "scale": {
+                                    "x": 1,
+                                    "y": 1
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 840,
+                                        "y": 645
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 180,
+                                        "y": 1042
+                                    },
+                                    "scale": {
+                                        "x": 1,
+                                        "y": 1
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "children": [
+                        {
+                            "name": "dontShowAgainCheckbox",
+                            "type": "uiPanel",
+                            "interactive": true,
+                            "behaviors": [
+                                "introCheckboxState"
+                            ],
+                            "postMessages": [
+                                "INTRO_SKIP_CHECKBOX_CLICK",
+                                "PLAY_CONSOLE_CLICK_SOUND"
+                            ],
+                            "size": {
+                                "width": 50,
+                                "height": 50
+                            },
+                            "children": [
+                                {
+                                    "name": "checkboxHitArea",
+                                    "type": "uiPanel",
+                                    "interactive": true,
+                                    "components": [
+                                        "introCheckboxHitArea"
+                                    ],
+                                    "size": {
+                                        "width": 50,
+                                        "height": 50
+                                    },
+                                    "deviceOverrides": {
+                                        "desktop": {
+                                            "transform": {
+                                                "position": {
+                                                    "x": -87.5,
+                                                    "y": -72.5
+                                                }
+                                            }
+                                        },
+                                        "mobile": {
+                                            "landscape": {
+                                                "transform": {
+                                                    "position": {
+                                                        "x": -83.5,
+                                                        "y": -72
+                                                    }
+                                                }
+                                            },
+                                            "portrait": {
+                                                "transform": {
+                                                    "position": {
+                                                        "x": 0,
+                                                        "y": 0
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "name": "checkboxEmpty",
+                                    "type": "uiPanel",
+                                    "interactive": false,
+                                    "components": [
+                                        "introCheckboxEmpty"
+                                    ],
+                                    "transform": {
+                                        "position": {
+                                            "x": 0,
+                                            "y": 0
+                                        }
+                                    }
+                                },
+                                {
+                                    "name": "checkboxTicked",
+                                    "type": "uiPanel",
+                                    "interactive": false,
+                                    "components": [
+                                        "introCheckboxTicked"
+                                    ],
+                                    "transform": {
+                                        "position": {
+                                            "x": 0,
+                                            "y": 0
+                                        }
+                                    }
+                                }
+                            ],
+                            "deviceOverrides": {
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": -7,
+                                            "y": 56
+                                        },
+                                        "scale": {
+                                            "x": 0.2,
+                                            "y": 0.2
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 23,
+                                                "y": 4
+                                            },
+                                            "scale": {
+                                                "x": 0.2,
+                                                "y": 0.2
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": -88,
+                                                "y": 140
+                                            },
+                                            "scale": {
+                                                "x": 0.3,
+                                                "y": 0.3
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "name": "dontShowAgainLabel",
+                            "type": "uiLabel",
+                            "text": "IntroScreen_DontShowAgain",
+                            "hAlign": "left",
+                            "vAlign": "middle",
+                            "behaviors": [
+                                "simpleLocalizeTextBehavior"
+                            ],
+                            "style": {
+                                "fontFamily": "Helvetica",
+                                "fontWeight": "bold",
+                                "fontSize": "28pt",
+                                "fill": "#FFFFFF",
+                                "align": "left"
+                            },
+                            "deviceOverrides": {
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 22,
+                                            "y": 40
+                                        },
+                                        "scale": {
+                                            "x": 0.75,
+                                            "y": 0.75
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 60,
+                                                "y": -16
+                                            },
+                                            "scale": {
+                                                "x": 1,
+                                                "y": 1
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": -40,
+                                                "y": 122
+                                            },
+                                            "scale": {
+                                                "x": 1,
+                                                "y": 1
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "fitToSize": false,
+                            "interactive": true,
+                            "dynamicHitArea": true,
+                            "postMessages": [
+                                "INTRO_SKIP_TOGGLE"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

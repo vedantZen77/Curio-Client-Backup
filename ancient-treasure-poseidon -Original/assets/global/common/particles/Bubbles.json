@@ -1,0 +1,256 @@
+{"frames": {
+
+"Bubbles_00.jpg":
+{
+	"frame": {"x":2,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_01.jpg":
+{
+	"frame": {"x":2,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_02.jpg":
+{
+	"frame": {"x":113,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_03.jpg":
+{
+	"frame": {"x":113,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_04.jpg":
+{
+	"frame": {"x":224,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_05.jpg":
+{
+	"frame": {"x":224,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_06.jpg":
+{
+	"frame": {"x":335,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_07.jpg":
+{
+	"frame": {"x":335,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_08.jpg":
+{
+	"frame": {"x":446,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_09.jpg":
+{
+	"frame": {"x":446,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_10.jpg":
+{
+	"frame": {"x":557,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_11.jpg":
+{
+	"frame": {"x":557,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_12.jpg":
+{
+	"frame": {"x":668,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_13.jpg":
+{
+	"frame": {"x":668,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"Bubbles_14.jpg":
+{
+	"frame": {"x":779,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_00.jpg":
+{
+	"frame": {"x":779,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_01.jpg":
+{
+	"frame": {"x":890,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_02.jpg":
+{
+	"frame": {"x":890,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_03.jpg":
+{
+	"frame": {"x":1001,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_04.jpg":
+{
+	"frame": {"x":1001,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_05.jpg":
+{
+	"frame": {"x":1112,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_06.jpg":
+{
+	"frame": {"x":1112,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_07.jpg":
+{
+	"frame": {"x":1223,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_08.jpg":
+{
+	"frame": {"x":1223,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_09.jpg":
+{
+	"frame": {"x":1334,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_10.jpg":
+{
+	"frame": {"x":1334,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_11.jpg":
+{
+	"frame": {"x":1445,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_12.jpg":
+{
+	"frame": {"x":1445,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_13.jpg":
+{
+	"frame": {"x":1556,"y":2,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+},
+"SofterBubbles_14.jpg":
+{
+	"frame": {"x":1556,"y":113,"w":109,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":109},
+	"sourceSize": {"w":109,"h":109}
+}},
+"animations": {
+	"Bubbles": ["Bubbles_00.jpg","Bubbles_01.jpg","Bubbles_02.jpg","Bubbles_03.jpg","Bubbles_04.jpg","Bubbles_05.jpg","Bubbles_06.jpg","Bubbles_07.jpg","Bubbles_08.jpg","Bubbles_09.jpg","Bubbles_10.jpg","Bubbles_11.jpg","Bubbles_12.jpg","Bubbles_13.jpg","Bubbles_14.jpg"],
+	"SofterBubbles": ["SofterBubbles_00.jpg","SofterBubbles_01.jpg","SofterBubbles_02.jpg","SofterBubbles_03.jpg","SofterBubbles_04.jpg","SofterBubbles_05.jpg","SofterBubbles_06.jpg","SofterBubbles_07.jpg","SofterBubbles_08.jpg","SofterBubbles_09.jpg","SofterBubbles_10.jpg","SofterBubbles_11.jpg","SofterBubbles_12.jpg","SofterBubbles_13.jpg","SofterBubbles_14.jpg"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "Bubbles.png",
+	"format": "RGBA8888",
+	"size": {"w":1667,"h":224},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:79ec51decd8c71fd8e620ed357369db0:75db7d14ab85be64536ec5ad537b5ea2:7d5b28fd4d6f28f1de64f1f1acddfc2c$"
+}
+}

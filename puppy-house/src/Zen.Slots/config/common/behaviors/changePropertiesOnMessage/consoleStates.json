@@ -1,0 +1,1031 @@
+[
+    {
+        "name": "SummaryScreenVisibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SHOW_SUMMARY_SCREEN"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "isActive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "HIDE_SUMMARY_SCREEN"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "isActive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "BackToGameVisibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SUMMARY_BACKTOGAME"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "isActive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "SUMMARY_CLICKANYWHERE"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "isActive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ClickAnywhereVisibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SUMMARY_CLICKANYWHERE"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "SUMMARY_BACKTOGAME"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleVisibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_ON"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "CONSOLE_OFF"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleEnability",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_ON"
+                    ],
+                    "properties": {
+                        "isEnabled": true
+                    }
+                },
+                {
+                    "messages": [
+                        "CONSOLE_OFF"
+                    ],
+                    "properties": {
+                        "isEnabled": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Controls_Enability",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "ENABLE_CONSOLE_CONTROLS"
+                    ],
+                    "properties": {
+                        "isEnabled": true
+                    },
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.AutoPlayData.IS_ACTIVE}": false
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "DISABLE_CONSOLE_CONTROLS"
+                    ],
+                    "properties": {
+                        "isEnabled": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_BetDown_Enability",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "ENABLE_CONSOLE_CONTROLS",
+                        "BET_UPDATED"
+                    ],
+                    "properties": {
+                        "isEnabled": true
+                    },
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.AutoPlayData.IS_ACTIVE}": false,
+                            "${Zen.Slots.BetData.MIN_BET}": false
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "ENABLE_CONSOLE_CONTROLS",
+                        "BET_UPDATED",
+                        "CHECK_BET_BOUNDS",
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+                    ],
+                    "properties": {
+                        "isEnabled": false
+                    },
+                    "conditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.ANTIBET_MODE}": 1
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "DISABLE_CONSOLE_CONTROLS"
+                    ],
+                    "properties": {
+                        "isEnabled": false
+                    }
+                },
+                {
+                    "messages": [
+                        "ENABLE_CONSOLE_CONTROLS",
+                        "BET_UPDATED",
+                        "CHECK_BET_BOUNDS"
+                    ],
+                    "properties": {
+                        "isEnabled": false
+                    },
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.BetData.MIN_BET}": true
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_BetUp_Enability",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "ENABLE_CONSOLE_CONTROLS",
+                        "BET_UPDATED"
+                    ],
+                    "properties": {
+                        "isEnabled": true
+                    },
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.AutoPlayData.IS_ACTIVE}": false,
+                            "${Zen.Slots.BetData.MAX_BET}": false
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "ENABLE_CONSOLE_CONTROLS",
+                        "BET_UPDATED",
+                        "CHECK_BET_BOUNDS",
+                        "Proxy:BetMax",
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+                    ],
+                    "properties": {
+                        "isEnabled": false
+                    },
+                    "conditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.ANTIBET_MODE}": 1
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "DISABLE_CONSOLE_CONTROLS"
+                    ],
+                    "properties": {
+                        "isEnabled": false
+                    }
+                },
+                {
+                    "messages": [
+                        "ENABLE_CONSOLE_CONTROLS",
+                        "BET_UPDATED",
+                        "CHECK_BET_BOUNDS",
+                        "Proxy:BetMax"
+                    ],
+                    "properties": {
+                        "isEnabled": false
+                    },
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.BetData.MAX_BET}": true
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleStates_FreeSpins_Enable",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_STATE_FREESPINS"
+                    ],
+                    "properties": {
+                        "isEnabled": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleStates_Base_On",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleStates_Base_Off",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleStates_FreeSpins_On",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_STATE_FREESPINS"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleStates_FreeSpins_Off",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_STATE_FREESPINS"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleStates_Picks_On",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_STATE_PICKS"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleStates_Picks_Off",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_STATE_PICKS"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Win_Visibility",
+        "type": "hideTextOnZero",
+        "description": "Hides the console's win label when the value to set is 0, otherwise shows it",
+        "definition": {
+            "messages": [
+                "UILabel:textChanged:Console_Win_Value_Label"
+            ]
+        }
+    },
+    {
+        "name": "Console_AutoPicksStart_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_STATE_PICKS",
+                        "AUTOPICK_STOP_CLICKED"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "AUTOPICK_CLICKED"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_AutoPicksStop_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "AUTOPICK_CLICKED"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "CONSOLE_STATE_PICKS",
+                        "AUTOPICK_STOP_CLICKED"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Center_Right_State",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "resetMessages": "CONSOLE_STATE_BASE",
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_STATE_FREESPINS"
+                    ],
+                    "properties": {
+                        "transform.position.x": 700,
+                        "size.width": 450
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Screen_Overlay_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SHOW_CONSOLE_MENU"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "interactive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "HIDE_CONSOLE_MENU"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "interactive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Screen_Overlay_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SHOW_BET_PANEL",
+                        "SHOW_AUTOPLAY_PANEL"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "interactive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "HIDE_CONSOLE_MENU"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "interactive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Dialog_Scrim_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "DIALOG_AUTOPLAY_STOPPED"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "CLOSE_ALL_DIALOGS"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Dialog_Scrim_Visibility_Lobby",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "DIALOG_EXIT_TO_LOBBY"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "CLOSE_ALL_DIALOGS"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Panel_Bet_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SHOW_BET_PANEL"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "interactive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "SHOW_BET_CHANGE_WARNING_PANEL",
+                        "SHOW_REELBET_PANEL",
+                        "SHOW_SETTINGS_PANEL",
+                        "SHOW_AUTOPLAY_PANEL",
+                        "HIDE_CONSOLE_MENU",
+                        "SELECT_MENU_ITEM_LOBBY",
+                        "LOBBY_CLICKED"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "interactive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Panel_ReelBet_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SHOW_REELBET_PANEL"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "interactive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "SHOW_BET_CHANGE_WARNING_PANEL",
+                        "SHOW_BET_PANEL",
+                        "SHOW_SETTINGS_PANEL",
+                        "SHOW_AUTOPLAY_PANEL",
+                        "HIDE_CONSOLE_MENU",
+                        "SELECT_MENU_ITEM_LOBBY",
+                        "LOBBY_CLICKED"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "interactive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Panel_BetChangeWarning_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SHOW_BET_CHANGE_WARNING_PANEL"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "SHOW_BET_PANEL",
+                        "SHOW_SETTINGS_PANEL",
+                        "SHOW_AUTOPLAY_PANEL",
+                        "HIDE_CONSOLE_MENU",
+                        "SELECT_MENU_ITEM_LOBBY",
+                        "LOBBY_CLICKED"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Panel_Autoplay_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SHOW_AUTOPLAY_PANEL"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "SHOW_BET_CHANGE_WARNING_PANEL",
+                        "SHOW_REELBET_PANEL",
+                        "SHOW_SETTINGS_PANEL",
+                        "SHOW_BET_PANEL",
+                        "HIDE_CONSOLE_MENU",
+                        "SELECT_MENU_ITEM_LOBBY",
+                        "LOBBY_CLICKED"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Panel_Settings_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SHOW_SETTINGS_PANEL"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "interactive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "SHOW_BET_CHANGE_WARNING_PANEL",
+                        "SHOW_REELBET_PANEL",
+                        "SHOW_BET_PANEL",
+                        "SHOW_AUTOPLAY_PANEL",
+                        "HIDE_CONSOLE_MENU",
+                        "SELECT_MENU_ITEM_LOBBY",
+                        "LOBBY_CLICKED"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "interactive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Sound_Toggle_Enability",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "ALL_SOUNDS_ENABLED"
+                    ],
+                    "properties": {
+                        "isEnabled": true
+                    }
+                },
+                {
+                    "messages": [
+                        "ALL_SOUNDS_DISABLED"
+                    ],
+                    "properties": {
+                        "isEnabled": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Bet_Container_LabelFill_On_Hover",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "DISABLE_CONSOLE_CONTROLS",
+                        "UIControl:onOut:Console_Bet"
+                    ],
+                    "properties": {
+                        "fill": "#969696"
+                    }
+                },
+                {
+                    "messages": [
+                        "UIControl:onOver:Console_Bet"
+                    ],
+                    "properties": {
+                        "fill": "#e8e8e8"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Free_Games_Container_LabelFill_On_Hover",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "DISABLE_CONSOLE_CONTROLS",
+                        "UIControl:onOut:Console_FreeGames_Count"
+                    ],
+                    "properties": {
+                        "fill": "#969696"
+                    }
+                },
+                {
+                    "messages": [
+                        "UIControl:onOver:Console_FreeGames_Count"
+                    ],
+                    "properties": {
+                        "fill": "#e8e8e8"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleSpinSpeedIndicator_Quick",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "QUICK_SPIN_ENABLED"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "QUICK_SPIN_DISABLED",
+                        "TURBO_SPIN_ENABLED"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleSpinSpeedIndicator_Turbo",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "TURBO_SPIN_ENABLED"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "TURBO_SPIN_DISABLED",
+                        "QUICK_SPIN_ENABLED"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "LightningIcons_Normal",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "QUICK_SPIN_DISABLED",
+                        "TURBO_SPIN_DISABLED"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "QUICK_SPIN_ENABLED",
+                        "TURBO_SPIN_ENABLED"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "LightningIcons_Quick",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "QUICK_SPIN_ENABLED"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "QUICK_SPIN_DISABLED",
+                        "TURBO_SPIN_ENABLED"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "LightningIcons_Turbo",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "TURBO_SPIN_ENABLED"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "TURBO_SPIN_DISABLED"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Bet_Container_Enability",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "ENABLE_CONSOLE_CONTROLS",
+                        "BET_UPDATED"
+                    ],
+                    "properties": {
+                        "isEnabled": true,
+                        "interactive": true
+                    },
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.AutoPlayData.IS_ACTIVE}": false,
+                            "${Game.General.Data.ANTIBET_MODE}": 0
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "ENABLE_CONSOLE_CONTROLS",
+                        "BET_UPDATED",
+                        "CHECK_BET_BOUNDS",
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+                    ],
+                    "properties": {
+                        "isEnabled": false,
+                        "interactive": false
+                    },
+                    "conditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.ANTIBET_MODE}": 1
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "DISABLE_CONSOLE_CONTROLS"
+                    ],
+                    "properties": {
+                        "isEnabled": false,
+                        "interactive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Max_Bet_Container_Enability",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "ENABLE_CONSOLE_CONTROLS",
+                        "BET_UPDATED",
+                        "CHECK_BET_BOUNDS",
+                        "Proxy:BetMax"
+                    ],
+                    "properties": {
+                        "isEnabled": true,
+                        "interactive": true
+                    },
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.AutoPlayData.IS_ACTIVE}": false,
+                            "${Zen.Slots.BetData.MAX_BET}": false,
+                            "${Game.General.Data.ANTIBET_MODE}": 0
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "ENABLE_CONSOLE_CONTROLS",
+                        "BET_UPDATED",
+                        "CHECK_BET_BOUNDS",
+                        "Proxy:BetMax",
+                        "Config.AntiBet.Operations.DO_TOGGLE_TO_ON"
+                    ],
+                    "properties": {
+                        "isEnabled": false,
+                        "interactive": false
+                    },
+                    "conditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.ANTIBET_MODE}": 1
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "DISABLE_CONSOLE_CONTROLS"
+                    ],
+                    "properties": {
+                        "isEnabled": false,
+                        "interactive": false
+                    }
+                },
+
+            ]
+        }
+    }
+]

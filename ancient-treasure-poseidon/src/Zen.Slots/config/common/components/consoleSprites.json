@@ -1,0 +1,980 @@
+[
+  {
+    "name": "centeredSprite",
+    "type": "sprite",
+    "abstract": true,
+    "description": "A centered sprite with an anchor of 0.5",
+    "definition": {
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  {
+    "name": "TempDebug",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "TempDebug.png",
+      "top": 8,
+      "right": 8,
+      "bottom": 9,
+      "left": 8
+    }
+  },
+  {
+    "name": "Console_Panel_Scrollbar_Bar",
+    "type": "nineSlicePlane",
+    "definition": {
+      "alwaysInclude": true,
+      "assetName": "Scroll_BG.png",
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    }
+  },
+  {
+    "name": "Console_Panel_Scrollbar_Handle",
+    "type": "nineSlicePlane",
+    "definition": {
+      "alwaysInclude": true,
+      "assetName": "Scroll_Button.png",
+      "top": 2,
+      "right": 2,
+      "bottom": 2,
+      "left": 2
+    }
+  },
+  {
+    "name": "Console_Panel_Scrollbar_Handle_Static",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Scroll_Button_2.png"
+    }
+  },
+  {
+    "name": "Console_Background",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Console_Bar.png",
+      "top": 24,
+      "right": 25,
+      "bottom": 25,
+      "left": 24
+    }
+  },
+  {
+    "name": "Console_Panel_Background",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Panel_Settings.png",
+      "top": 21,
+      "right": 21,
+      "bottom": 22,
+      "left": 19
+    }
+  },
+  {
+    "name": "Btn_Butterfly_Active",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Active.png",
+      "transform": {
+        "position": {
+          "x": 38,
+          "y": 22
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_Butterfly_Active_Over",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Active_Over.png",
+      "transform": {
+        "position": {
+          "x": 38,
+          "y": 22
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_Butterfly_Active_Down",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Active.png",
+      "transform": {
+        "position": {
+          "x": 38,
+          "y": 22
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_ButterflyMirrored_Active",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Active.png",
+      "transform": {
+        "scale": {
+          "x": -1
+        },
+        "position": {
+          "x": 38,
+          "y": 22
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_Butterfly_Active_Mobile",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Active.png",
+      "transform": {
+        "position": {
+          "x": 49,
+          "y": 33
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_Butterfly_Active_Mobile_Rotated",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Active.png",
+      "transform": {
+        "position": {
+          "x": 33,
+          "y": 49
+        },
+        "rotation": {
+          "z": 90
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_Butterfly_Active_Rotated_Mobile",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Active.png",
+      "transform": {
+        "position": {
+          "x": 49,
+          "y": 33
+        },
+        "rotation": {
+          "z": -90
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_ButterflyMirrored_Active_Mobile",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Active.png",
+      "transform": {
+        "scale": {
+          "x": -1
+        },
+        "position": {
+          "x": 49,
+          "y": 33
+        }
+      }
+    }
+  },
+  {
+    "name": "Icon_Autoplay_Enabled",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Icon_Autoplay.png",
+      "transform": {
+        "position": {
+          "x": 39,
+          "y": 22
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_ButterflyMirrored_Over",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Active_Over.png",
+      "transform": {
+        "scale": {
+          "x": -1
+        },
+        "position": {
+          "x": 38,
+          "y": 22
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_ButterflyMirrored_Down",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Butterfly_Active.png",
+      "transform": {
+        "scale": {
+          "x": -1
+        },
+        "position": {
+          "x": 38,
+          "y": 22
+        }
+      }
+    }
+  },
+  {
+    "name": "spriteConsoleBetDown_enabled",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Dec_Active.png",
+      "transform": {
+        "position": {
+          "x": 14,
+          "y": 14
+        }
+      }
+    }
+  },
+  {
+    "name": "spriteConsoleBetDown_over",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Dec_Active_Over.png",
+      "transform": {
+        "position": {
+          "x": 14,
+          "y": 14
+        }
+      }
+    }
+  },
+  {
+    "name": "spriteConsoleBetDown_down",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Dec_Active.png",
+      "transform": {
+        "position": {
+          "x": 14,
+          "y": 14
+        }
+      }
+    }
+  },
+  {
+    "name": "spriteConsoleBetUp_enabled",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Inc_Active.png",
+      "transform": {
+        "position": {
+          "x": 14,
+          "y": 14
+        }
+      }
+    }
+  },
+  {
+    "name": "spriteConsoleBetUp_over",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Inc_Active_Over.png",
+      "transform": {
+        "position": {
+          "x": 14,
+          "y": 14
+        }
+      }
+    }
+  },
+  {
+    "name": "spriteConsoleBetUp_down",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Btn_Inc_Active.png",
+      "transform": {
+        "position": {
+          "x": 14,
+          "y": 14
+        }
+      }
+    }
+  },
+  {
+    "name": "spriteConsoleButtonMenu_enabled",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Menu_Active.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonMenu_over",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Menu_Active_Over.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonMenu_down",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Menu_Active.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonMenu_enabledToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Menu_Selected.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonMenu_overToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Menu_Selected_Over.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonMenu_downToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Menu_Selected.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonQuickspins_enabled",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_QS_Active.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonQuickspins_over",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_QS_Active_Over.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonQuickspins_down",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_QS_Active.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonQuickspins_enabledToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_QS_Selected.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonQuickspins_overToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_QS_Selected_Over.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonQuickspins_downToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_QS_Selected.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonMute_enabled",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Snd_Active.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonMute_over",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Snd_Active_Over.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonMute_down",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Snd_Active.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonMute_enabledToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Snd_Selected.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonMute_overToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Snd_Selected_Over.png"
+    }
+  },
+  {
+    "name": "spriteConsoleButtonMute_downToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Snd_Selected.png"
+    }
+  },
+  {
+    "name": "spriteConsoleSettingsToggle_enabled",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Tgl_Button_Active.png"
+    }
+  },
+  {
+    "name": "spriteConsoleSettingsToggle_over",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Tgl_Button_Active_Over.png"
+    }
+  },
+  {
+    "name": "spriteConsoleSettingsToggle_enabledToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Tgl_Button_Selected.png"
+    }
+  },
+  {
+    "name": "spriteConsoleSettingsToggle_overToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Tgl_Button_Selected_Over.png"
+    }
+  },
+  {
+    "name": "Btn_1",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_1.png",
+      "deviceOverrides": {
+        "desktop": {
+          "top": 12,
+          "right": 12,
+          "bottom": 12,
+          "left": 12
+        },
+        "mobile": {
+          "landscape": {
+            "top": 20,
+            "right": 20,
+            "bottom": 20,
+            "left": 20
+          },
+          "portrait": {
+            "top": 20,
+            "right": 20,
+            "bottom": 20,
+            "left": 20
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_1_Over",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_1_Over.png",
+      "deviceOverrides": {
+        "desktop": {
+          "top": 12,
+          "right": 12,
+          "bottom": 12,
+          "left": 12
+        },
+        "mobile": {
+          "landscape": {
+            "top": 20,
+            "right": 20,
+            "bottom": 20,
+            "left": 20
+          },
+          "portrait": {
+            "top": 20,
+            "right": 20,
+            "bottom": 20,
+            "left": 20
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_1_Selected",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_1_Selected.png",
+      "deviceOverrides": {
+        "desktop": {
+          "top": 12,
+          "right": 12,
+          "bottom": 12,
+          "left": 12
+        },
+        "mobile": {
+          "landscape": {
+            "top": 20,
+            "right": 20,
+            "bottom": 20,
+            "left": 20
+          },
+          "portrait": {
+            "top": 20,
+            "right": 20,
+            "bottom": 20,
+            "left": 20
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_1_Selected_Over",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_1_Selected_Over.png",
+      "deviceOverrides": {
+        "desktop": {
+          "top": 12,
+          "right": 12,
+          "bottom": 12,
+          "left": 12
+        },
+        "mobile": {
+          "landscape": {
+            "top": 20,
+            "right": 20,
+            "bottom": 20,
+            "left": 20
+          },
+          "portrait": {
+            "top": 20,
+            "right": 20,
+            "bottom": 20,
+            "left": 20
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_2",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_2.png",
+      "deviceOverrides": {
+        "desktop": {
+          "top": 17,
+          "right": 17,
+          "bottom": 17,
+          "left": 17
+        },
+        "mobile": {
+          "landscape": {
+            "top": 21,
+            "right": 21,
+            "bottom": 21,
+            "left": 21
+          },
+          "portrait": {
+            "top": 21,
+            "right": 21,
+            "bottom": 21,
+            "left": 21
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_2_Over",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_2_Over.png",
+      "deviceOverrides": {
+        "desktop": {
+          "top": 17,
+          "right": 17,
+          "bottom": 17,
+          "left": 17
+        },
+        "mobile": {
+          "landscape": {
+            "top": 21,
+            "right": 21,
+            "bottom": 21,
+            "left": 21
+          },
+          "portrait": {
+            "top": 21,
+            "right": 21,
+            "bottom": 21,
+            "left": 21
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_3",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_3.png",
+      "deviceOverrides": {
+        "desktop": {
+          "top": 17,
+          "right": 17,
+          "bottom": 17,
+          "left": 17
+        },
+        "mobile": {
+          "landscape": {
+            "top": 21,
+            "right": 21,
+            "bottom": 21,
+            "left": 21
+          },
+          "portrait": {
+            "top": 21,
+            "right": 21,
+            "bottom": 21,
+            "left": 21
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Btn_3_Over",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_3_Over.png",
+      "top": 20,
+      "right": 22,
+      "bottom": 20,
+      "left": 22
+    }
+  },
+  {
+    "name": "Dialog_Background",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Panel_PopUp.png",
+      "top": 23,
+      "right": 21,
+      "bottom": 23,
+      "left": 21
+    }
+  },
+  {
+    "name": "Tooltip_Background",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_ToolTip.png",
+      "top": 10,
+      "right": 11,
+      "bottom": 11,
+      "left": 10
+    }
+  },
+  {
+    "name": "Dialog_Game_Logo",
+    "type": "sprite",
+    "description": "The game logo sprite.",
+    "definition": {
+      "assetName": "Logo.png"
+    }
+  },
+  {
+    "name": "Button_WinRealMoney",
+    "type": "nineSlicePlane",
+    "description": "Win Real Money Sprite",
+    "definition": {
+      "assetName": "Btn_WinRealMoney.png",
+      "top": 33,
+      "right": 21,
+      "bottom": 33,
+      "left": 20
+    }
+  },
+  {
+    "name": "Button_WinRealMoney_Over",
+    "type": "nineSlicePlane",
+    "description": "Win Real Money Sprite",
+    "definition": {
+      "assetName": "Btn_WinRealMoney_Over.png",
+      "top": 33,
+      "right": 21,
+      "bottom": 33,
+      "left": 20
+    }
+  },
+  {
+    "name": "Console_Dialog_FreeGames_Trash_ButtonSprite",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Trash_Active.png"
+    }
+  },
+  {
+    "name": "Console_Dialog_FreeGames_Trash_Over_ButtonSprite",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Trash_Active_Over.png"
+    }
+  },
+  {
+    "name": "Tutorial_SpinButton_Target",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_Tutorial.png"
+    }
+  },
+  {
+    "name": "Tutorial_Panel_Landscape",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Panel_Tutorial_Landscape.png",
+      "transform": {
+        "position": {
+          "x": 374,
+          "y": 78
+        }
+      }
+    }
+  },
+  {
+    "name": "Tutorial_Panel_Portrait_Center",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Panel_Tutorial_Portrait_Center.png",
+      "transform": {
+        "position": {
+          "x": 332,
+          "y": 157
+        }
+      }
+    }
+  },
+  {
+    "name": "Tutorial_Panel_Portrait_Side",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Panel_Tutorial_Portrait_Side.png",
+      "transform": {
+        "position": {
+          "x": 332,
+          "y": 157
+        }
+      }
+    }
+  },
+  {
+    "name": "Icon_Autoplay_Mobile",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Icon_Autoplay.png",
+      "transform": {
+        "position": {
+          "x": 49,
+          "y": 33
+        }
+      }
+    }
+  },
+  {
+    "name": "Icon_Autoplay_Mobile_Rotated",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Icon_Autoplay.png",
+      "transform": {
+        "position": {
+          "x": 33,
+          "y": 49
+        }
+      }
+    }
+  },
+  {
+    "name": "Icon_Bet",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Icon_Bet.png",
+      "transform": {
+        "position": {
+          "x": 13,
+          "y": 12
+        }
+      }
+    }
+  },
+  {
+    "name": "Icon_Bet_Mobile",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Icon_Bet.png",
+      "transform": {
+        "position": {
+          "x": 49,
+          "y": 33
+        }
+      }
+    }
+  },
+  {
+    "name": "Icon_Bet_Mobile_Rotated",
+    "template": "centeredSprite",
+    "definition": {
+      "assetName": "Icon_Bet.png",
+      "transform": {
+        "position": {
+          "x": 33,
+          "y": 49
+        }
+      }
+    }
+  },
+  {
+    "name": "Panel_Popup",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Panel_Popup_Vert.png",
+      "top": 20,
+      "right": 20,
+      "bottom": 20,
+      "left": 20
+    }
+  },
+  {
+    "name": "Panel_Popup_Horz",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Panel_Popup_Vert.png",
+      "top": 20,
+      "right": 20,
+      "bottom": 20,
+      "left": 20
+    }
+  },
+  {
+    "name": "Panel_Menu_AccentColor",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Panel_Menu_AccentColor.png",
+      "top": 1,
+      "right": 1,
+      "bottom": 1,
+      "left": 1
+    }
+  },
+  {
+    "name": "Icon_Pagination_Active",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Icon_Pagination_Active.png"
+    }
+  },
+  {
+    "name": "Icon_Pagination_Inactive",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Icon_Pagination_Inactive.png"
+    }
+  },
+  {
+    "name": "Round_Background",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_FreeGames.png",
+      "top": 8,
+      "right": 10,
+      "bottom": 9,
+      "left": 10
+    }
+  },
+  {
+    "name": "Round_Background_Over",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_FreeGames_Over.png",
+      "top": 9,
+      "right": 9,
+      "bottom": 8,
+      "left": 9
+    }
+  },
+  {
+    "name": "Round_Background_Mobile",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_FreeGames.png",
+      "top": 13,
+      "right": 14,
+      "bottom": 13,
+      "left": 13
+    }
+  },
+  {
+    "name": "Round_Background_Over_Mobile",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Btn_FreeGames.png",
+      "top": 13,
+      "right": 13,
+      "bottom": 12,
+      "left": 13
+    }
+  },
+  {
+    "name": "Btn_Nav_Active",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Nav_Active.png"
+    }
+  },
+  {
+    "name": "Btn_Nav_Over",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Nav_Over.png"
+    }
+  },
+  {
+    "name": "FX_GradientFade",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "FX_GradientFade.png",
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    }
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "name": "freeSpinsOptionMenu_ShowHide",
+    "type": "changePropertiesOnMessage",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "Game.FreeSpinsOptionMenu.Operations.SHOW"
+          ],
+          "properties": {
+            "isVisible": true,
+            "isEnabled": true,
+            "isActive": true,
+            "alpha": 1
+          }
+        },
+        {
+          "messages": [
+            "Game.FreeSpinsOptionMenu.Operations.HIDE"
+          ],
+          "properties": {
+            "isVisible": false,
+            "isEnabled": false,
+            "isActive": false,
+            "alpha": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "reparentFreeSpinsOptionMenuToUpperLayer",
+    "type": "changeParentingOnMessage",
+    "definition": {
+      "entries": [
+        {
+          "triggerMessages": [
+            "Game.FreeSpinsOptionMenu.Operations.SHOW"
+          ],
+          "parent": "slidingContainerUpper",
+          "index": 5000
+        }
+      ]
+    }
+  },
+  {
+    "name": "showFreeSpinsOptionMenuScrim",
+    "type": "tweenOnMessage",
+    "definition": {
+      "tweenEntries": [
+        {
+          "messages": {
+            "start": [
+              "Game.FreeSpinsOptionMenu.Operations.SHOW"
+            ]
+          },
+          "tweens": [
+            {
+              "ease": "linear",
+              "duration": 0.01,
+              "to": {
+                "alpha": 1
+              }
+            }
+          ]
+        },
+        {
+          "messages": {
+            "start": [
+              "Game.FreeSpinsOptionMenu.Operations.HIDE"
+            ]
+          },
+          "tweens": [
+            {
+              "ease": "linear",
+              "duration": 0.01,
+              "to": {
+                "alpha": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "reparentFreeSpinsOptionMenuScrimToUpperLayer",
+    "type": "changeParentingOnMessage",
+    "definition": {
+      "entries": [
+        {
+          "triggerMessages": [
+            "Game.FreeSpinsOptionMenu.Operations.SHOW"
+          ],
+          "parent": "slidingContainerLower",
+          "index": 998
+        }
+      ]
+    }
+  },
+  {
+    "name": "hideConsoleWhenFreeSpinsOptionMenuOpens",
+    "type": "messageProxy",
+    "definition": {
+      "inputs": [
+        "Game.FreeSpinsOptionMenu.Operations.SHOW"
+      ],
+      "outputs": [
+        "HIDE_CONSOLE_MENU",
+        "DISABLE_CONSOLE_CONTROLS",
+        "FADE_OUT_CONSOLE"
+      ]
+    }
+  },
+  {
+    "name": "showConsoleWhenFreeSpinsOptionMenuCloses",
+    "type": "messageProxy",
+    "definition": {
+      "inputs": [
+        "Game.FreeSpinsOptionMenu.Operations.HIDE"
+      ],
+      "outputs": [
+        "ENABLE_CONSOLE_CONTROLS",
+        "FADE_IN_CONSOLE"
+      ]
+    }
+  },
+  {
+    "name": "toggleConsoleBarDuringFreeSpinsOptionMenu",
+    "type": "changePropertiesOnMessage",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "Game.FreeSpinsOptionMenu.Operations.SHOW"
+          ],
+          "properties": {
+            "isVisible": false,
+            "isEnabled": false,
+            "isActive": false,
+            "alpha": 0
+          }
+        },
+        {
+          "messages": [
+            "Game.FreeSpinsOptionMenu.Operations.HIDE"
+          ],
+          "properties": {
+            "isVisible": true,
+            "isEnabled": true,
+            "isActive": true,
+            "alpha": 1
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "setFreeSpinsChoicePickIndex",
+    "type": "setFreeSpinsChoicePickIndex",
+    "definition": {}
+  },
+  {
+    "name": "hideDuringFreeSpinsOptionMenu",
+    "type": "changePropertiesOnMessage",
+    "description": "Hides container when free spins option menu is shown, shows it again when menu is hidden.",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "Game.FreeSpinsOptionMenu.Operations.SHOW"
+          ],
+          "properties": {
+            "isVisible": false,
+            "alpha": 0
+          }
+        },
+        {
+          "messages": [
+            "Game.FreeSpinsOptionMenu.Operations.HIDE"
+          ],
+          "properties": {
+            "isVisible": true,
+            "alpha": 1
+          }
+        }
+      ]
+    }
+  }
+]

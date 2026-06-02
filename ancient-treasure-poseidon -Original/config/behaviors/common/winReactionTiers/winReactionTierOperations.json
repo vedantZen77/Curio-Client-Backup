@@ -1,0 +1,116 @@
+[
+    {
+        "name": "baseModifyBasedOnWinReactionTier",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_0",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_0"
+                    ],
+                    "properties": {}
+                },
+                {
+                    "messages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_1",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_1"
+                    ],
+                    "properties": {}
+                },
+                {
+                    "messages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_2",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_2"
+                    ],
+                    "properties": {}
+                },
+                {
+                    "messages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_3",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_3"
+                    ],
+                    "properties": {}
+                },
+                {
+                    "messages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_REACTION_TIER_4",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_REACTION_TIER_4"
+                    ],
+                    "properties": {}
+                }
+            ]
+        }
+    },
+    {
+        "name": "adjustEmbersForReactionTier",
+        "template": "baseModifyBasedOnWinReactionTier",
+        "definition": {
+            "states": [
+                {
+                    "properties": {
+                        "emitter.maxParticles": 8
+                    }
+                },
+                {
+                    "properties": {
+                        "emitter.maxParticles": 25
+                    }
+                },
+                {
+                    "properties": {
+                        "emitter.maxParticles": 50
+                    }
+                },
+                {
+                    "properties": {
+                        "emitter.maxParticles": 80
+                    }
+                },
+                {
+                    "properties": {
+                        "emitter.maxParticles": 110
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "lavaSplashPropertyHandler",
+        "template": "baseModifyBasedOnWinReactionTier",
+        "definition": {
+            "states": [
+                {
+                    "properties": {
+                        "transform.position.y": 45,
+                        "transform.scale.x": 0.4
+                    }
+                },
+                {
+                    "properties": {
+                        "transform.position.y": 25,
+                        "transform.scale.x": 0.6
+                    }
+                },
+                {
+                    "properties": {
+                        "transform.position.y": 0,
+                        "transform.scale.x": 0.8
+                    }
+                },
+                {
+                    "properties": {
+                        "transform.position.y": -35,
+                        "transform.scale.x": 1
+                    }
+                },
+                {
+                    "properties": {
+                        "transform.position.y": -30,
+                        "transform.scale.x": 1.2
+                    }
+                }
+            ]
+        }
+    }
+]

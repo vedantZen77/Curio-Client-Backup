@@ -1,0 +1,241 @@
+[
+    {
+        "name": "featureSummaryContainer",
+        "definition": {
+            "children": [
+                {
+                    "name": "pickBonusSummaryBackingContainer",
+                    "isVisible": false,
+                    "alpha": 0,
+                    "behaviors": [
+                        "fadeInDuringPickBonusSummary"
+                    ],
+                    "components": [
+                        "blackScrim90"
+                    ],
+                    "children": [
+                        {
+                            "name": "pickBonusSummaryParticleContainer",
+                            "creationConditions": {
+                                "dataKeys": {
+                                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                                }
+                            },
+                            "components": [
+                                // Tiered gems
+                                "pickBonusSummaryGemsTier0",
+                                "pickBonusSummaryGemsTier1",
+                                "pickBonusSummaryGemsTier2",
+                                "pickBonusSummaryGemsTier3",
+                                // Tiered coins
+                                "pickBonusSummaryCoinsTier0",
+                                "pickBonusSummaryCoinsTier1",
+                                "pickBonusSummaryCoinsTier2",
+                                "pickBonusSummaryCoinsTier3",
+                                // Coin fountain from bigwins
+                                "coinFountain_Tier0"
+                            ]
+                        },
+                        {
+                            "name": "pickBonusSummaryPlaqueContainer",
+                            "assetDependencies": [
+                                "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                            ],
+                            "components": [
+                                // Summary plaque.
+                                "pickBonusSummarySpine"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "featureSummaryWinValueContainerFS",
+                    "isVisible": false,
+                    "alpha": 0,
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 16,
+                                    "y": 58
+                                },
+                                "scale": {
+                                    "x": 0.85,
+                                    "y": 0.85
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 16,
+                                        "y": 58
+                                    },
+                                    "scale": {
+                                        "x": 0.85,
+                                        "y": 0.85
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -3,
+                                        "y": 42
+                                    },
+                                    "scale": {
+                                        "x": 0.85,
+                                        "y": 0.85
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "components": [
+                        "featureSummaryWinValueTier0",
+                        "featureSummaryWinValueTiers123",
+                        "featureSummaryWinValueFS"
+                    ],
+                    "behaviors": [
+                        "demoMode_ProgressiveTextOff",
+                        "showFSContainer"
+                    ]
+                },
+                {
+                    "name": "featureSummaryWinValueContainerJackpot",
+                    "isVisible": false,
+                    "alpha": 0,
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 16,
+                                    "y": -18
+                                },
+                                "scale": {
+                                    "x": 0.85,
+                                    "y": 0.85
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 16,
+                                        "y": -18
+                                    },
+                                    "scale": {
+                                        "x": 0.85,
+                                        "y": 0.85
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 16,
+                                        "y": -18
+                                    },
+                                    "scale": {
+                                        "x": 0.85,
+                                        "y": 0.85
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "components": [
+                        "featureSummaryWinValueTier0",
+                        "featureSummaryWinValueTiers123"
+                    ],
+                    "behaviors": [
+                        "demoMode_ProgressiveTextOff",
+                        "showJackpotContainer"
+                    ]
+                },
+                {
+                    "prefab": "demoModeWinLabel"
+                }
+            ],
+            "isVisible": false,
+            "alpha": 0,
+            "behaviors": [
+                "fadeInDuringSummary"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 640,
+                            "y": 422
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 640,
+                                "y": 431
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 360,
+                                "y": 640
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "demoModeWinLabel",
+        "type": "uiLabel",
+        "description": "The text that appears if the user won the progressive in DEMO MODE.",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.IS_PROGRESSIVE}": true
+                }
+            },
+            "text": "Window_Progressive_Lbl_RealPlay",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "isVisible": false,
+            "wordWrapWidth": 550,
+            "fitToSize": true,
+            "style": {
+                "fill": "#fff",
+                "fontSize": "34px",
+                "fontWeight": "bold",
+                "fontFamily": "Helvetica",
+                "align": "center",
+                "dropShadow": true,
+                "dropShadowAlpha": 0.4,
+                "dropShadowAngle": 0.5,
+                "dropShadowBlur": 8,
+                "dropShadowDistance": 4
+            },
+            "size": {
+                "width": 550,
+                "height": 100
+            },
+            "transform": {
+                "position": {
+                    "x": -275,
+                    "y": -40
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "demoMode_ProgressiveTextOn"
+            ]
+        }
+    }
+]

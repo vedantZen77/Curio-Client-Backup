@@ -1,0 +1,94 @@
+secondary_Background-0.png
+size: 1614, 1257
+format: png
+filter: Linear, Linear
+repeat: none
+Base_BG
+  rotate: false
+  xy: 4, 4
+  size: 800, 1125
+  orig: 800, 1125
+  offset: 0, 0
+  index: -1
+Base_BG_FS
+  rotate: false
+  xy: 810, 4
+  size: 800, 1125
+  orig: 800, 1125
+  offset: 0, 0
+  index: -1
+F01
+  rotate: false
+  xy: 4, 1135
+  size: 195, 118
+  orig: 195, 118
+  offset: 0, 0
+  index: -1
+F02
+  rotate: false
+  xy: 205, 1135
+  size: 148, 72
+  orig: 148, 72
+  offset: 0, 0
+  index: -1
+
+secondary_Background-1.png
+size: 1614, 1133
+format: png
+filter: Linear, Linear
+repeat: none
+Base_BG_MaxFS
+  rotate: false
+  xy: 4, 4
+  size: 800, 1125
+  orig: 800, 1125
+  offset: 0, 0
+  index: -1
+Base_BG_SuperFS
+  rotate: false
+  xy: 810, 4
+  size: 800, 1125
+  orig: 800, 1125
+  offset: 0, 0
+  index: -1
+
+secondary_Background-2.png
+size: 1614, 1133
+format: png
+filter: Linear, Linear
+repeat: none
+BaseBG_GLOW
+  rotate: false
+  xy: 4, 4
+  size: 800, 1125
+  orig: 800, 1125
+  offset: 0, 0
+  index: -1
+BaseFS_GLOW
+  rotate: false
+  xy: 810, 4
+  size: 800, 1125
+  orig: 800, 1125
+  offset: 0, 0
+  index: -1
+
+secondary_Background-3.png
+size: 1614, 1133
+format: png
+filter: Linear, Linear
+repeat: none
+BaseMaxFS_GLOW
+  rotate: false
+  xy: 4, 4
+  size: 800, 1125
+  orig: 800, 1125
+  offset: 0, 0
+  index: -1
+BaseSuperFS_GLOW
+  rotate: false
+  xy: 810, 4
+  size: 800, 1125
+  orig: 800, 1125
+  offset: 0, 0
+  index: -1
+

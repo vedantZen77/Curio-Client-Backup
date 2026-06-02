@@ -1,0 +1,82 @@
+[
+    {
+        "name": "SpinButton_Spine_Mobile",
+        "override": "merge",
+        "template": "SpinButton_Spine",
+        "animationSequences": [
+            {
+                "name": "spinButton_freespin_disable",
+                "track": 1,
+                "playMessages": [
+                    "spinButton_freespin_disable"
+                ],
+                "skipMessages": [
+                    "SKIP_SPIN_BUTTON_HIDE"
+                ],
+                "sequenceEntries": [
+                    {
+                        "type": "animation",
+                        "animationName": "Spin_Outro_Anim",
+                        "messagesOnCompletion": [
+                            {
+                                "postType": "postPriority",
+                                "code": "SPIN_BUTTON_CHANGE_STATE",
+                                "parcel": {
+                                    "newState": "${Zen.Console.SpinButtonStates.STATE_HIDDEN}"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "spinButton_portrait",
+                "playMessages": [
+                    "OrientationChanged:portrait"
+                ],
+                "sequenceEntries": [
+                    {
+                        "type": "animation",
+                        "trackIndex": 4,
+                        "animationName": "Portrait"
+                    }
+                ]
+            },
+            {
+                "name": "spinButton_Landscape_Left",
+                "playMessages": [
+                    "SPIN_BUTTON_LEFTHAND"
+                ],
+                "sequenceEntries": [
+                    {
+                        "type": "animation",
+                        "trackIndex": 4,
+                        "animationName": "Land_Left"
+                    }
+                ]
+            },
+            {
+                "name": "spinButton_Landscape_Right",
+                "playMessages": [
+                    "SPIN_BUTTON_RIGHTHAND"
+                ],
+                "sequenceEntries": [
+                    {
+                        "type": "animation",
+                        "trackIndex": 4,
+                        "animationName": "Land_Right"
+                    }
+                ]
+            }
+        ],
+        "transform": {
+            "position": {
+                "x": 67,
+                "y": 67
+              }
+        },
+        "behaviors": [
+            "spinButtonLeftRightConverter"
+        ]
+    }
+]

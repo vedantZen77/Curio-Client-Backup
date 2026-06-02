@@ -1,0 +1,153 @@
+Secondary_Jackpot.png
+size: 440, 291
+format: png
+filter: Linear, Linear
+repeat: none
+FlameGlow_00
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+OctopusFace
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+OctopusLidBG
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+OctopusLidFG
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+ReelGlow
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+FS_CoinPile
+  rotate: false
+  xy: 4, 1
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+Chest_Base_1
+  rotate: false
+  xy: 8, 1
+  size: 3, 3
+  orig: 241, 116
+  offset: 0, 0
+  index: -1
+Chest_Lid_Closed
+  rotate: false
+  xy: 8, 1
+  size: 3, 3
+  orig: 147, 65
+  offset: 0, 0
+  index: -1
+Chest_Lid_Open
+  rotate: false
+  xy: 8, 1
+  size: 3, 3
+  orig: 145, 67
+  offset: 0, 0
+  index: -1
+OctopusFGBottomRightTip
+  rotate: false
+  xy: 8, 1
+  size: 3, 3
+  orig: 91, 62
+  offset: 0, 0
+  index: -1
+OctopusFGLeft
+  rotate: false
+  xy: 8, 1
+  size: 3, 3
+  orig: 68, 76
+  offset: 0, 0
+  index: -1
+OctopusFGRight
+  rotate: false
+  xy: 8, 1
+  size: 3, 3
+  orig: 45, 102
+  offset: 0, 0
+  index: -1
+OctopusFGTopRight
+  rotate: false
+  xy: 8, 1
+  size: 3, 3
+  orig: 57, 82
+  offset: 0, 0
+  index: -1
+TopRight
+  rotate: false
+  xy: 8, 1
+  size: 3, 3
+  orig: 36, 38
+  offset: 0, 0
+  index: -1
+Coin_1_00
+  rotate: false
+  xy: 13, 1
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+Coin_2_00
+  rotate: false
+  xy: 13, 1
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+Sparkle
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+sparkle_Gold
+  rotate: false
+  xy: 116, 1
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+Chest_Base
+  rotate: false
+  xy: 198, 1
+  size: 241, 91
+  orig: 241, 116
+  offset: 0, 25
+  index: -1
+BlueGlow_10
+  rotate: false
+  xy: 1, 94
+  size: 180, 179
+  orig: 229, 229
+  offset: 28, 28
+  index: -1
+CoinPile
+  rotate: false
+  xy: 183, 94
+  size: 201, 196
+  orig: 201, 196
+  offset: 0, 0
+  index: -1
+

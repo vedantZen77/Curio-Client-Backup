@@ -1,0 +1,119 @@
+[
+    {
+        "name": "anticipationShake",
+        "type": "shake",
+        "definition": {
+            "messages": {
+                "subscribe": {
+                    "start": [
+                        "${Zen.Slots.AnticipationMessages.ON_STARTED}"
+                    ],
+                    "interrupt": [
+                        "${Game.Anticipation.Notifications.ON_ANTICIPATION_COMPLETED}"
+                    ]
+                }
+            },
+            "amplitudeMultiplierKeyFrames": [
+                {
+                    "elapsedTime": 0,
+                    "amplitudeMultiplier": 0.2
+                },
+                {
+                    "elapsedTime": 6,
+                    "amplitudeMultiplier": 1.5
+                }
+            ],
+            "frequency": 20,
+            "maxAmplitude": {
+                "x": 5,
+                "y": 1
+            },
+            "minDeltaRatio": {
+                "x": 0.5,
+                "y": 0.1
+            }
+        }
+    },
+    {
+        "name": "anticipationCascadeShakePulse",
+        "type": "shake",
+        "definition": {
+            "messages": {
+                "subscribe": {
+                    "start": [
+                        "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_PULSE",
+                        "Config.Anticipation.Operations.DO_CASCADE_TOP_ANTICIPATION_PULSE"
+                    ]
+                }
+            },
+            "amplitudeMultiplierKeyFrames": [
+                {
+                    "elapsedTime": 0,
+                    "amplitudeMultiplier": 1.5
+                },
+                {
+                    "elapsedTime": 0.1,
+                    "amplitudeMultiplier": 0
+                }
+            ],
+            "frequency": 20,
+            "maxAmplitude": {
+                "x": 8,
+                "y": 4
+            },
+            "minDeltaRatio": {
+                "x": 0.5,
+                "y": 0.1
+            }
+        }
+    },
+    {
+        "name": "anticipationZoomTweens",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Zen.Slots.AnticipationMessages.ON_STARTED}"
+                        ],
+                        "interrupt": [
+                            "${Game.Anticipation.Notifications.ON_ANTICIPATION_COMPLETED}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 10,
+                            "to": {
+                                "transform.position.x": "-90",
+                                "transform.position.y": "-48",
+                                "transform.scale.x": 1.12,
+                                "transform.scale.y": 1.12
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Anticipation.Notifications.ON_ANTICIPATION_COMPLETED}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "transform.position.x": 0,
+                                "transform.position.y": 0,
+                                "transform.scale.x": 1,
+                                "transform.scale.y": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

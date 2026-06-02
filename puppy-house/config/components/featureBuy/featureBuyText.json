@@ -1,0 +1,2403 @@
+[
+    {
+        "name": "featureBuyConfirmation_OKTxt",
+        "template": "featureBuy_BuyTxt_Template",
+        "definition": {
+            "text": "Free_Games_Press_accept"
+        }
+    },
+    // Confirmation OK Text ^^^
+    // --------
+    // Prices vvv
+    {
+        "name": "featureBuyPriceText_Template",
+        "type": "bitmapText",
+        "definition": {
+            "text": "",
+            "font": "70px Fnt_Win",
+            "wordWrap": false,
+            "hAlign": "center",
+            "vAlign": "middle",
+            "clientAreaWidth": 380, //114
+            "clientAreaHeight": 80,
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 40
+                },
+                "scale": {
+                    "x": 2.5,
+                    "y": 4
+                }
+            }
+        }
+    },
+    {
+        "name": "selection0_Price",
+        "template": "featureBuyPriceText_Template",
+        "definition": {
+            "text": "",
+            "behaviors": [
+                "featureBuy_Selection0_TextSetter",
+                "changeFeatureBuy_Selection0_Price_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "selection1_Price",
+        "template": "featureBuyPriceText_Template",
+        "definition": {
+            "text": "",
+            "behaviors": [
+                "featureBuy_Selection1_TextSetter",
+                "changeFeatureBuy_Selection1_Price_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "selection2_Price",
+        "template": "featureBuyPriceText_Template",
+        "definition": {
+            "text": "",
+            "behaviors": [
+                "featureBuy_Selection2_TextSetter",
+                "changeFeatureBuy_Selection2_Price_Visibility"
+            ]
+        }
+    },
+    // Prices ^^^
+    // --------
+    // Cancel ^^^
+    // --------
+    // Confirmation Instructions Text vvv
+    {
+        "name": "featureBuyConfirmationInstructionsTxt",
+        "type": "systemText",
+        "definition": {
+            "text": "FeatureBuy_Confirm",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "align": "center",
+                "fill": "white",
+                "fontFamily": "Helvetica",
+                "fontSize": 26,
+                "fontWeight": "bolder",
+                "letterSpacing": 0,
+                "wordWrap": true,
+                "wordWrapWidth": 1070
+            },
+            "clientAreaWidth": 650,
+            "clientAreaHeight": 45,
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": -170
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    // Confirmation Instructions Text ^^^
+    // --------
+    // Disabled Text vvv
+    {
+        "name": "featureBuy_DisableTxt_Template",
+        "type": "systemText",
+        "definition": {
+            "text": "Feature_DisableText",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "fill": "#ffffff",
+            "alpha": 0,
+            "style": {
+                "dropShadow": true,
+                "dropShadowAlpha": 0.5,
+                "dropShadowBlur": 5,
+                "dropShadowDistance": 0,
+                "align": "center",
+                "fill": "white",
+                "fontFamily": "Helvetica",
+                "fontSize": 36,
+                "fontWeight": "bolder",
+                "lineJoin": "round",
+                "miterLimit": 3,
+                "wordWrap": true,
+                "wordWrapWidth": 170
+            },
+            "clientAreaWidth": 130,
+            "clientAreaHeight": 90,
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 30
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "selection0_DisableTxt",
+        "template": "featureBuy_DisableTxt_Template",
+        "definition": {
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "fontSize": 25,
+                        "wordWrap": true
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            // "y": 40
+                            "y": 50
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:id": {
+                    "style": {
+                        "fontSize": 30
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "y": 50
+                        }
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "fontSize": 50, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 210
+                },
+                "desktop:th": {
+                    "style": {
+                        "fontSize": 150, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 38
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 240,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": -1.5,
+                            // "y": 37.5
+                            "y": 50
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 35
+                        }
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 84,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": -1.5,
+                            "y": 37.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 35
+                        }
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        "fontSize": 170, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 38
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "fontSize": 90, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 43
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontSize": 72, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 44
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "featureBuy_Selection0_DisableText_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "selection1_DisableTxt",
+        "template": "featureBuy_DisableTxt_Template",
+        "definition": {
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "fontSize": 25,
+                        "wordWrap": true
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 50
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:id": {
+                    "style": {
+                        "fontSize": 30
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "y": 50
+                        }
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "fontSize": 50, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 210
+                },
+                "desktop:th": {
+                    "style": {
+                        "fontSize": 150, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 38
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 240,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": -1.5,
+                            // "y": 37.5
+                            "y": 50
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 35
+                        }
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 84,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": -1.5,
+                            "y": 37.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 35
+                        }
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "fontSize": 90, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 43
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontSize": 72, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        "fontSize": 170, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 38
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "featureBuy_Selection1_DisableText_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "selection2_DisableTxt",
+        "template": "featureBuy_DisableTxt_Template",
+        "definition": {
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "fontSize": 25,
+                        "wordWrap": true
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 50
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:id": {
+                    "style": {
+                        "fontSize": 30
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "y": 50
+                        }
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "fontSize": 50, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 210
+                },
+                "desktop:th": {
+                    "style": {
+                        "fontSize": 150, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 38
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 240,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": -1.5,
+                            // "y": 37.5
+                            "y": 50
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 35
+                        }
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "fontSize": 107,
+                        "wordWrap": true,
+                        "wordWrapWidth": 750,
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 160,
+                    "clientAreaHeight": 84,
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": -1.5,
+                            "y": 37.5
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "fontSize": 56,
+                        "wordWrap": true,
+                        "wordWrapWidth": 400,
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210,
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 35
+                        }
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "fontSize": 90, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 43
+                        },
+                        "scale": {
+                            "x": 0.15,
+                            "y": 0.15
+                        }
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontSize": 72, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 500, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 150,
+                    "clientAreaHeight": 210, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 44
+                        }
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        "fontSize": 170, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 700, // Reduce width to force two lines
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    // "transform"
+                    "transform": {
+                        "position": {
+                            "x": 3.5,
+                            "y": 38
+                        },
+                        "scale": {
+                            // "x":1.5,
+                            "x": 1.5,
+                            "y": 1.5
+                        }
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "fontSize": 100, // Increase font size for Thai
+                        "wordWrap": true,
+                        "wordWrapWidth": 400, // Reduce width to force two lines
+                        // "break"
+                        // "align"
+                        "breakWords": true
+                    },
+                    "clientAreaWidth": 130,
+                    "clientAreaHeight": 180, // Increase height if needed
+                    "transform": {
+                        "position": {
+                            "x": -4.5,
+                            "y": 44
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "featureBuy_Selection2_DisableText_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_BuyTxt_Template",
+        "type": "systemText",
+        "definition": {
+            "text": "FeatureBuy_BuyOption",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "wordWrap": false,
+                "fill": "white",
+                "fontFamily": "Helvetica",
+                "fontSize": 40,
+                "fontWeight": "bolder",
+                "lineJoin": "round",
+                "miterLimit": 2,
+                "padding": 29,
+                "stroke": "#006800",
+                "strokeThickness": 3,
+                "trim": true
+            },
+            "clientAreaWidth": 110,
+            "clientAreaHeight": 27,
+            "transform": {
+                "position": {
+                    "y": 172
+                },
+                "scale": {
+                    "x": 0.8,
+                    "y": 0.8
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "buyButtonHeaderTxt",
+        "description": "Text for the buy button",
+        "type": "systemText",
+        "definition": {
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    }
+                },
+                "desktop:en_ss": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    }
+                },
+                "desktop:id": {
+                    "style": {
+                        "fontSize": 50,
+                        "wordWrap": false
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 70,
+                        "wordWrap": true,
+                        "wordWrapWidth": 300,
+                        "breakWords": true
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 50,
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        "fontSize": 80,
+                        "wordWrap": true,
+                        "wordWrapWidth": 210,
+                        "breakWords": true
+                    }
+                },
+                "desktop:th": {
+                    "style": {
+                        "fontSize": 90,
+                        "wordWrap": false
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "fontSize": 55,
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:vi": {
+                    "style": {
+                        // "fontSize":50,
+                        "fontSize": 55,
+                        "wordWrap": false,
+                        "fontWeight": "bolder",
+                        "fontFamily": "Helvetica"
+                    }
+                },
+                "desktop:ru": {
+                    "style": {
+                        "fontSize": 60,
+                        "wordWrap": false
+                    }
+                },
+                "mobile:en": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    }
+                },
+                "mobile:en_ss": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "fontSize": 50,
+                        "wordWrap": false
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "mobile:ru": {
+                    "style": {
+                        "fontSize": 60,
+                        "wordWrap": false
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "fontSize": 85,
+                        "wordWrap": false
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "wordWrap": true,
+                        "wordWrapWidth": 200,
+                        // "breakWords":true/
+                        "breakWords": true
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "fontSize": 85,
+                        "wordWrap": false
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontSize": 45,
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontSize": 45,
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:vi": {
+                    "style": {
+                        "fontSize": 50,
+                        "wordWrap": false,
+                        "fontWeight": "bolder",
+                        "fontFamily": "Helvetica"
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FeatureBuy_Btn_Txt",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#E4080A",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 70,
+                "align": "center",
+                // "fontWeight": "normal",
+                "fontWeight": "bolder",
+                "dropShadow": false,
+                "stroke": "#880007",
+                "strokeThickness": 2,
+                "wordWrap": true,
+                "wordWrapWidth": 100
+            }
+        }
+    },
+    {
+        "name": "selection0_BuyTxt",
+        "description": "Text for the buy button",
+        "type": "systemText",
+        "definition": {
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:en_ss": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 60,
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:vi": {
+                    "style": {
+                        "fontWeight": "bolder",
+                        "fontFamily": "Helvetica"
+                    }
+                },
+                // "desktop:tr":
+                "desktop:tr": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:en": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:en_ss": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false,
+                        "fontSize": 60
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    }
+                },
+                "mobile:vi": {
+                    "style": {
+                        "wordWrap": false,
+                        "fontWeight": "900",
+                        "fontFamily": "Helvetica"
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FeatureBuy_FreeSpins",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffbd00",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 70,
+                "align": "center",
+                // "fontWeight": "normal",
+                "fontWeight": "bolder",
+                "dropShadow": false,
+                "stroke": "#ff3100",
+                "strokeThickness": 4,
+                // "wordWrap": true,
+                // "wordWrapWidth": 100
+            }
+        }
+    },
+    {
+        "name": "selection1_BuyTxt",
+        "description": "Text for the buy button",
+        "type": "systemText",
+        "definition": {
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:en_ss": {
+                    "style": {
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:id": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 60,
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:ru": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "desktop:th": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:vi": {
+                    "style": {
+                        "wordWrap": false,
+                        "fontWeight": "900",
+                        "fontFamily": "Helvetica"
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "mobile": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "mobile:en": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:en_ss": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false,
+                        "fontSize": 60
+                    }
+                },
+                // "mobile:vi"/
+                "mobile:vi": {
+                    "style": {
+                        // "fontWeight":/
+                        "fontWeight": "bolder",
+                        "fontFamily": "Helvetica",
+                        "wordWrap": false
+                    }
+                },
+                "mobile:tr": {
+                    // "style":
+                    "style": {
+                        // "fontWeight":"normal"
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FeatureBuy_BuySuper",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffbd00",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 70,
+                "align": "center",
+                // "fontWeight": "normal",
+                "fontWeight": "bolder",
+                "dropShadow": false,
+                "stroke": "#ff3100",
+                "strokeThickness": 4,
+                "wordWrap": false,
+                "wordWrapWidth": 100
+            }
+        }
+    },
+    {
+        "name": "selection2_BuyTxt",
+        "description": "Text for the buy button",
+        "type": "systemText",
+        "definition": {
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:en_ss": {
+                    "style": {
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:id": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:ru": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "desktop:th": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:vi": {
+                    "style": {
+                        "wordWrap": false,
+                        "fontWeight": "900",
+                        "fontFamily": "Helvetica"
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                // "mobile":
+                "mobile": {
+                    "style": {
+                        "wordWrap": false
+                    }
+                },
+                "mobile:en": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:en_ss": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:vi": {
+                    "style": {
+                        "fontWeight": "bolder",
+                        "fontFamily": "Helvetica",
+                        "wordWrap": false
+                    }
+                },
+                "mobile:pt-br": {
+                    // "style
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false,
+                        "fontSize": 60
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FeatureBuy_BuyMystery",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffbd00",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 70,
+                "align": "center",
+                // "fontWeight": "normal",
+                "fontWeight": "bolder",
+                "dropShadow": false,
+                "stroke": "#ff3100",
+                "strokeThickness": 4,
+                "wordWrap": false,
+                "wordWrapWidth": 100
+            }
+        }
+    },
+    {
+        "name": "selection0_Txt",
+        "description": "Text for the buy button",
+        "type": "systemText",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 300
+                }
+            },
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:en_ss": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        // "fontSize": 45
+                        "fontSize": 60,
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.7,
+                            "y": 0.7
+                        }
+                    }
+                },
+                "desktop:ru": {
+                    "style": {
+                        // "fontSize": 6/0
+                        // "fontSize":45
+                        "wordWrap": false,
+                        "fontSize": 60
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 320
+                        },
+                        "scale": {
+                            "x": 0.7,
+                            "y": 0.7
+                        }
+                    }
+                },
+                // "desktop:pt-br"
+                "desktop:pt-br": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "wordWrap": false,
+                        "fontWeight": "normal"
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.7,
+                            "y": 0.7
+                        }
+                    }
+                },
+                "desktop:vi": {
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 273.5
+                        }
+                    },
+                    "style": {
+                        "fontWeight": "bolder",
+                        "fontFamily": "Helvetica",
+                        "fontSize": 45
+                    }
+                },
+                "desktop:th": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.7,
+                            "y": 0.7
+                        }
+                    }
+                },
+                // "desktop:zh-cn":{},
+                "desktop:zh-cn": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:en": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:en_ss": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 60,
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:ru": {
+                    "style": {
+                        "fontSize": 60,
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:vi": {
+                    "style": {
+                        "fontWeight": "bolder",
+                        "fontFamily": "Helvetica",
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                // "mobile:tr":
+                "mobile:tr": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        // "wordWrap":false
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.8,
+                            "y": 0.8
+                        }
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FeatureBuy_Selection0_Description",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffbd00",
+                "fontFamily": "Abolition",
+                "fontSize": 60,
+                "align": "center",
+                // "fontWeight": "normal",
+                "fontWeight": "bolder",
+                "dropShadow": false,
+                // "stroke": "#880007",
+                // "strokeThickness": 2,
+                "wordWrap": true,
+                "wordWrapWidth": 360,
+                "breakWords": true,
+                "whiteSpace": "normal",
+                "letterSpacing": 0.8
+            }
+        }
+    },
+    {
+        "name": "selection1_Txt",
+        "description": "Text for the buy button",
+        "type": "systemText",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 300
+                }
+            },
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:en_ss": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 60,
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.7,
+                            "y": 0.7
+                        }
+                    }
+                },
+                "desktop:ru": {
+                    "style": {
+                        "fontSize": 60,
+                        "wordWrap": false
+                        // "fontSize":45
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 320
+                        },
+                        "scale": {
+                            "x": 0.7,
+                            "y": 0.7
+                        }
+                    }
+                },
+                "desktop:vi": {
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 268.5
+                        }
+                    },
+                    "style": {
+                        "fontWeight": "bolder",
+                        "fontFamily": "Helvetica",
+                        "fontSize": 45
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.7,
+                            "y": 0.7
+                        }
+                    }
+                },
+                // 
+                "desktop:th": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            // "x":0.7,
+                            "x": 0.7,
+                            "y": 0.7
+                        }
+                    }
+                },
+                // "desktop:zh-cn":{}
+                // "desktop:zh-cn":
+                "desktop:zh-cn": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:en": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:en_ss": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 60,
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:ru": {
+                    "style": {
+                        "fontSize": 60,
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.8,
+                            "y": 0.8
+                        }
+                    }
+                },
+                // "mobile:vi":{}
+                "mobile:vi": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FeatureBuy_Selection1_Description",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffbd00",
+                "fontFamily": "Abolition",
+                "fontSize": 60,
+                "align": "center",
+                // "fontWeight": "normal",
+                "fontWeight": "bolder",
+                "dropShadow": false,
+                // "stroke": "#880007",
+                // "strokeThickness": 2,
+                "wordWrap": true,
+                "wordWrapWidth": 360,
+                "breakWords": true,
+                "whiteSpace": "normal",
+                "letterSpacing": 0.8
+            }
+        }
+    },
+    {
+        "name": "selection2_Txt",
+        "description": "Text for the buy button",
+        "type": "systemText",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 300
+                }
+            },
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:en_ss": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 60,
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.7,
+                            "y": 0.7
+                        }
+                    }
+                },
+                "desktop:ru": {
+                    "style": {
+                        "fontSize": 60,
+                        // "fontSize":45
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 320
+                        },
+                        "scale": {
+                            "x": 0.7,
+                            "y": 0.7
+                        }
+                    }
+                },
+                "desktop:vi": {
+                    "transfrom": {
+                        "position": {
+                            "x": 0,
+                            "y": 276.5
+                        }
+                    },
+                    "style": {
+                        "fontSize": 45,
+                        "fontWeight": "bolder",
+                        "wordWrap": false,
+                        "fontFamily": "Helvetica"
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.7,
+                            "y": 0.7
+                        }
+                    }
+                },
+                "desktop:th": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.7,
+                            "y": 0.7
+                        }
+                    }
+                },
+                // "desktop:zh-cn"/
+                // "desktop:zh-cn":{}
+                // "desktop:zh-cn":{},
+                // "desktop:zh-cn"
+                "desktop:zh-cn": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:en": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:en_ss": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 60,
+                        "wordWrap": false
+                    },
+                    // "transform"
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:ru": {
+                    "style": {
+                        "fontSize": 60,
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                // "mobile:vi":{}
+                // "mobile:vi":{}
+                "mobile:vi": {
+                    "style": {
+                        "fontWeight": "bolder",
+                        "fontFamily": "Helvetica",
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontWeight": "normal",
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    // "transform":{}
+                    "transform": {
+                        "scale": {
+                            "x": 0.8,
+                            "y": 0.8
+                        }
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        // "scale":{}
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                },
+                // "mobile:ko":{}
+                "mobile:ko": {
+                    "style": {
+                        "wordWrap": false
+                    },
+                    "transform": {
+                        "scale": {
+                            "x": 0.75,
+                            "y": 0.75
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FeatureBuy_Selection2_Description",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffbd00",
+                "fontFamily": "Abolition",
+                "fontSize": 60,
+                "align": "center",
+                // "fontWeight": "normal",
+                "fontWeight": "bolder",
+                "dropShadow": false,
+                // "stroke": "#880007",
+                // "strokeThickness": 2,
+                "wordWrap": true,
+                "wordWrapWidth": 400,
+                "breakWords": true,
+                "whiteSpace": "normal",
+                "letterSpacing": 0.8
+            }
+        }
+    },
+    {
+        "name": "confirmation1_txt",
+        "description": "Text for the buy button",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FeatureBuy_Buy",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffbd00",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 120,
+                "align": "center",
+                "fontWeight": "normal",
+                "dropShadow": false,
+                "stroke": "#de0410",
+                "strokeThickness": 2,
+                "wordWrap": true,
+                "wordWrapWidth": 100
+            }
+        }
+    },
+    {
+        "name": "confirmation_txt",
+        "description": "Text for the buy button",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FeatureBuy_FreeSpins",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffbd00",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 120,
+                "align": "center",
+                "fontWeight": "normal",
+                "dropShadow": false,
+                "stroke": "#de0410",
+                "strokeThickness": 2,
+                // "wordWrap": true,
+                // "wordWrapWidth": 100
+            },
+            "deviceOverrides": {
+                "desktop:vi": {
+                    "style": {
+                        "fontFamily": "Helvetica",
+                        "fontSize": 90,
+                        "fontWeight": "bolder"
+                    }
+                },
+                "mobile:vi": {
+                    "style": {
+                        "fontFamily": "Helvetica",
+                        "fontSize": 90,
+                        "fontWeight": "bolder"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "confirmationSuper_txt",
+        "description": "Text for the buy super confirmation",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FeatureBuy_BuySuper_Confirm",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffbd00",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 90,
+                "align": "center",
+                "fontWeight": "normal",
+                "dropShadow": false,
+                "stroke": "#de0410",
+                "strokeThickness": 2,
+                // "wordWrap": true,
+                // "wordWrapWidth": 100
+            },
+            "deviceOverrides": {
+                "desktop:vi": {
+                    "style": {
+                        "fontFamily": "Helvetica",
+                        "fontSize": 90,
+                        "fontWeight": "bolder"
+                    }
+                },
+                "mobile:vi": {
+                    "style": {
+                        "fontFamily": "Helvetica",
+                        "fontSize": 90,
+                        "fontWeight": "bolder"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "confirmationMystery_txt",
+        "description": "Text for the buy mystery confirmation",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FeatureBuy_BuyMystery_Confirm",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffbd00",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 90,
+                "align": "center",
+                "fontWeight": "normal",
+                "dropShadow": false,
+                "stroke": "#de0410",
+                "strokeThickness": 2,
+                // "wordWrap": true,
+                // "wordWrapWidth": 100
+            },
+            "deviceOverrides": {
+                "desktop:vi": {
+                    "style": {
+                        "fontFamily": "Helvetica",
+                        "fontSize": 90,
+                        "fontWeight": "bolder"
+                    }
+                }
+            }
+        }
+    }
+]

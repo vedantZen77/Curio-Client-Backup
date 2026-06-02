@@ -1,0 +1,369 @@
+[
+    {
+        "name": "Mobile_AutoplayStart_Button",
+        "override": "merge",
+        "displayComponents": {
+            "enabled": "Btn_Butterfly_Active_Mobile_Mirror",
+            "over": "Btn_Butterfly_Active_Mobile_Mirror",
+            "enabledToggle": "Btn_Butterfly_Active_Mobile_Mirror",
+            "overToggle": "Btn_Butterfly_Active_Mobile_Mirror",
+            "icon": "Icon_Autoplay_Mobile",
+            "iconDisabled": "Icon_Autoplay_Mobile_Disabled"
+        }
+    },
+    {
+        "name": "Portrait_Spin_Button_Container",
+        "override": "replace",
+        "type": "uiPanel",
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "isVisible": true
+                },
+                "landscape": {
+                    "isVisible": false
+                }
+            }
+        },
+        "children": [
+            {
+                "name": "Tutorial_Panel_Container_Portrait",
+                "prefab": "Tutorial_Panel_Container_Portrait"
+            },
+            {
+                "name": "Portrait_Autoplay_Buttons_Container",
+                "type": "uiPanel",
+                "children": [
+                    {
+                        "name": "Portrait_AutoplayStart_Button",
+                        "prefab": "Mobile_AutoplayStart_Button",
+                        "autoCenterPivot": true
+                    },
+                    {
+                        "name": "Portrait_AutoplayStop_Button",
+                        "prefab": "Mobile_AutoplayStop_Button",
+                        "autoCenterPivot": true
+                    }
+                ]
+            },
+            {
+                "name": "Portrait_Bet_Button",
+                "prefab": "Mobile_Bet_Button",
+                "autoCenterPivot": true
+            },
+            {
+                "name": "Mobile_Butterfly_Button_Shadow_Left",
+                "type": "uiPanel",
+                "displayComponents": {
+                    "enabled": "Btn_Butterfly_Shadow"
+                },
+                "behaviors": [
+                    "ConsoleStates_Base_On",
+                    "ConsoleStates_FreeSpins_Off",
+                    "ConsoleStates_Picks_Off"
+                ]
+            },
+            {
+                "name": "Mobile_Butterfly_Button_Shadow_Right",
+                "type": "uiPanel",
+                "displayComponents": {
+                    "enabled": "Btn_Butterfly_Shadow"
+                },
+                "behaviors": [
+                    "Console_Autoplay_Start_Visibility"
+                ]
+            },
+            {
+                "name": "Portrait_Mobile_Spin_Button_Visibility_Box",
+                "type": "uiPanel",
+                "description": "This extra layer lets the spin button hide in response to menus opening without interrupting it's visibility use in game.",
+                "behaviors": [
+                    "Console_HideSpinButton_Proxy_Mobile",
+                    "Mobile_SetIsVisible_SpinButton",
+                    "ConsoleStates_FreeSpins_Enable",
+                    "ConsoleStates_Picks_Off"
+                ],
+                "children": [
+                    {
+                        "name": "Portrait_Spin_Button",
+                        "prefab": "Mobile_Spin_Button",
+                        "autoCenterPivot": true
+                    }
+                ]
+            }
+        ],
+        "behaviors": [
+            "UpdateSpinButtonPosition_Portrait",
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn"
+        ],
+        "components": []
+    },
+    {
+        "name": "Landscape_Spin_Button_Container",
+        "override": "replace",
+        "type": "uiPanel",
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "isVisible": false
+                },
+                "landscape": {
+                    "isVisible": true
+                }
+            }
+        },
+        "children": [
+            {
+                "name": "Tutorial_Panel_Container_Landscape",
+                "prefab": "Tutorial_Panel_Container_Landscape"
+            },
+            {
+                "name": "Landscape_Autoplay_Buttons_Container",
+                "type": "uiPanel",
+                "children": [
+                    {
+                        "name": "Landscape_AutoplayStart_Button",
+                        "prefab": "Mobile_AutoplayStart_Landscape_Button",
+                        "autoCenterPivot": true
+                    },
+                    {
+                        "name": "Landscape_AutoplayStop_Button",
+                        "prefab": "Mobile_AutoplayStop_Landscape_Button",
+                        "autoCenterPivot": true
+                    }
+                ]
+            },
+            {
+                "name": "Landscape_Bet_Button",
+                "prefab": "Mobile_Bet_Landscape_Button",
+                "autoCenterPivot": true
+            },
+            {
+                "name": "Mobile_Butterfly_Button_Shadow_Left",
+                "type": "uiPanel",
+                "displayComponents": {
+                    "enabled": "Btn_Butterfly_Shadow_Rotated"
+                },
+                "behaviors": [
+                    "ConsoleStates_Base_On",
+                    "ConsoleStates_FreeSpins_Off",
+                    "ConsoleStates_Picks_Off"
+                ]
+            },
+            {
+                "name": "Mobile_Butterfly_Button_Shadow_Right",
+                "type": "uiPanel",
+                "displayComponents": {
+                    "enabled": "Btn_Butterfly_Shadow_Rotated"
+                },
+                "behaviors": [
+                    "Console_Autoplay_Start_Visibility"
+                ]
+            },
+            {
+                "name": "Landscape_Mobile_Spin_Button_Visibility_Box",
+                "description": "This extra layer lets the spin button hide in response to menus opening without interrupting it's visibility use in game.",
+                "type": "uiPanel",
+                "behaviors": [
+                    "Console_HideSpinButton_Proxy_Mobile",
+                    "Mobile_SetIsVisible_SpinButton",
+                    "ConsoleStates_FreeSpins_Enable",
+                    "ConsoleStates_Picks_Off"
+                ],
+                "children": [
+                    {
+                        "name": "Landscape_Spin_Button",
+                        "prefab": "Mobile_Spin_Button",
+                        "behaviors": [
+                            "consoleSpinButtonDynamicStateMachine",
+                            "SetIsVisible_SpinButton",
+                            "SetIsEnabled_SpinButton",
+                            "SetDataOnMessage_SpinMethod_ReelTap",
+                            "moveSpinButtonToTarget",
+                            "bindSpinButtonToMessages"
+                        ],
+                        "autoCenterPivot": true
+                    }
+                ]
+            }
+        ],
+        "behaviors": [
+            "UpdateSpinButtonPosition_Landscape",
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn"
+        ]
+    },
+    {
+        "name": "Mobile_Bet_Button",
+        "override": "merge",
+        "displayComponents": {
+            "enabled": "Btn_Butterfly_Active_Mobile",
+            "over": "Btn_Butterfly_Active_Mobile",
+            "enabledToggle": "Btn_Butterfly_Active_Mobile",
+            "overToggle": "Btn_Butterfly_Active_Mobile",
+            "icon": "Icon_Bet_Mobile",
+            "iconDisabled": "Icon_Bet_Mobile_Disabled"
+        }
+    },
+    {
+        "name": "Mobile_AutoplayStart_Landscape_Button",
+        "override": "merge",
+        "displayComponents": {
+            "enabled": "Btn_Butterfly_Active_Mobile_Rotated",
+            "over": "Btn_Butterfly_Active_Mobile_Rotated",
+            "enabledToggle": "Btn_Butterfly_Active_Mobile_Rotated",
+            "overToggle": "Btn_Butterfly_Active_Mobile_Rotated",
+            "icon": "Icon_Autoplay_Mobile_Rotated",
+            "iconDisabled": "Icon_Autoplay_Mobile_Rotated_Disabled"
+        }
+    },
+    {
+        "name": "Mobile_Bet_Landscape_Button",
+        "override": "merge",
+        "displayComponents": {
+            "enabled": "Btn_Butterfly_Active_Mobile_Rotated_Mirror",
+            "over": "Btn_Butterfly_Active_Mobile_Rotated_Mirror",
+            "enabledToggle": "Btn_Butterfly_Active_Mobile_Rotated_Mirror",
+            "overToggle": "Btn_Butterfly_Active_Mobile_Rotated_Mirror",
+            "icon": "Icon_Bet_Mobile_Rotated",
+            "iconDisabled": "Icon_Bet_Mobile_Rotated_Disabled"
+        }
+    },
+    {
+        "name": "Console_Autoplay_Stop_Button",
+        "override": "merge",
+        "children": [
+            {
+                "transform": {
+                    "position": {
+                        "x": 28,
+                        "y": 6
+                    }
+                }
+            },
+            {
+                "transform": {
+                    "position": {
+                        "x": 28,
+                        "y": 20
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "name": "Console_Win_Real_Money_Button",
+        "override": "merge",
+        "size": {
+            "width": 260,
+            "height": 56
+        },
+        "margin": {
+            "left": -15,
+            "top": 0
+        },
+        "children": [
+            {
+                "transform": {
+                    "position": {
+                        "x": 35,
+                        "y": 5
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "name": "Console_Win_Real_Money_Button_Mobile",
+        "override": "merge",
+        "size": {
+            "height": 66
+        },
+        "children": [
+            {
+                "transform": {
+                    "position": {
+                        "x": 7,
+                        "y": 5
+                    }
+                }
+            }
+        ],
+        "deviceOverrides": {
+            "mobile": {
+                "landscape": {
+                    "size": {
+                        "height": 70
+                    }
+                },
+                "portrait": {
+                    "size": {
+                        "height": 66
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Mobile_Autoplay_Stop_Label",
+        "override": "replace",
+        "type": "uiLabel",
+        "hAlign": "center",
+        "vAlign": "middle",
+        "text": "ConsoleBar_BtnLbl_AutoplayBtnStop",
+        "style": {
+            "fontFamily": "Helvetica",
+            "fontWeight": "bold",
+            "fontSize": 16,
+            "fill": "#FFFFFF",
+            "align": "center"
+        },
+        "anchor": {
+            "x": 0.5,
+            "y": 0.5
+        },
+        "transform": {
+            "position": {
+                "x": 21,
+                "y": 14
+            }
+        },
+        "size": {
+            "width": 70,
+            "height": 16
+        },
+        "fitToSize": true,
+        "behaviors": [
+            "simpleLocalizeTextBehavior"
+        ],
+        "deviceOverrides": {
+            "mobile": {
+                "landscape": {
+                    "transform": {
+                        "position": {
+                            "x": 21,
+                            "y": 14
+                        }
+                    },
+                    "size": {
+                        "width": 70,
+                        "height": 16
+                    }
+                },
+                "portrait": {
+                    "transform": {
+                        "position": {
+                            "x": 12,
+                            "y": 14
+                        }
+                    },
+                    "size": {
+                        "width": 75,
+                        "height": 16
+                    }
+                }
+            }
+        }
+    }
+]

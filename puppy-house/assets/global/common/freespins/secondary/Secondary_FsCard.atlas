@@ -1,0 +1,20 @@
+Secondary_FSCard.png
+size: 312, 425
+format: png
+filter: Linear, Linear
+repeat: none
+Btn_BuyFree_Wild_BK
+  rotate: false
+  xy: 1, 1
+  size: 310, 420
+  orig: 310, 420
+  offset: 0, 0
+  index: -1
+_empty
+  rotate: false
+  xy: 1, 423
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+

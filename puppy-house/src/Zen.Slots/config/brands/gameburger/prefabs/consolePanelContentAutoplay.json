@@ -1,0 +1,24 @@
+[
+    {
+        "name": "Autoplay_Panel_Content",
+        "override": "merge",
+        "children": [
+            {
+                "children": [
+                    {
+                        "prefab": "Desktop_Autoplay_Grid_Button"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Desktop_Autoplay_Grid_Button",
+        "prefab": "Autoplay_Panel_Spin_Button",
+        "definition": {
+            "behaviors": [
+                "consoleNoAlphaButtonTransitionBehavior"
+            ]
+        }
+    }
+]

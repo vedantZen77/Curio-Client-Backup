@@ -1,0 +1,55 @@
+[
+    {
+        "name": "Console_Dialog_Alert",
+        "prefab": "Console_Dialog",
+        "definition": {
+            "children": [
+                {
+                    "prefab": "Console_Dialog_Title",
+                    "name": "Console_Dialog_Alert_Title",
+                    "text": ""
+                },
+                {
+                    "prefab": "Console_Dialog_Label",
+                    "name": "Console_Dialog_Alert_Label",
+                    "text": ""
+                },
+                {
+                    "name": "Console_Dialog_Alert_Button_Container",
+                    "type": "uiPanel",
+                    "layout": {
+                        "layoutMode": "flow",
+                        "horizontalOrigin": "center",
+                        "verticalOrigin": "middle"
+                    },
+                    "transform": {
+                        "position": {
+                            "y": 146
+                        }
+                    },
+                    "size": {
+                        "width": 550,
+                        "height": 38
+                    },
+                    "children": [
+                        {
+                            "prefab": "Console_Generic_Button_2",
+                            "name": "Console_Dialog_Alert_Continue",
+                            "postMessages": [
+                                "CLOSE_ALL_DIALOGS",
+                                "HIDE_CONSOLE_MENU"
+                            ],
+                            "children": [
+                                {
+                                    "name": "Dialog_Ok_Label",
+                                    "text": "ConsoleBar_BtnLbl_Continue"
+                                }
+                            ]
+                        }
+                    ],
+                    "components": []
+                }
+            ]
+        }
+    }
+]

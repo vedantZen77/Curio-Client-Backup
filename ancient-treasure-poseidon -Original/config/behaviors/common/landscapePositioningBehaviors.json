@@ -1,0 +1,100 @@
+[
+    {
+        "name": "mobileLandscapePositionController",
+        "type": "changePropertiesOnMessage",
+        "description": "Shifts game elements left or right based on which side the spin button is positioned.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "OrientationChanged:landscape",
+                        "LandscapeSpinButtonPositionChanged"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "System.SpinPositionLandscape": [
+                                0,
+                                1,
+                                2,
+                                3,
+                                4
+                            ],
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "landscape"
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "transform": {
+                            "position": {
+                                "x": 120
+                            }
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "OrientationChanged:landscape",
+                        "LandscapeSpinButtonPositionChanged"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "System.SpinPositionLandscape": [
+                                5,
+                                6,
+                                7,
+                                8,
+                                9
+                            ],
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "landscape"
+                            ]
+                        }
+                    },
+                    "properties": {
+                        "transform": {
+                            "position": {
+                                "x": -11
+                            }
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "OrientationChanged:portrait"
+                    ],
+                    "properties": {
+                        "transform": {
+                            "position": {
+                                "x": 0
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "mobileLandscapeSpinPositionConverter",
+        "type": "messageConverter",
+        "description": "Outputs the mobile landscape spin button position change message if the last received orientation message indicates we're in landscape.",
+        "definition": {
+            "inputCode": "DraggableSpinButton:SpinButtonPositionChanged:TutorialSpinButton_Landscape",
+            "messageStates": [
+                {
+                    "codes": [
+                        "OrientationChanged:portrait"
+                    ]
+                },
+                {
+                    "codes": [
+                        "OrientationChanged:landscape"
+                    ],
+                    "outputMessage": {
+                        "code": "LandscapeSpinButtonPositionChanged"
+                    }
+                }
+            ]
+        }
+    }
+]

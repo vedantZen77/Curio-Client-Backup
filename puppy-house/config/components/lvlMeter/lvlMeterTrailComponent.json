@@ -1,0 +1,89 @@
+[
+    {
+        "name": "levelMeterTrailParticle",
+        "type": "particleEmitter",
+        "description": "Particle trail effect that animates from LevelUpCoin symbols to level meter coin slots",
+        "definition": {
+            "autoEmit": false,
+            "assetDependencies": [
+                "Bubbles.json"
+            ],
+            "emitStartMessages": [],
+            "emitStopMessages": [],
+            "killMessages": [],
+            "startDelay": 0.01,
+            "duration": 0.5,
+            "artJson": [
+                {
+                    "framerate": 30,
+                    "loop": false,
+                    "textures": [
+                        "Bubbles_00.jpg",
+                        "Bubbles_01.jpg",
+                        "Bubbles_02.jpg",
+                        "Bubbles_03.jpg",
+                        "Bubbles_04.jpg",
+                        "Bubbles_05.jpg",
+                        "Bubbles_06.jpg",
+                        "Bubbles_07.jpg",
+                        "Bubbles_08.jpg",
+                        "Bubbles_09.jpg",
+                        "Bubbles_10.jpg",
+                        "Bubbles_11.jpg",
+                        "Bubbles_12.jpg",
+                        "Bubbles_13.jpg",
+                        "Bubbles_14.jpg"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 0.6
+                },
+                "scale": {
+                    "start": 1.2,
+                    "end": 0.01,
+                    "minimumScaleMultiplier": 1
+                },
+                "color": {
+                    "start": "#fcd444",
+                    "end": "#fcd444"
+                },
+                "speed": {
+                    "start": 0,
+                    "end": 0,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 0
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 0,
+                    "max": 360
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": -180,
+                    "max": 180
+                },
+                "lifetime": {
+                    "min": 0.3,
+                    "max": 0.8
+                },
+                "blendMode": "add",
+                "frequency": 0.008,
+                "emitterLifetime": -1,
+                "maxParticles": 150,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": false,
+                "spawnType": "point"
+            }
+        }
+    }
+]

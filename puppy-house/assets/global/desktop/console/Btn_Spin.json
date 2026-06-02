@@ -1,0 +1,1192 @@
+{
+	"skeleton": {
+		"hash": "PlTxjm0xYG5VK9fQQCzwPHNZoXs",
+		"spine": "3.7.94",
+		"width": 214.66,
+		"height": 214.66,
+		"images": "./images/",
+		"audio": "C:/Users/Administrator/Downloads/console/mobile/console"
+	},
+	"bones": [
+		{
+			"name": "root",
+			"rotation": 0.11
+		},
+		{
+			"name": "MAIN",
+			"parent": "root",
+			"rotation": 0.11
+		},
+		{
+			"name": "Base_Arrow",
+			"parent": "MAIN",
+			"x": -0.66,
+			"y": -1.72
+		},
+		{
+			"name": "Circle",
+			"parent": "MAIN"
+		},
+		{
+			"name": "Stop",
+			"parent": "MAIN"
+		},
+		{
+			"name": "Stop_Add",
+			"parent": "Stop"
+		}
+	],
+	"slots": [
+		{
+			"name": "Circle",
+			"bone": "Circle",
+			"attachment": "Main_Circle"
+		},
+		{
+			"name": "Circle_Add",
+			"bone": "Circle",
+			"color": "ffffff00",
+			"blend": "screen"
+		},
+		{
+			"name": "Spin",
+			"bone": "Base_Arrow",
+			"attachment": "Spin"
+		},
+		{
+			"name": "Arrow_Spin_Add",
+			"bone": "Base_Arrow",
+			"color": "ffffff00",
+			"blend": "screen"
+		},
+		{
+			"name": "Stop",
+			"bone": "Stop",
+			"color": "ffffff00"
+		},
+		{
+			"name": "Stop_Add",
+			"bone": "Stop_Add",
+			"color": "ffffff00",
+			"blend": "screen"
+		}
+	],
+	"skins": {
+		"default": {
+			"Arrow_Spin_Add": {
+				"Spin": {
+					"x": 5,
+					"y": 0.24,
+					"width": 192,
+					"height": 192
+				}
+			},
+			"Circle": {
+				"Main_Circle": {
+					"width": 324,
+					"height": 324
+				}
+			},
+			"Circle_Add": {
+				"Main_Circle": {
+					"width": 324,
+					"height": 324
+				}
+			},
+			"Spin": {
+				"Spin": {
+					"x": 5,
+					"y": 0.24,
+					"width": 192,
+					"height": 192
+				}
+			},
+			"Stop": {
+				"Stop": {
+					"width": 156,
+					"height": 156
+				}
+			},
+			"Stop_Add": {
+				"Stop": {
+					"width": 156,
+					"height": 156
+				}
+			}
+		}
+	},
+	"animations": {
+		"Shake_Loop": {},
+		"Spin_Act_Static": {},
+		"Spin_Attract_Scale_Anim": {
+			"slots": {
+				"Circle_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff58",
+							"curve": [
+								0.375,
+								0.5,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.5,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Main_Circle"
+						}
+					]
+				}
+			}
+		},
+		"Spin_Attract_Sheen_Anim": {
+			"slots": {
+				"Circle_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff58",
+							"curve": [
+								0.375,
+								0.5,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.5,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Main_Circle"
+						}
+					]
+				}
+			}
+		},
+		"Spin_Dep_Anim": {
+			"slots": {
+				"Arrow_Spin_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff30"
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Spin"
+						},
+						{
+							"time": 0.1667,
+							"name": null
+						}
+					]
+				},
+				"Circle": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.1667,
+							"color": "e8e8e8ff"
+						}
+					]
+				},
+				"Circle_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff30"
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Main_Circle"
+						},
+						{
+							"time": 0.1667,
+							"name": null
+						}
+					]
+				},
+				"Spin": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.1667,
+							"color": "edededff"
+						}
+					]
+				}
+			},
+			"bones": {
+				"MAIN": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1.01,
+							"y": 1.01
+						},
+						{
+							"time": 0.1667,
+							"x": 0.95,
+							"y": 0.95
+						}
+					]
+				}
+			}
+		},
+		"Spin_Dis_Static": {
+			"slots": {
+				"Circle": {
+					"color": [
+						{
+							"time": 0,
+							"color": "7e7e7eff"
+						}
+					]
+				},
+				"Spin": {
+					"color": [
+						{
+							"time": 0,
+							"color": "a8a8a8aa"
+						}
+					]
+				}
+			}
+		},
+		"Spin_Dis_to_Act_Anim": {
+			"slots": {
+				"Circle": {
+					"color": [
+						{
+							"time": 0,
+							"color": "7e7e7eff"
+						},
+						{
+							"time": 0.1333,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Spin": {
+					"color": [
+						{
+							"time": 0,
+							"color": "a8a8a8aa"
+						},
+						{
+							"time": 0.1333,
+							"color": "ffffffff"
+						}
+					]
+				}
+			}
+		},
+		"Spin_Intro_Anim": {
+			"bones": {
+				"MAIN": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 0,
+							"y": 0
+						},
+						{
+							"time": 0.2333,
+							"x": 1.213,
+							"y": 1.213,
+							"curve": [
+								0.092,
+								0.35,
+								0.772,
+								1
+							]
+						},
+						{
+							"time": 0.3333,
+							"x": 1,
+							"y": 1
+						}
+					]
+				}
+			}
+		},
+		"Spin_Outro_Anim": {
+			"slots": {
+				"Spin": {
+					"attachment": [
+						{
+							"time": 0.3,
+							"name": null
+						}
+					]
+				}
+			},
+			"bones": {
+				"MAIN": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1,
+							"curve": [
+								0.159,
+								0.62,
+								0.634,
+								1
+							]
+						},
+						{
+							"time": 0.1,
+							"x": 1.213,
+							"y": 1.213,
+							"curve": [
+								0.092,
+								0.35,
+								0.772,
+								1
+							]
+						},
+						{
+							"time": 0.3333,
+							"x": 0,
+							"y": 0
+						}
+					]
+				}
+			}
+		},
+		"Spin_Over_Anim": {
+			"slots": {
+				"Arrow_Spin_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff30"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Spin"
+						}
+					]
+				},
+				"Circle_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff30"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Main_Circle"
+						}
+					]
+				}
+			},
+			"bones": {
+				"MAIN": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1
+						},
+						{
+							"time": 0.1667,
+							"x": 1.01,
+							"y": 1.01
+						}
+					]
+				}
+			}
+		},
+		"Spin_Over_Off_Anim": {
+			"slots": {
+				"Arrow_Spin_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff30"
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Spin"
+						},
+						{
+							"time": 0.1667,
+							"name": null
+						}
+					]
+				},
+				"Circle_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff30"
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Main_Circle"
+						},
+						{
+							"time": 0.1667,
+							"name": null
+						}
+					]
+				}
+			},
+			"bones": {
+				"MAIN": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1.01,
+							"y": 1.01
+						},
+						{
+							"time": 0.1667,
+							"x": 1,
+							"y": 1
+						}
+					]
+				}
+			}
+		},
+		"Spin_to_Dis_Anim": {
+			"slots": {
+				"Circle": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.3,
+							"color": "7e7e7eaa"
+						}
+					]
+				},
+				"Spin": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": [
+								0.231,
+								0,
+								0.773,
+								1
+							]
+						},
+						{
+							"time": 0.3333,
+							"color": "a8a8a8aa"
+						}
+					]
+				}
+			}
+		},
+		"Spin_to_Stop_Anim": {
+			"slots": {
+				"Spin": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": [
+								0.231,
+								0,
+								0.773,
+								1
+							]
+						},
+						{
+							"time": 0.0333,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0.3,
+							"name": null
+						}
+					]
+				},
+				"Stop": {
+					"color": [
+						{
+							"time": 0.0333,
+							"color": "ffffffff"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0.0333,
+							"name": "Stop"
+						}
+					]
+				}
+			},
+			"bones": {
+				"Stop": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 0,
+							"y": 0,
+							"curve": [
+								0.231,
+								0,
+								0.773,
+								1
+							]
+						},
+						{
+							"time": 0.0333,
+							"x": 1,
+							"y": 1
+						}
+					]
+				}
+			}
+		},
+		"Stop_Act_Static": {
+			"slots": {
+				"Spin": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"Stop": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Stop"
+						}
+					]
+				}
+			}
+		},
+		"Stop_Dep_Anim": {
+			"slots": {
+				"Circle": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.1667,
+							"color": "e8e8e8ff"
+						}
+					]
+				},
+				"Circle_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff30"
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Main_Circle"
+						}
+					]
+				},
+				"Spin": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"Stop": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						},
+						{
+							"time": 0.1667,
+							"color": "edededff"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Stop"
+						}
+					]
+				},
+				"Stop_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff30"
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff00"
+						}
+					]
+				}
+			},
+			"bones": {
+				"MAIN": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1.01,
+							"y": 1.01
+						},
+						{
+							"time": 0.1667,
+							"x": 0.95,
+							"y": 0.95
+						}
+					]
+				}
+			}
+		},
+		"Stop_Dis_Static": {
+			"slots": {
+				"Arrow_Spin_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Circle": {
+					"color": [
+						{
+							"time": 0,
+							"color": "7e7e7eff"
+						}
+					]
+				},
+				"Spin": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"Stop": {
+					"color": [
+						{
+							"time": 0,
+							"color": "a8a8a8ff"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Stop"
+						}
+					]
+				}
+			},
+			"bones": {
+				"Circle": {
+					"translate": [
+						{
+							"time": 0,
+							"x": 0,
+							"y": 0.8
+						}
+					]
+				}
+			}
+		},
+		"Stop_Over_Anim": {
+			"slots": {
+				"Circle_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff30"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Main_Circle"
+						}
+					]
+				},
+				"Spin": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"Stop": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Stop"
+						}
+					]
+				},
+				"Stop_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff30"
+						}
+					]
+				}
+			},
+			"bones": {
+				"MAIN": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1
+						},
+						{
+							"time": 0.1667,
+							"x": 1.01,
+							"y": 1.01
+						}
+					]
+				}
+			}
+		},
+		"Stop_Over_Off_Anim": {
+			"slots": {
+				"Circle_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff30"
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Main_Circle"
+						},
+						{
+							"time": 0.1667,
+							"name": null
+						}
+					]
+				},
+				"Spin": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"Stop": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Stop"
+						}
+					]
+				},
+				"Stop_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff30"
+						},
+						{
+							"time": 0.1667,
+							"color": "ffffff00"
+						}
+					]
+				}
+			},
+			"bones": {
+				"MAIN": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1.01,
+							"y": 1.01
+						},
+						{
+							"time": 0.1667,
+							"x": 1,
+							"y": 1
+						}
+					]
+				}
+			}
+		},
+		"Stop_to_Dis_Anim": {
+			"slots": {
+				"Circle": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": [
+								0.231,
+								0,
+								0.773,
+								1
+							]
+						},
+						{
+							"time": 0.5667,
+							"color": "7e7e7eaa"
+						}
+					]
+				},
+				"Spin": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.231,
+								0,
+								0.773,
+								1
+							]
+						},
+						{
+							"time": 0.0333,
+							"color": "a8a8a8aa"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						},
+						{
+							"time": 0.0333,
+							"name": "Spin"
+						}
+					]
+				},
+				"Stop": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": [
+								0.231,
+								0,
+								0.773,
+								1
+							]
+						},
+						{
+							"time": 0.0333,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Stop"
+						}
+					]
+				},
+				"Stop_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.231,
+								0,
+								0.773,
+								1
+							]
+						},
+						{
+							"time": 0.1,
+							"color": "ffffff2e"
+						}
+					]
+				}
+			},
+			"bones": {
+				"Stop_Add": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1,
+							"curve": [
+								0.231,
+								0,
+								0.773,
+								1
+							]
+						},
+						{
+							"time": 0.1,
+							"x": 1.082,
+							"y": 1.082,
+							"curve": [
+								0.231,
+								0,
+								0.773,
+								1
+							]
+						},
+						{
+							"time": 0.2,
+							"x": 1,
+							"y": 1
+						}
+					]
+				}
+			}
+		},
+		"Stop_to_Spin_Anim": {
+			"slots": {
+				"Arrow_Spin_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.0333,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Spin": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						},
+						{
+							"time": 0.0333,
+							"name": "Spin"
+						}
+					]
+				},
+				"Stop": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": [
+								0.231,
+								0,
+								0.773,
+								1
+							]
+						},
+						{
+							"time": 0.0333,
+							"color": "ffffff00"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": "Stop"
+						},
+						{
+							"time": 0.4333,
+							"name": null
+						}
+					]
+				},
+				"Stop_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.231,
+								0,
+								0.773,
+								1
+							]
+						},
+						{
+							"time": 0.0333,
+							"color": "ffffff23"
+						}
+					]
+				}
+			},
+			"bones": {
+				"Stop_Add": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1,
+							"curve": [
+								0.231,
+								0,
+								0.773,
+								1
+							]
+						},
+						{
+							"time": 0.0333,
+							"x": 1.121,
+							"y": 1.121
+						}
+					]
+				}
+			}
+		}
+	}
+}

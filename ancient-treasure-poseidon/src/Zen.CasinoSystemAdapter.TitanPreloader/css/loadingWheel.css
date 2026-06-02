@@ -1,0 +1,32 @@
+﻿#secondScreenParentContainer {
+    flex-direction: column;
+}
+
+#daisyWheelContainer {
+    max-height: 8vh;
+    max-height: calc(var(--vh, 1vh) * 8);
+}
+
+#daisyWheelContainer img {
+    height: 7vh;
+    height: calc(var(--vh, 1vh) * 7);
+}
+
+@media (orientation: landscape) {
+    #secondScreenContainer .preloaderSecondImage {
+        max-height: 60vh;
+        max-height: calc(var(--vh, 1vh) * 60);
+    }
+}
+
+@media (orientation: portrait) {
+    #secondScreenContainer .preloaderSecondImage1 {
+        max-height: 60vh;
+        max-height: calc(var(--vh, 1vh) * 60);
+    }
+
+    #secondScreenContainer .preloaderSecondImage2 {
+        max-height: 30vh;
+        max-height: calc(var(--vh, 1vh) * 30);
+    }
+}

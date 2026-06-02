@@ -1,0 +1,113 @@
+[
+    {
+        "name": "Console_Spin_Button",
+        "prefab": "Console_Button",
+        "description": "A button that changes appearance and function based on messages.",
+        "definition": {
+            "type": "uiSpinButton",
+            "autoCenterPivot": false,
+            "hitAreaCornerRadius": 44,
+            "size": {
+                "width": 88,
+                "height": 88
+            },
+            "displayComponents": {
+                "enabled": "SpinButton_Spine_Desktop"
+            },
+            "postMessages": [
+                "SPIN_CLICKED"
+            ],
+            "behaviors": [
+                "consoleSpinButtonDynamicStateMachine",
+                "SetIsVisible_SpinButton",
+                "SetIsEnabled_SpinButton",
+                "SetDataOnMessage_SpinMethod_ReelTap",
+                "SetDataOnMessage_SpinMethod_SpaceToSpin",
+                "bindSpinButtonToSpaceKey",
+                "bindSpinButtonToMessages",
+                // "bindSpinButtonToEnterKey"
+            ],
+            "children": [
+                {
+                    "name": "KeyboardFocusSpinScrim",
+                    "type": "uiPanel",
+                    "definition": {
+                        "size": {
+                            "width": 110,
+                            "height": 110
+                        },
+                        "isVisible": false,
+                        "isEnabled": false,
+                        "alpha": 0,
+                        "anchor": {
+                            "x": 0.5,
+                            "y": 0.5
+                        }
+                    },
+                    // "creationConditions": {
+                    //     "dataKeys": [
+                    //         {
+                    //             "Console.KeyboardNavigation.Active": true
+                    //         }
+                    //     ]
+                    // },
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 44,
+                                    "y": 44
+                                },
+                                "scale": {
+                                    "x": 0.7,
+                                    "y": 0.7
+                                }
+                            }
+                        }
+                    },
+                    "behaviors": [
+                        "keyboardFocusSpinScrimLayering",
+                        "keyboardFocusSpinScrimAlphaReset"
+                    ],
+                    "components": [
+                        "keyboardFocusSpinFlickerScrim"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Spin_Button",
+        "prefab": "Console_Button",
+        "description": "A button that changes appearance based on messages. ",
+        "definition": {
+            "type": "uiSpinButton",
+            "autoCenterPivot": false,
+            "updateQuickSpinListener": "GameControllerBehavior:QuickSpinChanged",
+            "size": {
+                "width": 135,
+                "height": 135
+            },
+            "margin": {
+                "top": 17,
+                "bottom": 17,
+                "right": 17,
+                "left": 17
+            },
+            "hitAreaCornerRadius": 65,
+            "displayComponents": {
+                "enabled": "SpinButton_Spine_Mobile"
+            },
+            "postMessages": [
+                "SPIN_CLICKED"
+            ],
+            "longPressThreshold": 1,
+            "behaviors": [
+                "consoleSpinButtonDynamicStateMachine",
+                "SetIsVisible_SpinButton",
+                "SetIsEnabled_SpinButton",
+                "moveSpinButtonToTarget"
+            ]
+        }
+    }
+]

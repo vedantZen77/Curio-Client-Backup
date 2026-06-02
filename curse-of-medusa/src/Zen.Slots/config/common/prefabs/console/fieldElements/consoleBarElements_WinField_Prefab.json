@@ -1,0 +1,48 @@
+[
+    {
+        "name": "Console_Win",
+        "prefab": "Console_Title_Value_Container",
+        "definition": {
+            "children": [
+                {
+                    "prefab": "Console_Win_Title_Label"
+                },
+                {
+                    "prefab": "Console_Win_Value_Label"
+                }
+            ],
+            "behaviors": []
+        }
+    },
+    {
+        "name": "Console_Win_Title_Label",
+        "prefab": "Consolebar_Field_Title_Lable",
+        "description": "Win field title.",
+        "definition": {
+            "text": "ConsoleBar_Lbl_Win",
+            "behaviors": [
+                "simpleLocalizeTextBehavior",
+                "setUILabelTitle_Win",
+                "setUILabelTitleProxy_Win",
+                "setUILabelTitleProxy_TotalWin"
+            ]
+        }
+    },
+    {
+        "name": "Console_Win_Value_Label",
+        "prefab": "Consolebar_Field_Value_Lable",
+        "description": "Win field value.",
+        "definition": {
+            "autoCenterPivot": true,
+            "notifyOnTextChanges": true,
+            "notifyDuringTweens": true,
+            "behaviors": [
+                "setUILabelText_Win",
+                "Console_Win_Visibility",
+                "Console_ZeroWin_Proxy",
+                "winAmountPulseOnMessage",
+                "turboSpinEarlyWinDisplay"
+            ]
+        }
+    }
+]

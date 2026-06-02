@@ -1,0 +1,29 @@
+[
+    {
+        "name": "waysWinDisplayScrimComponent",
+        "type": "sprite",
+        "definition": {
+            "alpha": 0.9,
+            "assetName": "Ways_Win_Scrim.png",
+            "anchor": {
+                "x": 0.55,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": 100,
+                    "y": 0
+                },
+                "scale": {
+                    "x": 6,
+                    "y": 32
+                }
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "alpha": 0.75
+                }
+            }
+        }
+    }
+]

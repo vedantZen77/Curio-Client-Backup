@@ -1,0 +1,670 @@
+[
+    // WIN AUDIO BEHAVIORS - Prevent win sounds when turbo/quick spin is enabled
+    // These proxies forward messages only when turbo/quick is NOT enabled
+    {
+        "name": "winCountUpStartedProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.WinPresentation.Notifications.CountUpStarted"
+            ],
+            "cases": [
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true,
+                            "${Zen.Slots.GameData.DO_QUICK_SPIN}": true
+                        }
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Audio.Notifications.WIN_COUNTUP_STARTED_ALLOWED"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "winCountUpCompleteProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}"
+            ],
+            "cases": [
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true,
+                            "${Zen.Slots.GameData.DO_QUICK_SPIN}": true
+                        }
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Audio.Notifications.WIN_COUNTUP_COMPLETE_ALLOWED"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "win15xHitProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.Countup.Notifications.ON_HIT_15x"
+            ],
+            "cases": [
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true,
+                            "${Zen.Slots.GameData.DO_QUICK_SPIN}": true
+                        }
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Audio.Notifications.WIN_15X_HIT_ALLOWED"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "win30xHitProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.Countup.Notifications.ON_HIT_30x"
+            ],
+            "cases": [
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true,
+                            "${Zen.Slots.GameData.DO_QUICK_SPIN}": true
+                        }
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Audio.Notifications.WIN_30X_HIT_ALLOWED"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "win60xHitProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.Countup.Notifications.ON_HIT_60x"
+            ],
+            "cases": [
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true,
+                            "${Zen.Slots.GameData.DO_QUICK_SPIN}": true
+                        }
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Audio.Notifications.WIN_60X_HIT_ALLOWED"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "win90xHitProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.Countup.Notifications.ON_HIT_90x"
+            ],
+            "cases": [
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true,
+                            "${Zen.Slots.GameData.DO_QUICK_SPIN}": true
+                        }
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Audio.Notifications.WIN_90X_HIT_ALLOWED"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    // FREE SPINS CHOICE AUDIO BEHAVIORS - Lower background music when entering FREE_SPINS_CHOICE stage
+    {
+        "name": "freeSpinsChoiceTransitionProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}"
+            ],
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.LOWER_FREE_SPINS_CHOICE_MUSIC"
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsChoiceRefreshProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}"
+            ],
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.LOWER_FREE_SPINS_CHOICE_MUSIC"
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsIntroOnceProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "Game.FreeSpins.Intro.SpinsPlayed": "!true"
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.PLAY_FS_INTRO_ONCE"
+                }
+            ]
+        }
+    },
+    {
+        "name": "winMusicDuckBaseProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Game.General.Data.CURRENT_FEATURE}": "!${Game.GameFeature.FREE_SPINS}",
+                    "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                        "BASE_GAME",
+                        "BONUS_STARTED_BASE_GAME",
+                        "BONUS_STARTED_FREE_SPINS",
+                        "BONUS_ACTIVE",
+                        "BONUS_ACTIVE_FREE_SPINS",
+                        "BONUS_COMPLETE_BASE_GAME",
+                        "FREE_SPINS_COMPLETE",
+                        "SUPER_FREE_SPINS_COMPLETE",
+                        "MAX_FREE_SPINS_COMPLETE"
+                    ]
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.DUCK_BASE_MUSIC_FOR_WIN"
+                }
+            ]
+        }
+    },
+    {
+        "name": "winMusicDuckFreeSpinsProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Game.General.Data.CURRENT_FEATURE}": [
+                        "${Game.GameFeature.FREE_SPINS}"
+                    ],
+                    "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                        "FREE_SPINS_STARTED",
+                        "FREE_SPINS",
+                        "BONUS_COMPLETE_FREE_SPINS",
+                        "BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME",
+                        "FREE_SPINS_COMPLETE",
+                        "SUPER_FREE_SPINS_STARTED",
+                        "SUPER_FREE_SPINS",
+                        "SUPER_FREE_SPINS_COMPLETE",
+                        "MAX_FREE_SPINS_STARTED",
+                        "MAX_FREE_SPINS",
+                        "MAX_FREE_SPINS_COMPLETE"
+                    ]
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.DUCK_FREE_SPINS_MUSIC_FOR_WIN"
+                }
+            ]
+        }
+    },
+    {
+        "name": "winMusicRestoreBaseProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_USER_INTERRUPT}",
+                "Config.BigWin.Notifications.ON_BIG_WIN_INTERRUPT",
+                "Config.BigWin.Notifications.ON_SUPER_WIN_INTERRUPT",
+                "Config.BigWin.Notifications.ON_MASSIVE_WIN_INTERRUPT",
+                "Config.BigWin.Notifications.ON_EPIC_WIN_INTERRUPT",
+                "Config.BigWin.Notifications.SCRIM_CLICKED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Game.General.Data.CURRENT_FEATURE}": "!${Game.GameFeature.FREE_SPINS}",
+                    "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                        "BASE_GAME",
+                        "BONUS_STARTED_BASE_GAME",
+                        "BONUS_STARTED_FREE_SPINS",
+                        "BONUS_ACTIVE",
+                        "BONUS_ACTIVE_FREE_SPINS",
+                        "BONUS_COMPLETE_BASE_GAME",
+                        "FREE_SPINS_COMPLETE",
+                        "SUPER_FREE_SPINS_COMPLETE",
+                        "MAX_FREE_SPINS_COMPLETE"
+                    ]
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.RESTORE_BASE_MUSIC_AFTER_WIN"
+                }
+            ]
+        }
+    },
+    {
+        "name": "winMusicRestoreFreeSpinsProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_USER_INTERRUPT}",
+                "Config.BigWin.Notifications.ON_BIG_WIN_INTERRUPT",
+                "Config.BigWin.Notifications.ON_SUPER_WIN_INTERRUPT",
+                "Config.BigWin.Notifications.ON_MASSIVE_WIN_INTERRUPT",
+                "Config.BigWin.Notifications.ON_EPIC_WIN_INTERRUPT",
+                "Config.BigWin.Notifications.SCRIM_CLICKED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Game.General.Data.CURRENT_FEATURE}": [
+                        "${Game.GameFeature.FREE_SPINS}"
+                    ],
+                    "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                        "FREE_SPINS_STARTED",
+                        "FREE_SPINS",
+                        "BONUS_COMPLETE_FREE_SPINS",
+                        "BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME",
+                        "FREE_SPINS_COMPLETE",
+                        "SUPER_FREE_SPINS_STARTED",
+                        "SUPER_FREE_SPINS",
+                        "SUPER_FREE_SPINS_COMPLETE",
+                        "MAX_FREE_SPINS_STARTED",
+                        "MAX_FREE_SPINS",
+                        "MAX_FREE_SPINS_COMPLETE"
+                    ]
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.RESTORE_FREE_SPINS_MUSIC_AFTER_WIN"
+                }
+            ]
+        }
+    },
+    {
+        "name": "stopWinLoopsOnCountUpCompleteFreeSpinsProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Game.General.Data.CURRENT_FEATURE}": [
+                        "${Game.GameFeature.FREE_SPINS}"
+                    ],
+                    "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                        "FREE_SPINS_STARTED",
+                        "FREE_SPINS",
+                        "BONUS_COMPLETE_FREE_SPINS",
+                        "BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME",
+                        "FREE_SPINS_COMPLETE",
+                        "SUPER_FREE_SPINS_STARTED",
+                        "SUPER_FREE_SPINS",
+                        "SUPER_FREE_SPINS_COMPLETE",
+                        "MAX_FREE_SPINS_STARTED",
+                        "MAX_FREE_SPINS",
+                        "MAX_FREE_SPINS_COMPLETE"
+                    ]
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.STOP_WIN_LOOPS_ON_COUNTUP_FREE_SPINS"
+                }
+            ]
+        }
+    },
+   
+    {
+        "name": "scatterLandTypeProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.Anticipation.Notifications.ON_SCATTER_SYMBOL_LANDED"
+            ],
+            "cases": [
+                {
+                    "conditions": {
+                        "context": [
+                            {
+                                "firstMatchingPattern": "SuperScatter"
+                            }
+                        ]
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Anticipation.Notifications.ON_SUPER_SCATTER_SYMBOL_LANDED"
+                        }
+                    ]
+                },
+                {
+                    "conditions": {
+                        "context": [
+                            {
+                                "firstMatchingPattern": "Scatter"
+                            }
+                        ]
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Anticipation.Notifications.ON_REGULAR_SCATTER_SYMBOL_LANDED"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "symbolBlastLowLow1Proxy",
+        "type": "postShatterSymbolWithNameBehavior",
+        "definition": {
+            "messages": [
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.REMOVE_STARTED}"
+            ],
+            "triggerSymbol": "Low1",
+            "onTriggeredMessages": [
+                "Config.Audio.Notifications.SYMBOL_BLAST_LOW"
+            ],
+            "disableInGameStates": [
+                "SUPER_FREE_SPINS_STARTED",
+                "SUPER_FREE_SPINS",
+                "MAX_FREE_SPINS_STARTED",
+                "MAX_FREE_SPINS"
+            ]
+        }
+    },
+    {
+        "name": "symbolBlastLowLow2Proxy",
+        "type": "postShatterSymbolWithNameBehavior",
+        "definition": {
+            "messages": [
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.REMOVE_STARTED}"
+            ],
+            "triggerSymbol": "Low2",
+            "onTriggeredMessages": [
+                "Config.Audio.Notifications.SYMBOL_BLAST_LOW"
+            ],
+            "disableInGameStates": [
+                "SUPER_FREE_SPINS_STARTED",
+                "SUPER_FREE_SPINS",
+                "MAX_FREE_SPINS_STARTED",
+                "MAX_FREE_SPINS"
+            ]
+        }
+    },
+    {
+        "name": "symbolBlastLowLow3Proxy",
+        "type": "postShatterSymbolWithNameBehavior",
+        "definition": {
+            "messages": [
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.REMOVE_STARTED}"
+            ],
+            "triggerSymbol": "Low3",
+            "onTriggeredMessages": [
+                "Config.Audio.Notifications.SYMBOL_BLAST_LOW"
+            ],
+            "disableInGameStates": [
+                "SUPER_FREE_SPINS_STARTED",
+                "SUPER_FREE_SPINS",
+                "MAX_FREE_SPINS_STARTED",
+                "MAX_FREE_SPINS"
+            ]
+        }
+    },
+    {
+        "name": "symbolBlastLowLow4Proxy",
+        "type": "postShatterSymbolWithNameBehavior",
+        "definition": {
+            "messages": [
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.REMOVE_STARTED}"
+            ],
+            "triggerSymbol": "Low4",
+            "onTriggeredMessages": [
+                "Config.Audio.Notifications.SYMBOL_BLAST_LOW"
+            ],
+            "disableInGameStates": [
+                "SUPER_FREE_SPINS_STARTED",
+                "SUPER_FREE_SPINS",
+                "MAX_FREE_SPINS_STARTED",
+                "MAX_FREE_SPINS"
+            ]
+        }
+    },
+    {
+        "name": "symbolBlastLowLow5Proxy",
+        "type": "postShatterSymbolWithNameBehavior",
+        "definition": {
+            "messages": [
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.REMOVE_STARTED}"
+            ],
+            "triggerSymbol": "Low5",
+            "onTriggeredMessages": [
+                "Config.Audio.Notifications.SYMBOL_BLAST_LOW"
+            ],
+            "disableInGameStates": [
+                "SUPER_FREE_SPINS_STARTED",
+                "SUPER_FREE_SPINS",
+                "MAX_FREE_SPINS_STARTED",
+                "MAX_FREE_SPINS"
+            ]
+        }
+    },
+    {
+        "name": "symbolBlastLowLow6Proxy",
+        "type": "postShatterSymbolWithNameBehavior",
+        "definition": {
+            "messages": [
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.REMOVE_STARTED}"
+            ],
+            "triggerSymbol": "Low6",
+            "onTriggeredMessages": [
+                "Config.Audio.Notifications.SYMBOL_BLAST_LOW"
+            ],
+            "disableInGameStates": [
+                "SUPER_FREE_SPINS_STARTED",
+                "SUPER_FREE_SPINS",
+                "MAX_FREE_SPINS_STARTED",
+                "MAX_FREE_SPINS"
+            ]
+        }
+    },
+    {
+        "name": "symbolBlastLowSuperStartedProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.Audio.Notifications.LOW_SYMBOLS_SUMMARY_HEIGHT_ANIMATION_STATE"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameServiceData.GAME_STATE}": "SUPER_FREE_SPINS_STARTED"
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.SYMBOL_BLAST_LOW_SUPER_MAX"
+                }
+            ]
+        }
+    },
+    {
+        "name": "symbolBlastLowSuperProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.Audio.Notifications.LOW_SYMBOLS_SUMMARY_HEIGHT_ANIMATION_STATE"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameServiceData.GAME_STATE}": "SUPER_FREE_SPINS"
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.SYMBOL_BLAST_LOW_SUPER_MAX"
+                }
+            ]
+        }
+    },
+    {
+        "name": "symbolBlastLowMaxStartedProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.Audio.Notifications.LOW_SYMBOLS_SUMMARY_HEIGHT_ANIMATION_STATE"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameServiceData.GAME_STATE}": "MAX_FREE_SPINS_STARTED"
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.SYMBOL_BLAST_LOW_SUPER_MAX"
+                }
+            ]
+        }
+    },
+    {
+        "name": "symbolBlastLowMaxProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.Audio.Notifications.LOW_SYMBOLS_SUMMARY_HEIGHT_ANIMATION_STATE"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameServiceData.GAME_STATE}": "MAX_FREE_SPINS"
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.SYMBOL_BLAST_LOW_SUPER_MAX"
+                }
+            ]
+        }
+    },
+    // REEL LAND AUDIO BEHAVIORS - Route reel landing sounds by spin speed
+    {
+        "name": "reelLandTurboProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.ReelMessage.SPIN_STOP}"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.DO_TURBO_SPIN}": true
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.ON_REEL_LAND_TURBO"
+                }
+            ]
+        }
+    },
+    {
+        "name": "reelLandQuickProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.Reels.Notifications.ON_REEL_1_LAND",
+                "Config.Reels.Notifications.ON_REEL_2_LAND",
+                "Config.Reels.Notifications.ON_REEL_3_LAND",
+                "Config.Reels.Notifications.ON_REEL_4_LAND",
+                "Config.Reels.Notifications.ON_REEL_5_LAND",
+                "Config.Reels.Notifications.ON_REEL_6_LAND"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.DO_TURBO_SPIN}": false,
+                    "${Zen.Slots.GameData.DO_QUICK_SPIN}": true
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.ON_REEL_LAND_QUICK"
+                }
+            ]
+        }
+    },
+    {
+        "name": "reelLandNormalProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.Reels.Notifications.ON_REEL_1_LAND",
+                "Config.Reels.Notifications.ON_REEL_2_LAND",
+                "Config.Reels.Notifications.ON_REEL_3_LAND",
+                "Config.Reels.Notifications.ON_REEL_4_LAND",
+                "Config.Reels.Notifications.ON_REEL_5_LAND",
+                "Config.Reels.Notifications.ON_REEL_6_LAND"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.DO_TURBO_SPIN}": false,
+                    "${Zen.Slots.GameData.DO_QUICK_SPIN}": false
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.ON_REEL_LAND_NORMAL"
+                }
+            ]
+        }
+    }
+]

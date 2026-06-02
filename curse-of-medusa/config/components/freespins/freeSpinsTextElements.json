@@ -1,0 +1,26 @@
+[
+    {
+        "name": "freeSpinsSpinCountText",
+        "description": "Free spins spin count text.",
+        "type": "bitmapText",
+        "definition": {
+            "font": "Fnt_Meter",
+            "behaviors": [
+                "freeSpinsSpinCountSetter",
+                "tweenFreeSpinsMeterValue"
+            ],
+            "text": "",
+            "wordWrap": false,
+            "hAlign": "right",
+            "vAlign": "middle",
+            "clientAreaWidth": 125,
+            "clientAreaHeight": 30,
+            "transform": {
+                "position": {
+                    "x": 608,
+                    "y": 104
+                }
+            }
+        }
+    }
+]

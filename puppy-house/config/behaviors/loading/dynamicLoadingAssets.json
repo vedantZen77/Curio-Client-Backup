@@ -1,0 +1,145 @@
+[
+    {
+        "name": "symbolSecondaryDynamicLoader",
+        "type": "messageProxy",
+        "description": "Posts message when secondary symbols have loaded",
+        "definition": {
+            "inputs": [
+                "AssetManager:AssetLoaded:C_SymbolsSecondary.json"
+            ],
+            "outputs": [
+                {
+                    "code": "SYMBOL_SECONDARY_LOADED",
+                    "postType": "post"
+                }
+            ]
+        }
+    },
+    {
+        "name": "symbolTertiaryDynamicLoader",
+        "type": "messageProxy",
+        "description": "Posts message when tertiary symbols have loaded",
+        "definition": {
+            "inputs": [
+                "AssetManager:AssetLoaded:C_SymbolsTertiary.json"
+            ],
+            "outputs": [
+                {
+                    "code": "SYMBOL_TERTIARY_LOADED",
+                    "postType": "post"
+                }
+            ]
+        }
+    },
+    {
+        "name": "baseSecondaryDynamicLoader",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "AssetManager:AssetLoaded:C_BaseSecondary.json"
+            ],
+            "outputs": [
+                {
+                    "code": "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED",
+                    "postType": "post"
+                }
+            ]
+        }
+    },
+    {
+        "name": "jackpotSecondaryDynamicLoader",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "HIDE_INTRO_SCREEN",
+                "DISMISS_INTRO_SCREEN",
+                "${Zen.ClientServiceMessage.GAME_READY}",
+                "AssetManager:AssetLoaded:C_JackpotCommon_Secondary.json",
+                "AssetManager:AssetLoaded:C_JackpotCommon_Secondary_LowSpec.json"
+            ],
+            "outputs": [
+                {
+                    "code": "Config.Loading.Notifications.ON_JACKPOT_SECONDARY_LOADED",
+                    "postType": "post"
+                }
+            ]
+        }
+    },
+    {
+        "name": "baseSecondaryBGDynamicLoader",
+        "type": "messageProxy",
+        "description": "Swaps initial background with secondary high-quality background when loaded",
+        "definition": {
+            "inputs": [
+                "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED"
+            ],
+            "outputs": [
+                {
+                    "code": "SET_VISIBLE",
+                    "data": {
+                        "visible": true
+                    },
+                    "postType": "post"
+                },
+                {
+                    "code": "TWEEN",
+                    "data": {
+                        "props": {
+                            "alpha": 1
+                        },
+                        "duration": 0.5,
+                        "ease": "Linear.None"
+                    },
+                    "postType": "post"
+                }
+            ]
+        }
+    },
+    {
+        "name": "baseInitialBGFadeOut",
+        "type": "messageProxy",
+        "description": "Fades out initial background when secondary is loaded",
+        "definition": {
+            "inputs": [
+                "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED"
+            ],
+            "outputs": [
+                {
+                    "code": "TWEEN",
+                    "data": {
+                        "props": {
+                            "alpha": 0
+                        },
+                        "duration": 0.5,
+                        "ease": "Linear.None"
+                    },
+                    "postType": "post"
+                },
+                {
+                    "code": "SET_VISIBLE",
+                    "data": {
+                        "visible": false
+                    },
+                    "delay": 0.5,
+                    "postType": "post"
+                }
+            ]
+        }
+    },
+    {
+        "name": "fsIntroSecondaryDynamicLoader",
+        "type": "messageProxy",
+        "description": "Posts message when free spins intro secondary assets have loaded",
+        "definition": {
+            "inputs": [
+                "AssetManager:AssetLoaded:C_Freespins_Intro_Secondary.json"
+            ],
+            "outputs": [
+                {
+                    "code": "FS_INTRO_SECONDARY_LOADED",
+                    "postType": "post"
+                }
+            ]
+        }
+    }
+]

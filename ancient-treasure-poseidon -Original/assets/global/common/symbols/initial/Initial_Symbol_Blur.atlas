@@ -1,0 +1,40 @@
+Initial_Symbol_Blur.png
+size: 422, 205
+format: png8
+filter: Linear, Linear
+repeat: none
+Sym11_2_Blur
+  rotate: false
+  xy: 2, 2
+  size: 90, 201
+  orig: 90, 201
+  offset: 0, 0
+  index: -1
+Sym11_1_Blur
+  rotate: false
+  xy: 94, 2
+  size: 84, 200
+  orig: 84, 200
+  offset: 0, 0
+  index: -1
+Sym11_4_Blur
+  rotate: false
+  xy: 180, 2
+  size: 79, 200
+  orig: 79, 200
+  offset: 0, 0
+  index: -1
+Sym11_5_Blur
+  rotate: false
+  xy: 261, 2
+  size: 87, 199
+  orig: 87, 199
+  offset: 0, 0
+  index: -1
+Sym11_3_Blur
+  rotate: false
+  xy: 350, 2
+  size: 70, 197
+  orig: 70, 197
+  offset: 0, 0
+  index: -1

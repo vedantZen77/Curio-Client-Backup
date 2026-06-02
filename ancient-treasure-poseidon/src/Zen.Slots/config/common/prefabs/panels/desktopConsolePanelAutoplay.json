@@ -1,0 +1,135 @@
+[
+    {
+        "name": "Autoplay_Panel",
+        "prefab": "Console_Panel",
+        "definition": {
+            "type": "basePopupPanel",
+            "scrollableContentName": "Autoplay_Panel_Panel_Left_Scrollable",
+            "shadowTopName": "Autoplay_Panel_Shadow_Top",
+            "shadowBottomName": "Autoplay_Panel_Shadow_Bottom",
+            "children": [
+                {
+                    "name": "Autoplay_Panel_Title",
+                    "text": "Console_Autoplay_Lbl_AutoplayTitle"
+                },
+                {
+                    "name": "Autoplay_Panel_Accent"
+                },
+                {
+                    "prefab": "Autoplay_Panel_Content"
+                },
+                {
+                    "name": "Autoplay_Panel_Shadow_Top",
+                    "prefab": "Console_Panel_Shadow_Top",
+                    "size": {
+                        "width": 370
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 100,
+                            "y": 75
+                        }
+                    }
+                },
+                {
+                    "name": "Autoplay_Panel_Shadow_Bottom",
+                    "prefab": "Console_Panel_Shadow_Bottom",
+                    "size": {
+                        "width": 370
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 100,
+                            "y": 226
+                        }
+                    }
+                },
+                {
+                    "prefab": "Autoplay_Panel_Bottom_Buttons_Panel",
+                    "transform": {
+                        "position": {
+                            "x": 35,
+                            "y": 303
+                        }
+                    },
+                    "children": [
+                        {
+                            "prefab": "Autoplay_Panel_Custom_Button"
+                        },
+                        {
+                            "prefab": "Autoplay_Panel_Until_Stop_Button"
+                        }
+                    ]
+                }
+            ],
+            "behaviors": [
+                "Panel_Autoplay_Visibility"
+            ]
+        }
+    },
+    {
+        "name": "Autoplay_Panel_Bottom_Buttons_Panel",
+        "definition": {
+            "type": "uiPanel",
+            "layout": {
+                "layoutMode": "flow",
+                "horizontalOrigin": "center"
+            },
+            "size": {
+                "width": 480,
+                "height": 36
+            }
+        }
+    },
+    {
+        "name": "Autoplay_Panel_Custom_Button",
+        "prefab": "Console_Generic_Button_2",
+        "definition": {
+            "userData": "custom",
+            "margin": {
+                "left": 10,
+                "right": 10
+            },
+            "postMessages": [
+                "AutoPlay.Configure"
+            ],
+            "children": [
+                {
+                    "name": "Autoplay_Panel_Custom_Label",
+                    "text": "Console_Autoplay_BtnLbl_Custom"
+                }
+            ],
+            "behaviors": [
+                "consoleButtonTransitionBehavior",
+                "ConsoleView_Enabled_Base_RealDemo",
+                "ConsoleView_Visible_BaseFreeSpins_RealDemo",
+                "ConsoleRuleset_AutoplayCustom"
+            ]
+        }
+    },
+    {
+        "name": "Autoplay_Panel_Until_Stop_Button",
+        "prefab": "Console_Generic_Button_2",
+        "definition": {
+            "userData": "untilstop",
+            "margin": {
+                "left": 10,
+                "right": 10
+            },
+            "postMessages": [
+                "AutoPlay.Configure"
+            ],
+            "children": [
+                {
+                    "name": "Autoplay_Panel_Until_Stop_Label",
+                    "text": "Console_Autoplay_BtnLbl_UntilStop"
+                }
+            ],
+            "behaviors": [
+                "consoleButtonTransitionBehavior",
+                "ConsoleRuleset_AutoplayUntilStop",
+                "ConsoleView_Enabled_Base_RealDemoFreeGames"
+            ]
+        }
+    }
+]

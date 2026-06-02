@@ -1,0 +1,1676 @@
+[
+    {
+        "name": "coinFountain_Tier0",
+        "type": "particleEmitter",
+        "description": "----------------------------   Win Presentation   ---   Tier 0   ---   Coin Fountain   ---   TEMPLATE   --------------------------------",
+        "definition": {
+            "autoEmit": false,
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_1x"
+            ],
+            "emitStopMessages": [
+                "Config.Countup.Notifications.ON_HIT_5x",
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}",
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_INTERRUPTED}"
+            ],
+            "artJson": [
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "coin_000.png",
+                        "coin_001.png",
+                        "coin_002.png",
+                        "coin_003.png",
+                        "coin_004.png",
+                        "coin_005.png",
+                        "coin_006.png",
+                        "coin_007.png",
+                        "coin_008.png",
+                        "coin_009.png",
+                        "coin_010.png",
+                        "coin_011.png",
+                        "coin_012.png",
+                        "coin_013.png",
+                        "coin_014.png",
+                        "coin_015.png",
+                        "coin_016.png",
+                        "coin_017.png",
+                        "coin_018.png",
+                        "coin_019.png",
+                        "coin_020.png",
+                        "coin_021.png",
+                        "coin_022.png",
+                        "coin_023.png",
+                        "coin_024.png",
+                        "coin_025.png",
+                        "coin_026.png",
+                        "coin_027.png",
+                        "coin_028.png",
+                        "coin_029.png",
+                        "coin_030.png",
+                        "coin_031.png",
+                        "coin_032.png",
+                        "coin_033.png",
+                        "coin_034.png",
+                        "coin_035.png",
+                        "coin_036.png",
+                        "coin_037.png",
+                        "coin_038.png",
+                        "coin_039.png",
+                        "coin_040.png",
+                        "coin_041.png",
+                        "coin_042.png",
+                        "coin_043.png",
+                        "coin_044.png",
+                        "coin_045.png",
+                        "coin_046.png",
+                        "coin_047.png",
+                        "coin_048.png",
+                        "coin_049.png",
+                        "coin_050.png",
+                        "coin_051.png",
+                        "coin_052.png",
+                        "coin_053.png",
+                        "coin_054.png",
+                        "coin_055.png",
+                        "coin_056.png",
+                        "coin_057.png",
+                        "coin_058.png",
+                        "coin_059.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "list": [
+                        {
+                            "value": 0,
+                            "time": 0
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.1
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.9
+                        },
+                        {
+                            "value":0,
+                            "time":1                        }
+                    ],
+                    "isStepped": false
+                },
+                "scale": {
+                    "start": 1,
+                    "end": 1,
+                    "minimumScaleMultiplier": 1
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 330,
+                    "end": 330,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 0
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 0,
+                    "max": 360
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": -360,
+                    "max": 360
+                },
+                "lifetime": {
+                    "min": 4,
+                    "max": 4
+                },
+                "blendMode": "normal",
+                "frequency": 0.05,
+                "emitterLifetime": -1,
+                "maxParticles": 50,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": true,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 0,
+                    "h": 0
+                }
+            }
+        }
+    },
+    {
+        "name": "coinFountain_Tier1",
+        "template": "coinFountain_Tier0",
+        "description": "----------------------------   Win Presentation   ---   Tier 1   ---   Coin Fountain     --------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_5x"
+            ],
+            "emitStopMessages": [
+                "Config.Countup.Notifications.ON_HIT_10x"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 390,
+                    "end": 390
+                },
+                "lifetime": {
+                    "min": 4.5,
+                    "max": 4.5
+                },
+                "frequency": 0.0388,
+                "maxParticles": 80
+            }
+        }
+    },
+    {
+        "name": "coinFountain_Tier2",
+        "template": "coinFountain_Tier0",
+        "description": "----------------------------   Win Presentation   ---   Tier 2   ---   Coin Fountain     --------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_10x"
+            ],
+            "emitStopMessages": [
+                "Config.Countup.Notifications.ON_HIT_15x"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 450,
+                    "end": 450
+                },
+                "lifetime": {
+                    "min": 4,
+                    "max": 4
+                },
+                "frequency": 0.029,
+                "maxParticles": 110
+            }
+        }
+    },
+    {
+        "name": "coinFountainBigWin",
+        "template": "coinFountain_Tier0",
+        "description": "----------------------------   Win Presentation   ---   Tier 2   ---   Coin Fountain     --------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_15x"
+            ],
+            "emitStopMessages": [
+                "Config.Countup.Notifications.ON_HIT_30x"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 450,
+                    "end": 450
+                },
+                "lifetime": {
+                    "min": 4,
+                    "max": 4
+                },
+                "frequency": 0.029,
+                "maxParticles": 125
+            }
+        }
+    },
+    {
+        "name": "coinFountainSuperWin",
+        "template": "coinFountain_Tier0",
+        "description": "----------------------------   Win Presentation   ---   Tier 2   ---   Coin Fountain     --------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_30x"
+            ],
+            "emitStopMessages": [
+                "Config.Countup.Notifications.ON_HIT_60x"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 510,
+                    "end": 510
+                },
+                "lifetime": {
+                    "min": 4.5,
+                    "max": 4.5
+                },
+                "frequency": 0.029,
+                "maxParticles": 125
+            }
+        }
+    },
+    {
+        "name": "coinFountainMagmaWin",
+        "template": "coinFountain_Tier0",
+        "description": "----------------------------   Win Presentation   ---   Tier 2   ---   Coin Fountain     --------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_60x"
+            ],
+            "emitStopMessages": [],
+            "configJson": {
+                "speed": {
+                    "start": 570,
+                    "end": 570
+                },
+                "lifetime": {
+                    "min": 5,
+                    "max": 5
+                },
+                "frequency": 0.029,
+                "maxParticles": 125
+            }
+        }
+    },
+    {
+        "name": "coinBurst",
+        "template": "coinFountain_Tier0",
+        "description": "------------------------------   Win Presentation   ---   Value Scale Up Trigger   ---   Coin Burst    ----------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_1x",
+                "Config.Countup.Notifications.ON_HIT_5x",
+                "Config.Countup.Notifications.ON_HIT_10x"
+            ],
+            "duration": 0.5,
+            "configJson": {
+                "speed": {
+                    "start": 330,
+                    "end": 330
+                },
+                "startRotation": {
+                    "min": -30,
+                    "max": -150
+                },
+                "frequency": 0.01,
+                "maxParticles": 50
+            }
+        }
+    },
+    {
+        "name": "coinBurstBigWin",
+        "template": "coinFountain_Tier0",
+        "description": "------------------------------   Win Presentation   ---   Value Scale Up Trigger   ---   Coin Burst    ----------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_15x",
+                "Config.Countup.Notifications.ON_HIT_30x",
+                "Config.Countup.Notifications.ON_HIT_605x"
+            ],
+            "duration": 0.5,
+            "configJson": {
+                "speed": {
+                    "start": 330,
+                    "end": 330
+                },
+                "startRotation": {
+                    "min": -30,
+                    "max": -150
+                },
+                "frequency": 0.01,
+                "maxParticles": 50
+            }
+        }
+    },
+    {
+        "name": "gemFountain_A",
+        "type": "particleEmitter",
+        "description": "----------------------------  Gem Fountain A  --------------------------------",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "autoEmit": false,
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_15x"
+            ],
+            "emitStopMessages": [
+                "${Game.BigWin.Operations.DO_FADE_OUT}",
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}",
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_INTERRUPTED}"
+            ],
+            "artJson": [
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A1_00.png",
+                        "Gem_A1_01.png",
+                        "Gem_A1_02.png",
+                        "Gem_A1_03.png",
+                        "Gem_A1_04.png",
+                        "Gem_A1_05.png",
+                        "Gem_A1_06.png",
+                        "Gem_A1_07.png",
+                        "Gem_A1_08.png",
+                        "Gem_A1_09.png",
+                        "Gem_A1_10.png",
+                        "Gem_A1_11.png",
+                        "Gem_A1_12.png",
+                        "Gem_A1_13.png",
+                        "Gem_A1_14.png",
+                        "Gem_A1_15.png",
+                        "Gem_A1_16.png",
+                        "Gem_A1_17.png",
+                        "Gem_A1_18.png",
+                        "Gem_A1_19.png",
+                        "Gem_A1_20.png",
+                        "Gem_A1_21.png",
+                        "Gem_A1_22.png",
+                        "Gem_A1_23.png",
+                        "Gem_A1_24.png",
+                        "Gem_A1_25.png",
+                        "Gem_A1_26.png",
+                        "Gem_A1_27.png",
+                        "Gem_A1_28.png",
+                        "Gem_A1_29.png"
+                    ]
+                },
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A2_00.png",
+                        "Gem_A2_01.png",
+                        "Gem_A2_02.png",
+                        "Gem_A2_03.png",
+                        "Gem_A2_04.png",
+                        "Gem_A2_05.png",
+                        "Gem_A2_06.png",
+                        "Gem_A2_07.png",
+                        "Gem_A2_08.png",
+                        "Gem_A2_09.png",
+                        "Gem_A2_10.png",
+                        "Gem_A2_11.png",
+                        "Gem_A2_12.png",
+                        "Gem_A2_13.png",
+                        "Gem_A2_14.png",
+                        "Gem_A2_15.png",
+                        "Gem_A2_16.png",
+                        "Gem_A2_17.png",
+                        "Gem_A2_18.png",
+                        "Gem_A2_19.png",
+                        "Gem_A2_20.png",
+                        "Gem_A2_21.png",
+                        "Gem_A2_22.png",
+                        "Gem_A2_23.png",
+                        "Gem_A2_24.png",
+                        "Gem_A2_25.png",
+                        "Gem_A2_26.png",
+                        "Gem_A2_27.png",
+                        "Gem_A2_28.png",
+                        "Gem_A2_29.png"
+                    ]
+                },
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A3_00.png",
+                        "Gem_A3_01.png",
+                        "Gem_A3_02.png",
+                        "Gem_A3_03.png",
+                        "Gem_A3_04.png",
+                        "Gem_A3_05.png",
+                        "Gem_A3_06.png",
+                        "Gem_A3_07.png",
+                        "Gem_A3_08.png",
+                        "Gem_A3_09.png",
+                        "Gem_A3_10.png",
+                        "Gem_A3_11.png",
+                        "Gem_A3_12.png",
+                        "Gem_A3_13.png",
+                        "Gem_A3_14.png",
+                        "Gem_A3_15.png",
+                        "Gem_A3_16.png",
+                        "Gem_A3_17.png",
+                        "Gem_A3_18.png",
+                        "Gem_A3_19.png",
+                        "Gem_A3_20.png",
+                        "Gem_A3_21.png",
+                        "Gem_A3_22.png",
+                        "Gem_A3_23.png",
+                        "Gem_A3_24.png",
+                        "Gem_A3_25.png",
+                        "Gem_A3_26.png",
+                        "Gem_A3_27.png",
+                        "Gem_A3_28.png",
+                        "Gem_A3_29.png"
+                    ]
+                },
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A4_00.png",
+                        "Gem_A4_01.png",
+                        "Gem_A4_02.png",
+                        "Gem_A4_03.png",
+                        "Gem_A4_04.png",
+                        "Gem_A4_05.png",
+                        "Gem_A4_06.png",
+                        "Gem_A4_07.png",
+                        "Gem_A4_08.png",
+                        "Gem_A4_09.png",
+                        "Gem_A4_10.png",
+                        "Gem_A4_11.png",
+                        "Gem_A4_12.png",
+                        "Gem_A4_13.png",
+                        "Gem_A4_14.png",
+                        "Gem_A4_15.png",
+                        "Gem_A4_16.png",
+                        "Gem_A4_17.png",
+                        "Gem_A4_18.png",
+                        "Gem_A4_19.png",
+                        "Gem_A4_20.png",
+                        "Gem_A4_21.png",
+                        "Gem_A4_22.png",
+                        "Gem_A4_23.png",
+                        "Gem_A4_24.png",
+                        "Gem_A4_25.png",
+                        "Gem_A4_26.png",
+                        "Gem_A4_27.png",
+                        "Gem_A4_28.png",
+                        "Gem_A4_29.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "list": [
+                        {
+                            "value": 0,
+                            "time": 0
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.1
+                        },
+                        {
+                            "value": 1,
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false
+                },
+                "scale": {
+                    "start": 0.5,
+                    "end": 1,
+                    "minimumScaleMultiplier": 1
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 350,
+                    "end": 350,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 150
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": -60,
+                    "max": -120
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": -360,
+                    "max": 360
+                },
+                "lifetime": {
+                    "min": 4,
+                    "max": 4
+                },
+                "blendMode": "normal",
+                "frequency": 0.12,
+                "emitterLifetime": -1,
+                "maxParticles": 30,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": true,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": -150,
+                    "y": 0,
+                    "w": 300,
+                    "h": 0
+                }
+            }
+        }
+    },
+    {
+        "name": "gemFountain_B",
+        "type": "particleEmitter",
+        "description": "---------------------------- Gem Fountain B --------------------------------",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "autoEmit": false,
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_30x"
+            ],
+            "emitStopMessages": [
+                "${Game.BigWin.Operations.DO_FADE_OUT}",
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}",
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_INTERRUPTED}"
+            ],
+            "artJson": [
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A1_00.png",
+                        "Gem_A1_01.png",
+                        "Gem_A1_02.png",
+                        "Gem_A1_03.png",
+                        "Gem_A1_04.png",
+                        "Gem_A1_05.png",
+                        "Gem_A1_06.png",
+                        "Gem_A1_07.png",
+                        "Gem_A1_08.png",
+                        "Gem_A1_09.png",
+                        "Gem_A1_10.png",
+                        "Gem_A1_11.png",
+                        "Gem_A1_12.png",
+                        "Gem_A1_13.png",
+                        "Gem_A1_14.png",
+                        "Gem_A1_15.png",
+                        "Gem_A1_16.png",
+                        "Gem_A1_17.png",
+                        "Gem_A1_18.png",
+                        "Gem_A1_19.png",
+                        "Gem_A1_20.png",
+                        "Gem_A1_21.png",
+                        "Gem_A1_22.png",
+                        "Gem_A1_23.png",
+                        "Gem_A1_24.png",
+                        "Gem_A1_25.png",
+                        "Gem_A1_26.png",
+                        "Gem_A1_27.png",
+                        "Gem_A1_28.png",
+                        "Gem_A1_29.png"
+                    ]
+                },
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A2_00.png",
+                        "Gem_A2_01.png",
+                        "Gem_A2_02.png",
+                        "Gem_A2_03.png",
+                        "Gem_A2_04.png",
+                        "Gem_A2_05.png",
+                        "Gem_A2_06.png",
+                        "Gem_A2_07.png",
+                        "Gem_A2_08.png",
+                        "Gem_A2_09.png",
+                        "Gem_A2_10.png",
+                        "Gem_A2_11.png",
+                        "Gem_A2_12.png",
+                        "Gem_A2_13.png",
+                        "Gem_A2_14.png",
+                        "Gem_A2_15.png",
+                        "Gem_A2_16.png",
+                        "Gem_A2_17.png",
+                        "Gem_A2_18.png",
+                        "Gem_A2_19.png",
+                        "Gem_A2_20.png",
+                        "Gem_A2_21.png",
+                        "Gem_A2_22.png",
+                        "Gem_A2_23.png",
+                        "Gem_A2_24.png",
+                        "Gem_A2_25.png",
+                        "Gem_A2_26.png",
+                        "Gem_A2_27.png",
+                        "Gem_A2_28.png",
+                        "Gem_A2_29.png"
+                    ]
+                },
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A3_00.png",
+                        "Gem_A3_01.png",
+                        "Gem_A3_02.png",
+                        "Gem_A3_03.png",
+                        "Gem_A3_04.png",
+                        "Gem_A3_05.png",
+                        "Gem_A3_06.png",
+                        "Gem_A3_07.png",
+                        "Gem_A3_08.png",
+                        "Gem_A3_09.png",
+                        "Gem_A3_10.png",
+                        "Gem_A3_11.png",
+                        "Gem_A3_12.png",
+                        "Gem_A3_13.png",
+                        "Gem_A3_14.png",
+                        "Gem_A3_15.png",
+                        "Gem_A3_16.png",
+                        "Gem_A3_17.png",
+                        "Gem_A3_18.png",
+                        "Gem_A3_19.png",
+                        "Gem_A3_20.png",
+                        "Gem_A3_21.png",
+                        "Gem_A3_22.png",
+                        "Gem_A3_23.png",
+                        "Gem_A3_24.png",
+                        "Gem_A3_25.png",
+                        "Gem_A3_26.png",
+                        "Gem_A3_27.png",
+                        "Gem_A3_28.png",
+                        "Gem_A3_29.png"
+                    ]
+                },
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A4_00.png",
+                        "Gem_A4_01.png",
+                        "Gem_A4_02.png",
+                        "Gem_A4_03.png",
+                        "Gem_A4_04.png",
+                        "Gem_A4_05.png",
+                        "Gem_A4_06.png",
+                        "Gem_A4_07.png",
+                        "Gem_A4_08.png",
+                        "Gem_A4_09.png",
+                        "Gem_A4_10.png",
+                        "Gem_A4_11.png",
+                        "Gem_A4_12.png",
+                        "Gem_A4_13.png",
+                        "Gem_A4_14.png",
+                        "Gem_A4_15.png",
+                        "Gem_A4_16.png",
+                        "Gem_A4_17.png",
+                        "Gem_A4_18.png",
+                        "Gem_A4_19.png",
+                        "Gem_A4_20.png",
+                        "Gem_A4_21.png",
+                        "Gem_A4_22.png",
+                        "Gem_A4_23.png",
+                        "Gem_A4_24.png",
+                        "Gem_A4_25.png",
+                        "Gem_A4_26.png",
+                        "Gem_A4_27.png",
+                        "Gem_A4_28.png",
+                        "Gem_A4_29.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "list": [
+                        {
+                            "value": 0,
+                            "time": 0
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.1
+                        },
+                        {
+                            "value": 1,
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false
+                },
+                "scale": {
+                    "start": 0.5,
+                    "end": 1,
+                    "minimumScaleMultiplier": 1
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 375,
+                    "end": 375,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 150
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": -45,
+                    "max": -135
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": -360,
+                    "max": 360
+                },
+                "lifetime": {
+                    "min": 4.5,
+                    "max": 4.5
+                },
+                "blendMode": "normal",
+                "frequency": 0.06,
+                "emitterLifetime": -1,
+                "maxParticles": 60,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": true,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": -150,
+                    "y": 0,
+                    "w": 300,
+                    "h": 0
+                }
+            }
+        }
+    },
+    {
+        "name": "gemFountain_C",
+        "type": "particleEmitter",
+        "description": "---------------------------- Gem Fountain C --------------------------------",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "autoEmit": false,
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_60x"
+            ],
+            "emitStopMessages": [
+                "${Game.BigWin.Operations.DO_FADE_OUT}",
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}",
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_INTERRUPTED}"
+            ],
+            "artJson": [
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A1_00.png",
+                        "Gem_A1_01.png",
+                        "Gem_A1_02.png",
+                        "Gem_A1_03.png",
+                        "Gem_A1_04.png",
+                        "Gem_A1_05.png",
+                        "Gem_A1_06.png",
+                        "Gem_A1_07.png",
+                        "Gem_A1_08.png",
+                        "Gem_A1_09.png",
+                        "Gem_A1_10.png",
+                        "Gem_A1_11.png",
+                        "Gem_A1_12.png",
+                        "Gem_A1_13.png",
+                        "Gem_A1_14.png",
+                        "Gem_A1_15.png",
+                        "Gem_A1_16.png",
+                        "Gem_A1_17.png",
+                        "Gem_A1_18.png",
+                        "Gem_A1_19.png",
+                        "Gem_A1_20.png",
+                        "Gem_A1_21.png",
+                        "Gem_A1_22.png",
+                        "Gem_A1_23.png",
+                        "Gem_A1_24.png",
+                        "Gem_A1_25.png",
+                        "Gem_A1_26.png",
+                        "Gem_A1_27.png",
+                        "Gem_A1_28.png",
+                        "Gem_A1_29.png"
+                    ]
+                },
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A2_00.png",
+                        "Gem_A2_01.png",
+                        "Gem_A2_02.png",
+                        "Gem_A2_03.png",
+                        "Gem_A2_04.png",
+                        "Gem_A2_05.png",
+                        "Gem_A2_06.png",
+                        "Gem_A2_07.png",
+                        "Gem_A2_08.png",
+                        "Gem_A2_09.png",
+                        "Gem_A2_10.png",
+                        "Gem_A2_11.png",
+                        "Gem_A2_12.png",
+                        "Gem_A2_13.png",
+                        "Gem_A2_14.png",
+                        "Gem_A2_15.png",
+                        "Gem_A2_16.png",
+                        "Gem_A2_17.png",
+                        "Gem_A2_18.png",
+                        "Gem_A2_19.png",
+                        "Gem_A2_20.png",
+                        "Gem_A2_21.png",
+                        "Gem_A2_22.png",
+                        "Gem_A2_23.png",
+                        "Gem_A2_24.png",
+                        "Gem_A2_25.png",
+                        "Gem_A2_26.png",
+                        "Gem_A2_27.png",
+                        "Gem_A2_28.png",
+                        "Gem_A2_29.png"
+                    ]
+                },
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A3_00.png",
+                        "Gem_A3_01.png",
+                        "Gem_A3_02.png",
+                        "Gem_A3_03.png",
+                        "Gem_A3_04.png",
+                        "Gem_A3_05.png",
+                        "Gem_A3_06.png",
+                        "Gem_A3_07.png",
+                        "Gem_A3_08.png",
+                        "Gem_A3_09.png",
+                        "Gem_A3_10.png",
+                        "Gem_A3_11.png",
+                        "Gem_A3_12.png",
+                        "Gem_A3_13.png",
+                        "Gem_A3_14.png",
+                        "Gem_A3_15.png",
+                        "Gem_A3_16.png",
+                        "Gem_A3_17.png",
+                        "Gem_A3_18.png",
+                        "Gem_A3_19.png",
+                        "Gem_A3_20.png",
+                        "Gem_A3_21.png",
+                        "Gem_A3_22.png",
+                        "Gem_A3_23.png",
+                        "Gem_A3_24.png",
+                        "Gem_A3_25.png",
+                        "Gem_A3_26.png",
+                        "Gem_A3_27.png",
+                        "Gem_A3_28.png",
+                        "Gem_A3_29.png"
+                    ]
+                },
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A4_00.png",
+                        "Gem_A4_01.png",
+                        "Gem_A4_02.png",
+                        "Gem_A4_03.png",
+                        "Gem_A4_04.png",
+                        "Gem_A4_05.png",
+                        "Gem_A4_06.png",
+                        "Gem_A4_07.png",
+                        "Gem_A4_08.png",
+                        "Gem_A4_09.png",
+                        "Gem_A4_10.png",
+                        "Gem_A4_11.png",
+                        "Gem_A4_12.png",
+                        "Gem_A4_13.png",
+                        "Gem_A4_14.png",
+                        "Gem_A4_15.png",
+                        "Gem_A4_16.png",
+                        "Gem_A4_17.png",
+                        "Gem_A4_18.png",
+                        "Gem_A4_19.png",
+                        "Gem_A4_20.png",
+                        "Gem_A4_21.png",
+                        "Gem_A4_22.png",
+                        "Gem_A4_23.png",
+                        "Gem_A4_24.png",
+                        "Gem_A4_25.png",
+                        "Gem_A4_26.png",
+                        "Gem_A4_27.png",
+                        "Gem_A4_28.png",
+                        "Gem_A4_29.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "list": [
+                        {
+                            "value": 0,
+                            "time": 0
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.1
+                        },
+                        {
+                            "value": 1,
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false
+                },
+                "scale": {
+                    "start": 0.5,
+                    "end": 1,
+                    "minimumScaleMultiplier": 1
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 400,
+                    "end": 400,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 150
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": -60,
+                    "max": -120
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": -360,
+                    "max": 360
+                },
+                "lifetime": {
+                    "min": 5,
+                    "max": 5
+                },
+                "blendMode": "normal",
+                "frequency": 0.038,
+                "emitterLifetime": -1,
+                "maxParticles": 90,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": true,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": -150,
+                    "y": 0,
+                    "w": 300,
+                    "h": 0
+                }
+            }
+        }
+    },
+    {
+        "name": "gemBurst",
+        "template": "coinFountain_Tier0",
+        "description": "------------------------------   Win Presentation   ---   Value Scale Up Trigger   ---   Coin Burst    ----------------------------------",
+        "definition": {
+            "emitStartMessages": [
+                "Config.Countup.Notifications.ON_HIT_15x"
+            ],
+            "artJson": [
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A1_00.png",
+                        "Gem_A1_01.png",
+                        "Gem_A1_02.png",
+                        "Gem_A1_03.png",
+                        "Gem_A1_04.png",
+                        "Gem_A1_05.png",
+                        "Gem_A1_06.png",
+                        "Gem_A1_07.png",
+                        "Gem_A1_08.png",
+                        "Gem_A1_09.png",
+                        "Gem_A1_10.png",
+                        "Gem_A1_11.png",
+                        "Gem_A1_12.png",
+                        "Gem_A1_13.png",
+                        "Gem_A1_14.png",
+                        "Gem_A1_15.png",
+                        "Gem_A1_16.png",
+                        "Gem_A1_17.png",
+                        "Gem_A1_18.png",
+                        "Gem_A1_19.png",
+                        "Gem_A1_20.png",
+                        "Gem_A1_21.png",
+                        "Gem_A1_22.png",
+                        "Gem_A1_23.png",
+                        "Gem_A1_24.png",
+                        "Gem_A1_25.png",
+                        "Gem_A1_26.png",
+                        "Gem_A1_27.png",
+                        "Gem_A1_28.png",
+                        "Gem_A1_29.png"
+                    ]
+                },
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A2_00.png",
+                        "Gem_A2_01.png",
+                        "Gem_A2_02.png",
+                        "Gem_A2_03.png",
+                        "Gem_A2_04.png",
+                        "Gem_A2_05.png",
+                        "Gem_A2_06.png",
+                        "Gem_A2_07.png",
+                        "Gem_A2_08.png",
+                        "Gem_A2_09.png",
+                        "Gem_A2_10.png",
+                        "Gem_A2_11.png",
+                        "Gem_A2_12.png",
+                        "Gem_A2_13.png",
+                        "Gem_A2_14.png",
+                        "Gem_A2_15.png",
+                        "Gem_A2_16.png",
+                        "Gem_A2_17.png",
+                        "Gem_A2_18.png",
+                        "Gem_A2_19.png",
+                        "Gem_A2_20.png",
+                        "Gem_A2_21.png",
+                        "Gem_A2_22.png",
+                        "Gem_A2_23.png",
+                        "Gem_A2_24.png",
+                        "Gem_A2_25.png",
+                        "Gem_A2_26.png",
+                        "Gem_A2_27.png",
+                        "Gem_A2_28.png",
+                        "Gem_A2_29.png"
+                    ]
+                },
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A3_00.png",
+                        "Gem_A3_01.png",
+                        "Gem_A3_02.png",
+                        "Gem_A3_03.png",
+                        "Gem_A3_04.png",
+                        "Gem_A3_05.png",
+                        "Gem_A3_06.png",
+                        "Gem_A3_07.png",
+                        "Gem_A3_08.png",
+                        "Gem_A3_09.png",
+                        "Gem_A3_10.png",
+                        "Gem_A3_11.png",
+                        "Gem_A3_12.png",
+                        "Gem_A3_13.png",
+                        "Gem_A3_14.png",
+                        "Gem_A3_15.png",
+                        "Gem_A3_16.png",
+                        "Gem_A3_17.png",
+                        "Gem_A3_18.png",
+                        "Gem_A3_19.png",
+                        "Gem_A3_20.png",
+                        "Gem_A3_21.png",
+                        "Gem_A3_22.png",
+                        "Gem_A3_23.png",
+                        "Gem_A3_24.png",
+                        "Gem_A3_25.png",
+                        "Gem_A3_26.png",
+                        "Gem_A3_27.png",
+                        "Gem_A3_28.png",
+                        "Gem_A3_29.png"
+                    ]
+                },
+                {
+                    "framerate": 30,
+                    "loop": true,
+                    "textures": [
+                        "Gem_A4_00.png",
+                        "Gem_A4_01.png",
+                        "Gem_A4_02.png",
+                        "Gem_A4_03.png",
+                        "Gem_A4_04.png",
+                        "Gem_A4_05.png",
+                        "Gem_A4_06.png",
+                        "Gem_A4_07.png",
+                        "Gem_A4_08.png",
+                        "Gem_A4_09.png",
+                        "Gem_A4_10.png",
+                        "Gem_A4_11.png",
+                        "Gem_A4_12.png",
+                        "Gem_A4_13.png",
+                        "Gem_A4_14.png",
+                        "Gem_A4_15.png",
+                        "Gem_A4_16.png",
+                        "Gem_A4_17.png",
+                        "Gem_A4_18.png",
+                        "Gem_A4_19.png",
+                        "Gem_A4_20.png",
+                        "Gem_A4_21.png",
+                        "Gem_A4_22.png",
+                        "Gem_A4_23.png",
+                        "Gem_A4_24.png",
+                        "Gem_A4_25.png",
+                        "Gem_A4_26.png",
+                        "Gem_A4_27.png",
+                        "Gem_A4_28.png",
+                        "Gem_A4_29.png"
+                    ]
+                }
+            ],
+            "duration": 0.5,
+            "configJson": {
+                "scale": {
+                    "start": 0.5,
+                    "end": 1,
+                    "minimumScaleMultiplier": 1
+                },
+                "lifetime": {
+                    "min": 5,
+                    "max": 5
+                },
+                "speed": {
+                    "start": 425,
+                    "end": 425
+                },
+                "startRotation": {
+                    "min": -60,
+                    "max": -120
+                },
+                "frequency": 0.01,
+                "maxParticles": 50
+            }
+        }
+    },
+    {
+        "name": "bigWinLavaParticles",
+        "type": "particleEmitter",
+        "description": "----------------------------   Big Win Lava Particles   --------------------------------",
+        "definition": {
+            "autoEmit": false,
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "emitStartMessages": [
+                "SPINE_EVENT:15X"
+            ],
+            "emitStopMessages": [
+                "SPINE_EVENT:Remove",
+                "${Game.General.Notifications.ON_REEL_SPIN_STARTED}"
+            ],
+            "artJson": [
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle1.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle2.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle3.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle4.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle5.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle6.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle7.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle8.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 1
+                },
+                "scale": {
+                    "start": 1,
+                    "end": 0.25,
+                    "minimumScaleMultiplier": 1.5
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 500,
+                    "end": 500,
+                    "minimumSpeedMultiplier": 1.1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 200
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": -120,
+                    "max": -60
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 0
+                },
+                "lifetime": {
+                    "min": 2.4,
+                    "max": 2.4
+                },
+                "blendMode": "add",
+                "frequency": 0.016,
+                "emitterLifetime": -1,
+                "maxParticles": 225,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": true,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": -75,
+                    "y": 330,
+                    "w": 150,
+                    "h": 0
+                }
+            }
+        }
+    },
+    {
+        "name": "bigWinLavaParticlesFront",
+        "template": "bigWinLavaParticles",
+        "description": "----------------------------   Big Win Lava Particles Front   --------------------------------",
+        "definition": {
+            "configJson": {
+                "scale": {
+                    "start": 0.5,
+                    "end": 0.125,
+                    "minimumScaleMultiplier": 1.5
+                }
+            }
+        }
+    },
+    {
+        "name": "superWinLavaParticles",
+        "type": "particleEmitter",
+        "description": "----------------------------   Super Win Lava Particles   --------------------------------",
+        "definition": {
+            "autoEmit": false,
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "emitStartMessages": [
+                "SPINE_EVENT:30X"
+            ],
+            "emitStopMessages": [
+                "SPINE_EVENT:Remove",
+                "${Game.General.Notifications.ON_REEL_SPIN_STARTED}"
+            ],
+            "artJson": [
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle1.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle2.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle3.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle4.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle5.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle6.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle7.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle8.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 1
+                },
+                "scale": {
+                    "start": 1.1,
+                    "end": 0.275,
+                    "minimumScaleMultiplier": 1.5
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 620,
+                    "end": 620,
+                    "minimumSpeedMultiplier": 1.1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 200
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": -120,
+                    "max": -60
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 0
+                },
+                "lifetime": {
+                    "min": 2.9,
+                    "max": 2.9
+                },
+                "blendMode": "add",
+                "frequency": 0.016,
+                "emitterLifetime": -1,
+                "maxParticles": 225,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": true,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": -82.5,
+                    "y": 330,
+                    "w": 165,
+                    "h": 0
+                }
+            }
+        }
+    },
+    {
+        "name": "superWinLavaParticlesFront",
+        "template": "superWinLavaParticles",
+        "description": "----------------------------   Super Win Lava Particles Front  --------------------------------",
+        "definition": {
+            "configJson": {
+                "scale": {
+                    "start": 0.55,
+                    "end": 0.1375,
+                    "minimumScaleMultiplier": 1.5
+                }
+            }
+        }
+    },
+    {
+        "name": "magmaWinLavaParticles",
+        "type": "particleEmitter",
+        "description": "----------------------------   Magma Win Lava Particles   --------------------------------",
+        "definition": {
+            "autoEmit": false,
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "emitStartMessages": [
+                "SPINE_EVENT:60X"
+            ],
+            "emitStopMessages": [
+                "${Game.General.Notifications.ON_REEL_SPIN_STARTED}"
+            ],
+            "artJson": [
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle1.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle2.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle3.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle4.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle5.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle6.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle7.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Lava_Particle8.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 1
+                },
+                "scale": {
+                    "start": 1.2,
+                    "end": 0.3,
+                    "minimumScaleMultiplier": 1.5
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 740,
+                    "end": 740,
+                    "minimumSpeedMultiplier": 1.1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 200
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": -120,
+                    "max": -60
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 0
+                },
+                "lifetime": {
+                    "min": 3.5,
+                    "max": 3.5
+                },
+                "blendMode": "add",
+                "frequency": 0.016,
+                "emitterLifetime": -1,
+                "maxParticles": 225,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": true,
+                "spawnType": "rect",
+                "spawnRect": {
+                    "x": -90,
+                    "y": 330,
+                    "w": 180,
+                    "h": 0
+                }
+            }
+        }
+    },
+    {
+        "name": "magmaWinLavaParticlesFront",
+        "template": "magmaWinLavaParticles",
+        "description": "----------------------------   Magma Win Lava Particles Front  --------------------------------",
+        "definition": {
+            "configJson": {
+                "scale": {
+                    "start": 0.6,
+                    "end": 0.15,
+                    "minimumScaleMultiplier": 1.5
+                }
+            }
+        }
+    },
+    {
+        "name": "freeSpinsSummaryCoinFountain",
+        "template": "coinFountain_Tier0",
+        "description": "----------------------------   Free Spins Summary   ---   Coin Fountain     --------------------------------",
+        "definition": {
+            "autoEmit": false,
+            "assetDependencies": [
+                "${Game.AssetSetNames.PARTICLES}"
+            ],
+            "emitStartMessages": [
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+            ],
+            "emitStopMessages": [
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+            ],
+            "configJson": {
+                "frequency": 0.02,
+                "maxParticles": 100
+            }
+        }
+    }
+]

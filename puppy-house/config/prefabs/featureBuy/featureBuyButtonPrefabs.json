@@ -1,0 +1,209 @@
+[
+    {
+        "name": "featureBuyButtonContainer",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "isVisible": true,
+                    "transform": {
+                        "position": {
+                            "x": -440,
+                            "y": 280
+                        },
+                        "scale": {
+                            "x": 0.45,
+                            "y": 0.38
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "isVisible": true,
+                        "transform": {
+                            "position": {
+                                "x": -567,
+                                "y": 180
+                            },
+                            "scale": {
+                                "x": 0.54,
+                                "y": 0.42
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "isVisible": true,
+                        "transform": {
+                            "position": {
+                                "x": 234.5,
+                                "y": 705
+                            },
+                            "scale": {
+                                "x": 0.54,
+                                "y": 0.54
+                            }
+                        }
+                    }
+                }
+            },
+            "creationConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.IS_FEATURE_BUY_ALLOWED}": true
+                }
+            },
+            "behaviors": [
+                "destroyOnFeatureBuyUnavailable",
+                "featureBuy_BaseVisibilityController",
+                "featureBuyBtnFadeTweenDuringFs",
+                "featureBuy_AlphaController_AntiBet",
+                "disableFeatureBuyOnIntroScreen"
+            ],
+            "children": [
+                {
+                    "name": "featureBuyPositionContainer",
+                    "transform": {
+                        "position": {
+                            "x": 1125,
+                            "y": 92
+                        },
+                        "scale": {
+                            "x": 0.9,
+                            "y": 1
+                        }
+                    },
+                    "behaviors": [
+                        "featureBuyMenuButtonSpinPositionController"
+                    ],
+                    "children": [
+                        // {
+                        //     "name": "featureBuyButton_BKFlare",
+                        //     "behaviors": [
+                        //         "featureBuyButton_BKFlare_Tweens"
+                        //     ],
+                        //     "transform": {
+                        //         "scale": {
+                        //             "y": 1
+                        //         }
+                        //     },
+                        //     "children": [
+                        //         {
+                        //             "name": "featureBuyButton_BKFlare_SubContainer",
+                        //             "components": [
+                        //                 "featureBuy_MainButton_BKFlare"
+                        //             ]
+                        //         }
+                        //     ]
+                        // },
+                        {
+                            "prefab": "featureBuyMainButton"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyLockedButton",
+        "type": "uiButton",
+        "definition": {
+            "hitSourceDisplayComponent": "featureBuyButtonHitArea",
+            "postMessages": [
+                "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_BUTTON_PRESSED"
+            ],
+            "postMessagesOver": [
+                "Config.FeatureBuy.Notifications.ON_BUTTON_FEATURE_BUY_OVER"
+            ],
+            "postMessagesOut": [
+                "Config.FeatureBuy.Notifications.ON_BUTTON_FEATURE_BUY_OVER_OFF"
+            ],
+            "displayComponents": {
+                "hitSourceDisplayComponent": "featureBuyButtonHitArea",
+                "button": "featureBuy_LockedButton"
+            },
+            "behaviors": [
+                "featureBuy_LockedButton_StatesController",
+                "featureBuy_Button_EnabilityController",
+                "featureBuy_LockedButton_VisibilityController"
+            ],
+            "components": [
+                "featureBuyButtonHitArea",
+                "featureBuy_LockedButton"
+            ]
+        }
+    },
+    {
+        "name": "featureBuyMainButton",
+        "type": "uiButton",
+        "definition": {
+            "transform": {
+                "scale": {
+                    "x": 0.9
+                }
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "scale": {
+                            "x": 0.9
+                        }
+                    }
+                }
+            },
+            "hitSourceDisplayComponent": "featureBuyButtonHitArea",
+            "clickMessage": "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_BUTTON_PRESSED",
+            "postMessagesOver": [
+                "Config.FeatureBuy.Notifications.ON_BUTTON_FEATURE_BUY_OVER"
+            ],
+            "postMessagesOut": [
+                "Config.FeatureBuy.Notifications.ON_BUTTON_FEATURE_BUY_OVER_OFF"
+            ],
+            "displayComponents": {
+                "hitSourceDisplayComponent": "featureBuyButtonHitArea",
+                "button": "featureBuy_MainButton"
+            },
+            "behaviors": [
+                "featureBuy_MainButton_StatesController",
+                "featureBuy_Button_EnabilityController"
+            ],
+            "components": [
+                "featureBuyButtonHitArea",
+                // "featureBuy_MainButton"
+            ],
+            "children": [
+                {
+                    "name": "KeyboardFocusFeatureBuyScrim",
+                    "type": "uiPanel",
+                    "definition": {
+                        "isVisible": false,
+                        "isEnabled": false,
+                        "alpha": 0,
+                        "anchor": {
+                            "x": 0.5,
+                            "y": 0.5
+                        }
+                    },
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": -78,
+                                    "y": -110
+                                },
+                                "scale": {
+                                    "x": 0.7,
+                                    "y": 0.5
+                                }
+                            }
+                        },
+                    },
+                    "behaviors": [
+                        "keyboardFocusBuyScrimLayering",
+                        "keyboardFocusBuyScrimAlphaReset"
+                    ],
+                    "components": [
+                        "keyboardFocusBuyFlickerScrim"
+                    ]
+                }
+            ]
+        }
+    }
+]

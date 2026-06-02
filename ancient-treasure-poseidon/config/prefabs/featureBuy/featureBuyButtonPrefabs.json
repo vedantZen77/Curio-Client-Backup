@@ -1,0 +1,201 @@
+[
+    {
+        "name": "featureBuyButtonContainer",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "isVisible": true,
+                    "transform": {
+                        "position": {
+                            "x": 322,
+                            "y": 36
+                        },
+                        "scale": {
+                            "x": 0.75,
+                            "y": 1.05
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "isVisible": true,
+                        "transform": {
+                            "position": {
+                                "x": 233,
+                                "y": 45
+                            },
+                            "scale": {
+                                "x": 0.75,
+                                "y": 1.1
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "isVisible": true,
+                        "transform": {
+                            "position": {
+                                "x": 240,
+                                "y": 639
+                            },
+                            "scale": {
+                                "x": 0.75,
+                                "y": 1.2
+                            }
+                        }
+                    }
+                }
+            },
+            "creationConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.IS_FEATURE_BUY_ALLOWED}": true
+                }
+            },
+            "behaviors": [
+                //Hides Button when featureBuyMenu is opened
+                //"featureBuyButtonContainer_Tweens",
+                "destroyOnFeatureBuyUnavailable",
+                "featureBuy_BaseVisibilityController",
+                "fadeTweenLogo",
+                "reparentFeatureBuyButtonToUpperLayer"
+            ],
+            "children": [
+                {
+                    "name": "featureBuyPositionContainer",
+                    "transform": {
+                        // This is the desktop position and gets overwritten in mobile by its behavior
+                        "position": {
+                            "x": 1125,
+                            "y": 92
+                        },
+                        "scale": {
+                            "x": 0.9,
+                            "y": 1
+                        }
+                    },
+                    "behaviors": [
+                        "featureBuyMenuButtonSpinPositionController"
+                    ],
+                    "children": [
+                        {
+                            "name": "featureBuyButton_BKFlare",
+                            "behaviors": [
+                                "featureBuyButton_BKFlare_Tweens"
+                            ],
+                            "transform": {
+                                "scale": {
+                                    "y": 1
+                                }
+                            },
+                            "children": [
+                                {
+                                    "name": "featureBuyButton_BKFlare_SubContainer",
+                                    "components": [
+                                        "featureBuy_MainButton_BKFlare"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "prefab": "featureBuyMainButton"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        // Locked button that opens the feature buy locked screen
+        "name": "featureBuyLockedButton",
+        "type": "uiButton",
+        "definition": {
+            "hitSourceDisplayComponent": "featureBuyButtonHitArea",
+            "postMessages": [
+                "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_BUTTON_PRESSED"
+            ],
+            "postMessagesOver": [
+                "Config.FeatureBuy.Notifications.ON_BUTTON_FEATURE_BUY_OVER"
+            ],
+            "postMessagesOut": [
+                "Config.FeatureBuy.Notifications.ON_BUTTON_FEATURE_BUY_OVER_OFF"
+            ],
+            "displayComponents": {
+                "hitSourceDisplayComponent": "featureBuyButtonHitArea",
+                "button": "featureBuy_LockedButton"
+            },
+            "behaviors": [
+                "featureBuy_LockedButton_StatesController",
+                "featureBuy_Button_EnabilityController",
+                "featureBuy_LockedButton_VisibilityController"
+            ]
+        }
+    },
+    {
+        // Main feature buy button that opens the feature buy selection screen
+        "name": "featureBuyMainButton",
+        "type": "uiButton",
+        "definition": {
+            "transform": {
+                "scale": {
+                    "x": 0.9
+                }
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "scale": {
+                            "x": 0.9
+                        }
+                    }
+                }
+            },
+            "hitSourceDisplayComponent": "featureBuyButtonHitArea",
+            // Using clickMessage instead of just postMessages to prevent playing it from playing default UI sound
+            "clickMessage": "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_BUTTON_PRESSED",
+            "postMessagesOver": [
+                "Config.FeatureBuy.Notifications.ON_BUTTON_FEATURE_BUY_OVER"
+            ],
+            "postMessagesOut": [
+                "Config.FeatureBuy.Notifications.ON_BUTTON_FEATURE_BUY_OVER_OFF"
+            ],
+            "displayComponents": {
+                "hitSourceDisplayComponent": "featureBuyButtonHitArea",
+                "button": "featureBuy_MainButton"
+            },
+            "behaviors": [
+                "featureBuy_MainButton_StatesController",
+                "featureBuy_Button_EnabilityController"
+            ],
+            "children": [
+                {
+                    "name": "KeyboardFocusFeatureBuyScrim",
+                    "type": "uiPanel",
+                    "definition": {
+                        "isVisible": false,
+                        "isEnabled": false,
+                        "alpha": 0,
+                        "anchor": {
+                            "x": 0.5,
+                            "y": 0.5
+                        }
+                    },
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": -90,
+                                    "y": -25
+                                },
+                                "scale": {
+                                    "x": 0.76,
+                                    "y": 0.14
+                                }
+                            }
+                        }
+                    },
+                    "behaviors": [],
+                    "components": []
+                }
+            ]
+        }
+    }
+]

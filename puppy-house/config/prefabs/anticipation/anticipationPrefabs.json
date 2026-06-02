@@ -1,0 +1,126 @@
+[
+    {
+        "name": "reelAnticipationContainer",
+        "description": "Container for the spinning reel anticipation effects and handlers.",
+        "definition": {
+            "assetDependencies": [
+                "${Game.AssetSetNames.BASE_SECONDARY}"
+            ],
+            "alpha": 0,
+            "isVisible": false,
+            "isActive": false,
+            "behaviors": [
+                "anticipationContainer_Visibilty",
+                "anticipationContainer_Tweens",
+                "anticipationController",
+                "anticipationTimingController",
+                "cascadeAnticipationSymbolController",
+                "cascadeRetriggerAnticipationSymbolController"
+            ],
+            "components": [
+                "anticipationReel3",
+                "anticipationReel4",
+                "anticipationReel5"
+            ]
+        }
+    },
+    {
+        "name": "reelAnticipationContainerBack",
+        "description": "Container for the spinning reel anticipation effects and handlers.",
+        "definition": {
+            "assetDependencies": [
+                "${Game.AssetSetNames.BASE_SECONDARY}"
+            ],
+            "alpha": 0,
+            "isVisible": false,
+            "isActive": false,
+            "behaviors": [
+                "anticipationContainer_Visibilty",
+                "anticipationContainer_Tweens"
+            ],
+            "components": [
+                // "anticipationReel3Back",
+                // "anticipationReel3Back ",
+                // "anticipationReel5Back"
+            ]
+        }
+    },
+    {
+        "name": "anticipationBubblesPrefab",
+        "description": "---Anticipation Bubbles---",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "children": [
+                {
+                    "name": "anticipationBubbles",
+                    "description": "Anticipation Bubbles",
+                    "components": [
+                        "anticipationBubbleParticles"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 80
+                        }
+                    }
+                }
+            ],
+            "components": [
+                "anticipationClipAreaComponent"
+            ],
+            "behaviors": [
+                "anticipationCascadeTween"
+            ]
+        }
+    },
+    {
+        "name": "anticipationRaysPrefab",
+        "description": "---Anticipation Rays---",
+        "definition": {
+            "assetDependencies": [
+                "${Game.AssetSetNames.BASE_SECONDARY}"
+            ],
+            "children": [
+                {
+                    "prefab": "anticipationBubblesPrefab",
+                    "description": "Anticipation Rays"
+                },
+                {
+                    "name": "anticipationRays",
+                    "description": "Anticipation Rays",
+                    "components": [
+                        "anticipationRaysComponent"
+                    ],
+                    "transform": {
+                        "position": {
+                            "y": 60
+                        }
+                    }
+                }
+            ],
+            "components": [
+                "anticipationClipAreaComponent"
+            ],
+            "behaviors": [
+                "anticipationCascadeTween"
+            ]
+        }
+    },
+    {
+        "name": "cascadingAnticipationContainer",
+        "description": "Container for the cascade anticipation effects and handlers.",
+        "definition": {
+            "assetDependencies": [
+                "${Game.AssetSetNames.BASE_SECONDARY}"
+            ],
+            "behaviors": [
+                "cascadeAnticipationTimeline",
+                "cascadeBonusAnticipationTimeline"
+            ]
+        }
+    }
+]

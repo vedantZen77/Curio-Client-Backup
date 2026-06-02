@@ -1,0 +1,11 @@
+[
+  {
+    "name": "freeSpinsChoiceKeyboardBehavior",
+    "type": "freeSpinsChoiceKeyboardBehavior",
+    "definition": {
+      "scaleMultiplier": 1.05,
+      "scaleAnimationDuration": 0.4
+    }
+  }
+]
+

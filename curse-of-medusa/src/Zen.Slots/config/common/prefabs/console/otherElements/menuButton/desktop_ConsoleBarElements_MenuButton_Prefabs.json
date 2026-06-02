@@ -1,0 +1,50 @@
+[
+    {
+        "name": "ConsoleBar_MenuContainer",
+        "prefab": "ConsoleBar_Left",
+        "description": "Anchor the menu on the left for all active game modes (intro screen has its own menu).",
+        "definition": {
+            "children": [
+                {
+                    "prefab": "Console_Menu_Buttons_Container"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Menu_Buttons_Container",
+        "prefab": "Console_Container",
+        "description": "Holds the active and inactive menu buttons that close and open the menu.",
+        "definition": {
+            "size": {
+                "width": 36,
+                "height": 54
+            },
+            "margin": {
+                "left": 26
+            },
+            "children": [
+                {
+                    "prefab": "Console_Menu_Show_Button"
+                },
+                {
+                    "prefab": "Console_Menu_Hide_Button"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Menu_Spacer",
+        "type": "uiPanel",
+        "description": "A spacer to keep content out of the menu button area when using flow for desktop.",
+        "definition": {
+            "size": {
+                "width": 36,
+                "height": 54
+            },
+            "margin": {
+                "left": 26
+            }
+        }
+    }
+]

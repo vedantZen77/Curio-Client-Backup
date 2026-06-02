@@ -1,0 +1,206 @@
+[
+    {
+        "name": "featureBuyButtonOuter",
+        "definition": {
+             "creationConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.IS_FEATURE_BUY_ALLOWED}": true
+                }
+            },
+            "isVisible": true,
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 510,
+                            "y": -10
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 1258,
+                                "y": 47
+                            },
+                            "scale": {
+                                "x": 0.45,
+                                "y": 0.4
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 285.5,
+                                "y": 965
+                            },
+                            "scale": {
+                                "x": 0.47,
+                                "y": 0.4
+                            }
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "destroyOnFeatureBuyUnavailable",
+                "featureBuy_BaseVisibilityController",
+                "fadeTweenLogo",
+                "reparentFeatureBuyButtonToUpperLayer",
+                "featureBuyCarouselMenuEnableController",
+                "featureBuyCarousel_SpinEnabilityController"
+            ],
+            "children": [
+                {
+                    "name": "selectionBtnContainer_Outer",
+                    "isVisible": true,
+                    "alpha": 1,
+                    "behaviors": [],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 692,
+                                    "y": 51
+                                },
+                                "scale": {
+                                    "x": 0.45,
+                                    "y": 0.4
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": -414,
+                                        "y": 28
+                                    },
+                                    "scale": {
+                                        "x": 1,
+                                        "y": 1
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": -425,
+                                        "y": 28
+                                    },
+                                    "scale": {
+                                        "x": 1.1,
+                                        "y": 1.1
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "children": [
+                        {
+                            "name": "selectionBtnUiContainer",
+                            "deviceOverrides": {
+                                "desktop": {
+                                    "transform": {
+                                        "scale": {
+                                            "x": 1.25,
+                                            "y": 1.85
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "scale": {
+                                                "x": 1.25,
+                                                "y": 1.85
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "scale": {
+                                                "x": 1.25,
+                                                "y": 1.85
+                                            }
+                                        }
+                                    }
+                                },
+                                "children": [
+                                    {
+                                        "prefab": "featureBuyMenu_SelectionBtn0_AlwaysActive_UI"
+                                    }
+                                ]
+                            },
+                            "children": [
+                                {
+                                    "prefab": "featureBuyMenu_SelectionBtn0_AlwaysActive_UI"
+                                }
+                            ]
+                        },
+                        {
+                            // Text for button
+                            "name": "selectionBtnSubContainer_Outer",
+                            "children": [
+                                {
+                                    "name": "priceContainer_Outer",
+                                    "deviceOverrides": {
+                                        "desktop": {
+                                            "transform": {
+                                                "position": {
+                                                    "x": 15,
+                                                    "y": 8
+                                                },
+                                                "scale": {
+                                                    "x": 1,
+                                                    "y": 0.9
+                                                }
+                                            }
+                                        },
+                                        "mobile": {
+                                            "landscape": {
+                                                "transform": {
+                                                    "position": {
+                                                        "x": 14.5,
+                                                        "y": 14
+                                                    },
+                                                    "scale": {
+                                                        "x": 0.8,
+                                                        "y": 0.8
+                                                    }
+                                                }
+                                            },
+                                            "portrait": {
+                                                "transform": {
+                                                    "position": {
+                                                        "x": 17,
+                                                        "y": -2.5
+                                                    },
+                                                    "scale": {
+                                                        "x": 0.95,
+                                                        "y": 0.9
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "components": [
+                                        "selection_Outer_Price"
+                                    ]
+                                },
+                                {
+                                    "name": "disableContainer_Outer",
+                                    "components": [
+                                        "selection_Outer_DisableTxt"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

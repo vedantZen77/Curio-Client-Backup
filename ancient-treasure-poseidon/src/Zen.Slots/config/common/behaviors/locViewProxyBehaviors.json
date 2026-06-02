@@ -1,0 +1,150 @@
+[
+    {
+        "name": "LocView_Restore_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "LOC_VIEW_RESTORE"
+            ],
+            "outputs": [
+                "HIDE_SUMMARY_SCREEN",
+                "CONSOLE_ON",
+                "CONSOLE_MODE_REAL",
+                "CONSOLE_STATE_BASE"
+            ]
+        }
+    },
+    {
+        "name": "LocView_Base_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "LOC_VIEW_BASE"
+            ],
+            "outputs": [
+                "HIDE_SUMMARY_SCREEN",
+                "CONSOLE_ON",
+                "CONSOLE_MODE_REAL",
+                "CONSOLE_STATE_BASE",
+                "LOC_FORCE_FAKE_AUTOPLAY_STOP"
+            ]
+        }
+    },
+    {
+        "name": "LocView_FreeSpins_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "LOC_VIEW_FREESPINS"
+            ],
+            "outputs": [
+                "HIDE_SUMMARY_SCREEN",
+                "CONSOLE_ON",
+                "CONSOLE_MODE_REAL",
+                "CONSOLE_STATE_FREESPINS"
+            ]
+        }
+    },
+    {
+        "name": "LocView_Picks_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "LOC_VIEW_PICKS"
+            ],
+            "outputs": [
+                "HIDE_SUMMARY_SCREEN",
+                "CONSOLE_ON",
+                "CONSOLE_MODE_REAL",
+                "CONSOLE_STATE_PICKS"
+            ]
+        }
+    },
+    {
+        "name": "LocView_PicksStop_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "LOC_VIEW_PICKS_STOP"
+            ],
+            "outputs": [
+                "HIDE_SUMMARY_SCREEN",
+                "CONSOLE_ON",
+                "CONSOLE_MODE_REAL",
+                "CONSOLE_STATE_PICKS",
+                "AUTOPICK_CLICKED"
+            ]
+        }
+    },
+    {
+        "name": "LocView_Demo_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "LOC_VIEW_DEMO"
+            ],
+            "outputs": [
+                "HIDE_SUMMARY_SCREEN",
+                "CONSOLE_ON",
+                "CONSOLE_MODE_DEMO",
+                "CONSOLE_STATE_BASE"
+            ]
+        }
+    },
+    {
+        "name": "LocView_FreeGames_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "LOC_VIEW_FREEGAMES"
+            ],
+            "outputs": [
+                "HIDE_SUMMARY_SCREEN",
+                "CONSOLE_ON",
+                "CONSOLE_MODE_FREEGAMES",
+                "CONSOLE_STATE_BASE"
+            ]
+        }
+    },
+    {
+        "name": "LocView_Feature_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "LOC_VIEW_CONTINUE"
+            ],
+            "outputs": [
+                "CONSOLE_OFF",
+                "HIDE_SUMMARY_SCREEN"
+            ]
+        }
+    },
+    {
+        "name": "LocView_BackToGame_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "LOC_VIEW_BACKTOGAME"
+            ],
+            "outputs": [
+                "CONSOLE_OFF",
+                "SHOW_SUMMARY_SCREEN",
+                "SUMMARY_BACKTOGAME"
+            ]
+        }
+    },
+    {
+        "name": "LocView_ClickAnywhere_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "LOC_VIEW_CLICKTOCONTINUE"
+            ],
+            "outputs": [
+                "CONSOLE_OFF",
+                "SHOW_SUMMARY_SCREEN",
+                "SUMMARY_CLICKANYWHERE"
+            ]
+        }
+    }
+]

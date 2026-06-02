@@ -1,0 +1,163 @@
+[
+    {
+        "name": "Bet_Panel_Content",
+        "definition": {
+            "type": "uiPanel",
+            "interactive": true,
+            "children": [
+                {
+                    "name": "Bet_Panel_Scrollable_Content",
+                    "type": "panelGridBet",
+                    "description": "Everything that is a child of this container will be scrolled together as a unit.",
+                    "margin": {
+                        "right": 0
+                    },
+                    "size": {
+                        "width": 364,
+                        "height": 324
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 0
+                        }
+                    },
+                    "layout": {
+                        "layoutMode": "flow",
+                        "flowPriority": "horizontal",
+                        "overflowMode": "clip",
+                        "overflowYMode": "scroll",
+                        "padding": {
+                            "top": 0,
+                            "right": 0,
+                            "bottom": 0,
+                            "left": 0
+                        }
+                    },
+                    "labelConfig": {
+                        "format": "currency",
+                        "size": {
+                            "width": 130,
+                            "height": 25
+                        },
+                        "transform": {
+                            "position": {
+                                "x": 10,
+                                "y": 0
+                            }
+                        },
+                        "hAlign": "center",
+                        "vAlign": "middle",
+                        "fitToSize": true,
+                        "style": {
+                            "fontFamily": "Helvetica",
+                            "fontWeight": "bold",
+                            "fontSize": "11pt",
+                            "fill": "#e8e8e8",
+                            "align": "center"
+                        },
+                        "components": []
+                    },
+                    "children": [
+                        {
+                            "prefab": "Bet_Panel_Bet_Button"
+                        }
+                    ],
+                    "components": [],
+                    "behaviors": []
+                },
+                {
+                    "name": "Bet_Panel_Label",
+                    "prefab": "Bet_Panel_Level_Label",
+                    "text": "1",
+                    "isVisible": false,
+                    "transform": {
+                        "position": {
+                            "y": 95
+                        }
+                    }
+                }
+            ],
+            "components": [],
+            "behaviors": [
+                "consoleTabFrontBetVisibilityOn",
+                "consoleTabFrontBetVisibilityOff"
+            ]
+        }
+    },
+    {
+        "name": "Bet_Panel_Bet_Button",
+        "prefab": "Console_Generic_ToggleButton_3",
+        "definition": {
+            "allowToggleWithRadioGroup": false,
+            "flowWhenNotVisible": true,
+            "alpha": 0.2,
+            "margin": {
+                "top": 17,
+                "right": 40,
+                "left": 0,
+                "bottom": 17
+            },
+            "size": {
+                "width": 150,
+                "height": 25
+            },
+            "radioGroup": "Console_Bet_Panel",
+            "postMessages": [
+                "UPDATE_BET_SIZE_IF_BET_CHANGED",
+                "Analytics:BetLastFromMenu"
+            ],
+            "children": [
+                {
+                    "name": "Bet_Panel_Label",
+                    "type": "uiLabel",
+                    "text": 0,
+                    "format": "currency",
+                    "style": {
+                        "fontFamily": "Helvetica",
+                        "fontWeight": "bold",
+                        "fontSize": "8pt",
+                        "fill": "#FFFFFF"
+                    },
+                    "size": {
+                        "width": 208,
+                        "height": 33
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 5
+                        }
+                    }
+                }
+            ],
+            "behaviors": [
+                "consoleBetButtonTransitionBehavior",
+                "ConsoleView_Enabled_Base_RealDemo"
+            ]
+        }
+    },
+    {
+        "name": "Bet_Panel_Level_Label",
+        "prefab": "Console_Base_Label",
+        "definition": {
+            "type": "uiLabel",
+            "interactive": true,
+            "format": "currency",
+            "text": "123456789",
+            "hAlign": "left",
+            "style": {
+                "fontSize": "8pt",
+                "align": "left"
+            },
+            "size": {
+                "width": 58,
+                "height": 20
+            },
+            "transform": {
+                "position": {
+                    "x": 468
+                }
+            }
+        }
+    }
+]

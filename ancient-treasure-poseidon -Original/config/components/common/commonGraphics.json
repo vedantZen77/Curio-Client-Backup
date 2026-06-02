@@ -1,0 +1,168 @@
+[
+    {
+        "name": "blackScrim100",
+        "type": "graphics",
+        "description": "-----------------------------   100% Black Scrim    -----------------------------",
+        "definition": {
+            "shapeType": "rectangle",
+            "width": 3840,
+            "height": 3840,
+            "alpha": 1,
+            "color": 0,
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": -1920,
+                    "y": -1920
+                }
+            }
+        }
+    },
+    {
+        "name": "blackScrim90",
+        "template": "blackScrim100",
+        "description": "-----------------------------   90% Black Scrim    -----------------------------",
+        "definition": {
+            "alpha": 0.9,
+            "interactive": false
+        }
+    },
+    {
+        "name": "blackScrim70",
+        "template": "blackScrim100",
+        "description": "-----------------------------   70% Black Scrim    -----------------------------",
+        "definition": {
+            "alpha": 0.7,
+            "interactive": false
+        }
+    },
+    {
+        "name": "blackScrim50",
+        "template": "blackScrim100",
+        "description": "-----------------------------   50% Black Scrim    -----------------------------",
+        "definition": {
+            "alpha": 0.5,
+            "interactive": false
+        }
+    },
+    {
+        "name": "whiteQuickStopScrim",
+        "type": "graphics",
+        "description": "-----------------------------   White scrim to flash in quick stop    -----------------------------",
+        "definition": {
+            "shapeType": "rectangle",
+            "width": 760,
+            "height": 420,
+            "alpha": 1,
+            "color": "0xFFFFFF",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": -398,
+                    "y": -211
+                }
+            },
+            "behaviors": [
+                "tweenWhiteScrimOnQuickStop"
+            ]
+        }
+    },
+    {
+        "name": "anticipationFlashScrim",
+        "template": "whiteQuickStopScrim",
+        "description": "The colored scrim to flash during anticipation.",
+        "definition": {
+            "color": "0xa6f6f7",
+            "behaviors": [
+                "tweenScrimOnAnticipation"
+            ]
+        }
+    },
+    {
+        "name": "whiteQuickStopScrimTop",
+        "type": "graphics",
+        "description": "-----------------------------   White scrim to flash in quick stop    -----------------------------",
+        "definition": {
+            "shapeType": "rectangle",
+            "width": 510,
+            "height": 120,
+            "alpha": 1,
+            "color": "0xFFFFFF",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": -270,
+                    "y": -350
+                }
+            },
+            "behaviors": [
+                "tweenWhiteScrimTopOnQuickStop"
+            ]
+        }
+    },
+    {
+        "name": "anticipationFlashScrimTop",
+        "template": "whiteQuickStopScrimTop",
+        "description": "The colored scrim on the top reel to flash during anticipation.",
+        "definition": {
+            "color": "0xfce74e",
+            "behaviors": [
+                "tweenScrimTopOnAnticipation"
+            ]
+        }
+    },
+    {
+        "name": "jackpotLavaBase",
+        "type": "sprite",
+        "description": "foreground element that covers up the Octopus tenticles",
+        "definition": {
+            "assetName": "Jackpot_LavaBase.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "alpha": 1,
+                        "position": {
+                            "x": 0,
+                            "y": 104
+                        },
+                        "scale": {
+                            "x": 2,
+                            "y": 2
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "alpha": 1,
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": 104
+                            },
+                            "scale": {
+                                "x": 2,
+                                "y": 2
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "alpha": 0
+                    }
+                }
+            }
+        }
+    }
+]

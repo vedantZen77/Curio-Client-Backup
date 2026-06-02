@@ -1,0 +1,231 @@
+[
+    {
+        "name": "SpinButton_Spine",
+        "type": "spineAnimation",
+        "description": "Generic spin button spine asset config with animation aliases.",
+        "definition": {
+            "assetName": "Btn_Spin_Initial.json",
+            "secondaryAssets": [
+                {
+                    "assetName": "Btn_Spin.json",
+                    "autoUpdate": false,
+                    "messages": [
+                        "SWAP_ASSETS_SPIN_BUTTON"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Spin_Act_Static",
+            "loop": false,
+            "autoPlay": false,
+            "setVisibleOnPlay": true,
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "animationSequences": [
+                {
+                    "name": "spinButton_freespin_disable",
+                    "track": 1,
+                    "playMessages": [
+                        "spinButton_freespin_disable"
+                    ],
+                    "skipMessages": [
+                        "SKIP_SPIN_BUTTON_HIDE"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "animationName": "Spin_Outro_Anim",
+                            "messagesOnCompletion": [
+                                {
+                                    "postType": "postPriority",
+                                    "code": "SPIN_BUTTON_CHANGE_STATE",
+                                    "parcel": {
+                                        "newState": "${Zen.Console.SpinButtonStates.STATE_HIDDEN}"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "animationAliases": [
+                {
+                    "aliasName": "spinButton_spin_idle",
+                    "animationName": "Spin_Act_Static",
+                    "playMessages": [
+                        "spinButton_spin_idle"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_freeSpin_intro",
+                    "animationName": "Spin_Intro_Anim",
+                    "playMessages": [
+                        "spinButton_freeSpin_intro"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_freeSpin_attract",
+                    "animationName": "Spin_Attract_Sheen_Anim",
+                    "playMessages": [
+                        "spinButton_freeSpin_attract"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_baseGame_attract",
+                    "animationName": "Spin_Attract_Scale_Anim",
+                    "playMessages": [
+                        "spinButton_baseGame_attract"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_spin_to_stop",
+                    "animationName": "Spin_to_Stop_Anim",
+                    "playMessages": [
+                        "spinButton_spin_to_stop"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_stop_to_spin",
+                    "animationName": "Stop_to_Spin_Anim",
+                    "playMessages": [
+                        "spinButton_stop_to_spin"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_spin_to_disabledSpin",
+                    "animationName": "Spin_to_Dis_Anim",
+                    "playMessages": [
+                        "spinButton_spin_to_disabledSpin"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_disabledSpin_idle",
+                    "animationName": "Spin_Dis_Static",
+                    "playMessages": [
+                        "spinButton_disabledSpin_idle"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_disabledStop_idle",
+                    "animationName": "Stop_Dis_Static",
+                    "playMessages": [
+                        "spinButton_disabledStop_idle"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_disabledSpin_to_spin",
+                    "animationName": "Spin_Dis_to_Act_Anim",
+                    "playMessages": [
+                        "spinButton_disabledSpin_to_spin"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_disabledStop_to_stop",
+                    "animationName": "Stop_Dis_to_Stop_Anim",
+                    "playMessages": [
+                        "spinButton_disabledStop_to_stop"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_spin_onOver",
+                    "animationName": "Spin_Over_Anim",
+                    "playMessages": [
+                        "spinButton_spin_onOver"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_spin_onOut",
+                    "animationName": "Spin_Over_Off_Anim",
+                    "playMessages": [
+                        "spinButton_spin_onOut"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_spin_onDown",
+                    "animationName": "Spin_Dep_Anim",
+                    "playMessages": [
+                        "spinButton_spin_onDown"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_stop_onOver",
+                    "animationName": "Stop_Over_Anim",
+                    "playMessages": [
+                        "spinButton_stop_onOver"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_stop_onOut",
+                    "animationName": "Stop_Over_Off_Anim",
+                    "playMessages": [
+                        "spinButton_stop_onOut"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_stop_onDown",
+                    "animationName": "Stop_Dep_Anim",
+                    "playMessages": [
+                        "spinButton_stop_onDown"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_stop_to_disabled",
+                    "animationName": "Stop_to_Dis_Anim",
+                    "playMessages": [
+                        "spinButton_stop_to_disabled"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_stop_idle",
+                    "animationName": "Stop_Act_Static",
+                    "playMessages": [
+                        "spinButton_stop_idle"
+                    ]
+                },
+                {
+                    "aliasName": "spinButton_shake",
+                    "animationName": "Shake_Loop",
+                    "playMessages": [
+                        "spinButton_shake"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "SpinButton_Spine_Desktop",
+        "template": "SpinButton_Spine",
+        "description": "Spin button spine component config with position adjustments for the Desktop asset file.",
+        "definition": {
+            "transform": {
+                    "position": {
+                        "x": 42,
+                        "y": 44
+                    },
+                    "scale": {
+                        "x": 0.4,
+                        "y": 0.4
+                    }
+                }
+        }
+    },
+    {
+        "name": "SpinButton_Spine_Mobile",
+        "template": "SpinButton_Spine",
+        "description": "Spin button spine component config with position adjustments for the Mobile asset file.",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 67,
+                    "y": 67
+                },
+                "scale": {
+                    "x": 0.7,
+                    "y": 0.7
+                }
+            }
+        }
+    }
+]

@@ -1,0 +1,887 @@
+[
+    {
+        "name": "fadeInDuringBigWin",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Countup.Notifications.ON_HIT_15x",
+                            "Config.Countup.Notifications.ON_HIT_30x",
+                            "Config.Countup.Notifications.ON_HIT_60x",
+                            "Config.Countup.Notifications.ON_HIT_90x",
+                            "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START"
+                        ],
+                        "skip": [
+                            "Config.BigWin.Notifications.ON_BIG_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_SUPER_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_MASSIVE_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_EPIC_WIN_INTERRUPT"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true,
+                            "${Game.General.Data.IS_RETRIGGER_PLAYING}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true,
+                            "${Game.General.Data.IS_RETRIGGER_PLAYING}": false,
+                            "${Game.General.Data.IS_BIG_WIN_ACTIVE}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Countup.Notifications.ON_HIT_15x",
+                            "Config.Countup.Notifications.ON_HIT_30x",
+                            "Config.Countup.Notifications.ON_HIT_60x",
+                            "Config.Countup.Notifications.ON_HIT_90x"
+                        ],
+                        "skip": [
+                            "Config.BigWin.Notifications.ON_BIG_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_SUPER_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_MASSIVE_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_EPIC_WIN_INTERRUPT"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Console.SpinData.IN_MOTION}": false,
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": false,
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": false,
+                            "${Game.General.Data.IS_RETRIGGER_PLAYING}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Console.SpinData.IN_MOTION}": false,
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": false,
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": false,
+                            "${Game.General.Data.IS_RETRIGGER_PLAYING}": false,
+                            "${Game.General.Data.IS_BIG_WIN_ACTIVE}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_FREE_SPINS_RETRIGGER}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.BigWin.Operations.DO_FADE_OUT}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1
+                            }
+                        },
+                        {
+                            "ease": "linear",
+                            "duration": 0.15,
+                            "options": {
+                                "delay": 0.4
+                            },
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.BigWin.Operations.DO_FADE_OUT}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1
+                            }
+                        },
+                        {
+                            "ease": "linear",
+                            "duration": 0.15,
+                            "options": {
+                                "delay": 0.4
+                            },
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "delay": 0,
+                            "duration": 0.2,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                            "${Zen.Slots.BetMessages.BET_UPDATED}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.WinPresentationData.COUNT_UP_ACTIVE}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Countup.Notifications.ON_HIT_15x",
+                            "Config.Countup.Notifications.ON_HIT_30x",
+                            "Config.Countup.Notifications.ON_HIT_60x",
+                            "Config.Countup.Notifications.ON_HIT_90x"
+                        ],
+                        "skip": [
+                            "Config.BigWin.Notifications.ON_BIG_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_SUPER_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_MASSIVE_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_EPIC_WIN_INTERRUPT"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true,
+                            "${Game.General.Data.IS_RETRIGGER_PLAYING}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true,
+                            "${Game.General.Data.IS_RETRIGGER_PLAYING}": false,
+                            "${Game.General.Data.IS_BIG_WIN_ACTIVE}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Countup.Notifications.ON_HIT_15x",
+                            "Config.Countup.Notifications.ON_HIT_30x",
+                            "Config.Countup.Notifications.ON_HIT_60x",
+                            "Config.Countup.Notifications.ON_HIT_90x",
+                            "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START"
+                        ],
+                        "skip": [
+                            "Config.BigWin.Notifications.ON_BIG_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_SUPER_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_MASSIVE_WIN_INTERRUPT",
+                            "Config.BigWin.Notifications.ON_EPIC_WIN_INTERRUPT"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": true,
+                            "${Game.General.Data.IS_RETRIGGER_PLAYING}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": true,
+                            "${Game.General.Data.IS_RETRIGGER_PLAYING}": false,
+                            "${Game.General.Data.IS_BIG_WIN_ACTIVE}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                            "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                            "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                            "${Zen.Slots.BetMessages.BET_UPDATED}",
+                            "GAME_START_ROUND",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+                            "${Game.WinPresentation.Notifications.ON_PRESENTATION_COMPLETED}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": false,
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                            "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                            "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                            "${Zen.Slots.BetMessages.BET_UPDATED}",
+                            "GAME_START_ROUND",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                            "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                            "${Zen.Slots.FinancialMessage.BET_CHANGED}",
+                            "${Zen.Slots.BetMessages.BET_UPDATED}",
+                            "GAME_START_ROUND",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+                            "${Game.Transition.Operations.DO_FREE_SPINS_RETRIGGER}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": true
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "GAME_START_ROUND"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.WinPresentationData.COUNT_UP_ACTIVE}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "bigWinScrimClickOverlayInteractiveWhenTurbo",
+        "type": "changePropertiesOnMessage",
+        "description": "Makes the big win scrim click overlay interactive only when big win is showing AND (turbo or forced turbo). Normal/quick unchanged.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START",
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE",
+                        "Config.Countup.Notifications.ON_HIT_15x",
+                        "Config.Countup.Notifications.ON_HIT_30x",
+                        "Config.Countup.Notifications.ON_HIT_60x",
+                        "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true,
+                            "${Game.General.Data.IS_RETRIGGER_PLAYING}": false
+                        }
+                    },
+                    "properties": {
+                        "interactive": true,
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START",
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE",
+                        "Config.Countup.Notifications.ON_HIT_15x",
+                        "Config.Countup.Notifications.ON_HIT_30x",
+                        "Config.Countup.Notifications.ON_HIT_60x",
+                        "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": true,
+                            "${Game.General.Data.IS_RETRIGGER_PLAYING}": false
+                        }
+                    },
+                    "properties": {
+                        "interactive": true,
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.BigWin.Operations.DO_FADE_OUT",
+                        "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY",
+                        "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                        "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                        "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                        "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                        "GAME_START_ROUND",
+                        "${Game.Transition.Operations.DO_FREE_SPINS_RETRIGGER}"
+                    ],
+                    "properties": {
+                        "interactive": false,
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "bigWinBannerClickOverlayVisibleWhenTurbo",
+        "type": "changePropertiesOnMessage",
+        "description": "Shows banner click overlay only when big win is showing AND (turbo or forced turbo). Normal/quick unchanged.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START",
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE",
+                        "Config.Countup.Notifications.ON_HIT_15x",
+                        "Config.Countup.Notifications.ON_HIT_30x",
+                        "Config.Countup.Notifications.ON_HIT_60x",
+                        "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": true,
+                            "${Game.General.Data.IS_RETRIGGER_PLAYING}": false
+                        }
+                    },
+                    "properties": {
+                        "interactive": true,
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START",
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE",
+                        "Config.Countup.Notifications.ON_HIT_15x",
+                        "Config.Countup.Notifications.ON_HIT_30x",
+                        "Config.Countup.Notifications.ON_HIT_60x",
+                        "${Game.Transition.Notifications.ON_FREE_SPINS_RETRIGGER_COMPLETE}"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": true,
+                            "${Game.General.Data.IS_RETRIGGER_PLAYING}": false
+                        }
+                    },
+                    "properties": {
+                        "interactive": true,
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.BigWin.Operations.DO_FADE_OUT",
+                        "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY",
+                        "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                        "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                        "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                        "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                        "GAME_START_ROUND",
+                        "${Game.Transition.Operations.DO_FREE_SPINS_RETRIGGER}"
+                    ],
+                    "properties": {
+                        "interactive": false,
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "completeBigWinMessageConverter",
+        "type": "messageConverter",
+        "description": "Listens for messages that should complete big win, fading out the entire big win container",
+        "definition": {
+            "inputCodes": [
+                "GAME_START_ROUND"
+            ],
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "${Game.BigWin.Operations.DO_FADE_OUT}",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE",
+                        "${Game.BigWin.Operations.DO_FADE_OUT}"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "completeBigWinImmediatelyMessageConverter",
+        "type": "messageConverter",
+        "definition": {
+            "inputCodes": [
+                "GAME_START_ROUND",
+                "${Game.General.Notifications.ON_GAME_AREA_CLICKED}",
+                "Config.Jackpot.Notifications.ON_JACKPOT_TRIGGER",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                "${Game.Transition.Operations.DO_FREE_SPINS_RETRIGGER}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+            ],
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START",
+                        "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY",
+                        "${Game.BigWin.Operations.DO_FADE_OUT}"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "reparentWinSummaryToUpperOnInterrupt",
+        "type": "changeParentingOnMessage",
+        "description": "Force the win summary container to the upper sliding layer on interrupts and summary messages so it stays above particles.",
+        "definition": {
+            "entries": [
+                {
+                    "triggerMessages": [
+                        "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                        "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_USER_INTERRUPT}",
+                        "${Zen.Slots.WinPresentationMessage.COUNT_UP_START}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}"
+                    ],
+                    "parent": "slidingContainerUpper",
+                    "index": 17
+                }
+            ]
+        }
+    },
+    {
+        "name": "forceReparentWinParticleToUpperOnInterrupt",
+        "type": "changeParentingOnMessage",
+        "description": "Force the win particle container to the upper sliding layer on the same triggers so particles and win value stay together.",
+        "definition": {
+            "entries": [
+                {
+                    "triggerMessages": [
+                        "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}",
+                        "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_USER_INTERRUPT}",
+                        "${Zen.Slots.WinPresentationMessage.COUNT_UP_START}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_SHOW_FREE_SPINS_SUMMARY_MODAL}"
+                    ],
+                    "parent": "slidingContainerUpper",
+                    "index": 2000
+                }
+            ]
+        }
+    },
+    {
+        "name": "postBigWinScrimClicked",
+        "type": "messagePost",
+        "definition": {
+            "postType": "postPriority",
+            "code": "Config.BigWin.Notifications.SCRIM_CLICKED"
+        }
+    },
+    {
+        "name": "bigWinScrimVisAreaClicked",
+        "type": "inputEvent",
+        "definition": {
+            "eventTypes": [
+                "click"
+            ],
+            "triggeredBehaviors": [
+                "postBigWinScrimClicked"
+            ]
+        }
+    },
+    {
+        "name": "bigWinTurboScrimClickedFadeOut",
+        "type": "messageProxy",
+        "description": "When user clicks on big win scrim during turbo: fade out big win container and hide win value container.",
+        "definition": {
+            "inputs": [
+                "Config.BigWin.Notifications.SCRIM_CLICKED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.DO_TURBO_SPIN}": true
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY",
+                    "postType": "postPriority"
+                },
+                {
+                    "code": "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_USER_INTERRUPT}",
+                    "postType": "postPriority"
+                }
+            ]
+        }
+    },
+    {
+        "name": "bigWinForcedTurboScrimClickedFadeOut",
+        "type": "messageProxy",
+        "description": "When user clicks on big win scrim during forced turbo (hold Space): fade out big win container and hide win value container.",
+        "definition": {
+            "inputs": [
+                "Config.BigWin.Notifications.SCRIM_CLICKED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Game.General.Data.FORCED_TURBO_ACTIVE}": true
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.BigWin.Operations.DO_FADE_OUT_IMMEDIATELY",
+                    "postType": "postPriority"
+                },
+                {
+                    "code": "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_USER_INTERRUPT}",
+                    "postType": "postPriority"
+                }
+            ]
+        }
+    },
+    {
+        "name": "hideWinValueDuringMultiplierPopup",
+        "type": "changePropertiesOnMessage",
+        "description": "Hide win value and scrim when multiplier popup is shown to prevent them from appearing on top of multiplier.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}",
+                        "${Game.Transition.Notifications.ON_MULTIPLIER_COMPLETE}"
+                    ],
+                    "properties": {
+                        "winSummaryValueContainer": {
+                            "isVisible": false,
+                            "alpha": 0
+                        },
+                        "winSummaryTotalWinValueScrim": {
+                            "isVisible": false,
+                            "alpha": 0
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "manageBigWinState",
+        "type": "setDataOnMessage",
+        "definition": {
+            "dataOnMessages": [
+                {
+                    "message": "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_START",
+                    "dataKey": "${Game.General.Data.IS_BIG_WIN_ACTIVE}",
+                    "value": true
+                },
+                {
+                    "message": "Config.BigWin.Notifications.ON_GENERIC_BIG_WIN_COUNTING_COMPLETE",
+                    "dataKey": "${Game.General.Data.IS_BIG_WIN_ACTIVE}",
+                    "value": false
+                },
+                {
+                    "message": "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                    "dataKey": "${Game.General.Data.IS_BIG_WIN_ACTIVE}",
+                    "value": false
+                },
+                {
+                    "message": "GAME_START_ROUND",
+                    "dataKey": "${Game.General.Data.IS_BIG_WIN_ACTIVE}",
+                    "value": false
+                }
+            ]
+        }
+    }
+]

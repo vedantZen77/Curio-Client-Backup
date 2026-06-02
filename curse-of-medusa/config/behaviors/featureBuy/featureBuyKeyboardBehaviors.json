@@ -1,0 +1,14 @@
+[
+    {
+        "name": "featureBuyKeyboardBehavior",
+        "type": "featureBuyKeyboardBehavior",
+        "definition": {}
+    },
+    {
+        "name": "featureBuyMenuStateInitializer",
+        "type": "featureBuyMenuStateInitializer",
+        "definition": {}
+    }
+]
+
+

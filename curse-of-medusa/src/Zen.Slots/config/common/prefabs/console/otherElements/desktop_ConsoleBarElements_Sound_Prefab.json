@@ -1,0 +1,52 @@
+[
+    {
+        "name": "Console_Sounds_Button",
+        "prefab": "Console_Button",
+        "description": "The toggle sounds button for the console",
+        "definition": {
+            "type": "uiToggleButton",
+            "size": {
+                "width": 36,
+                "height": 54
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "isVisible": true
+                    },
+                    "landscape": {
+                        "isVisible": true
+                    }
+                },
+                "desktop": {
+                    "isVisible": true
+                }
+            },
+            "postMessages": [
+                "ALL_SOUNDS_CLICKED"
+            ],
+            "postMessagesToggle": [
+                "ALL_SOUNDS_ENABLED"
+            ],
+            "postMessagesUntoggle": [
+                "ALL_SOUNDS_DISABLED"
+            ],
+            "hitSourceDisplayComponent": "spriteConsoleButtonMute_enabled",
+            "displayComponents": {
+                "enabled": "spriteConsoleButtonMute_enabled",
+                "over": "spriteConsoleButtonMute_over",
+                "down": "spriteConsoleButtonMute_down",
+                "enabledToggle": "spriteConsoleButtonMute_enabledToggle",
+                "overToggle": "spriteConsoleButtonMute_overToggle",
+                "downToggle": "spriteConsoleButtonMute_downToggle"
+            },
+            "behaviors": [
+                "consoleToggleButtonTransitionBehavior",
+                "settingsToggleButton_EnableAllSounds",
+                "ConsoleRuleset_SoundControls",
+                "Console_Transition_Enable",
+                "Console_Transition_Disable"
+            ]
+        }
+    }
+]

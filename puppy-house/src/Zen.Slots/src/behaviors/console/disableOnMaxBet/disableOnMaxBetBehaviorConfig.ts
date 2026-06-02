@@ -1,0 +1,19 @@
+module Zen.Console {
+
+    /**
+     * Represents the configuration for an instance of the DisableOnMaxBetBehavior class.
+     */
+    export class DisableOnMaxBetBehaviorConfig extends TriggerOnMessageBehaviorConfig {
+
+        /**
+         * Populates this behavior's values with those provided in the JSON configuration.
+         * @param jsonConfiguration The JSON configuration.
+         */
+        public populateFromJson( jsonConfiguration: any ): void {
+            super.populateFromJson( jsonConfiguration );
+        }
+    }
+
+    // Register this factory.
+    Zen.BehaviorManager.registerFactory( new Zen.BehaviorFactory( DisableOnMaxBetBehaviorConfig, DisableOnMaxBetBehavior, "disableOnMaxBet" ) );
+}

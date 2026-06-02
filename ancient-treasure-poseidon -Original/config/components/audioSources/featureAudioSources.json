@@ -1,0 +1,58 @@
+[
+    {
+        "name": "pickBonusAudioSource",
+        "type": "audioSource",
+        "definition": {
+            "messageActions": {
+                "Config.Jackpot.Operations.DO_PLAY_JACKPOT_TRIGGER_SOUND": [
+                    "playBonusPotClose",
+                    "potShakeLoop:playLoop"
+                ],
+                "${Game.Jackpot.Notifications.ON_JACKPOT_OPEN}": [
+                    "potBlowOut:play",
+                    "potShakeLoop:stop"
+                ],
+                "Config.PickBonus.Notifications.ON_PICK_RESOLVE": [
+                    "bonusButton:play",
+                    "playPickCometTrailLandImmediate"
+                ],
+                "Config.PickBonus.Operation.DO_PLAY_PICK_COMET_TRAIL": "pickCometTrailTravel:play",
+                "Config.PickBonus.Operation.DO_PLAY_PICK_COMET_TRAIL_LAND": "pickCometTrailLand:play",
+                "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY}": "bonusWin:play",
+                "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_REFRESH}": "bonusWin:play",
+                "Config.Audio.Operations.DO_PLAY_LAVA_SPLASH_SOUND_1": "bonusCoinsRise:play",
+                "Config.Audio.Operations.DO_PLAY_LAVA_SPLASH_SOUND_2": "bonusCoinsRise:play",
+                "Config.Audio.Operations.DO_PLAY_LAVA_SPLASH_SOUND_3": "bonusCoinsRise:play",
+                "Config.Audio.Operations.DO_PLAY_LAVA_SPLASH_SOUND_4": "bonusCoinsRise:play",
+                "Config.Audio.Operations.DO_PLAY_TRIDENT_SLAM_SOUND": "playCascadeAnticipationImpactLow"
+            },
+            "behaviors": [
+                "pickItemRiseConverterColumn1",
+                "pickItemRiseConverterColumn2",
+                "pickItemRiseConverterColumn3",
+                "pickItemRiseConverterColumn4",
+                "pickSummaryTridentSlamConverter"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsAudioSource",
+        "type": "audioSource",
+        "definition": {
+            "messageActions": {
+                "${Game.Transition.Notifications.ON_PRESENT_TRIGGER_SYMBOLS}": [
+                    "freeSpinsMultiplierHit:play",
+                    "scatterLand6:play"
+                ],
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}": "freeSpinsTransitionIn:play",
+                "Config.Transition.Operations.DO_CONSTRUCT_REEL_FRAME": "playFreeSpinsPillarsBuildUp",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}": "freeSpinsTransitionOut:play",
+                "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT": "freeSpinsStartSpinOut:play",
+                "Config.Generic.Operations.PLAY_MULTIPLIER_HIT_EFFECTS_TIER_1": "playFreeSpinsMultiplierHitLow",
+                "Config.Generic.Operations.PLAY_MULTIPLIER_HIT_EFFECTS_TIER_2": "playFreeSpinsMultiplierHitMid",
+                "Config.Generic.Operations.PLAY_MULTIPLIER_HIT_EFFECTS_TIER_3": "playFreeSpinsMultiplierHitHigh",
+                "Config.Transition.Operations.PLAY_RETRIGGER_HIT_EFFECTS": "retriggerHit:play"
+            }
+        }
+    }
+]

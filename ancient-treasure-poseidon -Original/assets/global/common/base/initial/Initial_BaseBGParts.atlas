@@ -1,0 +1,27 @@
+Initial_BaseBGParts-0.png
+size: 555, 227
+format: png8
+filter: Linear, Linear
+repeat: none
+LavaFull
+  rotate: false
+  xy: 2, 2
+  size: 537, 223
+  orig: 537, 223
+  offset: 0, 0
+  index: -1
+TravelGlow_00
+  rotate: false
+  xy: 541, 2
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+ReelGlow
+  rotate: false
+  xy: 541, 15
+  size: 2, 12
+  orig: 2, 12
+  offset: 0, 0
+  index: -1
+

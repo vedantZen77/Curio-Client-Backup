@@ -1,0 +1,11 @@
+[
+    {
+        "name": "featureBuyAudioSource",
+        "type": "audioSource",
+        "description": "Audio source which listens for feature buy button messages to play their sounds.",
+        "definition": {
+            "messageActions": {
+            }
+        }
+    }
+]

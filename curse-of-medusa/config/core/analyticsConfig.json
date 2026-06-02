@@ -1,0 +1,177 @@
+[
+    {
+        "name": "Analytics:GameReady",
+        "comment": "Everything that was in Game_Init before is being folded in here too. gameName *must* be as it appears in g_versionMap (lowercase).",
+        "eventID": "Game_Ready",
+        "callMessage": "${Zen.ClientServiceMessage.GAME_READY}",
+        "gameName": "zen.games.poseidon",
+        "shouldGetVData": true,
+        "standardLookUp": {
+            "UserType": "Client.UserType",
+            "IsFeatureBuyAllowed": "${Game.General.Data.IS_FEATURE_BUY_ALLOWED}"
+        },
+        "customLookUp": {
+            "GameVersion": "GameReady:GameVersion",
+            "ScreenSize": "GameReady:ScreenSize",
+            "DeviceBrowser": "GameReady:DeviceBrowser",
+            "DeviceType": "GameReady:DeviceType",
+            "DeviceOS": "GameReady:DeviceOS"
+        }
+    },
+    {
+        "name": "Analytics:AutoplaySelected",
+        "eventID": "Autoplay_Selected",
+        "callMessage": "${Zen.Slots.AutoPlayMessage.START}",
+        "clientFieldList": [
+            "MODULE_ID",
+            "CLIENT_ID",
+            "CASINO_ID",
+            "USER_HASH"
+        ],
+        "customLookUp": {
+            "spins": "AutoplaySelected:Spins"
+        }
+    },
+    {
+        "name": "Analytics:SpinRequest",
+        "eventID": "Spin_Request",
+        "callMessage": "${Zen.Slots.ReelMessage.SPIN_START}",
+        "clientFieldList": [
+            "MODULE_ID",
+            "CLIENT_ID",
+            "CASINO_ID",
+            "USER_HASH"
+        ],
+        "parcelFields": {
+            "SpinMethod": "spinMethod"
+        },
+        "standardLookUp": {
+            "GameSoundsOn": "${Zen.Slots.AnalyticsData.SOUND_GAME}",
+            "BGSoundsOn": "${Zen.Slots.AnalyticsData.SOUND_BACKGROUND}",
+            "QuickSpinOn": "System.QuickSpin",
+            "isAutoPlay": "AutoPlay.IsActive",
+            "isMaxBet": "Bet.IsMaxBet",
+            "FeatureBuyChoice": "Game.General.AnalyticsData.ANALYTICS_FEATURE_BUY_OPTION",
+            "FeatureBuyBetInteraction": "Game.General.AnalyticsData.ANALYTICS_FEATURE_BUY_BET_INTERACTED",
+            "FeatureBuyBetChange": "Game.General.AnalyticsData.ANALYTICS_FEATURE_BUY_BET_CHANGED",
+        },
+        "mobileCustom": {
+            "SpinButtonPosition": "SpinRequest:SpinButtonPosition"
+        },
+        "customLookUp": {
+            "GameMode": "SpinRequest:GameMode",
+            "MuteAllSounds": "SpinRequest:MuteAllSounds",
+            "Orientation": "SpinRequest:Orientation",
+            "isFreeGames": "SpinRequest:IsFreeGames",
+            "BetLastChangedFrom": "SpinRequest:BetLastSetFrom",
+            "QuickSpinLastSetFrom": "SpinRequest:QuickspinLastSetFrom",
+            "SpinOrigin": "SpinRequest:SpinOrigin"
+        },
+        "betLastSetFrom": {
+            "Analytics:BetLastFromMax": "maxBet",
+            "Analytics:BetLastFromBottom": "bottomBar",
+            "Analytics:BetLastFromMenu": "menu",
+            "Analytics:BetLastFromMenuMax": "menuMax"
+        },
+        "spinOrigin": {
+            "Analytics:SpinOriginButton": "spinButton",
+            "Analytics:SpinOriginReels": "visReels",
+            "Analytics:SpinOriginSpace": "spaceBar",
+            "Analytics:SpinOriginAutoplay": "autoplay"
+        },
+        "betLastSetFromReset": false,
+        "quickSpinLastSetFrom": {
+            "Analytics:QuickspinLastFromBottom": "consoleBar",
+            "Analytics:QuickspinLastFromMenu": "optionsMenu"
+        },
+        "quickSpinLastSetFromReset": false,
+        "gameModeMap": {
+            "${Game.GameStates.STARTUP}": "unknown",
+            "${Game.GameStates.BASE_GAME}": "basegame",
+            "${Game.GameStates.FREE_SPINS_STARTED}": "freespins",
+            "${Game.GameStates.FREE_SPINS}": "freespins",
+            "${Game.GameStates.FREE_SPINS_COMPLETE}": "basegame",
+            "${Game.GameStates.BONUS_STARTED_BASE_GAME}": "bonus",
+            "${Game.GameStates.BONUS_STARTED_FREE_SPINS}": "bonus",
+            "${Game.GameStates.BONUS_ACTIVE}": "bonus",
+            "${Game.GameStates.BONUS_ACTIVE_FREE_SPINS}": "bonus",
+            "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}": "basegame",
+            "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS}": "freespins",
+            "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME}": "freespins"
+        },
+        "portraitSpinButtonMap": [
+            1,
+            2,
+            3
+        ],
+        "landscapeSpinButtonMap": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            1,
+            2,
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "name": "Analytics:WinData",
+        "eventID": "WinData",
+        "callMessage": "${Zen.AnalyticsMessages.ANALYTICS_WIN_DATA}",
+        "clientFieldList": [
+            "MODULE_ID",
+            "CLIENT_ID",
+            "CASINO_ID",
+            "USER_HASH"
+        ],
+        "parcelFields": {
+            "SpinType": "spinType",
+            "WinMultiplier": "winMultiplier",
+            "Interrupt": "interrupted"
+        }
+    },
+    {
+        "name": "Analytics:Paytable",
+        "eventID": "Paytable_Opened",
+        "callMessage": "${Zen.Paytable.SimplifiedPaytableManager.PAYTABLE_OPEN}",
+        "clientFieldList": [
+            "MODULE_ID",
+            "CLIENT_ID",
+            "CASINO_ID",
+            "USER_HASH"
+        ]
+    },
+    {
+        "name": "Analytics:PickBonus",
+        "eventID": "PickBonus_Complete",
+        "callMessage": "${Zen.PickBonus.PickBonusMessage.BONUS_COMPLETE_ANALYTICS}",
+        "clientFieldList": [
+            "MODULE_ID",
+            "CLIENT_ID",
+            "CASINO_ID",
+            "USER_HASH"
+        ],
+        "parcelFields": {
+            "NumberOfManualPicks": "numberOfManualPicks",
+            "NumberOfAutoPicks": "numberOfAutoPicks",
+            "ContainedRefresh": "containedRefresh"
+        }
+    },
+    {
+        "name": "Analytics:FeatureTrigger",
+        "eventID": "Feature_Trigger",
+        "callMessage": "Config.Analytics.Notifications.ON_FEATURE_TRIGGER",
+        "parcelFields": {
+            "TriggerType": "triggerType"
+        },
+        "clientFieldList": [
+            "MODULE_ID",
+            "CLIENT_ID",
+            "CASINO_ID",
+            "USER_HASH"
+        ]
+    }
+]

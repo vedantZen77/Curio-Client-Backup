@@ -1,0 +1,331 @@
+[
+    {
+        "name": "anticipationReel3",
+        "type": "spineAnimation",
+        "description": "anticipation that appears over the reels",
+        "definition": {
+            "assetName": "Anticipation.json",
+            "animationId": "Anticipation_Front",
+            "loop": false,
+            "autoPlay": false,
+            "isVisible": false,
+            "setVisibleOnPlay": true,
+            "animationSequences": [
+                {
+                    "name": "introSequence",
+                    "playMessages": [
+                        "${Game.Anticipation.Notifications.ON_EXPLICIT_REEL_STARTED}:3"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Anticipation_Front",
+                            "loop": true
+                        }
+                    ]
+                },
+                {
+                    "name": "outroSequence",
+                    "playMessages": [
+                        "Game.Anticipation.Notifications.ON_EXPLICIT_REEL_COMPLETED:3"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "tween",
+                            "trackIndex": 0,
+                            "duration": 0.167,
+                            "tweenTo": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                }
+            ],
+            "transform": {
+                "position": {
+                    "x": 45
+                }
+            }
+        }
+    },
+    // {
+    //     "name": "anticipationReel3Back",
+    //     "type": "spineAnimation",
+    //     "description": "anticipation that appears over the reels",
+    //     "definition": {
+    //         "assetName": "Anticipation.json",
+    //         "animationId": "Anticipation_Back",
+    //         "loop": false,
+    //         "autoPlay": false,
+    //         "isVisible": false,
+    //         "setVisibleOnPlay": true,
+    //         "animationSequences": [
+    //             {
+    //                 "name": "introSequence",
+    //                 "playMessages": [
+    //                     "${Game.Anticipation.Notifications.ON_EXPLICIT_REEL_STARTED}:3"
+    //                 ],
+    //                 "sequenceEntries": [
+    //                     {
+    //                         "type": "animation",
+    //                         "trackIndex": 1,
+    //                         "animationName": "Anticipation_Back",
+    //                         "loop": true
+    //                     }
+    //                 ]
+    //             },
+    //             {
+    //                 "name": "outroSequence",
+    //                 "playMessages": [
+    //                     "Game.Anticipation.Notifications.ON_EXPLICIT_REEL_COMPLETED:3"
+    //                 ],
+    //                 "sequenceEntries": [
+    //                     {
+    //                         "type": "tween",
+    //                         "trackIndex": 0,
+    //                         "duration": 0.167,
+    //                         "tweenTo": {
+    //                             "alpha": 0
+    //                         }
+    //                     }
+    //                 ]
+    //             }
+    //         ],
+    //         "transform": {
+    //             "position": {
+    //                 "x": 45
+    //             }
+    //         }
+    //     }
+    // },
+    {
+        "name": "anticipationReel4",
+        "type": "spineAnimation",
+        "description": "anticipation that appears over the reels",
+        "definition": {
+            "assetName": "Anticipation.json",
+            "animationId": "Anticipation_Front",
+            "loop": false,
+            "autoPlay": false,
+            "isVisible": false,
+            "setVisibleOnPlay": true,
+            "animationSequences": [
+                {
+                    "name": "introSequence",
+                    "playMessages": [
+                        "${Game.Anticipation.Notifications.ON_EXPLICIT_REEL_STARTED}:4"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Anticipation_Front",
+                            "loop": true
+                        }
+                    ]
+                },
+                {
+                    "name": "outroSequence",
+                    "playMessages": [
+                        "Game.Anticipation.Notifications.ON_EXPLICIT_REEL_COMPLETED:4"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "tween",
+                            "trackIndex": 0,
+                            "duration": 0.167,
+                            "tweenTo": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                }
+            ],
+            "transform": {
+                "position": {
+                    "x": 172
+                }
+            }
+        }
+    },
+    // {
+    //     "name": "anticipationReel4Back",
+    //     "type": "spineAnimation",
+    //     "description": "anticipation that appears over the reels",
+    //     "definition": {
+    //         "assetName": "Anticipation.json",
+    //         "animationId": "Anticipation_Back",
+    //         "loop": false,
+    //         "autoPlay": false,
+    //         "isVisible": false,
+    //         "setVisibleOnPlay": true,
+    //         "animationSequences": [
+    //             {
+    //                 "name": "introSequence",
+    //                 "playMessages": [
+    //                     "${Game.Anticipation.Notifications.ON_EXPLICIT_REEL_STARTED}:4"
+    //                 ],
+    //                 "sequenceEntries": [
+    //                     {
+    //                         "type": "animation",
+    //                         "trackIndex": 1,
+    //                         "animationName": "Anticipation_Back",
+    //                         "loop": true
+    //                     }
+    //                 ]
+    //             },
+    //             {
+    //                 "name": "outroSequence",
+    //                 "playMessages": [
+    //                     "Game.Anticipation.Notifications.ON_EXPLICIT_REEL_COMPLETED:4"
+    //                 ],
+    //                 "sequenceEntries": [
+    //                     {
+    //                         "type": "tween",
+    //                         "trackIndex": 0,
+    //                         "duration": 0.167,
+    //                         "tweenTo": {
+    //                             "alpha": 0
+    //                         }
+    //                     }
+    //                 ]
+    //             }
+    //         ],
+    //         "transform": {
+    //             "position": {
+    //                 "x": 172
+    //             }
+    //         }
+    //     }
+    // },
+    {
+        "name": "anticipationReel5",
+        "type": "spineAnimation",
+        "description": "anticipation that appears over the reels",
+        "definition": {
+            "assetName": "Anticipation.json",
+            "animationId": "Anticipation_Front",
+            "loop": false,
+            "autoPlay": false,
+            "isVisible": false,
+            "setVisibleOnPlay": true,
+            "animationSequences": [
+                {
+                    "name": "introSequence",
+                    "playMessages": [
+                        "${Game.Anticipation.Notifications.ON_EXPLICIT_REEL_STARTED}:5"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Anticipation_Front",
+                            "loop": true
+                        }
+                    ]
+                },
+                {
+                    "name": "outroSequence",
+                    "playMessages": [
+                        "Game.Anticipation.Notifications.ON_EXPLICIT_REEL_COMPLETED:5"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "tween",
+                            "trackIndex": 0,
+                            "duration": 0.167,
+                            "tweenTo": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                }
+            ],
+            "transform": {
+                "position": {
+                    "x": 299
+                }
+            }
+        }
+    },
+    // {
+    //     "name": "anticipationReel5Back",
+    //     "type": "spineAnimation",
+    //     "description": "anticipation that appears over the reels",
+    //     "definition": {
+    //         "assetName": "Anticipation.json",
+    //         "animationId": "Anticipation_Back",
+    //         "loop": false,
+    //         "autoPlay": false,
+    //         "isVisible": false,
+    //         "setVisibleOnPlay": true,
+    //         "animationSequences": [
+    //             {
+    //                 "name": "introSequence",
+    //                 "playMessages": [
+    //                     "${Game.Anticipation.Notifications.ON_EXPLICIT_REEL_STARTED}:5"
+    //                 ],
+    //                 "sequenceEntries": [
+    //                     {
+    //                         "type": "animation",
+    //                         "trackIndex": 1,
+    //                         "animationName": "Anticipation_Back",
+    //                         "loop": true
+    //                     }
+    //                 ]
+    //             },
+    //             {
+    //                 "name": "outroSequence",
+    //                 "playMessages": [
+    //                     "Game.Anticipation.Notifications.ON_EXPLICIT_REEL_COMPLETED:5"
+    //                 ],
+    //                 "sequenceEntries": [
+    //                     {
+    //                         "type": "tween",
+    //                         "trackIndex": 0,
+    //                         "duration": 0.167,
+    //                         "tweenTo": {
+    //                             "alpha": 0
+    //                         }
+    //                     }
+    //                 ]
+    //             }
+    //         ],
+    //         "transform": {
+    //             "position": {
+    //                 "x": 299
+    //             }
+    //         }
+    //     }
+    // },
+    {
+        "name": "anticipationRaysComponent",
+        "type": "spineAnimation",
+        "description": "Anticipation light rays behind the reels",
+        "definition": {
+            "assetName": "Anticipation_Rays.json",
+            "animationId": "Anticipation",
+            "loop": true,
+            "autoPlay": false,
+            "isVisible": false,
+            "setVisibleOnPlay": true,
+            "animationSequences": [
+                {
+                    "name": "playSequence",
+                    "playMessages": [
+                        "Game.Anticipation.Operations.DO_CASCADE_ANTICIPATION"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Anticipation",
+                            "loop": true
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

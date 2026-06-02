@@ -1,0 +1,151 @@
+[
+    {
+        "name": "bigWinComponent",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Big_Win.json",
+            "animationId": "bigWinIntroSequence",
+            "loop": false,
+            "autoPlay": false,
+            "isVisible": false,
+            "setVisibleOnPlay": true,
+            "animationSequences": [
+                {
+                    "name": "bigWinIntroSequence",
+                    "playMessages": [
+                        "Config.Countup.Notifications.ON_HIT_15x"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Big_Win",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Big_Win_Loop",
+                            "loop": true
+                        }
+                    ]
+                },
+                {
+                    "name": "superWinIntroSequence",
+                    "playMessages": [
+                        "Config.Countup.Notifications.ON_HIT_30x"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Super_Win",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Super_Win_Loop",
+                            "loop": true
+                        }
+                    ]
+                },
+                {
+                    "name": "megaWinIntroSequence",
+                    "playMessages": [
+                        "Config.Countup.Notifications.ON_HIT_60x"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Magma_Win",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Magma_Win_Loop",
+                            "loop": true
+                        }
+                    ]
+                },
+                {
+                    "name": "bigWinInterruptSequence",
+                    "playMessages": [
+                        "Config.BigWin.Notifications.ON_BIG_WIN_INTERRUPT"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "clearSequence",
+                            "trackIndex": 0
+                        },
+                        {
+                            "type": "message_post",
+                            "trackIndex": 0,
+                            "messages": [
+                                "SPINE_EVENT:15X"
+                            ]
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Big_Win_Loop",
+                            "loop": true
+                        }
+                    ]
+                },
+                {
+                    "name": "superWinInterruptSequence",
+                    "playMessages": [
+                        "Config.BigWin.Notifications.ON_SUPER_WIN_INTERRUPT"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "clearSequence",
+                            "trackIndex": 0
+                        },
+                        {
+                            "type": "message_post",
+                            "trackIndex": 0,
+                            "messages": [
+                                "SPINE_EVENT:30X"
+                            ]
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Super_Win_Loop",
+                            "loop": true
+                        }
+                    ]
+                },
+                {
+                    "name": "magmaWinInterruptSequence",
+                    "playMessages": [
+                        "Config.BigWin.Notifications.ON_MAGMA_WIN_INTERRUPT"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "clearSequence",
+                            "trackIndex": 0
+                        },
+                        {
+                            "type": "message_post",
+                            "trackIndex": 0,
+                            "messages": [
+                                "SPINE_EVENT:60X"
+                            ]
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Magma_Win_Loop",
+                            "loop": true
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

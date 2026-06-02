@@ -1,0 +1,176 @@
+[
+    {
+        "name": "freeSpinsBackgroundSprite",
+        "type": "sprite",
+        "description": "Free Spins background",
+        "definition": {
+            "assetName": "FS_BG.jpg",
+            "transform": {
+                "position": {
+                    "x": -3,
+                    "y": 54.5
+                }
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    },
+    {
+        "name": "freeSpinsBackgroundPoseidonSprite",
+        "type": "sprite",
+        "description": "Free Spins background",
+        "definition": {
+            "assetName": "FreeSpins_Poseidon.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": 63,
+                    "y": 75
+                },
+                "scale": {
+                    "x": 0.6,
+                    "y": 0.6
+                }
+            }
+        }
+    },
+    {
+        "name": "retriggerGlowSprite",
+        "type": "sprite",
+        "description": "Retrigger Glow",
+        "definition": {
+            "assetName": "MultiGlowAsset.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 90
+                }
+            },
+            "behaviors": [
+                "retriggerGlowhandler"
+            ]
+        }
+    },
+    {
+        "name": "multiplierMeterGlowSprite",
+        "template": "retriggerGlowSprite",
+        "definition": {
+            "alpha": 0.2,
+            "blendMode": "add",
+            "transform": {
+                "position": {
+                    "x":7,
+                    "y": 15.5
+                },
+                "scale": {
+                    "x": -0.1,
+                    "y": 0.15
+                }
+            },
+            "behaviors": [
+                "multiplierMeterGlowHandler"
+            ]
+        }
+    },
+    {
+        "name": "retriggerMeterGlowSprite",
+        "type": "sprite",
+        "description": "Retrigger Glow",
+        "definition": {
+            "alpha": 0,
+            "blendMode": "add",
+            "assetName": "MultiGlowAsset.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": 576,
+                    "y": 113
+                },
+                "scale": {
+                    "x": "0.25",
+                    "y": "0.15"
+                }
+            },
+            "behaviors": [
+                "tweenFreeSpinsMeterValue",
+                "retriggerMeterGlowhandler"
+            ]
+        }
+    },
+    {
+        "name": "winScrimComponent",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Scrim.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    },
+    {
+        "name": "freeSpinsText",
+        "type": "sprite",
+        "definition": {
+            "assetName": "FS_MeterText.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": 412,
+                    "y": 111
+                },
+                "scale":{
+                    "x":0.38,
+                    "y":0.38
+                }
+            }
+        }
+    },
+    {
+        "name": "freeSpinsForegroundEnvironmentalComponent",
+        "type": "sprite",
+        "description": "Foreground element of soldiers.",
+        "definition": {
+            "assetName": "FS_FG.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "position": {
+                    "x": 640,
+                    "y": 360
+                },
+                "scale": {
+                    "x": 2,
+                    "y": 2
+                }
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "isVisible": true
+                    },
+                    "portrait": {
+                        "isVisible": false
+                    }
+                }
+            }
+        }
+    }
+]

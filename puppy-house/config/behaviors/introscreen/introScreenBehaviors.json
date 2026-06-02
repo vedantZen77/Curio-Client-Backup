@@ -1,0 +1,800 @@
+[
+    {
+        "name": "introCarouselCycler",
+        "type": "introCarouselCycler",
+        "description": "Cycles through the 3 intro screen images every 2 seconds",
+        "definition": {
+            "cycleInterval": 3.0
+        }
+    },
+    {
+        "name": "introCarouselInitImage1",
+        "type": "tweenOnMessage",
+        "description": "Ensure image1 is visible immediately when intro shows",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "initAlpha1",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "introCarouselInitImage2",
+        "type": "tweenOnMessage",
+        "description": "Ensure image2 is hidden on intro show",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "initAlpha2",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": true
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "introCarouselInitImage3",
+        "type": "tweenOnMessage",
+        "description": "Ensure image3 is hidden on intro show",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "initAlpha3",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": true
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "introScreenImage2CarouselAnimation",
+        "type": "tweenOnMessage",
+        "description": "Carousel animation for image 2: Hidden 0-3.0s, visible 3.0-5.5s, hidden 5.5-9.0s, loops",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.IntroScreen.Operations.DO_START_CAROUSEL",
+                            "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN",
+                            "Config.IntroScreen.Internal.RESTART_IMAGE2_CAROUSEL"
+                        ],
+                        "stop": [
+                            "Config.IntroScreen.Operations.DO_CLOSE_INTRO_SCREEN"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "hidden2Start",
+                            "autoRun": true,
+                            "ease": "linear",
+                            "duration": 3.0,
+                            "to": {
+                                "components[0].alpha": 0
+                            }
+                        },
+                        {
+                            "name": "fadeIn2",
+                            "autoRun": true,
+                            "ease": "linear",
+                            "duration": 0.5,
+                            "to": {
+                                "components[0].alpha": 1
+                            }
+                        },
+                        {
+                            "name": "visible2",
+                            "autoRun": true,
+                            "ease": "linear",
+                            "duration": 2.5,
+                            "to": {
+                                "components[0].alpha": 1
+                            }
+                        },
+                        {
+                            "name": "fadeOut2",
+                            "autoRun": true,
+                            "ease": "linear",
+                            "duration": 0.5,
+                            "to": {
+                                "components[0].alpha": 0
+                            }
+                        },
+                        {
+                            "name": "hidden2End",
+                            "autoRun": true,
+                            "ease": "linear",
+                            "duration": 3.0,
+                            "to": {
+                                "components[0].alpha": 0
+                            },
+                            "onComplete": [
+                                {
+                                    "code": "Config.IntroScreen.Internal.RESTART_IMAGE2_CAROUSEL",
+                                    "postType": "post"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "introScreenImage3CarouselAnimation",
+        "type": "tweenOnMessage",
+        "description": "Carousel animation for image 3: Hidden 0-6.0s, visible 6.0-8.5s, loops",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.IntroScreen.Operations.DO_START_CAROUSEL",
+                            "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN",
+                            "Config.IntroScreen.Internal.RESTART_IMAGE3_CAROUSEL"
+                        ],
+                        "stop": [
+                            "Config.IntroScreen.Operations.DO_CLOSE_INTRO_SCREEN"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "hidden3",
+                            "autoRun": true,
+                            "ease": "linear",
+                            "duration": 6.0,
+                            "to": {
+                                "components[0].alpha": 0
+                            }
+                        },
+                        {
+                            "name": "fadeIn3",
+                            "autoRun": true,
+                            "ease": "linear",
+                            "duration": 0.5,
+                            "to": {
+                                "components[0].alpha": 1
+                            }
+                        },
+                        {
+                            "name": "visible3",
+                            "autoRun": true,
+                            "ease": "linear",
+                            "duration": 2.5,
+                            "to": {
+                                "components[0].alpha": 1
+                            },
+                            "onComplete": [
+                                {
+                                    "code": "Config.IntroScreen.Internal.RESTART_IMAGE3_CAROUSEL",
+                                    "postType": "post"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "introScreenClickedInput",
+        "type": "inputEvent",
+        "description": "Handles click/tap input on intro screen",
+        "definition": {
+            "eventTypes": [
+                "click",
+                "tap"
+            ],
+            "triggeredBehaviors": [
+                "introScreenClickConditional"
+            ]
+        }
+    },
+    {
+        "name": "postIntroScreenClicked",
+        "type": "messagePost",
+        "description": "Posts message when intro screen is clicked",
+        "definition": {
+            "postType": "postPriority",
+            "code": "Config.IntroScreen.Operations.DO_CLOSE_INTRO_SCREEN"
+        }
+    },
+    {
+        "name": "introScreenClickConditional",
+        "type": "introScreenClickConditional",
+        "description": "Conditionally posts DO_CLOSE_INTRO_SCREEN only when SKIP_BUTTON_ENABLED is true"
+    },
+    {
+        "name": "introScreenShowTween",
+        "type": "tweenOnMessage",
+        "description": "Shows the intro screen instantly (no fade to avoid showing base game)",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.IntroScreen.Operations.DO_INITIATE_INTRO_SCREEN}",
+                            "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "showInstant",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            }
+                        },
+                        {
+                            "name": "showSkipButton",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "target": "introSkipButton",
+                            "completeImmediately": true
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "introScreenHideTween",
+        "type": "tweenOnMessage",
+        "description": "Hides the intro screen with fade out",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.IntroScreen.Operations.DO_CLOSE_INTRO_SCREEN"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeOut",
+                            "ease": "linear",
+                            "duration": 0.5,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            },
+                            "onComplete": [
+                                {
+                                    "code": "Config.IntroScreen.Notifications.ON_INTRO_SCREEN_CLOSED",
+                                    "postType": "postPriority"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "introSkipPreferenceHandler",
+        "type": "introSkipPreference",
+        "description": "Saves skip preference on Continue if checkbox is checked",
+        "definition": {
+            "continueMessageCode": "Config.IntroScreen.Operations.DO_CONTINUE",
+            "toggleControlName": "dontShowAgainCheckbox"
+        }
+    },
+    {
+        "name": "introScreenSequencer",
+        "type": "actionSequencer", 
+        "description": "Sequences the intro screen showing and game loading",
+        "definition": {
+            "actionQueues": {
+                "introSequence": {
+                    "triggerMessages": [
+                        "${Game.IntroScreen.Operations.DO_INITIATE_INTRO_SCREEN}"
+                    ],
+                    "actions": [
+                        {
+                            "type": "messagePost",
+                            "code": "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN",
+                            "postType": "postPriority"
+                        },
+                        {
+                            "type": "wait",
+                            "time": 0.5
+                        },
+                        {
+                            "type": "messagePost",
+                            "code": "Config.IntroScreen.Operations.DO_START_CAROUSEL",
+                            "postType": "postPriority"
+                        },
+                        {
+                            "type": "handleMessage",
+                            "listenCode": "Config.IntroScreen.Notifications.ON_INTRO_SCREEN_CLOSED"
+                        },
+                        {
+                            "type": "messagePost",
+                            "codes": [
+                                "${Game.WelcomeSequence.Operations.DO_INITIATE_WELCOME_SEQUENCE}",
+                                "Config.IntroScreen.Notifications.ON_INTRO_SCREEN_SEQUENCE_COMPLETED"
+                            ]
+                        },
+                        {
+                            "type": "skipAllQueues"
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    {
+        "name": "introScreenHideConsole",
+        "type": "messageProxy",
+        "description": "Hides console when intro screen is initiated",
+        "definition": {
+            "inputs": [
+                "${Game.IntroScreen.Operations.DO_INITIATE_INTRO_SCREEN}",
+                "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN"
+            ],
+            "outputs": [
+                {
+                    "code": "${Zen.Console.ConsoleMessage.HIDE_BASE_GAME_CONSOLE}",
+                    "postType": "postPriority"
+                }
+            ]
+        }
+    },
+    {
+        "name": "introScreenShowConsole",
+        "type": "messageProxy",
+        "description": "Shows console when intro screen closes",
+        "definition": {
+            "inputs": [
+                "Config.IntroScreen.Notifications.ON_INTRO_SCREEN_CLOSED"
+            ],
+            "outputs": [
+                "${Zen.Console.ConsoleMessage.SHOW_BASE_GAME_CONSOLE}"
+            ]
+        }
+    },
+    {
+        "name": "introScreenStateData",
+        "type": "setDataOnMessage",
+        "description": "Tracks whether the intro screen is currently visible",
+        "definition": {
+            "dataOnMessages": [
+                {
+                    "message": "${Game.IntroScreen.Operations.DO_INITIATE_INTRO_SCREEN}",
+                    "dataKey": "${Game.General.Data.INTRO_SCREEN_ACTIVE}",
+                    "value": true
+                },
+                {
+                    "message": "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN",
+                    "dataKey": "${Game.General.Data.INTRO_SCREEN_ACTIVE}",
+                    "value": true
+                },
+                {
+                    "message": "Config.IntroScreen.Operations.DO_CLOSE_INTRO_SCREEN",
+                    "dataKey": "${Game.General.Data.INTRO_SCREEN_ACTIVE}",
+                    "value": false
+                },
+                {
+                    "message": "Config.IntroScreen.Notifications.ON_INTRO_SCREEN_CLOSED",
+                    "dataKey": "${Game.General.Data.INTRO_SCREEN_ACTIVE}",
+                    "value": false
+                },
+                {
+                    "message": "Config.IntroScreen.Notifications.ON_INTRO_SCREEN_SEQUENCE_COMPLETED",
+                    "dataKey": "${Game.General.Data.INTRO_SCREEN_ACTIVE}",
+                    "value": false
+                }
+            ]
+        }
+    },
+    {
+        "name": "bindIntroSkipToSpaceKey",
+        "type": "bindKeyToUIControl",
+        "description": "Skip the intro screen with the space bar",
+        "definition": {
+            "keyCode": 32,
+            "conditions": {
+                "${Game.General.Data.INTRO_SCREEN_ACTIVE}": true,
+                "${Game.IntroScreen.Data.SKIP_BUTTON_ENABLED}": true
+            },
+            "bufferInput": true,
+            "activationMessages": [
+                "Config.IntroScreen.Operations.DO_CONTINUE",
+                "Config.IntroScreen.Operations.DO_CLOSE_INTRO_SCREEN"
+            ]
+        }
+    },
+    {
+        "name": "bindIntroSkipToEnterKey",
+        "type": "bindKeyToUIControl",
+        "description": "Skip the intro screen with the enter key",
+        "definition": {
+            "keyCode": 13,
+            "conditions": {
+                "${Game.General.Data.INTRO_SCREEN_ACTIVE}": true,
+                "${Game.IntroScreen.Data.SKIP_BUTTON_ENABLED}": true
+            },
+            "bufferInput": true,
+            "activationMessages": [
+                "Config.IntroScreen.Operations.DO_CONTINUE",
+                "Config.IntroScreen.Operations.DO_CLOSE_INTRO_SCREEN"
+            ]
+        }
+    },
+    {
+        "name": "introSkipButtonShowOnIntro",
+        "type": "tweenOnMessage",
+        "description": "Explicitly shows the intro skip button and all its children when intro screen shows",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "showButtonContainer",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "completeImmediately": true
+                        },
+                        {
+                            "name": "showConfirmBG",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0.7,
+                                "isVisible": true
+                            },
+                            "target": "confirmBG",
+                            "completeImmediately": true
+                        },
+                        {
+                            "name": "showLoadingIcon",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "target": "loadingIcon",
+                            "completeImmediately": true
+                        },
+                        {
+                            "name": "hideTriangle",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            },
+                            "target": "triangleIcon",
+                            "completeImmediately": true
+                        },
+                        {
+                            "name": "disableClickArea",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true,
+                                "interactive": false
+                            },
+                            "target": "introSkipClickArea",
+                            "completeImmediately": true
+                        },
+                        {
+                            "name": "disableButtonPanel",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "interactive": false
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "introSkipButtonLoadingState",
+        "type": "tweenOnMessage",
+        "description": "Manages the loading state of the intro skip button - disables interaction and waits 2 seconds then posts LOADING_COMPLETE",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "waitForLoading",
+                            "ease": "linear",
+                            "duration": 2.0,
+                            "to": {},
+                            "onComplete": [
+                                {
+                                    "code": "Config.IntroScreen.Internal.LOADING_COMPLETE",
+                                    "postType": "post"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "introSkipButtonDisableState",
+        "type": "setDataOnMessage",
+        "description": "Disables skip button interaction during loading",
+        "definition": {
+            "dataOnMessages": [
+                {
+                    "message": "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN",
+                    "dataKey": "${Game.IntroScreen.Data.SKIP_BUTTON_ENABLED}",
+                    "value": false
+                }
+            ]
+        }
+    },
+    {
+        "name": "introSkipButtonEnableState",
+        "type": "tweenOnMessage",
+        "description": "Enables the intro skip button after loading completes - shows triangle and enables interaction",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.IntroScreen.Internal.LOADING_COMPLETE"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "enableButton",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "target": "confirmBG",
+                            "completeImmediately": true
+                        },
+                        {
+                            "name": "hideLoadingIcon",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0,
+                                "isVisible": false
+                            },
+                            "target": "loadingIcon",
+                            "completeImmediately": true
+                        },
+                        {
+                            "name": "stopLoadingRotation",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "transform": {
+                                    "rotation": {
+                                        "z": 0
+                                    }
+                                }
+                            },
+                            "target": "loadingIcon",
+                            "completeImmediately": true
+                        },
+                        {
+                            "name": "showTriangle",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1,
+                                "isVisible": true
+                            },
+                            "target": "triangleIcon",
+                            "completeImmediately": true
+                        },
+                        {
+                            "name": "enableClickArea",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "interactive": true
+                            },
+                            "target": "introSkipClickArea",
+                            "completeImmediately": true
+                        },
+                        {
+                            "name": "enableButtonPanel",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "interactive": true
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "introSkipButtonEnableStateData",
+        "type": "setDataOnMessage",
+        "description": "Enables skip button interaction after loading completes",
+        "definition": {
+            "dataOnMessages": [
+                {
+                    "message": "Config.IntroScreen.Internal.LOADING_COMPLETE",
+                    "dataKey": "${Game.IntroScreen.Data.SKIP_BUTTON_ENABLED}",
+                    "value": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "introSkipLoadingIconRotate",
+        "type": "tweenOnMessage",
+        "description": "Rotates the loading icon continuously while loading",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN"
+                        ],
+                        "destroy": [
+                            "Config.IntroScreen.Internal.LOADING_COMPLETE",
+                            "Config.IntroScreen.Operations.DO_CLOSE_INTRO_SCREEN"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "rotateLoop",
+                            "autoRun": true,
+                            "ease": "linear",
+                            "duration": 1.0,
+                            "from": {
+                                "transform": {
+                                    "rotation": {
+                                        "z": 0
+                                    }
+                                }
+                            },
+                            "to": {
+                                "transform": {
+                                    "rotation": {
+                                        "z": 360
+                                    }
+                                }
+                            },
+                            "loop": true
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.IntroScreen.Internal.LOADING_COMPLETE",
+                            "Config.IntroScreen.Operations.DO_CLOSE_INTRO_SCREEN"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "resetRotation",
+                            "ease": "linear",
+                            "duration": 0,
+                            "to": {
+                                "transform": {
+                                    "rotation": {
+                                        "z": 0
+                                    }
+                                }
+                            },
+                            "completeImmediately": true
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "introCheckboxClickHandler",
+        "type": "inputEvent",
+        "description": "Handles click/tap on checkbox hit area",
+        "definition": {
+            "eventTypes": [
+                "click",
+                "tap"
+            ],
+            "triggeredBehaviors": [
+                "postCheckboxClick"
+            ]
+        }
+    },
+    {
+        "name": "postCheckboxClick",
+        "type": "messagePost",
+        "description": "Posts checkbox click message",
+        "definition": {
+            "postType": "postPriority",
+            "code": "INTRO_SKIP_CHECKBOX_CLICK"
+        }
+    },
+    {
+        "name": "introCheckboxToggle",
+        "type": "introCheckboxToggle",
+        "description": "Toggles between empty checkbox and ticked checkbox when clicked"
+    },
+    {
+        "name": "introSkipButtonState",
+        "type": "introSkipButtonState",
+        "description": "Manages intro skip button state transitions (loading -> enabled)"
+    },
+    {
+        "name": "introCheckboxState",
+        "type": "introCheckboxState",
+        "description": "Manages checkbox state (empty/ticked) when clicked"
+    }
+]

@@ -1,0 +1,385 @@
+[
+    {
+        "name": "FS_FG_RefreshIntoFreeSpins_TurnOn",
+        "type": "changePropertiesOnMessage",
+        "description": "Turns on FS FG components when refreshing into FS",
+        "definition": {
+            "states": [
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.FREE_SPINS_STARTED}",
+                                "${Game.GameStates.FREE_SPINS}",
+                                "${Game.GameStates.FREE_SPINS_COMPLETE}"
+                            ]
+                        }
+                    },
+                    "messages": [
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true,
+                        "isActive": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "medusaEyeSpriteGlow",
+        "type": "changePropertiesOnMessage",
+        "description": "Controls the area that covers the game allowing the player to dismiss the summary",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED"
+                    ],
+                    "properties": {
+                        "assetName": "Game_Logo_Glow.png"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "medusaEyeGlow_Pulse",
+        "type": "tweenOnMessage",
+        "description": "Pulses the logo glow by scaling it up and down in a looping tween",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}"
+                        ],
+                        "reverse": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "Config.Transition.Notifications.ON_ORIENTATION_CHANGE_DURING_SUMMARY"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "medusaEyeGlow_Pulse",
+                            "autoRun": false,
+                            "ease": "LINEAR",
+                            "duration": 1.0,
+                            "from": {
+                                "transform.scale.x": 0.15,
+                                "transform.scale.y": 0.15
+                            },
+                            "to": {
+                                "transform.scale.x": 0.20,
+                                "transform.scale.y": 0.20
+                            },
+                            "bounce": true,
+                            "loop": true,
+                            "maximumLoops": 0
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "flickerMedusaVisibilityController",
+        "type": "changePropertiesOnMessage",
+        "description": "Controls visibility of flicker Medusa - shows during free spins gameplay, hides during summary",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                    ],
+                    "properties": {
+                        "alpha": 0,
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "summaryMedusaVisibilityController",
+        "type": "changePropertiesOnMessage",
+        "description": "Controls visibility of summary Medusa - shows during summary, hides during gameplay",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                    ],
+                    "properties": {
+                        "alpha": 0,
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsMedusaCharacterFadeIn",
+        "type": "tweenOnMessage",
+        "description": "Fades in the Summary Medusa character",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ],
+                        "reverse": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "Config.Transition.Notifications.ON_ORIENTATION_CHANGE_DURING_SUMMARY"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "EASE_OUT",
+                            "duration": 1,
+                            "from": {
+                                "transform.position.x": 68,
+                                "transform.position.y": -50,
+                                "transform.scale.x": 0.55,
+                                "transform.scale.y": 0.55,
+                                "alpha": 0
+                            },
+                            "to": {
+                                "transform.position.x": 68,
+                                "transform.position.y": 75,
+                                "transform.scale.x": 0.85,
+                                "transform.scale.y": 0.85,
+                                "alpha": 1
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "from": {
+                                            "transform.position.x": 62,
+                                            "transform.position.y": -170,
+                                            "transform.scale.x": 0.55,
+                                            "transform.scale.y": 0.55,
+                                            "alpha": 0
+                                        },
+                                        "to": {
+                                            "transform.position.x": 62,
+                                            "transform.position.y": 18,
+                                            "transform.scale.x": 0.8,
+                                            "transform.scale.y": 0.8,
+                                            "alpha": 1
+                                        }
+                                    },
+                                    "portrait": {
+                                        "from": {
+                                            "transform.position.x": 205,
+                                            "transform.position.y": -180,
+                                            "transform.scale.x": 0.6,
+                                            "transform.scale.y": 0.6,
+                                            "alpha": 0
+                                        },
+                                        "to": {
+                                            "transform.position.x": -18,
+                                            "transform.position.y": 14,
+                                            "transform.scale.x": 0.75,
+                                            "transform.scale.y": 0.75,
+                                            "alpha": 1
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "medusaShadowFlickerAnimation",
+        "type": "tweenOnMessage",
+        "description": "Creates a horror-themed shadow flicker effect for Medusa during free spins gameplay with extended visibility periods",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+                        ],
+                        "stop": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "initialAppear",
+                            "autoRun": true,
+                            "ease": "EASE_IN",
+                            "duration": 1.5,
+                            "delay": 0.3,
+                            "from": {
+                                "alpha": 0
+                            },
+                            "to": {
+                                "alpha": 1
+                            }
+                        },
+                        {
+                            "name": "holdVisible1",
+                            "autoRun": true,
+                            "ease": "LINEAR",
+                            "duration": 4.0,
+                            "delay": 1.8,
+                            "from": {
+                                "alpha": 1
+                            },
+                            "to": {
+                                "alpha": 1
+                            }
+                        },
+                        {
+                            "name": "quickFlickerOut",
+                            "autoRun": true,
+                            "ease": "EASE_IN_EXPONENTIAL",
+                            "duration": 0.4,
+                            "delay": 5.8,
+                            "from": {
+                                "alpha": 1
+                            },
+                            "to": {
+                                "alpha": 0
+                            }
+                        },
+                        {
+                            "name": "hideShort",
+                            "autoRun": true,
+                            "ease": "LINEAR",
+                            "duration": 1.5,
+                            "delay": 6.2,
+                            "from": {
+                                "alpha": 0
+                            },
+                            "to": {
+                                "alpha": 0
+                            }
+                        },
+                        {
+                            "name": "suddenAppear",
+                            "autoRun": true,
+                            "ease": "EASE_IN_BACK",
+                            "duration": 0.8,
+                            "delay": 7.7,
+                            "from": {
+                                "alpha": 0
+                            },
+                            "to": {
+                                "alpha": 1
+                            }
+                        },
+                        {
+                            "name": "holdVisible2",
+                            "autoRun": true,
+                            "ease": "LINEAR",
+                            "duration": 3.5,
+                            "delay": 8.5,
+                            "from": {
+                                "alpha": 1
+                            },
+                            "to": {
+                                "alpha": 1
+                            }
+                        },
+                        {
+                            "name": "slowFadeOut",
+                            "autoRun": true,
+                            "ease": "EASE_OUT",
+                            "duration": 1.2,
+                            "delay": 12.0,
+                            "from": {
+                                "alpha": 1
+                            },
+                            "to": {
+                                "alpha": 0
+                            }
+                        },
+                        {
+                            "name": "hideBeforeLoop",
+                            "autoRun": true,
+                            "ease": "LINEAR",
+                            "duration": 2.0,
+                            "delay": 13.2,
+                            "from": {
+                                "alpha": 0
+                            },
+                            "to": {
+                                "alpha": 0
+                            }
+                        },
+                        {
+                            "name": "loopingFlicker",
+                            "autoRun": true,
+                            "ease": "EASE_IN_OUT",
+                            "duration": 1.0,
+                            "delay": 15.2,
+                            "from": {
+                                "alpha": 0
+                            },
+                            "to": {
+                                "alpha": 0.9
+                            },
+                            "bounce": true,
+                            "loop": true,
+                            "maximumLoops": 0
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

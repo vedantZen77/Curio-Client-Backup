@@ -1,0 +1,138 @@
+[
+    {
+        "name": "fadeTweenLogo",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_PICK_BONUS}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    // Always bring the logo back in when transitioning to base game.
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "options": {
+                                "delay": 0.5
+                            },
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    // Only bring the logo back in when transitioning from the bonus into base game.
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}"
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "logo_SpriteSize",
+        "type": "changePropertiesOnMessage",
+        "description": "Controls the area that covers the game allowing the player to dismiss the summary",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED"
+                    ],
+                    "properties": {
+                        "assetName": "Poseidon_Logo.png",
+                        "transform.scale.x": 1,
+                        "transform.scale.y": 1
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "pokerStarsLogoPositionController",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "OrientationChanged:portrait"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.ClientData.ALTERNATIVE_MENU_POSITION}": true
+                        }
+                    },
+                    "properties": {
+                        "transform":{
+                            "position":{
+                                "x": 190,
+                                "y": 74
+                            }
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "OrientationChanged:portrait"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.ClientData.ALTERNATIVE_MENU_POSITION}": false
+                        }
+                    },
+                    "properties": {
+                        "transform":{
+                            "position":{
+                                "x": 162,
+                                "y": 104
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    }
+]

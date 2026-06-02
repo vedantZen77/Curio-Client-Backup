@@ -1,0 +1,19 @@
+[
+    {
+        "name": "jackpotMeter_Progressive_Value_Tier_0",
+        "type": "bitmapText",
+        "definition": {
+            "text": "",
+            "font": "60px JP_Tier0",
+            "wordWrap": false,
+            "vAlign": "bottom"
+        }
+    },
+    {
+        "name": "jackpotMeter_Progressive_Value_Tier_1",
+        "template": "jackpotMeter_Progressive_Value_Tier_0",
+        "definition": {
+            "font": "60px JP_LowerTiers"
+        }
+    }
+]

@@ -1,0 +1,105 @@
+[
+    {
+        "name": "pickBonusSummaryCoinsTier0",
+        "template": "coinFountain_Tier0",
+        "definition": {
+            "assetDependencies": [
+                "Particle_Coin.json"
+            ],
+            "emitStartMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_0"
+            ],
+            "emitStopMessages": [
+                "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+            ],
+            "configJson": {
+                "alpha": {
+                    "list": [
+                        {
+                            "value": 0,
+                            "time": 0
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.1
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.9
+                        },
+                        {
+                            "value": 0,
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false
+                },
+                "speed": {
+                    "start": 400,
+                    "end": 400
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 250
+                },
+                "lifetime": {
+                    "min": 4,
+                    "max": 4
+                },
+                "frequency": 0.045,
+                "maxParticles": 90
+            }
+        }
+    },
+    {
+        "name": "pickBonusSummaryCoinsTier1",
+        "template": "pickBonusSummaryCoinsTier0",
+        "definition": {
+            "emitStartMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_1"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 350,
+                    "end": 350
+                },
+                "frequency": 0.05,
+                "maxParticles": 75
+            }
+        }
+    },
+    {
+        "name": "pickBonusSummaryCoinsTier2",
+        "template": "pickBonusSummaryCoinsTier0",
+        "definition": {
+            "emitStartMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_2"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 375,
+                    "end": 375
+                },
+                "frequency": 0.055,
+                "maxParticles": 60
+            }
+        }
+    },
+    {
+        "name": "pickBonusSummaryCoinsTier3",
+        "template": "pickBonusSummaryCoinsTier0",
+        "definition": {
+            "emitStartMessages": [
+                "Config.PickBonus.Notifications.ON_WIN_ABOVE_1X_TIER_3"
+            ],
+            "configJson": {
+                "speed": {
+                    "start": 375,
+                    "end": 375
+                },
+                "frequency": 0.06,
+                "maxParticles": 45
+            }
+        }
+    }
+]

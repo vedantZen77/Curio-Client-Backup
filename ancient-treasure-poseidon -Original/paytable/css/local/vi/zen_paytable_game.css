@@ -1,0 +1,48 @@
+/* Start of Paytable */
+
+.zenPaytable {
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+}
+
+/* allows flex containers */
+
+.zenPaytable .flex {}
+
+/* container for a section of paytable */
+
+.zenPaytable .container {}
+
+/* container for content within */
+
+.zenPaytable .container_content {}
+
+/* container for tables */
+
+.zenPaytable .container_table {}
+
+/* Divider Between Sections */
+
+.zenPaytable .horizontal_divider_line {}
+
+/* Divider for Table */
+
+.zenPaytable .horizontal_divider {}
+
+/* Image Properties */
+
+.zenPaytable .zen_image {}
+
+/* Back button to close Paytable */
+
+.zen_paytable_back_button {}
+
+/* Engine Badge */
+
+.zen_paytable_engine_badge {}
+
+/* Links */
+
+.zenPaytable a {}
+
+.zenPaytable a:hover {}

@@ -1,0 +1,26 @@
+Transition.jpg
+size: 646, 810
+format: jpg
+filter: Linear, Linear
+repeat: none
+Funnel
+  rotate: false
+  xy: 3, 3
+  size: 640, 640
+  orig: 640, 640
+  offset: 0, 0
+  index: -1
+Gradient
+  rotate: false
+  xy: 3, 647
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+Center
+  rotate: false
+  xy: 167, 647
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1

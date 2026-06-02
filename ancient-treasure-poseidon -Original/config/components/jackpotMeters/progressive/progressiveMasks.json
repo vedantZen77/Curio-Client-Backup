@@ -1,0 +1,36 @@
+[
+    {
+        "name": "odometerMaskTier0",
+        "type": "clippingArea",
+        "definition": {
+            "mask": {
+                "shapeType": "rectangle",
+                "position": {
+                    "x": 10,
+                    "y": -19
+                },
+                "size": {
+                    "width": 300,
+                    "height": 60
+                }
+            }
+        }
+    },
+    {
+        "name": "odometerMask",
+        "type": "clippingArea",
+        "definition": {
+            "mask": {
+                "shapeType": "rectangle",
+                "position": {
+                    "x": 10,
+                    "y": -17
+                },
+                "size": {
+                    "width": 300,
+                    "height": 60
+                }
+            }
+        }
+    }
+]

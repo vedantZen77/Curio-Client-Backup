@@ -1,0 +1,296 @@
+{
+"skeleton": { "hash": "Kk997Qq6fZFE+UFXifmdD24x6c4", "spine": "3.7.94", "width": 296.8, "height": 125.77, "images": "./JM/", "audio": "D:/Project Data/Studio/Medusa/Animation/Spine/Jackpot/Tickers/JM/JM/../JM_FG" },
+"bones": [
+	{ "name": "root", "scaleX": 0.25, "scaleY": 0.25 },
+	{ "name": "MAIN", "parent": "root", "y": 26.72, "transform": "noRotationOrReflection" },
+	{ "name": "Topper", "parent": "MAIN", "x": 33.28 },
+	{ "name": "Rays", "parent": "MAIN", "rotation": -0.58, "y": 166.72, "scaleX": 2, "scaleY": 2 },
+	{ "name": "TopperGlow", "parent": "MAIN", "x": 33.28 },
+	{ "name": "MeterColorAdjustments2", "parent": "MAIN", "x": 4, "y": 128.62, "scaleX": -1.5, "scaleY": 1.5 }
+],
+"slots": [
+	{ "name": "NormalTexture2", "bone": "MeterColorAdjustments2", "attachment": "ColorAdjustment" },
+	{ "name": "RaySkin", "bone": "Rays", "color": "ffffff00", "blend": "additive" },
+	{ "name": "TopperRight", "bone": "Topper", "color": "ffffff00", "attachment": "TopperRight" },
+	{ "name": "RightSide", "bone": "TopperGlow", "color": "ffffff00", "attachment": "TopperRight", "blend": "additive" },
+	{ "name": "TopperLeft", "bone": "Topper", "color": "ffffff00", "attachment": "TopperLeft" },
+	{ "name": "LeftSide", "bone": "TopperGlow", "color": "ffffff00", "attachment": "TopperLeft", "blend": "additive" },
+	{ "name": "Txt", "bone": "MAIN", "color": "ffffff00", "attachment": "JM_Title" },
+	{ "name": "Add_2", "bone": "MeterColorAdjustments2", "attachment": "ColorAdjustment", "blend": "additive" }
+],
+"skins": {
+	"default": {},
+	"Tier_0": {
+		"Add_2": {
+			"ColorAdjustment": { "name": "InnerTexture", "color": "960c01ff", "x": 5.15, "y": 2, "width": 649, "height": 234 }
+		},
+		"LeftSide": {
+			"TopperLeft": { "name": "JP_Progressive_Top", "x": -329.28, "y": 126.02, "scaleX": -1, "width": 594, "height": 503 }
+		},
+		"NormalTexture2": {
+			"ColorAdjustment": { "name": "InnerTexture", "color": "960c01ff", "x": 5.15, "y": 2, "width": 649, "height": 234 }
+		},
+		"RaySkin": {
+			"RaySkin": {
+				"name": "MiniRays",
+				"color": "ffd700ff",
+				"x": 0.5,
+				"scaleX": 0.814,
+				"scaleY": 0.814,
+				"width": 500,
+				"height": 500
+			}
+		},
+		"RightSide": {
+			"TopperRight": { "name": "JP_Progressive_Top", "x": 263.92, "y": 126.02, "width": 594, "height": 503 }
+		},
+		"TopperLeft": {
+			"TopperLeft": { "name": "JP_Progressive_Top", "x": -329.28, "y": 126.02, "scaleX": -1, "width": 594, "height": 503 }
+		},
+		"TopperRight": {
+			"TopperRight": { "name": "JP_Progressive_Top", "x": 263.92, "y": 126.02, "width": 594, "height": 503 }
+		},
+		"Txt": {
+			"JM_Title": { "name": "Tier0Text", "x": 4, "y": 310.61, "width": 386, "height": 134 }
+		}
+	},
+	"Tier_1": {
+		"RaySkin": {
+			"RaySkin": { "name": "Empty", "x": 0.5, "y": 0.5, "width": 1, "height": 1 }
+		}
+	},
+	"Tier_2": {
+		"RaySkin": {
+			"RaySkin": { "name": "Empty", "x": 0.98, "y": -72.28, "rotation": 0.58, "width": 1, "height": 1 }
+		}
+	},
+	"Tier_3": {
+		"RaySkin": {
+			"RaySkin": { "name": "Empty", "x": 0.98, "y": -72.28, "rotation": 0.58, "width": 1, "height": 1 }
+		}
+	}
+},
+"animations": {
+	"Attract_Collect": {
+		"slots": {
+			"LeftSide": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.5667, "color": "ffffff85" },
+					{ "time": 1.5667, "color": "ffffff00" }
+				]
+			},
+			"RaySkin": {
+				"color": [
+					{ "time": 0, "color": "ffffff82" }
+				]
+			},
+			"RightSide": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.5667, "color": "ffffff85" },
+					{ "time": 1.5667, "color": "ffffff00" }
+				]
+			},
+			"TopperLeft": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			},
+			"TopperRight": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			},
+			"Txt": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			}
+		},
+		"bones": {
+			"Rays": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 27.46 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.989, "y": 0.989 }
+				]
+			},
+			"MAIN": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0333, "x": -12.34, "y": 0 },
+					{ "time": 0.0667, "x": -8.22, "y": 8.22 },
+					{ "time": 0.1, "x": 0, "y": 0 },
+					{
+						"time": 0.1667,
+						"x": 6.17,
+						"y": 2.06,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.2, "x": -4.11, "y": 2.06 },
+					{ "time": 0.2333, "x": -10.28, "y": 8.22 },
+					{ "time": 0.2667, "x": 0.79, "y": -6.8 },
+					{ "time": 0.6667, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"Attract_Timer": {
+		"slots": {
+			"LeftSide": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.5667, "color": "ffffff85" },
+					{ "time": 1.5667, "color": "ffffff00" }
+				]
+			},
+			"RightSide": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.5667, "color": "ffffff85" },
+					{ "time": 1.5667, "color": "ffffff00" }
+				]
+			},
+			"TopperLeft": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			},
+			"TopperRight": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			},
+			"Txt": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			}
+		}
+	},
+	"FG": {
+		"slots": {
+			"RaySkin": {
+				"color": [
+					{ "time": 0, "color": "ffffff82" }
+				]
+			},
+			"TopperLeft": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			},
+			"TopperRight": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			},
+			"Txt": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			}
+		},
+		"bones": {
+			"Rays": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 27.46 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0.989, "y": 0.989 }
+				]
+			}
+		}
+	},
+	"FlameOffState": {
+		"slots": {
+			"TopperLeft": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			},
+			"TopperRight": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			},
+			"Txt": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			}
+		}
+	},
+	"Flame_Loop": {
+		"slots": {
+			"TopperLeft": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			},
+			"TopperRight": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			},
+			"Txt": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			}
+		}
+	},
+	"TopperFadeOut": {
+		"slots": {
+			"Add_2": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"NormalTexture2": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"RaySkin": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"TopperLeft": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"TopperRight": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			},
+			"Txt": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.6667, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"Rays": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 27.46 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1.138, "y": 1.138 }
+				]
+			}
+		}
+	}
+}
+}

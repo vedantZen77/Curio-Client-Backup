@@ -1,0 +1,11 @@
+[
+    {
+        "name": "xpandexCompatibility",
+        "type": "xpandexCompatibility",
+        "description": "An object with this on it will keep its game area in the center of the view, narrowing slightly to zoom in on portrait.",
+        "definition": {
+            "isUserInterface": false,
+            "bottomBarScaling": 1.35
+        }
+    }
+]

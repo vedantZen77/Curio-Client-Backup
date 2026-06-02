@@ -1,0 +1,52 @@
+{
+  "x-dimensions": {
+    "engine": ["curio"],
+    "site": ["zensardev01"]
+  },
+  "plugins": {
+    "preloader": {
+      "enabled": true
+    },
+    "progressIndicator": {
+      "enabled": false
+    },
+    "progressMonitor": {
+      "enabled": false
+    },
+    "simpleProgressIndicator": {
+      "enabled": false
+    },
+    "universalPreloader": {
+      "enabled": false
+    },
+    "gameConfig": {
+      "lowValueCurrencySupportEnabled": true,
+      "languageSuffix": "ss",
+      "isSweepstakes": true
+    },
+    "sweepstakesWinCapLimitMessage": {
+      "enabled": true
+    },
+    "conversion": {
+      "formatHandlers": {
+      "initialFormatOnGreaterMultiplier": false
+      }
+    },
+    "userClient": {
+      "enabled": false,
+      "userClientRootUrl": "https://api5-rhel1-zensardev01.axiom.bigasia.info/casino/userclient/public/v1"
+    },
+    "userPublic": {
+      "enabled": true,
+      "userPublicRootUrl": "https://api5-rhel1-zensardev01.axiom.bigasia.info/casino/user/public/v1"
+    },
+    "veyron": {
+      "enabled": true,
+      "veyronBaseUrl": "https://api5-rhel1-zensardev01.axiom.bigasia.info/casino/play/public/v1"
+    },
+    "veyronHttpGames": {
+      "veyronBaseUrl": "https://api5-rhel1-zensardev01.axiom.bigasia.info/casino/play/public/v1"
+    },
+    "studioDetailAllowed": false
+  }
+}

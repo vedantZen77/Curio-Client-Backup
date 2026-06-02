@@ -1,0 +1,74 @@
+[
+    {
+        "name": "winHistoryMarquee_Base",
+        "type": "marqueeText",
+        "definition": {
+            "scrollRate": 40.0,
+            "scrollOutOfBounds": true
+        }
+    },
+    {
+        "name": "winHistoryMarquee_Tier0",
+        "template": "winHistoryMarquee_Base",
+        "definition": {
+            "scrollAreaWidth": 235,
+            "messages": [
+                "Config.WinHistory.Notifications.ON_HISTORY_TEXT_UPDATED_0"
+            ],
+            "doLoopBreakMessages": [
+                "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_OUT:winHistoryText_Tier0"
+            ],
+            "doScrollStopMessages": [
+                "Config.WinHistory.Operations.DO_STOP_HISTORY_0"
+            ]
+        }
+    },
+    {
+        "name": "winHistoryMarquee_Tier1",
+        "template": "winHistoryMarquee_Base",
+        "definition": {
+            "scrollAreaWidth": 280,
+            "messages": [
+                "Config.WinHistory.Notifications.ON_HISTORY_TEXT_UPDATED_1"
+            ],
+            "doLoopBreakMessages": [
+                "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_OUT:winHistoryText_Tier1"
+            ],
+            "doScrollStopMessages": [
+                "Config.WinHistory.Operations.DO_STOP_HISTORY_1"
+            ]
+        }
+    },
+    {
+        "name": "winHistoryMarquee_Tier2",
+        "template": "winHistoryMarquee_Base",
+        "definition": {
+            "scrollAreaWidth": 265,
+            "messages": [
+                "Config.WinHistory.Notifications.ON_HISTORY_TEXT_UPDATED_2"
+            ],
+            "doLoopBreakMessages": [
+                "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_OUT:winHistoryText_Tier2"
+            ],
+            "doScrollStopMessages": [
+                "Config.WinHistory.Operations.DO_STOP_HISTORY_2"
+            ]
+        }
+    },
+    {
+        "name": "winHistoryMarquee_Tier3",
+        "template": "winHistoryMarquee_Base",
+        "definition": {
+            "scrollAreaWidth": 260,
+            "messages": [
+                "Config.WinHistory.Notifications.ON_HISTORY_TEXT_UPDATED_3"
+            ],
+            "doLoopBreakMessages": [
+                "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_OUT:winHistoryText_Tier3"
+            ],
+            "doScrollStopMessages": [
+                "Config.WinHistory.Operations.DO_STOP_HISTORY_3"
+            ]
+        }
+    }
+]

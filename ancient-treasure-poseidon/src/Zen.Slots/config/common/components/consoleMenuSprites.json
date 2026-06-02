@@ -1,0 +1,499 @@
+[
+    {
+        "name": "Console_Menu_Background",
+        "type": "nineSlicePlane",
+        "definition": {
+            "assetName": "Panel_Menu.png",
+            "top": 21,
+            "right": 19,
+            "bottom": 48,
+            "left": 20,
+            "anchor": {
+                "y": 1.0
+            }
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Chevron_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Chevron_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Chevron_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Chevron_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Chevron_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Chevron_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Balance_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Balance_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Balance_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Balance_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Balance_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Balance_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Balance_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Balance_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Balance_Selected_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Balance_Selected_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Balance_Selected_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Balance_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Banking_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Banking_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Banking_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Banking_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Banking_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Banking_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Banking_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Banking_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_CashCheck_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_CC_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_CashCheck_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_CC_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_CashCheck_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_CC_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_CashCheck_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_CC_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Help_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Help_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Help_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Help_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Help_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Help_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Help_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Help_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Home_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Home_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Home_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Home_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Home_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Home_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Home_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Home_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Home_Selected_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Home_Selected_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Home_Selected_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Home_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Loyalty_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Loyalty_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Loyalty_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Loyalty_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Loyalty_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Loyalty_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Loyalty_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Loyalty_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Info_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Info_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Info_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Info_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Info_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Info_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Info_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Info_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_PlayCheck_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_PC_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_PlayCheck_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_PC_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_PlayCheck_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_PC_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_PlayCheck_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_PC_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_ResponsibleGaming_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_RG_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_ResponsibleGaming_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_RG_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_ResponsibleGaming_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_RG_Active_Down.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Responsiblegaming_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_RG_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_PlayerProtection_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_PP_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_PlayerProtection_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_PP_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_PlayerProtection_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_PP_Active_Down.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_PlayerProtection_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_PP_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Settings_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Settings_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Settings_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Settings_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Settings_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Settings_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Settings_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Settings_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Settings_Selected_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Settings_Selected_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Settings_Selected_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Settings_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Bet_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Bet_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Bet_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Bet_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Bet_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Bet_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Bet_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Bet_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Bet_Selected_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Bet_Selected_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Bet_Selected_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Bet_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Autoplay_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Autoplay_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Autoplay_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Autoplay_Active_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Autoplay_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Autoplay_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Autoplay_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Autoplay_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Autoplay_Selected_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Autoplay_Selected_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_Autoplay_Selected_Down",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Autoplay_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_ReelBet_Enabled",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Settings_Reelbet_Lock_Active.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_ReelBet_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Settings_Reelbet_Lock_Over.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_ReelBet_Selected",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Settings_Reelbet_Lock_Selected.png"
+        }
+    },
+    {
+        "name": "Console_Menu_Item_ReelBet_Selected_Over",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Btn_Settings_Reelbet_Lock_Selected_Over.png"
+        }
+    }
+]

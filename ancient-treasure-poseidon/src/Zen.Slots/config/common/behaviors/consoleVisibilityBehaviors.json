@@ -1,0 +1,124 @@
+[
+    {
+        "name": "showConsoleMenuVisibilityOn",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "HIDE_CONSOLE_MENU"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "showConsoleMenuVisibilityOff",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "SHOW_CONSOLE_MENU",
+                "SHOW_CONSOLE_MENU_INTRO"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "hideConsoleMenuVisibilityOn",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "SHOW_CONSOLE_MENU",
+                "SHOW_CONSOLE_MENU_INTRO"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "hideConsoleMenuVisibilityOff",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "HIDE_CONSOLE_MENU"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "showConsoleMenuVisibilityOn_Mobile",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "SHOW_BET_PANEL",
+                "SHOW_AUTOPLAY_PANEL",
+                "HIDE_CONSOLE_MENU"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "hideConsoleMenuVisibilityOff_Mobile",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "SHOW_BET_PANEL",
+                "SHOW_AUTOPLAY_PANEL",
+                "HIDE_CONSOLE_MENU"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "consoleSettingsPanelVisibilityOn_Mobile",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "SHOW_SETTINGS_PANEL"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "consoleSettingsPanelVisibilityOff_Mobile",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "SHOW_BET_PANEL",
+                "SHOW_AUTOPLAY_PANEL",
+                "HIDE_CONSOLE_SETTINGS",
+                "HIDE_CONSOLE_MENU"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "consoleBetPanelVisibilityOff",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "HIDE_CONSOLE_MENU"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "consoleBalancePanelVisibilityOn",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "SHOW_CONSOLE_BALANCE"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "consoleBalancePanelVisibilityOff",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "HIDE_CONSOLE_BALANCE",
+                "HIDE_CONSOLE_MENU",
+                "SHOW_CONSOLE_SETTINGS",
+                "SELECT_MENU_ITEM_LOBBY"
+            ],
+            "visibility": false
+        }
+    }
+]

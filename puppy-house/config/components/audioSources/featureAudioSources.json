@@ -1,0 +1,39 @@
+[
+    {
+        "name": "freeSpinsChoiceAudioSource",
+        "type": "audioSource",
+        "definition": {
+            "messageActions": {
+                "Config.Audio.Notifications.LOWER_FREE_SPINS_CHOICE_MUSIC": "fadeFreeSpinsChoiceDown"
+            },
+            "behaviors": [
+                "freeSpinsChoiceTransitionProxy",
+                "freeSpinsChoiceRefreshProxy"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsAudioSource",
+        "type": "audioSource",
+        "definition": {
+            "messageActions": {
+                // "Game.Transition.Notifications.ON_PLAY_BONUS_TRIGGER_SOUND": "playBonusTigger",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}": "playTransitionSound",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}": "playTransitionSoundfschoice",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}": "playTransitionSound",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}": "playFsOutro",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}": "playFsOutro",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}": "playFsOutro",
+                "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}": "playFsOutro",
+                // "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}": "playFsIntroOutroClick",
+                "Config.Audio.Notifications.PLAY_FS_INTRO_ONCE": "playFsIntro",
+                "${Game.Transition.Operations.DO_SHOW_MULTIPLIER}": "playMultiplierDrop",
+                "Config.Transition.Operations.TWEEN_OUT_MULTIPLIER_VALUE": "playMultiplierDropOut",
+                "Config.Transition.Operations.PLAY_RETRIGGER_HIT_EFFECTS": "retriggerHit:play"
+            },
+            "behaviors": [
+                "freeSpinsIntroOnceProxy"
+            ]
+        }
+    }
+]

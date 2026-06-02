@@ -1,0 +1,27 @@
+Secondary_LightingFX-0.png
+size: 1131, 199
+format: png8
+filter: Linear, Linear
+repeat: none
+Lighting_24
+  rotate: false
+  xy: 2, 2
+  size: 499, 195
+  orig: 499, 195
+  offset: 0, 0
+  index: -1
+Lighting_25
+  rotate: false
+  xy: 503, 2
+  size: 499, 195
+  orig: 499, 195
+  offset: 0, 0
+  index: -1
+Card_Burst_00
+  rotate: false
+  xy: 1004, 2
+  size: 125, 125
+  orig: 125, 125
+  offset: 0, 0
+  index: -1
+

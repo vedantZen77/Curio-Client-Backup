@@ -1,0 +1,453 @@
+Tertiary_Symbol_FX1-0.png
+size: 2013, 1855
+format: png
+filter: Linear, Linear
+repeat: none
+H1_00
+  rotate: false
+  xy: 1, 1
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_03
+  rotate: false
+  xy: 1, 372
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_06
+  rotate: false
+  xy: 1, 743
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_09
+  rotate: false
+  xy: 1, 1114
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_12
+  rotate: false
+  xy: 1, 1485
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_15
+  rotate: false
+  xy: 259, 1
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_18
+  rotate: false
+  xy: 259, 372
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_21
+  rotate: false
+  xy: 259, 743
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_24
+  rotate: false
+  xy: 259, 1114
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_27
+  rotate: false
+  xy: 259, 1485
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_30
+  rotate: false
+  xy: 517, 1
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_33
+  rotate: false
+  xy: 517, 372
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_36
+  rotate: false
+  xy: 517, 743
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_39
+  rotate: false
+  xy: 517, 1114
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_42
+  rotate: false
+  xy: 517, 1485
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_45
+  rotate: false
+  xy: 775, 1
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_48
+  rotate: false
+  xy: 1033, 1
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_51
+  rotate: false
+  xy: 1291, 1
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_54
+  rotate: false
+  xy: 1549, 1
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H2_00
+  rotate: false
+  xy: 1807, 1
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_03
+  rotate: false
+  xy: 1807, 309
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H1_57
+  rotate: false
+  xy: 775, 372
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H1_60
+  rotate: false
+  xy: 1033, 372
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_00
+  rotate: false
+  xy: 1291, 372
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_03
+  rotate: false
+  xy: 1549, 372
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H2_06
+  rotate: false
+  xy: 1807, 617
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H3_06
+  rotate: false
+  xy: 775, 743
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_09
+  rotate: false
+  xy: 1033, 743
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_12
+  rotate: false
+  xy: 1291, 743
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_15
+  rotate: false
+  xy: 1549, 743
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H2_09
+  rotate: false
+  xy: 1807, 925
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H3_18
+  rotate: false
+  xy: 775, 1114
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_21
+  rotate: false
+  xy: 775, 1485
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_24
+  rotate: false
+  xy: 1033, 1114
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_27
+  rotate: false
+  xy: 1291, 1114
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_30
+  rotate: false
+  xy: 1549, 1114
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H2_12
+  rotate: false
+  xy: 1807, 1233
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H3_33
+  rotate: false
+  xy: 1033, 1485
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_36
+  rotate: false
+  xy: 1291, 1485
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_39
+  rotate: false
+  xy: 1549, 1485
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H2_15
+  rotate: false
+  xy: 1807, 1541
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+
+Tertiary_Symbol_FX1-1.png
+size: 879, 2037
+format: png
+filter: Linear, Linear
+repeat: none
+H2_18
+  rotate: false
+  xy: 1, 1
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_21
+  rotate: false
+  xy: 208, 1
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_24
+  rotate: false
+  xy: 415, 1
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_27
+  rotate: false
+  xy: 622, 1
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_30
+  rotate: false
+  xy: 1, 309
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_33
+  rotate: false
+  xy: 208, 309
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_36
+  rotate: false
+  xy: 415, 309
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_39
+  rotate: false
+  xy: 622, 309
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_42
+  rotate: false
+  xy: 1, 617
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_45
+  rotate: false
+  xy: 208, 617
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_48
+  rotate: false
+  xy: 415, 617
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_51
+  rotate: false
+  xy: 622, 617
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_54
+  rotate: false
+  xy: 1, 925
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_57
+  rotate: false
+  xy: 208, 925
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H2_60
+  rotate: false
+  xy: 415, 925
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+H3_42
+  rotate: false
+  xy: 622, 925
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_45
+  rotate: false
+  xy: 1, 1233
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_48
+  rotate: false
+  xy: 259, 1233
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_51
+  rotate: false
+  xy: 517, 1296
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_54
+  rotate: false
+  xy: 1, 1604
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_57
+  rotate: false
+  xy: 259, 1604
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+H3_60
+  rotate: false
+  xy: 517, 1667
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+

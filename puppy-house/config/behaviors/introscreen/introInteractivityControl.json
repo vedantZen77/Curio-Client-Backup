@@ -1,0 +1,60 @@
+[
+  {
+    "name": "disableFeatureBuyOnIntroScreen",
+    "type": "changePropertiesOnMessage",
+    "description": "Disables feature buy button interactivity while intro screen is active",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "${Game.IntroScreen.Operations.DO_INITIATE_INTRO_SCREEN}",
+            "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN"
+          ],
+          "properties": {
+            "isEnabled": false,
+            "isVisible": false
+          }
+        },
+        {
+          "messages": [
+            "Config.IntroScreen.Operations.DO_CLOSE_INTRO_SCREEN",
+            "Config.IntroScreen.Notifications.ON_INTRO_SCREEN_CLOSED"
+          ],
+          "properties": {
+            "isEnabled": true,
+            "isVisible": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "disableAntiBetOnIntroScreen",
+    "type": "changePropertiesOnMessage",
+    "description": "Disables AntiBet toggle while intro screen is active",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "${Game.IntroScreen.Operations.DO_INITIATE_INTRO_SCREEN}",
+            "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN"
+          ],
+          "properties": {
+            "isEnabled": false
+          }
+        },
+        {
+          "messages": [
+            "Config.IntroScreen.Operations.DO_CLOSE_INTRO_SCREEN",
+            "Config.IntroScreen.Notifications.ON_INTRO_SCREEN_CLOSED"
+          ],
+          "properties": {
+            "isEnabled": true
+          }
+        }
+      ]
+    }
+  }
+]
+
+

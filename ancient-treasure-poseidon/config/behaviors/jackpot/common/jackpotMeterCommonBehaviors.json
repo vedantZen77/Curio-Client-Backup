@@ -1,0 +1,70 @@
+[
+    {
+        "name": "jackpotMeterAttractCollectTimeline",
+        "type": "messageTimeline",
+        "definition": {
+            "startMessages": [
+                "${Game.JackpotToken.Operations.DO_FLAG_JACKPOT_TOKEN_SYMBOL}"
+            ],
+            "stopMessages": [],
+            "restartOnStartMessage": true,
+            "maximumLoops": 1,
+            "timeline": [
+                {
+                    "time": 1.5,
+                    "messages": [
+                        {
+                            "code": "Config.Jackpot.Operations.DO_COLLECT_PARTICLE_PATH_START",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 0.7,
+                    "messages": [
+                        {
+                            "code": "Config.Jackpot.Operations.DO_ATTRACT_COLLECT_METER_3",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 0.8,
+                    "messages": [
+                        {
+                            "code": "Config.Jackpot.Operations.DO_ATTRACT_COLLECT_METER_2",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 0.9,
+                    "messages": [
+                        {
+                            "code": "Config.Jackpot.Operations.DO_ATTRACT_COLLECT_METER_1",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 1,
+                    "messages": [
+                        {
+                            "code": "Config.Jackpot.Operations.DO_ATTRACT_COLLECT_METER_0",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 5,
+                    "messages": [
+                        {
+                            "code": "Config.Jackpot.Notifications.ON_TOKEN_LAND_COLLECT_COMPLETE",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

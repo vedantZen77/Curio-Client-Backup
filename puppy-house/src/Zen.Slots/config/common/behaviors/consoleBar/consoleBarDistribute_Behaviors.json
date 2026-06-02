@@ -1,0 +1,62 @@
+[
+    {
+        "name": "ConsoleBarElementsDistributor",
+        "type": "consoleBarDistributor",
+        "description": "Distributes the wheel console's content evenly on a message in desktop.",
+        "definition": {
+            "leftContainerName": "ConsoleBar_Left_Feature",
+            "centerContainerName": "ConsoleBar_Center_Feature",
+            "rightContainerName": "ConsoleBar_Right_Feature",
+            "messages": [
+                "DISTRIBUTE_CONSOLE_BAR_FIELDS",
+                "CONSOLE_MODE_FREEGAMES"
+            ]
+        }
+    },
+    {
+        "name": "mobileConsoleBarDistributor_Feature",
+        "type": "consoleBarDistributor",
+        "description": "Extends 'consoleBarDistributor' so that the 'DISTRIBUTE_CONSOLE_BAR_FIELDS' message activates it for all mobile layouts.",
+        "definition": {
+            "leftContainerName": "Mobile_ConsoleBar_Left_Feature",
+            "centerContainerName": "Mobile_ConsoleBar_Center_Feature",
+            "rightContainerName": "Mobile_ConsoleBar_Right_Feature",
+            "messages": [
+                "UI_FITTED",
+                "UI_FITTED_PRIORITY",
+                "SHOW_LEFT_HAND_SPIN_BUTTON",
+                "SHOW_RIGHT_HAND_SPIN_BUTTON",
+                "HIDE_LEFT_HAND_SPIN_BUTTON",
+                "HIDE_RIGHT_HAND_SPIN_BUTTON",
+                "HIDE_TUTORIAL_SCREEN",
+                "DRAGGABLE_SPIN_BUTTON_TARGET",
+                "DraggableSpinButton:SpinButtonPositionChanged:TutorialSpinButton_Portrait",
+                "DraggableSpinButton:SpinButtonPositionChanged:TutorialSpinButton_Landscape",
+                "DISTRIBUTE_CONSOLE_BAR_FIELDS"
+            ]
+        }
+    },
+    {
+        "name": "mobileConsoleBarDistributor_Feature_Exit",
+        "type": "consoleBarDistributor",
+        "description": "Extends 'consoleBarDistributor' so that the 'DISTRIBUTE_CONSOLE_BAR_FIELDS' message activates it for all mobile layouts.",
+        "definition": {
+            "leftContainerName": "Mobile_ConsoleBar_Left_Feature_Exit",
+            "centerContainerName": "Mobile_ConsoleBar_Center_Feature_Exit",
+            "rightContainerName": "Mobile_ConsoleBar_Right_Feature_Exit",
+            "messages": [
+                "UI_FITTED",
+                "UI_FITTED_PRIORITY",
+                "SHOW_LEFT_HAND_SPIN_BUTTON",
+                "SHOW_RIGHT_HAND_SPIN_BUTTON",
+                "HIDE_LEFT_HAND_SPIN_BUTTON",
+                "HIDE_RIGHT_HAND_SPIN_BUTTON",
+                "HIDE_TUTORIAL_SCREEN",
+                "DRAGGABLE_SPIN_BUTTON_TARGET",
+                "DraggableSpinButton:SpinButtonPositionChanged:TutorialSpinButton_Portrait",
+                "DraggableSpinButton:SpinButtonPositionChanged:TutorialSpinButton_Landscape",
+                "DISTRIBUTE_CONSOLE_BAR_FIELDS"
+            ]
+        }
+    }
+]

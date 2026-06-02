@@ -1,0 +1,25 @@
+[
+    {
+        "name": "bindContinueButtonToSpaceKey",
+        "type": "bindKeyToUIControl",
+        "description": "Pressing the space key will activate the Continue button",
+        "definition": {
+            "keyCode": 32,
+            "conditions": {
+                "${Zen.Slots.ClientData.IS_UI_BLOCKED}": false
+            }
+        }
+    },
+    {
+        "name": "bindContinueButtonToEnterKey",
+        "type": "bindKeyToUIControl",
+        "description": "Pressing the enter key will activate the Continue button",
+        "definition": {
+            "keyCode": 13,
+            "conditions": {
+                "${Zen.Slots.ClientData.IS_UI_BLOCKED}": false
+            }
+        }
+    }
+]
+

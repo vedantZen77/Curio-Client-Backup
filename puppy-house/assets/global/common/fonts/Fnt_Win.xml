@@ -1,0 +1,20 @@
+<font><info face="Fnt_Win" size="220" />
+<common lineHeight="220" scaleW="1024" scaleH="1024" pages="1" /><pages>
+<page id="0" file="Fnt_Win.png" /></pages>
+<chars count="15">
+<char id="48" x="0" y="0" width="112" height="190" xoffset="0" yoffset="0" xadvance="108" page="0" chnl="0" letter="0" />
+<char id="49" x="112" y="0" width="112" height="190" xoffset="0" yoffset="0" xadvance="108" page="0" chnl="0" letter="1" />
+<char id="50" x="224" y="0" width="112" height="190" xoffset="0" yoffset="0" xadvance="108" page="0" chnl="0" letter="2" />
+<char id="51" x="336" y="0" width="112" height="190" xoffset="0" yoffset="0" xadvance="108" page="0" chnl="0" letter="3" />
+<char id="52" x="448" y="0" width="112" height="190" xoffset="0" yoffset="0" xadvance="108" page="0" chnl="0" letter="4" />
+<char id="53" x="560" y="0" width="112" height="190" xoffset="0" yoffset="0" xadvance="108" page="0" chnl="0" letter="5" />
+<char id="54" x="672" y="0" width="112" height="190" xoffset="0" yoffset="0" xadvance="108" page="0" chnl="0" letter="6" />
+<char id="55" x="784" y="0" width="112" height="190" xoffset="0" yoffset="0" xadvance="108" page="0" chnl="0" letter="7" />
+<char id="56" x="896" y="0" width="112" height="190" xoffset="0" yoffset="0" xadvance="108" page="0" chnl="0" letter="8" />
+<char id="57" x="0" y="190" width="112" height="190" xoffset="0" yoffset="0" xadvance="108" page="0" chnl="0" letter="9" />
+<char id="46" x="112" y="190" width="40" height="190" xoffset="0" yoffset="6" xadvance="40" page="0" chnl="0" letter="." />
+<char id="44" x="152" y="190" width="41" height="190" xoffset="0" yoffset="6" xadvance="41" page="0" chnl="0" letter="," />
+<char id="39" x="193" y="190" width="32" height="190" xoffset="0" yoffset="0" xadvance="32" page="0" chnl="0" letter="'" />
+<char id="32" x="0" y="0" width="0" height="190" xoffset="0" yoffset="0" xadvance="25" page="0" chnl="0" letter="spc" />
+<char id="9" x="0" y="0" width="0" height="190" xoffset="0" yoffset="0" xadvance="50" page="0" chnl="0" letter="tab" />
+</chars></font>

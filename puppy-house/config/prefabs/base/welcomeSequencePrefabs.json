@@ -1,0 +1,15 @@
+[
+    {
+        "name": "welcomeSequencePrefab",
+        "description": "welcome screen modal message with scrim",
+        "definition": {
+            "alpha": 0,
+            "isVisible": false,
+            "behaviors": [
+                "hideWelcomeMessageProxy",
+                "welcomeMessageSequencer",
+                "welcomePrefabTweens"
+            ]
+        }
+    }
+]

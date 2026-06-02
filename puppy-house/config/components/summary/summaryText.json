@@ -1,0 +1,64 @@
+[
+    {
+        "name": "featureSummaryWinValueTier0",
+        "description": " ----------------------  Summary Value Tier 0 ----------------------------",
+        "type": "bitmapText",
+        "definition": {
+            "text": "",
+            "font": "JP_Tier0",
+            "wordWrap": false,
+            "hAlign": "center",
+            "vAlign": "middle",
+            "clientAreaWidth": 575,
+            "clientAreaHeight": 105,
+            "transform": {
+                "position": {
+                    "x": -12,
+                    "y": 20
+                }
+            },
+            "isVisible": false,
+            "behaviors": [
+                "summaryValueController",
+                "summaryValueTextShowTier0"
+            ]
+        }
+    },
+    {
+        "name": "featureSummaryWinValueTiers123",
+        "description": " ----------------------  Summary Value Tier 1  ----------------------------",
+        "template": "featureSummaryWinValueTier0",
+        "definition": {
+            "font": "JP_LowerTiers",
+            "transform": {
+                "position": {
+                    "x": -12,
+                    "y": 34
+                }
+            },
+            "behaviors": [
+                "summaryValueController",
+                "summaryValueTextShowTiers123"
+            ]
+        }
+    },
+    {
+        "name": "featureSummaryWinValueFS",
+        "description": " ----------------------  Summary Value Tier 0 ----------------------------",
+        "template": "featureSummaryWinValueTier0",
+        "definition": {
+            "font": "Fnt_Win",
+            "transform": {
+                "position": {
+                    "x": -12,
+                    "y": 30
+                }
+            },
+            "behaviors": [
+                "summaryValueController",
+                "summaryValueTextShowFS",
+                "summaryCountupBehavior"
+            ]
+        }
+    }
+]

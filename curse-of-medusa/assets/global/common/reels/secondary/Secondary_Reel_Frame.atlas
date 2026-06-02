@@ -1,0 +1,96 @@
+Secondary_Reel_Frame.png
+size: 421, 347
+format: png
+filter: Linear, Linear
+repeat: none
+Ways
+  rotate: false
+  xy: 1, 1
+  size: 419, 63
+  orig: 419, 63
+  offset: 0, 0
+  index: -1
+BottomBaseReels_Base
+  rotate: false
+  xy: 1, 66
+  size: 397, 22
+  orig: 397, 22
+  offset: 0, 0
+  index: -1
+TopColumn_Base
+  rotate: false
+  xy: 1, 90
+  size: 102, 217
+  orig: 102, 217
+  offset: 0, 0
+  index: -1
+topgoldbar
+  rotate: false
+  xy: 1, 309
+  size: 381, 37
+  orig: 381, 37
+  offset: 0, 0
+  index: -1
+topgoldbarExtra
+  rotate: false
+  xy: 105, 90
+  size: 293, 22
+  orig: 293, 22
+  offset: 0, 0
+  index: -1
+BaseColumn_Base
+  rotate: false
+  xy: 105, 114
+  size: 119, 170
+  orig: 119, 170
+  offset: 0, 0
+  index: -1
+Pillar
+  rotate: false
+  xy: 226, 114
+  size: 96, 159
+  orig: 96, 159
+  offset: 0, 0
+  index: -1
+MidColumn_Base
+  rotate: false
+  xy: 324, 114
+  size: 92, 81
+  orig: 92, 81
+  offset: 0, 0
+  index: -1
+topgoldbar2
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+topgoldbar3
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+topgoldbar4
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+topgoldbar5
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+topgoldbar6
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

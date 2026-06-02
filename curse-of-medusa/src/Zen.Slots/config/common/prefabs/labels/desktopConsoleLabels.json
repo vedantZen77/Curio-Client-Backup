@@ -1,0 +1,265 @@
+[
+    {
+        "name": "Console_Panel_Tab_Start_Front_Label",
+        "definition": {
+            "type": "uiLabel",
+            "text": "TEXT",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#00a55a",
+                "fontSize": "18pt",
+                "fontWeight": "bold",
+                "align": "center"
+            },
+            "fitToSize": true,
+            "size": {
+                "width": 150,
+                "height": 48
+            },
+            "transform": {
+                "position": {
+                    "x": 7,
+                    "y": 14
+                }
+            },
+            "components": [],
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Panel_Tab_Front_Label",
+        "definition": {
+            "type": "uiLabel",
+            "text": "TEXT",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#00a55a",
+                "fontSize": "18pt",
+                "fontWeight": "bold",
+                "align": "center"
+            },
+            "fitToSize": true,
+            "size": {
+                "width": 150,
+                "height": 48
+            },
+            "transform": {
+                "position": {
+                    "x": 30,
+                    "y": 14
+                }
+            },
+            "components": [],
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Panel_Tab_Back_Label",
+        "definition": {
+            "type": "uiLabel",
+            "interactive": true,
+            "text": "TEXT",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#FFFFFF",
+                "fontSize": "18pt",
+                "fontWeight": "bold",
+                "align": "center"
+            },
+            "fitToSize": true,
+            "size": {
+                "width": 100,
+                "height": 38
+            },
+            "transform": {
+                "position": {
+                    "x": 50,
+                    "y": 5
+                }
+            },
+            "components": [],
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Dialog_Title",
+        "definition": {
+            "type": "uiLabel",
+            "text": "TEXT",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "fitToSize": true,
+            "style": {
+                "fill": "#00a55a",
+                "fontSize": "24pt",
+                "fontWeight": "bold",
+                "align": "center"
+            },
+            "transform": {
+                "position": {
+                    "x": 22,
+                    "y": 24
+                }
+            },
+            "size": {
+                "width": 506,
+                "height": 34
+            },
+            "components": [],
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Dialog_Label",
+        "definition": {
+            "type": "uiLabel",
+            "text": "TEXT",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "fitToSize": true,
+            "style": {
+                "fill": "#e8e8e8",
+                "fontSize": "18pt",
+                "fontWeight": "bold",
+                "align": "center"
+            },
+            "transform": {
+                "position": {
+                    "x": 22,
+                    "y": 63
+                }
+            },
+            "size": {
+                "width": 506,
+                "height": 62
+            },
+            "components": [],
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Dialog_FreeGames_Title",
+        "prefab": "Console_Base_Label",
+        "definition": {
+            "style": {
+                "fill": "#00a55a",
+                "fontSize": "44pt",
+                "fontWeight": "bold"
+            },
+            "size": {
+                "width": 850,
+                "height": 55
+            },
+            "behaviors": [
+                "freeGamesReplaceAndLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Dialog_FreeGames_Subtitle",
+        "prefab": "Console_Base_Label",
+        "definition": {
+            "style": {
+                "fill": "#e8e8e8",
+                "fontSize": "32pt",
+                "fontWeight": "bold"
+            },
+            "size": {
+                "width": 850,
+                "height": 55
+            },
+            "behaviors": [
+                "freeGamesReplaceAndLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Dialog_FreeGames_Body",
+        "prefab": "Console_Base_Label",
+        "definition": {
+            "style": {
+                "fill": "#e8e8e8",
+                "fontSize": "22pt",
+                "fontWeight": "bold"
+            },
+            "size": {
+                "width": 850,
+                "height": 22
+            },
+            "behaviors": [
+                "freeGamesReplaceAndLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Dialog_FreeGames_Footer",
+        "prefab": "Console_Base_Label",
+        "definition": {
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#676666",
+                "fontSize": "18pt",
+                "fontWeight": "bold"
+            },
+            "size": {
+                "width": 356,
+                "height": 18
+            },
+            "behaviors": [
+                "freeGamesReplaceAndLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_Dialog_FreeGames_WinValue",
+        "prefab": "Console_Value_Label",
+        "definition": {
+            "style": {
+                "fill": "#e8e8e8",
+                "fontSize": "80pt",
+                "fontWeight": "bold"
+            },
+            "size": {
+                "width": 850,
+                "height": 96
+            },
+            "behaviors": [
+                "setFreeGamesWinAmountText"
+            ]
+        }
+    },
+    {
+        "name": "Console_Dialog_FreeGames_Lbl_Button",
+        "prefab": "Console_Value_Label",
+        "definition": {
+            "format": "none",
+            "size": {
+                "width": 340,
+                "height": 52
+            },
+            "transform": {
+                "position": {
+                    "x": 8,
+                    "y": 5
+                }
+            },
+            "behaviors": [
+                "freeGamesReplaceAndLocalizeTextBehavior"
+            ]
+        }
+    }
+]

@@ -1,0 +1,41 @@
+Secondary_Reel_Frame.png
+size: 555, 748
+format: png
+filter: Linear, Linear
+repeat: none
+Paw_Frame_Bottom
+  rotate: false
+  xy: 6, 6
+  size: 110, 106
+  orig: 110, 106
+  offset: 0, 0
+  index: -1
+Vertical_Bar
+  rotate: false
+  xy: 125, 6
+  size: 65, 588
+  orig: 65, 588
+  offset: 0, 0
+  index: -1
+BaseFrame_HB
+  rotate: false
+  xy: 6, 603
+  size: 543, 65
+  orig: 543, 65
+  offset: 0, 0
+  index: -1
+Paw_Frame_Top
+  rotate: false
+  xy: 6, 121
+  size: 93, 118
+  orig: 93, 118
+  offset: 0, 0
+  index: -1
+Horzontal_Bar
+  rotate: false
+  xy: 6, 677
+  size: 543, 65
+  orig: 543, 65
+  offset: 0, 0
+  index: -1
+

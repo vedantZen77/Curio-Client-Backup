@@ -1,0 +1,89 @@
+Big_Win.png
+size: 827, 1954
+format: png8
+filter: Linear, Linear
+repeat: none
+Trident
+  rotate: false
+  xy: 0, 0
+  size: 289, 1954
+  orig: 289, 1954
+  offset: 0, 0
+  index: -1
+Crack
+  rotate: false
+  xy: 289, 0
+  size: 538, 188
+  orig: 538, 188
+  offset: 0, 0
+  index: -1
+Trident_Hot
+  rotate: false
+  xy: 289, 188
+  size: 364, 357
+  orig: 364, 357
+  offset: 0, 0
+  index: -1
+Fist_Glow
+  rotate: false
+  xy: 653, 188
+  size: 166, 218
+  orig: 166, 218
+  offset: 0, 0
+  index: -1
+Fingers_Glow
+  rotate: false
+  xy: 653, 406
+  size: 159, 118
+  orig: 159, 118
+  offset: 0, 0
+  index: -1
+Fingers
+  rotate: false
+  xy: 653, 524
+  size: 129, 88
+  orig: 129, 88
+  offset: 0, 0
+  index: -1
+Forearm
+  rotate: false
+  xy: 289, 545
+  size: 307, 439
+  orig: 307, 439
+  offset: 0, 0
+  index: -1
+Forearm_Glow
+  rotate: false
+  xy: 596, 612
+  size: 228, 533
+  orig: 228, 533
+  offset: 0, 0
+  index: -1
+Arm
+  rotate: false
+  xy: 289, 984
+  size: 262, 664
+  orig: 262, 664
+  offset: 0, 0
+  index: -1
+Forearm_Gold_Glow
+  rotate: false
+  xy: 551, 1145
+  size: 235, 375
+  orig: 235, 375
+  offset: 0, 0
+  index: -1
+Fist
+  rotate: false
+  xy: 551, 1520
+  size: 191, 180
+  orig: 191, 180
+  offset: 0, 0
+  index: -1
+Thumb
+  rotate: false
+  xy: 289, 1700
+  size: 94, 135
+  orig: 94, 135
+  offset: 0, 0
+  index: -1

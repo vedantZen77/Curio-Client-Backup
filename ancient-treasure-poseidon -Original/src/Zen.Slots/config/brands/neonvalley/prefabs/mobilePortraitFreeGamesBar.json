@@ -1,0 +1,100 @@
+[
+    {
+        "name": "Mobile_Console_FreeGames_Portrait",
+        "override": "merge",
+        "size": {
+            "width": 1280,
+            "height": 40
+        },
+        "children": [
+            {
+                "size": {
+                    "width": 430,
+                    "height": 35
+                },
+                "postMessages": [
+                    "DIALOG_FREEGAMES_RESUME"
+                ],
+                "children": [
+                    {
+                        "transform": {
+                            "position": {
+                                "x": 24,
+                                "y": 12
+                            }
+                        }
+                    },
+                    {
+                        "transform": {
+                            "position": {
+                                "x": 50,
+                                "y": 9
+                            }
+                        }
+                    },
+                    {
+                        "transform": {
+                            "position": {
+                                "x": 280,
+                                "y": 9
+                            }
+                        }
+                    }
+                ],
+                "behaviors": [
+                    "consoleButtonTransitionBehavior",
+                    "Console_Controls_Enability"
+                ]
+            }
+        ],
+        "behaviors": [
+            "ConsoleView_Visible_BaseFreeSpins_FreeGames",
+            "Console_Controls_Enability",
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn"
+        ],
+        "deviceOverrides": {
+            "mobile": {
+                "landscape": {
+                    "margin": {
+                        "top": -105,
+                        "bottom": -5
+                    },
+                    "size": {
+                        "height": 0
+                    }
+                },
+                "portrait": {
+                    "margin": {
+                        "top": -90,
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0
+                    },
+                    "size": {
+                        "height": 0
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Mobile_Console_FreeGames_Portrait_Title_Label",
+        "override": "merge",
+        "style": {
+            "fill": "#969696",
+            "fontSize": "13pt",
+            "fontWeight": "bold",
+            "align": "center"
+        }
+    },
+    {
+        "name": "Mobile_Console_FreeGames_Portrait_Title_Value",
+        "override": "merge",
+        "style": {
+            "fill": "#969696",
+            "fontWeight": "bold",
+            "fontSize": "13pt"
+        }
+    }
+]

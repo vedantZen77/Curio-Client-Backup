@@ -1,0 +1,74 @@
+[
+    // Game Name Override
+    // This can be overwritten by either using the game name directly in the text object with a deviceOverride for zh-cn
+    // OR use a string key with the 'simpleLocalizeTextBehavior' behavior attached.
+    // Having the suffix `_Top` or `_Bottom` will display the title above or below credits.
+    // The _Bottom Position is strongly recommended to be disabled for landscape
+    {
+        "name": "Console_Game_Title_Label_Top",
+        "override": "merge",
+        "text": "Game_Title",
+        "hAlign": "center",
+        "style": {
+            "dropShadow": true,
+            "dropShadowAlpha": 1,
+            "dropShadowAngle": -3.5,
+            "dropShadowBlur": 4,
+            "dropShadowDistance": 0,
+            "strokeThickness": 2
+        },
+        "deviceOverrides": {
+            "desktop": {
+                "isVisible": false
+            },
+            "mobile": {
+                "isVisible": true,
+                "transform": {
+                    "scale": {
+                        "x": 1.85,
+                        "y": 1.85
+                    }
+                },
+                "style": {
+                    "fontSize": "10pt"
+                }
+            }
+        },
+        "behaviors": [
+            "gameTitleMIDController",
+            "gameTitleFreeGamesController",
+            "gameTitleFreeGamesMessageConverter"
+        ]
+    },
+    {
+        "name": "Console_Game_Title_Label_Bottom",
+        "override": "merge",
+        "text": "Game_Title",
+        "hAlign": "center",
+        "style": {
+            "dropShadow": true,
+            "dropShadowAlpha": 1,
+            "dropShadowAngle": -3.5,
+            "dropShadowBlur": 4,
+            "dropShadowDistance": 0,
+            "strokeThickness": 1
+        },
+        "fitToSize": false,
+        "deviceOverrides": {
+            "mobile": {
+                "isVisible": false,
+                "style": {
+                    "fontSize": "10pt"
+                },
+                "landscape": {
+                    "margin": {
+                        "top": 60
+                    }
+                }
+            }
+        },
+        "behaviors": [
+            "gameTitleMIDController"
+        ]
+    }
+]

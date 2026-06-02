@@ -1,0 +1,13 @@
+Initial_antiBet_Local.png
+size: 318, 113
+format: png
+filter: Linear, Linear
+repeat: none
+Txt_Bet
+  rotate: false
+  xy: 4, 4
+  size: 310, 105
+  orig: 310, 105
+  offset: 0, 0
+  index: -1
+

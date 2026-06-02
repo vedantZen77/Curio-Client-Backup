@@ -1,0 +1,55 @@
+Initial_Billboards_Common.png
+size: 99, 449
+format: png8
+filter: Linear, Linear
+repeat: none
+Collect_BB
+  rotate: false
+  xy: 3, 3
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+Collect_Special1_BB
+  rotate: false
+  xy: 3, 95
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+Collect_Special2_BB
+  rotate: false
+  xy: 3, 187
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+Scatter_BB
+  rotate: false
+  xy: 3, 279
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+Wild_BB
+  rotate: false
+  xy: 3, 358
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+BB_coinCollect
+  rotate: false
+  xy: 3, 412
+  size: 77, 34
+  orig: 77, 34
+  offset: 0, 0
+  index: -1
+Coin_BB
+  rotate: false
+  xy: 57, 358
+  size: 39, 42
+  orig: 39, 42
+  offset: 0, 0
+  index: -1
+

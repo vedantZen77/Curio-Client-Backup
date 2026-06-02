@@ -1,0 +1,402 @@
+[
+    {
+        "name": "payoutDisplaySymbolCount",
+        "description": "Text showing the count of exploding symbols (e.g., '7X')",
+        "type": "systemText",
+        "definition": {
+            "text": "",
+            "hAlign": "left",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "Arial",
+                "fontSize": 22,
+                "fontWeight": "bold",
+                "dropShadow": true,
+                "dropShadowDistance": 3,
+                "dropShadowColor": "#000000",
+                "dropShadowAlpha": 0.7
+            },
+            "clientAreaWidth": 90,
+            "clientAreaHeight": 40,
+            "deviceOverrides": {
+                "desktop": {
+                    "style": {
+                        "fontSize": 22
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fontSize": 28
+                        },
+                        "clientAreaWidth": 65
+                    },
+                    "landscape": {
+                        "style": {
+                            "fontSize": 18
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "payoutDisplayOfText",
+        "description": "Static text 'of the'",
+        "type": "systemText",
+        "definition": {
+            "text": "OF",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "Arial",
+                "fontSize": 22,
+                "fontWeight": "bold",
+                "dropShadow": true,
+                "dropShadowDistance": 3,
+                "dropShadowColor": "#000000",
+                "dropShadowAlpha": 0.7
+            },
+            "clientAreaWidth": 90,
+            "clientAreaHeight": 40,
+            "deviceOverrides": {
+                "desktop": {
+                    "style": {
+                        "fontSize": 22
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fontSize": 16
+                        },
+                        "clientAreaWidth": 65
+                    },
+                    "landscape": {
+                        "style": {
+                            "fontSize": 18
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "payoutDisplaySymbolIcon",
+        "description": "Sprite showing the winning symbol",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Initial_Symbols.atlas",
+            "assetLoadMode": "atlas",
+            "atlasKey": "Sym02",
+            "alpha": 1,
+            "transform": {
+                "scale": {
+                    "x": 0.35,
+                    "y": 0.35
+                }
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "scale": {
+                            "x": 0.35,
+                            "y": 0.35
+                        }
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "transform": {
+                            "scale": {
+                                "x": 0.25,
+                                "y": 0.25
+                            }
+                        }
+                    },
+                    "landscape": {
+                        "transform": {
+                            "scale": {
+                                "x": 0.30,
+                                "y": 0.30
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "payoutDisplayPaysText",
+        "description": "Static text 'pays'",
+        "type": "systemText",
+        "definition": {
+            "text": "PAYS",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "Arial",
+                "fontSize": 22,
+                "fontWeight": "bold",
+                "dropShadow": true,
+                "dropShadowDistance": 3,
+                "dropShadowColor": "#000000",
+                "dropShadowAlpha": 0.7
+            },
+            "clientAreaWidth": 90,
+            "clientAreaHeight": 40,
+            "deviceOverrides": {
+                "desktop": {
+                    "style": {
+                        "fontSize": 22
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fontSize": 28
+                        },
+                        "clientAreaWidth": 65
+                    },
+                    "landscape": {
+                        "style": {
+                            "fontSize": 18
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "payoutDisplayAmount",
+        "description": "Text showing the payout amount (e.g., '$7.20')",
+        "type": "systemText",
+        "definition": {
+            "text": "",
+            "hAlign": "left",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "Arial",
+                "fontSize": 22,
+                "fontWeight": "bold",
+                "dropShadow": true,
+                "dropShadowDistance": 3,
+                "dropShadowColor": "#000000",
+                "dropShadowAlpha": 0.7
+            },
+            "clientAreaWidth": 90,
+            "clientAreaHeight": 40,
+            "deviceOverrides": {
+                "desktop": {
+                    "style": {
+                        "fontSize": 22
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fontSize": 26
+                        },
+                        "clientAreaWidth": 65
+                    },
+                    "landscape": {
+                        "style": {
+                            "fontSize": 18
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "payoutDisplayOnText",
+        "description": "Static text 'on'",
+        "type": "systemText",
+        "definition": {
+            "text": "ON",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "Arial",
+                "fontSize": 22,
+                "fontWeight": "bold",
+                "dropShadow": true,
+                "dropShadowDistance": 3,
+                "dropShadowColor": "#000000",
+                "dropShadowAlpha": 0.7
+            },
+            "clientAreaWidth": 90,
+            "clientAreaHeight": 40,
+            "deviceOverrides": {
+                "desktop": {
+                    "style": {
+                        "fontSize": 22
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fontSize": 28
+                        },
+                        "clientAreaWidth": 65
+                    },
+                    "landscape": {
+                        "style": {
+                            "fontSize": 18
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "payoutDisplayWaysCount",
+        "description": "Text showing the ways count (e.g., '12')",
+        "type": "systemText",
+        "definition": {
+            "text": "",
+            "hAlign": "left",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "Arial",
+                "fontSize": 28,
+                "fontWeight": "bold",
+                "dropShadow": true,
+                "dropShadowDistance": 4,
+                "dropShadowColor": "#000000",
+                "dropShadowAlpha": 0.8
+            },
+            "clientAreaWidth": 80,
+            "clientAreaHeight": 40,
+            "deviceOverrides": {
+                "desktop": {
+                    "style": {
+                        "fontSize": 28
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fontSize": 28
+                        },
+                        "clientAreaWidth": 60
+                    },
+                    "landscape": {
+                        "style": {
+                            "fontSize": 24
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "payoutDisplayWaysText",
+        "description": "Static text 'WAYS'",
+        "type": "systemText",
+        "definition": {
+            "text": "WAYS",
+            "hAlign": "left",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "Arial",
+                "fontSize": 22,
+                "fontWeight": "bold",
+                "dropShadow": true,
+                "dropShadowDistance": 3,
+                "dropShadowColor": "#000000",
+                "dropShadowAlpha": 0.7
+            },
+            "clientAreaWidth": 90,
+            "clientAreaHeight": 40,
+            "deviceOverrides": {
+                "desktop": {
+                    "style": {
+                        "fontSize": 22
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fontSize": 28
+                        },
+                        "clientAreaWidth": 65
+                    },
+                    "landscape": {
+                        "style": {
+                            "fontSize": 18
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "payoutDisplayScrim",
+        "description": "Background scrim for the payout display",
+        "type": "graphics",
+        "definition": {
+            "shapeType": "roundedrectangle",
+            "width": 700,
+            "height": 60,
+            "radius": 10,
+            "isVisible": true,
+            "alpha": 0.7,
+            "beginFill": {
+                "color": "0x000000",
+                "alpha": 0.7
+            },
+            "drawShape": {
+                "type": "roundedRectangle",
+                "x": 0,
+                "y": 0,
+                "width": 700,
+                "height": 60,
+                "radius": 10
+            },
+            "endFill": true,
+            "deviceOverrides": {
+                "desktop": {
+                    "drawShape": {
+                        "type": "roundedRectangle",
+                        "x": 0,
+                        "y": 0,
+                        "width": 700,
+                        "height": 60,
+                        "radius": 10
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "drawShape": {
+                            "type": "roundedRectangle",
+                            "x": 0,
+                            "y": 0,
+                            "width": 500,
+                            "height": 45,
+                            "radius": 8
+                        }
+                    },
+                    "landscape": {
+                        "drawShape": {
+                            "type": "roundedRectangle",
+                            "x": 0,
+                            "y": 0,
+                            "width": 600,
+                            "height": 52,
+                            "radius": 9
+                        }
+                    }
+                }
+            }
+        }
+    }
+]
+

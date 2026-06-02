@@ -1,0 +1,153 @@
+[
+    {
+        "name": "fadeTweenFishParticles",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_PICK_BONUS}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "options": {
+                                "delay": 0.5
+                            },
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                "${Game.GameStates.BONUS_COMPLETE_BASE_GAME}"
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "fishSpawnTimer",
+        "type": "environmentalController",
+        "description": "Spawns fish periodically",
+        "definition": {
+            "minDuration": 30,
+            "maxDuration": 50,
+            "startMessages": [
+                "${Zen.ClientServiceMessage.GAME_READY}"
+            ],
+            "stopMessages": [],
+            "attemptToPostOnStartMessage": true,
+            "timerEndConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.CURRENT_FEATURE}": "!${Game.GameFeature.FREE_SPINS}"
+                }
+            },
+            "onTimerEndMessages": [
+                "Config.Environmental.Operations.DO_SPAWN_FISH"
+            ]
+        }
+    },
+    {
+        "name": "fishSpawnBag",
+        "type": "messageBag",
+        "definition": {
+            "triggerCode": [
+                "Config.Environmental.Operations.DO_SPAWN_FISH"
+            ],
+            "outputMessages": [
+                "Config.Environmental.Operations.DO_SPAWN_FISH_1",
+                "Config.Environmental.Operations.DO_SPAWN_FISH_2",
+                "Config.Environmental.Operations.DO_SPAWN_FISH_3"
+            ]
+        }
+    },
+    {
+        "name": "bubbleAlphaStates",
+        "description": "This fades out the bubble during FS Summary",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Game.Transition.Operations.DO_TRANSITION_TO_BASE"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 1,
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

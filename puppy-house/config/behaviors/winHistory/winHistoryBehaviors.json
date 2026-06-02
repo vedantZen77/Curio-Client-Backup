@@ -1,0 +1,213 @@
+[
+    {
+        "name": "winHistoryFadeConverter_Tier0",
+        "type": "messageConverter",
+        "definition": {
+            "inputCode": "Config.PickBonus.Notifications.ON_WIN_TIER_0",
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_IN:winHistoryText_Tier0"
+                    ],
+                    "outputMessage": {
+                        "code": "Config.WInHistory.Operations.DO_FADE_OUT_HISTORY_CONTAINER_TIER_0"
+                    }
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_OUT:winHistoryText_Tier0"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "winHistoryFadeConverter_Tier1",
+        "type": "messageConverter",
+        "definition": {
+            "inputCode": "Config.PickBonus.Notifications.ON_WIN_TIER_1",
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_IN:winHistoryText_Tier1"
+                    ],
+                    "outputMessage": {
+                        "code": "Config.WInHistory.Operations.DO_FADE_OUT_HISTORY_CONTAINER_TIER_1"
+                    }
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_OUT:winHistoryText_Tier1"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "winHistoryFadeConverter_Tier2",
+        "type": "messageConverter",
+        "definition": {
+            "inputCode": "Config.PickBonus.Notifications.ON_WIN_TIER_2",
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_IN:winHistoryText_Tier2"
+                    ],
+                    "outputMessage": {
+                        "code": "Config.WInHistory.Operations.DO_FADE_OUT_HISTORY_CONTAINER_TIER_2"
+                    }
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_OUT:winHistoryText_Tier2"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "winHistoryFadeConverter_Tier3",
+        "type": "messageConverter",
+        "definition": {
+            "inputCode": "Config.PickBonus.Notifications.ON_WIN_TIER_3",
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_IN:winHistoryText_Tier3"
+                    ],
+                    "outputMessage": {
+                        "code": "Config.WInHistory.Operations.DO_FADE_OUT_HISTORY_CONTAINER_TIER_3"
+                    }
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_OUT:winHistoryText_Tier3"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "winHistoryToggleConverter_Tier0",
+        "type": "messageConverter",
+        "definition": {
+            "inputCodes": [
+                "Config.Transition.Notifications.ON_METER_LAYOUT_RESTORED"
+            ],
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_IN:winHistoryText_Tier0"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.WinHistory.Operations.DO_SHOW_HISTORY_CONTAINER_TIER_0"
+                        }
+                    ]
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_OUT:winHistoryText_Tier0"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.WinHistory.Operations.DO_CLEAR_HISTORY_CONTAINER_TIER_0"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "winHistoryToggleConverter_Tier1",
+        "template": "winHistoryToggleConverter_Tier0",
+        "definition": {
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_IN:winHistoryText_Tier1"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.WinHistory.Operations.DO_SHOW_HISTORY_CONTAINER_TIER_1"
+                        }
+                    ]
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_OUT:winHistoryText_Tier1"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.WinHistory.Operations.DO_CLEAR_HISTORY_CONTAINER_TIER_1"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "winHistoryToggleConverter_Tier2",
+        "template": "winHistoryToggleConverter_Tier0",
+        "definition": {
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_IN:winHistoryText_Tier2"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.WinHistory.Operations.DO_SHOW_HISTORY_CONTAINER_TIER_2"
+                        }
+                    ]
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_OUT:winHistoryText_Tier2"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.WinHistory.Operations.DO_CLEAR_HISTORY_CONTAINER_TIER_2"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "winHistoryToggleConverter_Tier3",
+        "template": "winHistoryToggleConverter_Tier0",
+        "definition": {
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_IN:winHistoryText_Tier3"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.WinHistory.Operations.DO_SHOW_HISTORY_CONTAINER_TIER_3"
+                        }
+                    ]
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.WinHistory.Notifications.ON_HISTORY_TRANSITION_OUT:winHistoryText_Tier3"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.WinHistory.Operations.DO_CLEAR_HISTORY_CONTAINER_TIER_3"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

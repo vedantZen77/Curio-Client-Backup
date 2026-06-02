@@ -1,0 +1,210 @@
+[
+    {
+        "name": "xpandex_clipAreaComponent",
+        "type": "clippingArea",
+        "description": "Clips the area around the outermost bounds of the xpandex to prevent overflow.  Should be placed on all objects that have an xpandex behavior.",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": -320,
+                            "y": -600
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": -320,
+                                "y": -600
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": -600,
+                                "y": -320
+                            }
+                        }
+                    }
+                }
+            },
+            "mask": {
+                "shapeType": "rectangle",
+                "size": {
+                    "width": 1920,
+                    "height": 1920
+                }
+            }
+        }
+    },
+    {
+        "name": "reelClipArea",
+        "type": "clippingArea",
+        "description": "The main reel clipping area which defines the area within which symbols are visible.",
+        "definition": {
+            "mask": {
+                "shapeType": "rectangle",
+                "position": {
+                    "x": -82,
+                    "y": 0
+                },
+                "size": {
+                    "width": 840,
+                    "height": 420
+                }
+            }
+        }
+    },
+    // {
+    //     "name": "bonusMatrixClipArea",
+    //     "type": "clippingArea",
+    //     "definition": {
+    //         "mask": {
+    //             "shapeType": "rectangle",
+    //             "position": {
+    //                 "x": -66,
+    //                 "y": -8
+    //             },
+    //             "size": {
+    //                 "width": 525,
+    //                 "height": 120
+    //             }
+    //         }
+    //     }
+    // },
+    {
+        "name": "anticipationClipAreaComponent",
+        "type": "clippingArea",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": 8
+                        }
+                    }
+                }
+            },
+            "mask": {
+                "shapeType": "polygon",
+                "points": [
+                    {
+                        "x": -397,
+                        "y": 205
+                    },
+                    {
+                        "x": -397,
+                        "y": -213
+                    },
+                    {
+                        "x": 363,
+                        "y": -213
+                    },
+                    {
+                        "x": 363,
+                        "y": 205
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "name": "payoutDisplayClipArea",
+        "type": "clippingArea",
+        "description": "Clipping area for payout display so symbols/icons stay within the scrim.",
+        "definition": {
+            "mask": {
+                "shapeType": "rectangle",
+                "position": {
+                    "x": 32,
+                    "y": 7
+                },
+                "size": {
+                    "width": 590,
+                    "height": 60
+                }
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "mask": {
+                        "size": {
+                            "width": 590,
+                            "height": 60
+                        }
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 0,
+                            "y": -9
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "mask": {
+                            "size": {
+                                "width": 550,
+                                "height": 60
+                            }
+                        },
+                        "transform": {
+                            "position": {
+                                "x": -26.5,
+                                "y": -15
+                            }
+                        }
+                    },
+                    "landscape": {
+                        "mask": {
+                            "size": {
+                                "width": 602,
+                                "height": 60
+                            }
+                        },
+                        "transform": {
+                            "position": {
+                                "x": -15,
+                                "y": -11
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "pickBonusClipArea",
+        "type": "clippingArea",
+        "definition": {
+            "mask": {
+                "shapeType": "rectangle",
+                "size": {
+                    "x": 1600,
+                    "y": 1250
+                },
+                "position": {
+                    "x": -785,
+                    "y": -1375
+                }
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "mask": {
+                        "size": {
+                            "y": 1220
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

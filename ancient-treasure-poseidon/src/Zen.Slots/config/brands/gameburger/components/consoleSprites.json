@@ -1,0 +1,70 @@
+[
+    {
+        "name": "Icon_Autoplay_Enabled",
+        "override": "merge",
+        "transform": {
+            "position": {
+                "x": 55
+            }
+        }
+    },
+    {
+        "name": "Icon_Autoplay_Disabled",
+        "template": "Icon_Autoplay_Enabled",
+        "definition": {
+            "assetName": "Icon_Autoplay_Disabled.png",
+            "transform": {
+                "position": {
+                    "x": 55,
+                    "y": 22
+                }
+            }
+        }
+    },
+    {
+        "name": "Icon_Autoplay_Mobile_Disabled",
+        "template": "Icon_Autoplay_Mobile",
+        "definition": {
+            "assetName": "Icon_Autoplay_Disabled.png"
+        }
+    },
+    {
+        "name": "Icon_Autoplay_Mobile_Rotated_Disabled",
+        "template": "Icon_Autoplay_Mobile_Rotated",
+        "definition": {
+            "assetName": "Icon_Autoplay_Disabled.png"
+        }
+    },
+    {
+        "name": "Icon_Bet_Mobile_Disabled",
+        "template": "Icon_Bet_Mobile",
+        "definition": {
+            "assetName": "Icon_Bet_Disabled.png"
+        }
+    },
+    {
+        "name": "Icon_Bet_Mobile_Rotated_Disabled",
+        "template": "Icon_Bet_Mobile_Rotated",
+        "definition": {
+            "assetName": "Icon_Bet_Disabled.png"
+        }
+    },
+    {
+        "name": "Button_WinRealMoney",
+        "override": "merge",
+        "assetName": "Btn_WinRealMoney.png",
+        "top": 0,
+        "right": 23,
+        "bottom": 0,
+        "left": 23
+    },
+    {
+        "name": "Button_WinRealMoney_Over",
+        "override": "merge",
+        "assetName": "Btn_WinRealMoney_Over.png",
+        "top": 0,
+        "right": 23,
+        "bottom": 0,
+        "left": 23
+    }
+]

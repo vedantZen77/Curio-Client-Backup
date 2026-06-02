@@ -1,0 +1,21 @@
+[
+    {
+        "name": "freeGamesCount_state",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "resetMessages": [
+                "SHOW_FREEGAMES_COUNT"
+            ],
+            "states": [
+                {
+                    "messages": [
+                        "HIDE_FREEGAMES_COUNT"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    }
+]

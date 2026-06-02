@@ -1,0 +1,51 @@
+[
+    {
+        "name": "ConsoleView_Not_Visible_Base_FreeGames_Portrait",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "state": {
+                    "trueMessages": [
+                        "CONSOLE_STATE_BASE"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_STATE_FREESPINS",
+                        "CONSOLE_STATE_PICKS"
+                    ]
+                },
+                "mode": {
+                    "falseMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "trueMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ]
+                },
+                "orientation": {
+                    "trueMessages": [
+                        "OrientationChanged:portrait"
+                    ],
+                    "falseMessages": [
+                        "OrientationChanged:landscape"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "state",
+                        "mode",
+                        "orientation"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    }
+]

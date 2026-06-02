@@ -1,0 +1,79 @@
+[
+  {
+    "name": "maxwaysDisplayTitle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Logo_Maxways.png",
+      "transform": {
+        "position": {
+          "x": -47,
+          "y": -20
+        },
+        "scale": {
+          "x": 0.34,
+          "y": 0.34
+        }
+      },
+      "behaviors": [
+        "showMaxwaysLogo"
+      ]
+    }
+  },
+  {
+    "name": "maxwaysDisplayValue",
+    "description": "Value Showing how many ways",
+    "type": "bitmapText",
+    "definition": {
+      "font": "Fnt_Maxways_Num",
+      "behaviors": [
+        "maxwaysNumberDisplay"
+      ],
+      "text": "",
+      "wordWrap": false,
+      "hAlign": "center",
+      "vAlign": "middle",
+      "clientAreaWidth": 225,
+      "clientAreaHeight": 34,
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": -118,
+              "y": 10
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": -118,
+                "y": 10
+              },
+              "scale": {
+                "x": 1,
+                "y": 1
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": -118,
+                "y": 12
+              },
+              "scale": {
+                "x": 1,
+                "y": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+]

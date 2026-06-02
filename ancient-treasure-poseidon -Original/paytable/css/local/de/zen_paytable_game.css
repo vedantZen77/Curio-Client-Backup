@@ -1,0 +1,9 @@
+/* Start of Paytable */
+
+.zenPaytable {}
+
+@media (max-width: 690px) {
+   .zenPaytable h1 {
+      font-size: 1.3em;
+   }
+}

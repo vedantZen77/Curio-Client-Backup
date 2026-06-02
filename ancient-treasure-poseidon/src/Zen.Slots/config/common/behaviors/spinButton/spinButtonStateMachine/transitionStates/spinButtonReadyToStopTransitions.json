@@ -1,0 +1,52 @@
+[
+  {
+    "name": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+    "type": "buttonState",
+    "description": "Snaps to ReadyToStop and forwards to 'Zen.Console.SpinButtonStates.STATE_READY_TO_STOP' state. Set as needed in the change map of true states to call the proper animation for the transition.",
+    "definition": {
+      "stateName": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+      "changeMap": {
+        "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}": "${Zen.Console.SpinButtonStates.TRANSITION_READY_TO_STOP_TO_READY_TO_SPIN_ANIMATION}",
+        "${Zen.Console.SpinButtonStates.STATE_DISABLED}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_SPIN_ANIMATION}"
+      },
+      "enterMessages": [
+        {
+          "postType": "postPriority",
+          "code": "spinButton_stop_idle"
+        },
+        {
+          "postType": "postPriority",
+          "code": "SPIN_BUTTON_CHANGE_STATE",
+          "parcel": {
+            "newState": "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "${Zen.Console.SpinButtonStates.TRANSITION_SPIN_INTO_READY_TO_STOP_ANIMATION}",
+    "type": "buttonState",
+    "description": "Plays the animation from ReadyToSpin to ReadyToStop and forwards to 'Zen.Console.SpinButtonStates.STATE_READY_TO_STOP' state. Call to make the button look like it has been activated in base game when quick stop is an option.",
+    "definition": {
+      "stateName": "${Zen.Console.SpinButtonStates.TRANSITION_SPIN_INTO_READY_TO_STOP_ANIMATION}",
+      "changeMap": {
+        "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}": "${Zen.Console.SpinButtonStates.TRANSITION_READY_TO_STOP_TO_READY_TO_SPIN_ANIMATION}",
+        "${Zen.Console.SpinButtonStates.STATE_DISABLED}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_SPIN_ANIMATION}"
+      },
+      "enterMessages": [
+        {
+          "postType": "postPriority",
+          "code": "spinButton_spin_to_stop"
+        },
+        {
+          "postType": "postPriority",
+          "code": "SPIN_BUTTON_CHANGE_STATE",
+          "parcel": {
+            "newState": "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}"
+          }
+        }
+      ]
+    }
+  }
+]

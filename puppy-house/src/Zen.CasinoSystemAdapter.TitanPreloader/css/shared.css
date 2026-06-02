@@ -1,0 +1,184 @@
+﻿body {
+    font-family: Helvetica, Arial, Verdana;
+    padding: 0px;
+    margin: 0px;
+}
+
+.visuallyhidden {
+    display: none;
+}
+
+/* --- Complete and utter override of V's clock --- */
+
+#inGameClock.default-clock {
+    width: auto !important;
+    height: auto !important;
+    line-height: 12px !important;
+    font-size: 12px !important;
+    position: fixed;
+    top: 0;
+    right: 1px;
+    visibility: visible !important;
+    clip: auto !important;
+    display: block !important;
+    margin: 0 !important;
+}
+
+#systemConsole {
+    position: fixed !important;
+    top: 0px !important;
+    z-index: 5000 !important;
+    width: 100%;
+}
+
+#customDialogContainer {
+    position: fixed !important;
+}
+
+canvas {
+    /*  Place canvas styles (such as box-shadow) here */
+    /*    -webkit-box-shadow: 0px 0px 52px 5px rgba(0, 255, 255, 0.1); */
+    /* WebKit */
+    /*    -moz-box-shadow: 0px 0px 52px 5px rgba(0, 255, 255, 0.1); */
+    /* Firefox */
+    /*    box-shadow: 0px 0px 52px 5px rgba(0, 255, 255, 0.1); */
+    /* Standard */
+}
+
+#container {
+    position: fixed;
+    transform-origin: 0px 0px 0px;
+}
+
+#container2 {
+    position: fixed;
+    transform-origin: 0px 0px 0px;
+}
+
+.canvas {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    user-select: none !important;
+    -webkit-box-shadow: 5px 5px 62px 3px rgba(0, 0, 0, 1);
+    /* WebKit */
+    -moz-box-shadow: 5px 5px 62px 3px rgba(0, 0, 0, 1);
+    /* Firefox */
+    box-shadow: 5px 5px 62px 3px rgba(0, 0, 0, 1);
+    /* Standard */
+}
+
+.canvas2 {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    user-select: none !important;
+}
+
+#paytableContainer {
+    position: absolute !important;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    user-select: none !important;
+}
+
+#backgroundContainer {
+    background-color: #000000;
+    background-attachment: fixed;
+    background-repeat: no-repeat !important;
+    background-size: cover;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: -100;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    user-select: none !important;
+}
+
+#viewporter * {
+    -webkit-user-select: none !important;
+    -webkit-user-drag: none !important;
+    -moz-user-select: none !important;
+    -o-user-select: none !important;
+    user-select: none !important;
+    user-drag: none !important;
+    -moz-user-drag: none !important;
+    -o-user-drag: none !important;
+    -webkit-highlight: none !important;
+}
+
+@media screen and (orientation: portrait) {
+    #swipeAnimationContainer {
+        width: 55%;
+    }
+
+    #closeOverlayButton {
+        width: 8%;
+        height: auto;
+    }
+}
+
+@keyframes gradient-anim {
+    0% {
+        opacity: 0.6;
+        width: 0
+    }
+    100% {
+        opacity: 0.1;
+        width: 100%
+    }
+}
+
+.titan-complex-dialog {
+    z-index: 999;
+}
+.titan-simple-dialog {
+    z-index: 999;
+}
+
+/* FADES */
+
+@keyframes fade-in {
+    0% {
+        opacity: 0.0;
+    }
+    100% {
+        opacity: 1.0;
+    }
+}
+
+.fade-in {
+    animation: fade-in ease 0.75s;
+    -webkit-animation: fade-in ease 0.75s;
+    -moz-animation: fade-in ease 0.75s;
+    -o-animation: fade-in ease 0.75s;
+    -ms-animation: fade-in ease 0.75s;
+}
+
+@keyframes fade-out {
+    0% {
+        opacity: 1.0;
+    }
+    100% {
+        opacity: 0.0;
+    }
+}
+
+.fade-out {
+    animation: fade-out ease 0.75s;
+    -webkit-animation: fade-out ease 0.75s;
+    -moz-animation: fade-out ease 0.75s;
+    -o-animation: fade-out ease 0.75s;
+    -ms-animation: fade-out ease 0.75s;
+}

@@ -1,0 +1,208 @@
+Tertiary_Symbol_FX3.png
+size: 814, 1752
+format: png
+filter: Linear, Linear
+repeat: none
+Burst_00
+  rotate: false
+  xy: 2, 2
+  size: 325, 325
+  orig: 325, 325
+  offset: 0, 0
+  index: -1
+Burst_01
+  rotate: false
+  xy: 2, 329
+  size: 325, 325
+  orig: 325, 325
+  offset: 0, 0
+  index: -1
+Burst_02
+  rotate: false
+  xy: 2, 656
+  size: 325, 325
+  orig: 325, 325
+  offset: 0, 0
+  index: -1
+Burst_03
+  rotate: false
+  xy: 2, 983
+  size: 325, 325
+  orig: 325, 325
+  offset: 0, 0
+  index: -1
+Burst_04
+  rotate: false
+  xy: 2, 1310
+  size: 325, 325
+  orig: 325, 325
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height5_00
+  rotate: false
+  xy: 2, 1637
+  size: 156, 113
+  orig: 156, 113
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height5_01
+  rotate: false
+  xy: 160, 1637
+  size: 156, 113
+  orig: 156, 113
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height5_02
+  rotate: false
+  xy: 318, 1637
+  size: 156, 113
+  orig: 156, 113
+  offset: 0, 0
+  index: -1
+Burst_05
+  rotate: false
+  xy: 329, 2
+  size: 325, 325
+  orig: 325, 325
+  offset: 0, 0
+  index: -1
+Burst_06
+  rotate: false
+  xy: 329, 329
+  size: 325, 325
+  orig: 325, 325
+  offset: 0, 0
+  index: -1
+Burst_07
+  rotate: false
+  xy: 329, 656
+  size: 325, 325
+  orig: 325, 325
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height2_00
+  rotate: false
+  xy: 329, 983
+  size: 156, 239
+  orig: 156, 239
+  offset: 0, 0
+  index: -1
+Sym0_Shine
+  rotate: false
+  xy: 329, 1224
+  size: 165, 167
+  orig: 165, 167
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height2_01
+  rotate: false
+  xy: 487, 983
+  size: 156, 239
+  orig: 156, 239
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height2_02
+  rotate: false
+  xy: 476, 1393
+  size: 156, 239
+  orig: 156, 239
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_00
+  rotate: false
+  xy: 329, 1393
+  size: 108, 110
+  orig: 108, 110
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_01
+  rotate: false
+  xy: 329, 1505
+  size: 108, 110
+  orig: 108, 110
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height5_03
+  rotate: false
+  xy: 496, 1224
+  size: 156, 113
+  orig: 156, 113
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height2_03
+  rotate: false
+  xy: 645, 983
+  size: 156, 239
+  orig: 156, 239
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height5_04
+  rotate: false
+  xy: 476, 1634
+  size: 156, 113
+  orig: 156, 113
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height2_04
+  rotate: false
+  xy: 634, 1339
+  size: 156, 239
+  orig: 156, 239
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height3_00
+  rotate: false
+  xy: 634, 1580
+  size: 156, 169
+  orig: 156, 169
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_02
+  rotate: false
+  xy: 654, 1224
+  size: 108, 110
+  orig: 108, 110
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height3_01
+  rotate: false
+  xy: 656, 2
+  size: 156, 169
+  orig: 156, 169
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height3_02
+  rotate: false
+  xy: 656, 173
+  size: 156, 169
+  orig: 156, 169
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height3_03
+  rotate: false
+  xy: 656, 344
+  size: 156, 169
+  orig: 156, 169
+  offset: 0, 0
+  index: -1
+Symbol_Cracks_Height3_04
+  rotate: false
+  xy: 656, 515
+  size: 156, 169
+  orig: 156, 169
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_03
+  rotate: false
+  xy: 656, 686
+  size: 108, 110
+  orig: 108, 110
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_04
+  rotate: false
+  xy: 656, 798
+  size: 108, 110
+  orig: 108, 110
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,55 @@
+[
+    {
+        "name": "Console_Dialog_AutoplayStopped",
+        "prefab": "Console_Dialog",
+        "definition": {
+            "children": [
+                {
+                    "prefab": "Console_Dialog_Title",
+                    "name": "Console_Dialog_AutoplayStopped_Title",
+                    "text": "Window_AutoplayNotification_Lbl_TitleAutoplayStopped"
+                },
+                {
+                    "prefab": "Console_Dialog_Label",
+                    "name": "Console_Dialog_AutoplayStopped_Label",
+                    "text": ""
+                },
+                {
+                    "name": "Console_Dialog_AutoplayStopped_Button_Container",
+                    "type": "uiPanel",
+                    "layout": {
+                        "layoutMode": "flow",
+                        "horizontalOrigin": "center",
+                        "verticalOrigin": "middle"
+                    },
+                    "transform": {
+                        "position": {
+                            "y": 146
+                        }
+                    },
+                    "size": {
+                        "width": 550,
+                        "height": 38
+                    },
+                    "children": [
+                        {
+                            "prefab": "Console_Generic_Button_2",
+                            "name": "Console_Dialog_AutoplayStopped_Ok",
+                            "postMessages": [
+                                "CLOSE_ALL_DIALOGS",
+                                "HIDE_CONSOLE_MENU"
+                            ],
+                            "children": [
+                                {
+                                    "name": "Dialog_Ok_Label",
+                                    "text": "Window_AutoplayNotification_BtnLbl_Ok"
+                                }
+                            ]
+                        }
+                    ],
+                    "components": []
+                }
+            ]
+        }
+    }
+]

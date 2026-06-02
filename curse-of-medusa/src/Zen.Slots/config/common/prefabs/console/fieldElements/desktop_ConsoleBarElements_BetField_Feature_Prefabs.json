@@ -1,0 +1,87 @@
+[
+    {
+        "name": "Console_Bet_Demo_Container_Feature",
+        "prefab": "Console_Container",
+        "description": "Holds the bet field elements along with the demo 'play for real' button.",
+        "definition": {
+            "size": {
+                "width": 202,
+                "height": 54
+            },
+            "children": [
+                {
+                    "name": "Console_Bet_Container",
+                    "prefab": "Console_Bet_Container_Feature"
+                },
+                {
+                    "prefab": "Console_Win_Real_Money_Button",
+                    "transform": {
+                        "position": {
+                            "y": -5
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Bet_Container_Feature",
+        "prefab": "Console_Container",
+        "description": "Holds the standard and free game bet field elements.",
+        "definition": {
+            "size": {
+                "width": 200,
+                "height": 54
+            },
+            "layout": {
+                "layoutMode": "flow",
+                "verticalAlignment": "middle"
+            },
+            "margin": {
+                "left": 20,
+                "right": 20
+            },
+            "children": [
+                {
+                    "prefab": "Console_Bet",
+                    "size": {
+                        "width": 120
+                    },
+                    "children": [
+                        {
+                            "size": {
+                                "width": 120
+                            }
+                        },
+                        {
+                            "margin": {
+                                "left": 5
+                            },
+                            "size": {
+                                "width": 112
+                            }
+                        }
+                    ]
+                },
+                {
+                    "prefab": "Console_Bet_FreeGames",
+                    "size": {
+                        "width": 120
+                    },
+                    "children": [
+                        {
+                            "size": {
+                                "width": 120
+                            }
+                        },
+                        {
+                            "size": {
+                                "width": 120
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

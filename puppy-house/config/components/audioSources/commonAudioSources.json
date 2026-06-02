@@ -1,0 +1,269 @@
+[
+    {
+        "name": "winsAudioSource",
+        "type": "audioSource",
+        "description": "Audio source which listens for win messages to play win tier sounds.",
+        "definition": {
+            "messageActions": {
+                "Config.WinPresentation.Notifications.CountUpStarted": [
+                    "baseTallyLoop:playLoop"
+                ],
+               "Config.Countup.Notifications.ON_HIT_15x": [
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "playBigWinHitSFX",
+                    "playBigWinTierLoop"
+                ],
+               "Config.Countup.Notifications.ON_HIT_30x": [
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "playSuperWinHitSFX",
+                    "playSuperWinTierLoop"
+                ],
+               "Config.Countup.Notifications.ON_HIT_60x": [
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "playmassiveWinHitSFX",
+                    "playMegmaWinTierLoop"
+                ],
+                "Config.Countup.Notifications.ON_HIT_90x": [
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "playEpicWinHitSFX",
+                    "playEpicWinTierLoop"
+                ],
+                "Config.BigWin.Notifications.ON_BIG_WIN_INTERRUPT": [
+                    "BigWinStart:stop",
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "bigWinHit:stop",
+                    "superWinHit:stop",
+                    "massiveWinHit:stop",
+                    "EpicWinHit:stop",
+                    "playBigWinTierEnd"
+                ],
+                "Config.BigWin.Notifications.ON_SUPER_WIN_INTERRUPT": [
+                    "BigWinStart:stop",
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "bigWinHit:stop",
+                    "superWinHit:stop",
+                    "massiveWinHit:stop",
+                    "EpicWinHit:stop",
+                    "playBigWinTierEnd"
+                ],
+                "Config.BigWin.Notifications.ON_MASSIVE_WIN_INTERRUPT": [
+                    "BigWinStart:stop",
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "bigWinHit:stop",
+                    "superWinHit:stop",
+                    "massiveWinHit:stop",
+                    "EpicWinHit:stop",
+                    "playBigWinTierEnd"
+                ],
+                "Config.BigWin.Notifications.ON_EPIC_WIN_INTERRUPT": [
+                    "BigWinStart:stop",
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "bigWinHit:stop",
+                    "superWinHit:stop",
+                    "massiveWinHit:stop",
+                    "EpicWinHit:stop",
+                    "playBigWinTierEnd"
+                ],
+                "Config.BigWin.Notifications.SCRIM_CLICKED": [
+                    "baseTallyLoop:stop",
+                    "BigWinStart:stop",
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "bigWinHit:stop",
+                    "superWinHit:stop",
+                    "massiveWinHit:stop",
+                    "EpicWinHit:stop"
+                ],
+                "${Zen.Slots.WinPresentationMessage.WIN_INTERRUPT}": [
+                    "baseTallyLoop:stop",
+                    "BigWinStart:stop",
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "bigWinHit:stop",
+                    "superWinHit:stop",
+                    "massiveWinHit:stop",
+                    "EpicWinHit:stop"
+                ],
+                "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_USER_INTERRUPT}": [
+                    "baseTallyLoop:stop",
+                    "BigWinStart:stop",
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "bigWinHit:stop",
+                    "superWinHit:stop",
+                    "massiveWinHit:stop",
+                    "EpicWinHit:stop"
+                ],
+                "${Zen.Slots.ReelMessage.SPIN_START}": [
+                    "baseTallyLoop:stop",
+                    "BigWinStart:stop",
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "bigWinHit:stop",
+                    "superWinHit:stop",
+                    "massiveWinHit:stop",
+                    "EpicWinHit:stop"
+                ],
+                "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}": [
+                    "baseTallyLoop:stop",
+                    "BigWinStart:stop",
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "bigWinHit:stop",
+                    "superWinHit:stop",
+                    "massiveWinHit:stop",
+                    "EpicWinHit:stop"
+                ],
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}": [
+                    "baseTallyLoop:stop",
+                    "BigWinStart:stop",
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "tallyEndHit:play"
+                ],
+                "Config.Audio.Notifications.STOP_WIN_LOOPS_ON_COUNTUP_FREE_SPINS": [
+                    "BigWinStart:stop",
+                    "BigWinLoop:stop",
+                    "SuperWinLoop:stop",
+                    "MegmaWinLoop:stop",
+                    "EpicWinLoop:stop",
+                    "playBigWinTierEnd"
+                ]
+            }
+            ,
+            "behaviors": [
+                "winMusicDuckBaseProxy",
+                "winMusicDuckFreeSpinsProxy",
+                "winMusicRestoreBaseProxy",
+                "winMusicRestoreFreeSpinsProxy",
+                "stopWinLoopsOnCountUpCompleteFreeSpinsProxy"
+            ]
+            // "behaviors": [
+            //     "winCountUpStartedProxy",
+            //     "winCountUpCompleteProxy",
+            //     "win15xHitProxy",
+            //     "win30xHitProxy",
+            //     "win60xHitProxy",
+            //     "win90xHitProxy"
+            // ]
+        }
+    },
+    {
+        "name": "reelAudioSource",
+        "type": "audioSource",
+        "description": "Audio source which plays sounds related to the reel spinning.",
+        "definition": {
+            "messageActions": {
+                "${Game.Anticipation.Notifications.ON_ANY_REEL_STARTED}": [
+                    "reelAnticipation:play"
+                ],
+                "${Game.Anticipation.Notifications.ON_ANTICIPATION_COMPLETED}": [
+                    "fadeOutReelAnticipation"
+                ],
+                "${Zen.Slots.ReelMessage.SIGNAL_QUICK_STOP}": [
+                    "fadeOutReelAnticipation",
+                    "spinButtonStop:play"
+                ],
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.INSERT_ENDED}": [
+                    // "topReelLand:play"
+                ],
+                "${Zen.Slots.SymbolMessages.ON_SYMBOL_GROUP_BOUNCE_STARTED}": [
+                    "playReelLand"
+                ],
+                "${Game.WinPresentation.Notifications.ON_SUMMARY_STARTED}": [
+                    // "symbolPreShatter:play"
+                ],
+                "Config.Audio.Notifications.SYMBOL_BLAST_LOW": [
+                    "playSymbolBlastLow"
+                ],
+                "Config.Audio.Notifications.SYMBOL_BLAST_LOW_SUPER_MAX": [
+                    "playSymbolBlastLowSuperMax"
+                ],
+                "${Zen.Slots.SymbolMatrixCascadePhaseEvent.CASCADE_ENDED}": [
+                    "playReelLand"
+                ],
+                "Config.Anticipation.Notifications.ON_REGULAR_SCATTER_SYMBOL_LANDED": [
+                    "playLandScatter"
+                ],
+                "Config.Anticipation.Notifications.ON_SUPER_SCATTER_SYMBOL_LANDED": [
+                    "playLandScatterSuper"
+                ],
+                "Game.Maxways.Operations.DO_PLAY_ULTIMATE_MAXWAYS_ANIMATION": "playLionroar",
+                "Config.Audio.Notifications.WILD_SYMBOL_SUMMARY_HEIGHT_ANIMATION_STATE": "playWildSummarySFX",
+                "Config.Audio.Notifications.HIGH1_SYMBOL_SUMMARY_HEIGHT_ANIMATION_STATE": "playHigh1SummarySFX",
+                "Config.Audio.Notifications.HIGH2_SYMBOL_SUMMARY_HEIGHT_ANIMATION_STATE": "playHigh2SummarySFX",
+                "Config.Audio.Notifications.HIGH3_SYMBOL_SUMMARY_HEIGHT_ANIMATION_STATE": "playHigh3SummarySFX",
+                "Config.Audio.Notifications.HIGH4_SYMBOL_SUMMARY_HEIGHT_ANIMATION_STATE": "playHigh4SummarySFX",
+                "Config.Audio.Notifications.HIGH5_SYMBOL_SUMMARY_HEIGHT_ANIMATION_STATE": "playHigh5SummarySFX",
+                // "Config.Audio.Notifications.LOW_SYMBOLS_SUMMARY_HEIGHT_ANIMATION_STATE": "playLowSymbolsSummarySFX",
+                "Config.Audio.Notifications.SCATTER_TRIGGER_SUMMARY_HEIGHT_ANIMATION_STATE": "playScatterTriggerSummarySFX",
+                "Config.Audio.Notifications.SUPER_SCATTER_TRIGGER_SUMMARY_HEIGHT_ANIMATION_STATE": "playSuperScatterTriggerSummarySFX",
+                "Config.Audio.Notifications.LEVEL_UP_COIN_TRAVEL_ANIMATION_STATE": "playLvlCoinTravelSFX",
+                "Config.Audio.Notifications.ON_REEL_LAND_TURBO": "playTurboSpinReelLanding",
+                "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_IMPACT_LOW": [
+                    "playCascadeAnticipationImpactLow"
+                ],
+                "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_IMPACT_HIGH": [
+                    "playCascadeAnticipationImpactHigh"
+                ],
+                "Config.Anticipation.Operations.DO_CASCADE_TOP_ANTICIPATION_IMPACT_LOW": [
+                    "playFSCascadeAnticipationImpactLow"
+                ],
+                "Config.Anticipation.Operations.DO_CASCADE_TOP_ANTICIPATION_IMPACT_HIGH": [
+                    "playFSCascadeAnticipationImpactHigh"
+                ]
+            },
+            "behaviors": [
+                "reelLandTurboProxy",
+                "scatterLandTypeProxy",
+                "symbolBlastLowLow1Proxy",
+                "symbolBlastLowLow2Proxy",
+                "symbolBlastLowLow3Proxy",
+                "symbolBlastLowLow4Proxy",
+                "symbolBlastLowLow5Proxy",
+                "symbolBlastLowLow6Proxy",
+                "symbolBlastLowSuperStartedProxy",
+                "symbolBlastLowSuperProxy",
+                "symbolBlastLowMaxStartedProxy",
+                "symbolBlastLowMaxProxy"
+                // "scatterLandAudioProxy"
+            ]
+        }
+    }
+]

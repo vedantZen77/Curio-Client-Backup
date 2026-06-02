@@ -1,0 +1,319 @@
+[
+    {
+        "name": "Settings_Panel_Content",
+        "definition": {
+            "type": "uiPanel",
+            "isVisible": true,
+            "size": {
+                "width": 420,
+                "height": 270
+            },
+            "layout": {
+                "layoutMode": "flow",
+                "flowPriority": "vertical",
+                "verticalFlow": "topToBottom",
+                "padding": {
+                    "top": 15,
+                    "right": 0,
+                    "bottom": 22,
+                    "left": 15
+                }
+            },
+            "behaviors": [],
+            "children": [
+                {
+                    "name": "Settings_Panel_Quick_Spin_Panel",
+                    "prefab": "Console_Panel_Settings_Item",
+                    "children": [
+                        {
+                            "name": "Settings_Panel_Quick_Spin_Toggle",
+                            "postMessages": [
+                                "Analytics:QuickspinLastFromMenu"
+                            ],
+                            "postMessagesToggle": [
+                                "QUICK_SPIN_ENABLED"
+                            ],
+                            "postMessagesUntoggle": [
+                                "QUICK_SPIN_DISABLED"
+                            ],
+                            "toggleOnMessages": [
+                                "QUICK_SPIN_TOGGLE"
+                            ],
+                            "behaviors": [
+                                "consoleSimpleToggleButtonTransitionBehavior",
+                                "settingsToggleButton_QuickSpin"
+                            ]
+                        },
+                        {
+                            "name": "Settings_Panel_Quick_Spin_Label",
+                            "text": "Console_Settings_Tog_QuickSpin",
+                            "interactive": true,
+                            "dynamicHitArea": true,
+                            "postMessages": [
+                                "QUICK_SPIN_TOGGLE"
+                            ]
+                        }
+                    ],
+                    "behaviors": [
+                        "ConsoleRuleset_QuickSpin"
+                    ]
+                },
+                {
+                    "name": "Settings_Panel_Turbo_Spin_Panel",
+                    "prefab": "Console_Panel_Settings_Item",
+                    "children": [
+                        {
+                            "name": "Settings_Panel_Turbo_Spin_Toggle",
+                            "postMessagesToggle": [
+                                "TURBO_SPIN_ENABLED"
+                            ],
+                            "postMessagesUntoggle": [
+                                "TURBO_SPIN_DISABLED"
+                            ],
+                            "toggleOnMessages": [
+                                "TURBO_SPIN_TOGGLE"
+                            ],
+                            "behaviors": [
+                                "consoleSimpleToggleButtonTransitionBehavior",
+                                "settingsToggleButton_TurboSpin"
+                            ]
+                        },
+                        {
+                            "name": "Settings_Panel_Turbo_Spin_Label",
+                            "text": "Console_Settings_Tog_TurboSpin",
+                            "interactive": true,
+                            "dynamicHitArea": true,
+                            "postMessages": [
+                                "TURBO_SPIN_TOGGLE"
+                            ]
+                        }
+                    ],
+                    "behaviors": [
+                        "ConsoleRuleset_QuickSpin"
+                    ]
+                },
+                {
+                    "name": "Settings_Panel_All_Sounds_Panel",
+                    "prefab": "Console_Panel_Settings_Item",
+                    "children": [
+                        {
+                            "name": "Settings_Panel_All_Sounds_Toggle",
+                            "postMessagesToggle": [
+                                "ALL_SOUNDS_ENABLED"
+                            ],
+                            "postMessagesUntoggle": [
+                                "ALL_SOUNDS_DISABLED"
+                            ],
+                            "toggleOnMessages": [
+                                "ALL_SOUNDS_TOGGLE"
+                            ],
+                            "behaviors": [
+                                "consoleSimpleToggleButtonTransitionBehavior",
+                                "settingsToggleButton_EnableAllSounds"
+                            ]
+                        },
+                        {
+                            "name": "Settings_Panel_All_Sounds_Label",
+                            "text": "Console_Settings_Tog_AllSounds",
+                            "interactive": true,
+                            "dynamicHitArea": true,
+                            "postMessages": [
+                                "ALL_SOUNDS_TOGGLE"
+                            ]
+                        }
+                    ],
+                    "behaviors": [
+                        "ConsoleRuleset_SoundControls"
+                    ]
+                },
+                {
+                    "name": "Settings_Panel_Game_Sounds_Panel",
+                    "prefab": "Console_Panel_Settings_Item",
+                    //"isVisible": false,//This disable button in desktop
+                    "children": [
+                        {
+                            "name": "Settings_Panel_Game_Sounds_Toggle",
+                            "postMessagesToggle": [
+                                "GAME_SOUNDS_ENABLED"
+                            ],
+                            "postMessagesUntoggle": [
+                                "GAME_SOUNDS_DISABLED"
+                            ],
+                            "toggleOnMessages": [
+                                "GAME_SOUNDS_TOGGLE"
+                            ],
+                            "behaviors": [
+                                "consoleSimpleToggleButtonTransitionBehavior",
+                                "settingsToggleButton_EnableGameSounds",
+                                "Sound_Toggle_Enability"
+                            ]
+                        },
+                        {
+                            "name": "Settings_Panel_Game_Sounds_Label",
+                            "text": "Console_Settings_Tog_GameSounds",
+                            "interactive": true,
+                            "dynamicHitArea": true,
+                            "postMessages": [
+                                "GAME_SOUNDS_TOGGLE"
+                            ],
+                            "behaviors": [
+                                "simpleLocalizeTextBehavior",
+                                "Sound_Toggle_Enability"
+                            ]
+                        }
+                    ],
+                    "behaviors": [
+                        "ConsoleRuleset_SoundControls"
+                    ]
+                },
+                {
+                    "name": "Settings_Panel_Background_Music_Panel",
+                    "prefab": "Console_Panel_Settings_Item",
+                    //"isVisible": false,//This disable button in desktop
+                    "children": [
+                        {
+                            "name": "Settings_Panel_Background_Music_Toggle",
+                            "postMessagesToggle": [
+                                "BACKGROUND_SOUNDS_ENABLED"
+                            ],
+                            "postMessagesUntoggle": [
+                                "BACKGROUND_SOUNDS_DISABLED"
+                            ],
+                            "toggleOnMessages": [
+                                "BACKGROUND_SOUNDS_TOGGLE"
+                            ],
+                            "behaviors": [
+                                "consoleSimpleToggleButtonTransitionBehavior",
+                                "settingsToggleButton_EnableBackgroundSounds",
+                                "Sound_Toggle_Enability"
+                            ]
+                        },
+                        {
+                            "name": "Settings_Panel_Background_Music_Label",
+                            "text": "Console_Settings_Tog_BackgroundMusic",
+                            "interactive": true,
+                            "dynamicHitArea": true,
+                            "postMessages": [
+                                "BACKGROUND_SOUNDS_TOGGLE"
+                            ],
+                            "behaviors": [
+                                "simpleLocalizeTextBehavior",
+                                "Sound_Toggle_Enability"
+                            ]
+                        }
+                    ],
+                    "behaviors": [
+                        "ConsoleRuleset_SoundControls"
+                    ]
+                },
+                {
+                    "name": "Settings_Panel_Spacebar_To_Spin_Panel",
+                    "prefab": "Console_Panel_Settings_Item",
+                    "children": [
+                        {
+                            "name": "Settings_Panel_Spacebar_To_Spin_Toggle",
+                            "postMessagesToggle": [
+                                "SPACE_TO_SPIN_ENABLED"
+                            ],
+                            "postMessagesUntoggle": [
+                                "SPACE_TO_SPIN_DISABLED"
+                            ],
+                            "toggleOnMessages": [
+                                "SPACE_TO_SPIN_TOGGLE"
+                            ],
+                            "behaviors": [
+                                "consoleSimpleToggleButtonTransitionBehavior",
+                                "settingsToggleButton_SpaceToSpin"
+                            ]
+                        },
+                        {
+                            "name": "Settings_Panel_Spacebar_To_Spin_Label",
+                            "text": "Console_Settings_Tog_SpacebarSpin",
+                            "interactive": true,
+                            "dynamicHitArea": true,
+                            "postMessages": [
+                                "SPACE_TO_SPIN_TOGGLE"
+                            ]
+                        }
+                    ],
+                    "behaviors": [
+                        "ConsoleRuleset_SpacebarToSpin"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Panel_Settings_Item",
+        "definition": {
+            "type": "uiPanel",
+            "size": {
+                "width": 355,
+                "height": 24
+            },
+            "margin": {
+                "top": 0,
+                "right": 32,
+                "bottom": 15,
+                "left": 32
+            },
+            "children": [
+                {
+                    "prefab": "Console_Settings_Toggle"
+                },
+                {
+                    "name": "label",
+                    "type": "uiLabel",
+                    "text": "(empty)",
+                    "vAlign": "middle",
+                    "size": {
+                        "width": 300,
+                        "height": 24
+                    },
+                    "fitToSize": true,
+                    "style": {
+                        "fontFamily": "Helvetica",
+                        "fontWeight": "bold",
+                        "fontSize": "11pt",
+                        "fill": "#FFFFFF",
+                        "align": "left"
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 55,
+                            "y": 0
+                        }
+                    },
+                    "behaviors": [
+                        "simpleLocalizeTextBehavior"
+                    ],
+                    "components": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Settings_Toggle",
+        "prefab": "Console_Button",
+        "description": "The quickspin button for the console",
+        "definition": {
+            "type": "uiToggleButton",
+            "size": {
+                "width": 45,
+                "height": 24
+            },
+            "autoCenterPivot": true,
+            "hitSourceDisplayComponent": "spriteConsoleSettingsToggle_enabled",
+            "displayComponents": {
+                "enabled": "spriteConsoleSettingsToggle_enabled",
+                "over": "spriteConsoleSettingsToggle_over",
+                "enabledToggle": "spriteConsoleSettingsToggle_enabledToggle",
+                "overToggle": "spriteConsoleSettingsToggle_overToggle"
+            },
+            "behaviors": [
+                "consoleSimpleToggleButtonTransitionBehavior"
+            ],
+            "components": []
+        }
+    }
+]

@@ -1,0 +1,31 @@
+[
+    {
+        "name": "Console_Dialog_InvalidCoinSize",
+        "prefab": "Console_Dialog_Alert",
+        "definition": {
+            "children": [
+                {
+                    "name": "Dialog_CasinoInfo_Label",
+                    "prefab": "Console_Dialog_Title",
+                    "text": "Window_Dialogue_Lbl_CasinoInfo"
+                },
+                {
+                    "prefab": "Console_Dialog_Label",
+                    "name": "Console_Dialog_Title_InvalidCoinSize_InvalidSettings",
+                    "text": "Window_Dialogue_Lbl_InvalidSettings"
+                },
+                {
+                    "children": [
+                        {
+                            "children": [
+                                {
+                                    "text": "Window_Dialogue_BtnLbl_OK"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

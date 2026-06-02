@@ -1,0 +1,28 @@
+[
+    {
+        "name": "Mobile_Console_SpinButton_Target",
+        "override": "merge",
+        "size": {
+            "width": 85,
+            "height": 85
+        }
+    },
+    {
+        "name": "Tutorial_Base_Label",
+        "override": "merge",
+        "size": {
+            "width": 85,
+            "height": 85
+        }
+    },
+    {
+        "name": "DraggableSpinButton",
+        "override": "merge",
+        "behaviors": [
+            "moveSpinButtonToTarget",
+            "tutorialBackgroundShow",
+            "tutorialBackgroundHide",
+            "changeSpinButtonRotation"
+        ]
+    }
+]

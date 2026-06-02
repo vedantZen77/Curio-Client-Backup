@@ -1,0 +1,150 @@
+[
+    {
+        "name": "winSummaryValue",
+        "description": " ----------------------   Bitmap Text   --- Win Bar Font  ----------------------------",
+        "type": "bitmapText",
+        "definition": {
+            "text": "",
+            "font": "160px Fnt_Win",
+            "wordWrap": false,
+            "hAlign": "center",
+            "vAlign": "middle",
+            "clientAreaWidth": 500,
+            "behaviors": [
+                "mainWinCountUpBehavior",
+                "clearWinAmountOnMessage"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsTotalWinValue",
+        "type": "bitmapText",
+        "definition": {
+            "text": "",
+            "font": "70px Fnt_Win",
+            "wordWrap": false,
+            "hAlign": "center",
+            "vAlign": "middle",
+            "clientAreaWidth": 500,
+            "behaviors": [
+                "setFreeSpinsTotalWinTextOnMessage"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsMultiplierMeterValue",
+        "type": "bitmapText",
+        "definition": {
+            "text": "x1",
+            "font": "20px Fnt_Meter",
+            "wordWrap": false,
+            "hAlign": "center",
+            "vAlign": "middle",
+            "clientAreaWidth": 75,
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "clientAreaWidth": 75
+                    },
+                    "portrait": {
+                        "clientAreaWidth": 48
+                    }
+                }
+            },
+            "behaviors": [
+                "setMultiplierMeterTextOnMessage",
+                "popMultiplierOnIncrement"
+            ]
+        }
+    },
+    {
+        // For presenting the current multiplier per-cascade during free spins.
+        "name": "freeSpinsMultiplierValue",
+        "template": "freeSpinsMultiplierMeterValue",
+        "definition": {
+            "alpha": 0,
+            "font": "150px Fnt_Meter",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "clientAreaWidth": 500,
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "clientAreaWidth": 500
+                    },
+                    "portrait": {
+                        "clientAreaWidth": 500
+                    }
+                }
+            },
+            "behaviors": [
+                "setMultiplierTextOnMessage",
+                "tweenMultiplierOnMessage"
+            ]
+        }
+    },
+    {
+        // For presenting the retrigger award during free spins.
+        "name": "freeSpinsRetriggerValue",
+        "template": "freeSpinsMultiplierValue",
+        "definition": {
+            "behaviors": [
+                "setRetriggerTextOnMessage",
+                "tweenRetriggerOnMessage"
+            ]
+        }
+    },
+    {
+        "name": "waysWinText",
+        "type": "systemText",
+        "definition": {
+            "text": "LINE [XXX] PAYS [YYY]",
+            "hAlign": "left",
+            "vAlign": "middle",
+            "style": {
+                // "dropShadow": true,
+                // "dropShadowAlpha": 1,
+                // "dropShadowBlur": 10,
+                // "dropShadowDistance": 0,
+                // "dropShadowColor": "red",
+                // "strokeThickness": 1,
+                // "stroke": "red",
+                "fill": "#fff205",
+                "fontFamily": "Helvetica",
+                "fontSize": 24,
+                "fontWeight": "bold"
+            },
+            "clientAreaWidth": 180,
+            "clientAreaHeight": 60,
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "clientAreaWidth": 182
+                    },
+                    "portrait": {
+                        "clientAreaWidth": 175
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "freeSpinsAwardedValue",
+        "description": " ----------------------   Number of FS Awarded displayed in FS Message  ----------------------------",
+        "type": "bitmapText",
+        "definition": {
+            "alpha": 0,
+            "text": "12",
+            "font": "40px Fnt_Meter",
+            "wordWrap": false,
+            "hAlign": "center",
+            "vAlign": "middle",
+            "clientAreaWidth": 200,
+            "clientAreaHeight": 120,
+            "behaviors": [
+                "visibleDuringFreeSpinsStarted",
+                "freeSpinsAwardedValueSetter"
+            ]
+        }
+    }
+]

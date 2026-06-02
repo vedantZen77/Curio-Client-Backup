@@ -1,0 +1,13 @@
+[
+    {
+        "name": "daisyWheelSprite",
+        "type": "sprite",
+        "definition": {
+            "assetName": "Loading_Wheel.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    }
+]

@@ -1,0 +1,407 @@
+[
+    {
+        "name": "tweenWhiteScrimOnQuickStop",
+        "type": "tweenOnMessage",
+        "definition": {
+            "messages": {
+                "start": [
+                    "${Zen.Slots.ReelMessage.SIGNAL_QUICK_STOP}"
+                ]
+            },
+            "tweens": [
+                {
+                    "name": "fastAlphaBounceTween",
+                    "duration": 0.075,
+                    "bounce": true,
+                    "from": {
+                        "displayObject.alpha": 0
+                    },
+                    "to": {
+                        "displayObject.alpha": 0.35
+                    },
+                    "options": {
+                        "autoRun": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "tweenScrimOnAnticipation",
+        "template": "tweenWhiteScrimOnQuickStop",
+        "definition": {
+            "messages": {
+                "start": [
+                    "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_PULSE"
+                ]
+            }
+        }
+    },
+    {
+        "name": "tweenWhiteScrimTopOnQuickStop",
+        "type": "tweenOnMessage",
+        "definition": {
+            "messages": {
+                "start": [
+                    "${Zen.Slots.ReelMessage.SIGNAL_QUICK_STOP}"
+                ]
+            },
+            "tweens": [
+                {
+                    "name": "fastAlphaBounceTween",
+                    "duration": 0.075,
+                    "bounce": true,
+                    "from": {
+                        "displayObject.alpha": 0
+                    },
+                    "to": {
+                        "displayObject.alpha": 0.35
+                    },
+                    "options": {
+                        "autoRun": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "tweenScrimTopOnAnticipation",
+        "template": "tweenWhiteScrimTopOnQuickStop",
+        "definition": {
+            "messages": {
+                "start": [
+                    "Config.Anticipation.Operations.DO_CASCADE_TOP_ANTICIPATION_PULSE"
+                ]
+            }
+        }
+    },
+    {
+        "name": "orientationAnimationHandler",
+        "type": "playDeviceBasedAnimationSequence",
+        "description": "Plays different animation SEQUENCE based on the current orientation.",
+        "definition": {
+            "mobile": {
+                "initialLandscape": [
+                    "landscapeSequence"
+                ],
+                "initialPortrait": [
+                    "portraitSequence"
+                ],
+                "landscape": [
+                    "landscapeSequence"
+                ],
+                "portrait": [
+                    "portraitSequence"
+                ]
+            },
+            "desktop": [
+                "landscapeSequence"
+            ]
+        }
+    },
+    {
+        "name": "GameVisAreaInteraction",
+        "type": "inputEvent",
+        "definition": {
+            "eventTypes": [
+                "tap",
+                "click"
+            ],
+            "triggeredBehaviors": [
+                "PostVizInteractionToQuickStop",
+                "PostTapToStopAnalytics"
+            ]
+        }
+    },
+    {
+        "name": "PostVizInteractionToQuickStop",
+        "type": "messagePost",
+        "definition": {
+            "postType": "postPriority",
+            "code": "${Zen.Slots.ReelMessage.SIGNAL_QUICK_STOP}"
+        }
+    },
+    {
+        "name": "orientationBroadcaster",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "SYMBOL_SECONDARY_LOADED",
+                "SYMBOL_TERTIARY_LOADED",
+                "BASE_SECONDARY_LOADED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.ORIENTATION}": "landscape"
+                }
+            },
+            "outputs": [
+                {
+                    "code": "OrientationChanged:landscape",
+                    "postType": "post"
+                }
+            ],
+            "outputsOnFailure": [
+                {
+                    "code": "OrientationChanged:portrait",
+                    "postType": "post"
+                }
+            ]
+        }
+    },
+    {
+        "name": "baseShake",
+        "type": "shake",
+        "definition": {
+            "amplitudeMultiplierKeyFrames": [
+                {
+                    "elapsedTime": 0,
+                    "amplitudeMultiplier": 1.5
+                },
+                {
+                    "elapsedTime": 1.0,
+                    "amplitudeMultiplier": 0
+                }
+            ],
+            "frequency": 20,
+            "maxAmplitude": {
+                "x": 10,
+                "y": 2
+            },
+            "minDeltaRatio": {
+                "x": 0.5,
+                "y": 0.1
+            }
+        }
+    },
+    {
+        "name": "escalatingReelLandProxy",
+        "type": "escalatingMessageProxy",
+        "definition": {
+            "incrementMessageCodes": [
+                "${Zen.Slots.SymbolMessages.ANIMATOR_COMPLETE}"
+            ],
+            "resetMessageCodes": [
+                "${Zen.Slots.ReelMessage.SPIN_STOP}"
+            ],
+            "messageList": [
+                {
+                    "code": "Config.Reels.Notifications.ON_REEL_1_LAND",
+                    "postType": "postPriority"
+                },
+                {
+                    "code": "Config.Reels.Notifications.ON_REEL_2_LAND",
+                    "postType": "postPriority"
+                },
+                {
+                    "code": "Config.Reels.Notifications.ON_REEL_3_LAND",
+                    "postType": "postPriority"
+                },
+                {
+                    "code": "Config.Reels.Notifications.ON_REEL_4_LAND",
+                    "postType": "postPriority"
+                },
+                {
+                    "code": "Config.Reels.Notifications.ON_REEL_5_LAND",
+                    "postType": "postPriority"
+                },
+                {
+                    "code": "Config.Reels.Notifications.ON_REEL_6_LAND",
+                    "postType": "postPriority"
+                }
+            ]
+        }
+    },
+    {
+        "name": "keyboardFocusSpinScrimTween",
+        "type": "tweenOnMessage",
+        "definition": {
+            "triggerConditions": {
+                "dataKeys": [
+                    {
+                        "Console.KeyboardNavigation.Active": true
+                    }
+                ]
+            },
+            "messages": {
+                "start": [
+                    "KeyboardFocus:Spin:FocusOn"
+                ],
+                "destroy": [
+                    "KeyboardFocus:Spin:FocusOff"
+                ]
+            },
+            "clearTweensOnTrigger": true,
+            "tweens": [
+                {
+                    "name": "scrimIn",
+                    "autoRun": true,
+                    "duration": 0.15,
+                    "ease": "LINEAR",
+                    "from": {
+                        "alpha": 0.0,
+                        "isVisible": false
+                    },
+                    "to": {
+                        "alpha": 0.6,
+                        "isVisible": true
+                    }
+                },
+                {
+                    "name": "scrimPulse",
+                    "autoRun": true,
+                    "duration": 0.4,
+                    "delay": 0.15,
+                    "ease": "EASE_IN_OUT",
+                    "from": {
+                        "alpha": 0.35
+                    },
+                    "to": {
+                        "alpha": 0.6
+                    },
+                    "loop": true,
+                    "bounce": true,
+                    "maximumLoops": 0
+                }
+            ]
+        }
+    },
+    {
+        "name": "keyboardFocusBuyScrimTween",
+        "type": "tweenOnMessage",
+        "definition": {
+            "triggerConditions": {
+                "dataKeys": [
+                    {
+                        "Console.KeyboardNavigation.Active": true
+                    }
+                ]
+            },
+            "messages": {
+                "start": [
+                    "KeyboardFocus:Buy:FocusOn"
+                ],
+                "destroy": [
+                    "KeyboardFocus:Buy:FocusOff"
+                ]
+            },
+            "clearTweensOnTrigger": true,
+            "tweens": [
+                {
+                    "name": "scrimIn",
+                    "autoRun": true,
+                    "duration": 0.15,
+                    "ease": "LINEAR",
+                    "from": {
+                        "alpha": 0.0,
+                        "isVisible": false
+                    },
+                    "to": {
+                        "alpha": 0.6,
+                        "isVisible": true
+                    }
+                },
+                {
+                    "name": "scrimPulse",
+                    "autoRun": true,
+                    "duration": 0.4,
+                    "delay": 0.15,
+                    "ease": "EASE_IN_OUT",
+                    "from": {
+                        "alpha": 0.4
+                    },
+                    "to": {
+                        "alpha": 1.0
+                    },
+                    "loop": true,
+                    "bounce": true,
+                    "maximumLoops": 0
+                }
+            ]
+        }
+    },
+    {
+        "name": "keyboardFocusSpinScrimLayering",
+        "type": "changeParentingOnMessage",
+        "definition": {
+            "entries": [
+                {
+                    "triggerMessages": [
+                        "KeyboardFocus:Spin:FocusOn",
+                        "KeyboardFocus:Spin:FocusOff"
+                    ],
+                    "index": 1000
+                }
+            ]
+        }
+    },
+    {
+        "name": "keyboardFocusBuyScrimLayering",
+        "type": "changeParentingOnMessage",
+        "definition": {
+            "entries": [
+                {
+                    "triggerMessages": [
+                        "KeyboardFocus:Buy:FocusOn",
+                        "KeyboardFocus:Buy:FocusOff"
+                    ],
+                    "index": 1000
+                }
+            ]
+        }
+    },
+    {
+        "name": "keyboardFocusSpinScrimAlphaReset",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "isDefault": true,
+                    "messages": [
+                        "KeyboardFocus:Spin:FocusOff"
+                    ],
+                    "properties": {
+                        "alpha": 0,
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "KeyboardFocus:Spin:FocusOn"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "keyboardFocusBuyScrimAlphaReset",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "isDefault": true,
+                    "messages": [
+                        "KeyboardFocus:Buy:FocusOff"
+                    ],
+                    "properties": {
+                        "alpha": 0,
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "KeyboardFocus:Buy:FocusOn"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    }
+]

@@ -1,0 +1,54 @@
+Initial_Symbol_FX.jpg
+size: 174, 125
+format: jpg
+filter: Linear, Linear
+repeat: none
+Bubbles_07
+  rotate: false
+  xy: 2, 2
+  size: 85, 81
+  orig: 85, 81
+  offset: 0, 0
+  index: -1
+Land_Bubbles_09
+  rotate: false
+  xy: 2, 85
+  size: 88, 38
+  orig: 88, 38
+  offset: 0, 0
+  index: -1
+Land_Bubbles_Top_Row_10
+  rotate: false
+  xy: 89, 2
+  size: 26, 76
+  orig: 26, 76
+  offset: 0, 0
+  index: -1
+Sym11_FS_Glow
+  rotate: false
+  xy: 117, 2
+  size: 55, 45
+  orig: 55, 45
+  offset: 0, 0
+  index: -1
+Land_Glow
+  rotate: false
+  xy: 92, 80
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+Glow_Circle
+  rotate: false
+  xy: 133, 49
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+Sym1_Eye_Glow
+  rotate: false
+  xy: 133, 89
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1

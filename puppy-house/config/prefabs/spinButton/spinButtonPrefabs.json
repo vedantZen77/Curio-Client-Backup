@@ -1,0 +1,16 @@
+[
+    {
+        "name": "Console_Spin_Button",
+        "override": "merge",
+        "displayComponents": [
+            "SpinButton_Spine_Desktop"
+        ]
+    },
+    {
+        "name": "Mobile_Spin_Button",
+        "override": "merge",
+        "displayComponents": [
+            "SpinButton_Spine_Mobile"
+        ]
+    }
+]

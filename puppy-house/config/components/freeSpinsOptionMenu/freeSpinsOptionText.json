@@ -1,0 +1,51 @@
+[
+    {
+        "name": "OptionMenu_Txt",
+        "description": "Text for the option menu",
+        "type": "systemText",
+        "definition": {
+            // "transform": {
+            //     "position": {
+            //         "x": 0,
+            //         "y": -220
+            //     }
+            // },
+            // "deviceOverrides": {
+            //     "mobile": {
+            //         "landscape": {
+            //             "transform": {
+            //                 "position": {
+            //                     "x": 0,
+            //                     "y": -220
+            //                 }
+            //             }
+            //         },
+            //         "portrait": {
+            //             "transform": {
+            //                 "position": {
+            //                     "x": 0,
+            //                     "y": -520
+            //                 }
+            //             }
+            //         }
+            //     }
+            // },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FreeSpinsOption_ChooseOption",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffbd00",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 80,
+                "align": "center",
+                "fontWeight": "normal",
+                "dropShadow": false,
+                "stroke": "#de0410",
+                "strokeThickness": 2
+            }
+        }
+    }
+]

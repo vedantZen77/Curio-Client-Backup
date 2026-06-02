@@ -1,0 +1,327 @@
+[
+    {
+        "name": "lvlMeterContainer",
+        "definition": {
+            "alpha": 0,
+            "behaviors": [
+                "freespinTransition_Tweens",
+                "RefreshIntoFreeSpins_TurnOn"
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": 166,
+                            "y": -303
+                        },
+                        "scale": {
+                            "x": 0.6,
+                            "y": 0.47
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x":148,
+                                "y":-271
+                            },
+                            "scale": {
+                                "x": 0.525,
+                                "y": 0.4
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 87,
+                                "y": -355
+                            },
+                            "scale": {
+                                "x": 0.65,
+                                // "y": 0.65
+                                "y":0.45
+                            }
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "name": "levelMeterBg",
+                    "components": [
+                        "levelMeterBackground"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -140.5,
+                            "y": 142
+                        },
+                        "scale": {
+                            "x": 0.7,
+                            "y": 1
+                        }
+                    }
+                },
+                {
+                    "prefab": "levelMeterCoinPrefab"
+                }
+            ]
+        }
+    },
+    {
+        "name": "levelMeterCoinPrefab",
+        "definition": {
+            "transform": {
+                "scale": {
+                    "x": 0.2,
+                    "y": 0.2
+                }
+            },
+            "children": [
+                {
+                    "name": "coinSlot_1",
+                    "components": [
+                        "levelMeterCoin"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -2610,
+                            "y": 716
+                        }
+                    },
+                    "behaviors": [
+                        "coinSlot1Proxy",
+                        "coinSlot1DisableProxy"
+                    ]
+                },
+                {
+                    "name": "coinSlot_2",
+                    "components": [
+                        "levelMeterCoin"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -2145,
+                            "y": 716
+                        }
+                    },
+                    "behaviors": [
+                        "coinSlot2Proxy",
+                        "coinSlot2DisableProxy"
+                    ]
+                },
+                {
+                    "name": "coinSlot_4",
+                    "components": [
+                        "levelMeterCoin"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -1159,
+                            "y": 716
+                        }
+                    },
+                    "behaviors": [
+                        "coinSlot4Proxy",
+                        "coinSlot4DisableProxy"
+                    ]
+                },
+                {
+                    "name": "coinSlot_5",
+                    "components": [
+                        "levelMeterCoin"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -716,
+                            "y": 716
+                        }
+                    },
+                    "behaviors": [
+                        "coinSlot5Proxy",
+                        "coinSlot5DisableProxy"
+                    ]
+                },
+                {
+                    "name": "coinSlot_7",
+                    "components": [
+                        "levelMeterCoin"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": 270.5,
+                            "y": 716
+                        }
+                    },
+                    "behaviors": [
+                        "coinSlot7Proxy",
+                        "coinSlot7DisableProxy"
+                    ]
+                },
+                {
+                    "name": "coinSlot_8",
+                    "components": [
+                        "levelMeterCoin"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": 731,
+                            "y": 716
+                        }
+                    },
+                    "behaviors": [
+                        "coinSlot8Proxy",
+                        "coinSlot8DisableProxy"
+                    ]
+                },
+                 {
+                    "name": "coinSlot_3",
+                    "components": [
+                        "levelMeterCoin"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -1652,
+                            "y": 704
+                        },
+                        "scale":{
+                            "x":1.25,
+                            "y":1.3
+                        }
+                    },
+                    "behaviors": [
+                        "coinSlot3Proxy",
+                        "coinSlot3DisableProxy"
+                    ],
+                    "children": [
+                        {
+                            "name": "coinSlot_3_multiplier_text",
+                            "components": [
+                                "levelMeterCoinText3"
+                            ],
+                            "behaviors": [],
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": 150
+                                }
+                            }
+                        },
+                        {
+                            "name": "coinSlot_3_spins_text",
+                            "components": [
+                                "levelMeterCoinSpinsText3"
+                            ],
+                            "behaviors": [],
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": -180
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "coinSlot_6",
+                    "components": [
+                        "levelMeterCoin"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -222.5,
+                            "y": 716
+                        },
+                        "scale":{
+                            "x":1.2,
+                            "y":1.2
+                        }
+                    },
+                    "behaviors": [
+                        "coinSlot6Proxy",
+                        "coinSlot6DisableProxy"
+                    ],
+                    "children": [
+                        {
+                            "name": "coinSlot_6_multiplier_text",
+                            "components": [
+                                "levelMeterCoinText6"
+                            ],
+                            "behaviors": [],
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": 150
+                                }
+                            }
+                        },
+                        {
+                            "name": "coinSlot_6_spins_text",
+                            "components": [
+                                "levelMeterCoinSpinsText6"
+                            ],
+                            "behaviors": [],
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": -180
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "coinSlot_9",
+                    "components": [
+                        "levelMeterCoin"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": 1218,
+                            "y": 716
+                        },
+                        "scale":{
+                            "x":1.25,
+                            "y":1.3
+                        }
+                    },
+                    "behaviors": [
+                        "coinSlot9Proxy",
+                        "coinSlot9DisableProxy"
+                    ],
+                    "children": [
+                        {
+                            "name": "coinSlot_9_text",
+                            "components": [
+                                "levelMeterCoinText9"
+                            ],
+                            "behaviors": [],
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": 150
+                                }
+                            }
+                        },
+                        {
+                            "name": "coinSlot_9_spins_multiplier_text",
+                            "components": [
+                                "levelMeterCoinSpinsText9"
+                            ],
+                            "behaviors": [],
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": -180
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

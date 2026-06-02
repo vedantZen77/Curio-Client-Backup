@@ -1,0 +1,568 @@
+[
+    {
+        "name": "freeSpinsBackground",
+        "description": "Free spins game background",
+        "definition": {
+            "children": [
+                {
+                    "name": "freeSpinsBackgroundDependency",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "freeSpinsBackgroundSprite"
+                    ],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "scale": {
+                                    "x": 4.4,
+                                    "y": 4.4
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 0
+                                    },
+                                    "scale": {
+                                        "x": 4.8,
+                                        "y": 4.5
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 0
+                                    },
+                                    "scale": {
+                                        "x": 5,
+                                        "y": 5.8
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                {
+                    "name": "fogOverlay",
+                    "components": [
+                        "bgFogSprite1FS",
+                        "bgFogSprite2FS"
+                    ]
+                }
+                // These are all the static backgrounds, they are left in as sprites for now to preserve this implementation because static background are converted to spine animations 
+                // {
+                //     "name": "bgPink",
+                //     "components": [
+                //         "freeSpinsBgPink"
+                //     ],
+                //     "behaviors": [
+                //         "bgPulseAnimation",
+                //         "showOnFreeSpins",
+                //         "hideOnSuper",
+                //         "hideOnMax",
+                //         "fadeInFreeSpinsBackground",
+                //         "fadeOutFreeSpinsBackground"
+                //     ],
+                //     "isVisible": true,
+                //     "deviceOverrides": {
+                //         "desktop": {
+                //             "transform": {
+                //                 "position": {
+                //                     "x": 3,
+                //                     "y": 45
+                //                 },
+                //                 "scale": {
+                //                     "x": 0.55,
+                //                     "y": 0.55
+                //                 }
+                //             }
+                //         },
+                //         "mobile": {
+                //             "landscape": {
+                //                 "transform": {
+                //                     "position": {
+                //                         "x": 3,
+                //                         "y": 45
+                //                     },
+                //                     "scale": {
+                //                         "x": 0.55,
+                //                         "y": 0.55
+                //                     }
+                //                 }
+                //             },
+                //             "portrait": {
+                //                 "transform": {
+                //                     "position": {
+                //                         "x": 0,
+                //                         "y": 7
+                //                     },
+                //                     "scale": {
+                //                         "x": 0.525,
+                //                         "y": 0.68
+                //                     }
+                //                 }
+                //             }
+                //         }
+                //     }
+                // },
+                // {
+                //     "name": "bgGreen",
+                //     "components": [
+                //         "freeSpinsBgGreen"
+                //     ],
+                //     "behaviors": [
+                //         "bgPulseAnimation",
+                //         "showOnSuper",
+                //         "hideOnFreeSpins",
+                //         "hideOnMax",
+                //         "fadeInFreeSpinsBackground",
+                //         "fadeOutFreeSpinsBackground"
+                //     ],
+                //     "isVisible": false,
+                //     "deviceOverrides": {
+                //         "desktop": {
+                //             "transform": {
+                //                 "position": {
+                //                     "x": 3,
+                //                     "y": 45
+                //                 },
+                //                 "scale": {
+                //                     "x": 0.55,
+                //                     "y": 0.55
+                //                 }
+                //             }
+                //         },
+                //         "mobile": {
+                //             "landscape": {
+                //                 "transform": {
+                //                     "position": {
+                //                         "x": 3,
+                //                         "y": 45
+                //                     },
+                //                     "scale": {
+                //                         "x": 0.55,
+                //                         "y": 0.55
+                //                     }
+                //                 }
+                //             },
+                //             "portrait": {
+                //                 "transform": {
+                //                     "position": {
+                //                         "x": 0,
+                //                         "y": 7
+                //                     },
+                //                     "scale": {
+                //                         "x": 0.525,
+                //                         "y": 0.68
+                //                     }
+                //                 }
+                //             }
+                //         }
+                //     }
+                // },
+                // {
+                //     "name": "bgRed",
+                //     "components": [
+                //         "freeSpinsBgRed"
+                //     ],
+                //     "behaviors": [
+                //         "bgPulseAnimation",
+                //         "showOnMax",
+                //         "hideOnFreeSpins",
+                //         "hideOnSuper",
+                //         "fadeInFreeSpinsBackground",
+                //         "fadeOutFreeSpinsBackground"
+                //     ],
+                //     "isVisible": false,
+                //     "deviceOverrides": {
+                //         "desktop": {
+                //             "transform": {
+                //                 "position": {
+                //                     "x": 3,
+                //                     "y": 45
+                //                 },
+                //                 "scale": {
+                //                     "x": 0.55,
+                //                     "y": 0.55
+                //                 }
+                //             }
+                //         },
+                //         "mobile": {
+                //             "landscape": {
+                //                 "transform": {
+                //                     "position": {
+                //                         "x": 3,
+                //                         "y": 45
+                //                     },
+                //                     "scale": {
+                //                         "x": 0.55,
+                //                         "y": 0.55
+                //                     }
+                //                 }
+                //             },
+                //             "portrait": {
+                //                 "transform": {
+                //                     "position": {
+                //                         "x": 0,
+                //                         "y": 7
+                //                     },
+                //                     "scale": {
+                //                         "x": 0.525,
+                //                         "y": 0.68
+                //                     }
+                //                 }
+                //             }
+                //         }
+                //     }
+                // }
+            ],
+            "isVisible": false,
+            "alpha": 0,
+            "behaviors": [
+                "freespinTransition_Tweens",
+                "RefreshIntoFreeSpins_TurnOn",
+                "freeSpinsBackgroundCenterTweenBehavior",
+                "orientationChangeDuringSummaryConverter"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsSpinCountMeter",
+        "description": "Free spins spin count meter and value.",
+        "definition": {
+            "isVisible": false,
+            "isActive": false,
+            "alpha": 0,
+            "children": [
+                {
+                    "name": "meterBox",
+                    "components": [
+                        "freeSpinsSpinCountMeterScrim"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -75,
+                            "y": -208.5
+                        },
+                        "scale": {
+                            "x": 0.85,
+                            "y": 0.85
+                        }
+                    }
+                },
+                {
+                    "name": "bubbleParticleMeterFx",
+                    "creationConditions": {
+                        "dataKeys": {
+                            "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                        }
+                    },
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "bubbleRetriggerinMeter"
+                    ]
+                },
+                {
+                    "name": "freeSpinsSpinCountMeterDependency",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "freeSpinsText",
+                        "freeSpinsSpinCountText"
+                    ],
+                    "transform": {
+                        "position": {
+                            "x": -485,
+                            "y": -320
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1
+                        }
+                    }
+                }
+            ],
+            "behaviors": [
+                "freespinTransition_Tweens",
+                "RefreshIntoFreeSpins_TurnOn",
+                "bonusCompleteFreeSpinsMessageProxy"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsMultiplierMeter",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 200,
+                    "y": 60
+                },
+                "scale": {
+                    "x": 2.5,
+                    "y": 2.5
+                }
+            },
+            "behaviors": [],
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 362,
+                                "y": -322
+                            },
+                            "scale": {
+                                "x": 2.4,
+                                "y": 2.4
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 334.5,
+                                "y": -301
+                            },
+                            "scale": {
+                                "x": 1.8,
+                                "y": 1.8
+                            }
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "name": "freeSpinsMultiplierMeterDependencyContainer",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "components": [
+                        "freeSpinsMultiplierMeterValue"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinCards",
+        "description": "Free spins cards container (hidden in base, shown only during free spins)",
+        "definition": {
+            "isVisible": false,
+            "alpha": 0,
+            "behaviors": [
+                "freespinTransition_Tweens",
+                "RefreshIntoFreeSpins_TurnOn"
+            ],
+            "children": [
+                {
+                    "name": "freeSpinsActiveMultiplierCard",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "behaviors": [],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 120,
+                                    "y": 163
+                                },
+                                "scale": {
+                                    "x": 1,
+                                    "y": 0.9
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": -21,
+                                        "y": -468.5
+                                    },
+                                    "scale": {
+                                        "x": 1.7,
+                                        "y": 1.5
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 840,
+                                        "y": 145
+                                    },
+                                    "scale": {
+                                        "x": 1.60861,
+                                        "y": 1.5
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "children": [
+                        {
+                            "name": "ActiveMultiplierBg",
+                            "components": [
+                                "freeSpinsActiveMultiplierCardComponent"
+                            ]
+                        },
+                        {
+                            "name": "ActiveMultiplierValue",
+                            "components": [
+                                "freeSpinActiveMultipliersDisplay"
+                            ],
+                            "deviceOverrides": {
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 0,
+                                            "y": 115
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 0,
+                                                "y": 115
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 0,
+                                                "y": 115
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "freeSpinsLeftCard",
+                    "assetDependencies": [
+                        "${Game.AssetSetNames.FREE_SPINS}"
+                    ],
+                    "behaviors": [],
+                    "deviceOverrides": {
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 120,
+                                    "y": 430
+                                },
+                                "scale": {
+                                    "x": 1,
+                                    "y": 1
+                                }
+                            }
+                        },
+                        "mobile": {
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": -21,
+                                        "y": -17
+                                    },
+                                    "scale": {
+                                        "x": 1.7,
+                                        "y": 1.65
+                                    }
+                                }
+                            },
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 0,
+                                        "y": 135
+                                    },
+                                    "scale": {
+                                        "x": 1.60479,
+                                        "y": 1.55555
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "children": [
+                        {
+                            "name": "FreeSpinsLeftBg",
+                            "components": [
+                                "freeSpinsLeftCardComponent"
+                            ],
+                            "behaviors": []
+                        },
+                        {
+                            "name": "FreeSpinsLeftValue",
+                            "components": [
+                                // "freeSpinsRemainingTextHeader",
+                                "freeSpinsRemainingText",
+                                // "freeSpinsLastSpinText"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": -31,
+                            "y": 175
+                        },
+                        "scale": {
+                            "x": 0.9,
+                            "y": 0.75
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 50,
+                                "y": 435
+                            },
+                            "scale": {
+                                "x": 0.55,
+                                "y": 0.5
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": 110,
+                                "y": 787
+                            },
+                            "scale": {
+                                "x": 0.6,
+                                "y": 0.6
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

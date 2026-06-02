@@ -1,0 +1,79 @@
+{"frames": {
+
+"Lava_Particle1.png":
+{
+	"frame": {"x":1,"y":1,"w":66,"h":66},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":66,"h":66},
+	"sourceSize": {"w":66,"h":66}
+},
+"Lava_Particle2.png":
+{
+	"frame": {"x":1,"y":69,"w":66,"h":66},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":66,"h":66},
+	"sourceSize": {"w":66,"h":66}
+},
+"Lava_Particle3.png":
+{
+	"frame": {"x":69,"y":69,"w":66,"h":63},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":3,"w":66,"h":63},
+	"sourceSize": {"w":66,"h":66}
+},
+"Lava_Particle4.png":
+{
+	"frame": {"x":69,"y":1,"w":66,"h":66},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":66,"h":66},
+	"sourceSize": {"w":66,"h":66}
+},
+"Lava_Particle5.png":
+{
+	"frame": {"x":137,"y":129,"w":57,"h":63},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":3,"w":57,"h":63},
+	"sourceSize": {"w":66,"h":66}
+},
+"Lava_Particle6.png":
+{
+	"frame": {"x":69,"y":134,"w":56,"h":66},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":0,"w":56,"h":66},
+	"sourceSize": {"w":66,"h":66}
+},
+"Lava_Particle7.png":
+{
+	"frame": {"x":137,"y":69,"w":66,"h":58},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":5,"w":66,"h":58},
+	"sourceSize": {"w":66,"h":66}
+},
+"Lava_Particle8.png":
+{
+	"frame": {"x":137,"y":1,"w":66,"h":66},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":66,"h":66},
+	"sourceSize": {"w":66,"h":66}
+}},
+"animations": {
+	"Lava_Particle": ["Lava_Particle1.png","Lava_Particle2.png","Lava_Particle3.png","Lava_Particle4.png","Lava_Particle5.png","Lava_Particle6.png","Lava_Particle7.png","Lava_Particle8.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "Big_Win_Particles.jpg",
+	"format": "RGB888",
+	"size": {"w":204,"h":191},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:b7bb50fb4f529bd1a6c966d992fbb1ab:d4d0a4a82906cff0b109db186157f7c5:46c59ad354fe2afda182f9a2ca0759a6$"
+}
+}

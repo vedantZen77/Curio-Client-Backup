@@ -1,0 +1,16 @@
+[
+    {
+        "name": "pickItemHitArea",
+        "type": "graphics",
+        "definition": {
+            "shapeType": "circle",
+            "alpha": 0,
+            "radius": 70,
+            "color": 0,
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    }
+]

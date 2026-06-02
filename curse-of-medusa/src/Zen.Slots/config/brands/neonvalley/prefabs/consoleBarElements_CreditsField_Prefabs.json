@@ -1,0 +1,81 @@
+[
+    {
+        "name": "Console_Game_Title_Label_Top",
+        "override": "merge",
+        "margin": {
+            "top": -15,
+            "bottom": 30
+        },
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "left": -25,
+                        "bottom": 24
+                    },
+                    "size": {
+                        "width": 200,
+                        "height": 22
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "left": -5,
+                        "bottom": 30
+                    },
+                    "size": {
+                        "width": 240,
+                        "height": 27
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Game_Title_Label_Bottom",
+        "override": "merge",
+        "margin": {
+            "left": -15,
+            "top": 52,
+            "bottom": -15
+        },
+        "style": {
+            "fill": "#ffffff",
+            "fontSize": "12pt"
+        },
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "style": {
+                        "fill": "#ffffff",
+                        "fontSize": "14pt"
+                    },
+                    "margin": {
+                        "left": -15,
+                        "top": 55,
+                        "bottom": -25
+                    },
+                    "size": {
+                        "width": 200,
+                        "height": 22
+                    }
+                },
+                "landscape": {
+                    "style": {
+                        "fill": "#ffffff",
+                        "fontSize": "16pt"
+                    },
+                    "margin": {
+                        "left": 40,
+                        "top": 60,
+                        "bottom": -20
+                    },
+                    "size": {
+                        "width": 178,
+                        "height": 27
+                    }
+                }
+            }
+        }
+    }
+]

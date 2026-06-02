@@ -1,0 +1,23 @@
+[
+    {
+        "name": "consoleTabFrontBetVisibilityOn",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "SHOW_BET_PANEL"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "consoleTabFrontBetVisibilityOff",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "SHOW_AUTOPLAY_PANEL",
+                "SHOW_SETTINGS_PANEL"
+            ],
+            "visibility": false
+        }
+    }
+]

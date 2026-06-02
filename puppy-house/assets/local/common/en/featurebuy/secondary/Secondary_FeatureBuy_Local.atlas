@@ -1,0 +1,160 @@
+Secondary_FeatureBuy_Local.png
+size: 1642, 760
+format: png
+filter: Linear, Linear
+repeat: none
+Txt_BuyMistFreeConfirm
+  rotate: false
+  xy: 4, 4
+  size: 990, 250
+  orig: 990, 250
+  offset: 0, 0
+  index: -1
+Txt_Btn_BONUSBUY
+  rotate: false
+  xy: 1000, 4
+  size: 377, 510
+  orig: 377, 510
+  offset: 0, 0
+  index: -1
+Txt_BuySuperFreeConfirm
+  rotate: false
+  xy: 4, 260
+  size: 990, 250
+  orig: 990, 250
+  offset: 0, 0
+  index: -1
+Txt_BuyFreeConfirm
+  rotate: false
+  xy: 4, 516
+  size: 800, 240
+  orig: 800, 240
+  offset: 0, 0
+  index: -1
+Selection_BK
+  rotate: false
+  xy: 810, 516
+  size: 2, 6
+  orig: 2, 6
+  offset: 0, 0
+  index: -1
+Selection
+  rotate: false
+  xy: 818, 516
+  size: 2, 5
+  orig: 2, 5
+  offset: 0, 0
+  index: -1
+Num_4
+  rotate: false
+  xy: 826, 516
+  size: 1, 5
+  orig: 1, 5
+  offset: 0, 0
+  index: -1
+Num
+  rotate: false
+  xy: 833, 516
+  size: 1, 2
+  orig: 1, 2
+  offset: 0, 0
+  index: -1
+Price_BK_Disabled
+  rotate: false
+  xy: 833, 516
+  size: 1, 2
+  orig: 1, 2
+  offset: 0, 0
+  index: -1
+_empty
+  rotate: false
+  xy: 840, 516
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Num_3
+  rotate: false
+  xy: 840, 516
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Num_5
+  rotate: false
+  xy: 840, 516
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Num_6
+  rotate: false
+  xy: 840, 516
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK
+  rotate: false
+  xy: 840, 516
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_0
+  rotate: false
+  xy: 840, 516
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_1
+  rotate: false
+  xy: 840, 516
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_2
+  rotate: false
+  xy: 840, 516
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_3
+  rotate: false
+  xy: 840, 516
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+ReduceBet
+  rotate: false
+  xy: 847, 516
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Text_FreeSpin_ MYSTERY
+  rotate: false
+  xy: 854, 520
+  size: 372, 132
+  orig: 372, 132
+  offset: 0, 0
+  index: -1
+Text_FreeSpin_STD
+  rotate: false
+  xy: 1232, 520
+  size: 372, 132
+  orig: 372, 132
+  offset: 0, 0
+  index: -1
+Text_FreeSpin_SUPER
+  rotate: false
+  xy: 1383, 4
+  size: 255, 135
+  orig: 255, 135
+  offset: 0, 0
+  index: -1
+

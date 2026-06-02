@@ -1,0 +1,325 @@
+[
+    {
+        "name": "Console_Dialog_FreeGamesAwarded",
+        "prefab": "Console_Dialog_FreeGames",
+        "definition": {
+            "children": [
+                {
+                    "name": "Console_Dialog_FreeGamesAwarded_Container",
+                    "children": [
+                        {
+                            "name": "Console_Dialog_FreeGamesAwarded_TextContainer",
+                            "layout": {
+                                "layoutMode": "flow",
+                                "horizontalOrigin": "center",
+                                "hAlign": "center"
+                            },
+                            "children": [
+                                {
+                                    "name": "Console_Dialog_FreeGamesAwarded_Lbl_Congrats",
+                                    "prefab": "Console_Dialog_FreeGames_Title",
+                                    "text": "FreeGames_Lbl_Congrats",
+                                    "margin": {
+                                        "bottom": 12
+                                    },
+                                    "size": {
+                                        "height": 55
+                                    },
+                                    "behaviors": [
+                                        "freeGamesBetInfoShow",
+                                        "freeGamesBetInfoHide",
+                                        "freeGamesReplaceAndLocalizeTextBehavior"
+                                    ]
+                                },
+                                {
+                                    "name": "Console_Dialog_FreeGamesAwarded_Lbl_NumGames",
+                                    "prefab": "Console_Dialog_FreeGames_Subtitle",
+                                    "text": "FreeGames_Lbl_YouHaveNumFreeGame",
+                                    "size": {
+                                        "height": 42
+                                    },
+                                    "margin": {
+                                        "bottom": 12
+                                    },
+                                    "behaviors": [
+                                        "singularShowFreeGameCount",
+                                        "pluralHideFreeGameCount",
+                                        "freeGamesReplaceAndLocalizeTextBehavior"
+                                    ]
+                                },
+                                {
+                                    "name": "Console_Dialog_FreeGamesAwarded_Lbl_NumGamesPlural",
+                                    "prefab": "Console_Dialog_FreeGames_Subtitle",
+                                    "text": "FreeGames_Lbl_YouHaveNumFreeGames",
+                                    "size": {
+                                        "height": 42
+                                    },
+                                    "margin": {
+                                        "bottom": 12
+                                    },
+                                    "behaviors": [
+                                        "singularHideFreeGameCount",
+                                        "pluralShowFreeGameCount",
+                                        "freeGamesReplaceAndLocalizeTextBehavior"
+                                    ]
+                                },
+                                {
+                                    "name": "Console_Dialog_FreeGamesAwarded_DetailsContainer",
+                                    "type": "uiPanel",
+                                    "autoCenterPivot": true,
+                                    "size": {
+                                        "width": 850,
+                                        "height": 140
+                                    },
+                                    "layout": {
+                                        "layoutMode": "flow",
+                                        "horizontalOrigin": "center",
+                                        "hAlign": "center"
+                                    },
+                                    "deviceOverrides": {
+                                        "mobile": {
+                                            "landscape": {
+                                                "transform": {
+                                                    "scale": {
+                                                        "x": 1.0,
+                                                        "y": 1.0
+                                                    }
+                                                },
+                                                "margin": {
+                                                    "top": 0
+                                                }
+                                            },
+                                            "portrait": {
+                                                "transform": {
+                                                    "scale": {
+                                                        "x": 1.5,
+                                                        "y": 1.5
+                                                    }
+                                                },
+                                                "margin": {
+                                                    "top": 40
+                                                }
+                                            }
+                                        },
+                                        "desktop": {
+                                            "transform": {
+                                                "scale": {
+                                                    "x": 1.0,
+                                                    "y": 1.0
+                                                }
+                                            },
+                                            "margin": {
+                                                "top": 0
+                                            }
+                                        }
+                                    },
+                                    "children": [
+                                        {
+                                            "name": "Console_Dialog_FreeGamesAwarded_Lbl_Expiry",
+                                            "prefab": "Console_Dialog_FreeGames_Body",
+                                            "text": "FreeGames_Lbl_Expiry",
+                                            "behaviors": [
+                                                "freeGameExpiryShow",
+                                                "freeGameExpiryHide",
+                                                "freeGamesReplaceAndLocalizeTextBehavior",
+                                                "freeGames_DestroyExpiration"
+                                            ],
+                                            "margin": {
+                                                "bottom": 15
+                                            }
+                                        },
+                                        {
+                                            "name": "Console_Dialog_FreeGamesAwarded_Lbl_BetInfo",
+                                            "prefab": "Console_Dialog_FreeGames_Body",
+                                            "text": "${FreeGames_Lbl_BetInfo} ${Replace_FreeGames_Lines} ${Replace_FreeGames_Lines_Label}\n${FreeGames_Lbl_TotalBet} ${CURRENCY:${Replace_FreeGames_BetSize}}",
+                                            "margin": {
+                                                "bottom": 15
+                                            },
+                                            "size": {
+                                                "height": 44
+                                            }
+                                        },
+                                        // {
+                                        //     "name": "Console_Dialog_FreeGamesAwarded_Lbl_WinsAddedCash",
+                                        //     "prefab": "Console_Dialog_FreeGames_Body",
+                                        //     "text": "FreeGames_Lbl_WinsAddedCash",
+                                        //     "behaviors": [
+                                        //         "cashBalanceHide",
+                                        //         "cashBalanceShow",
+                                        //         "freeGamesReplaceAndLocalizeTextBehavior"
+                                        //     ],
+                                        //     "margin": {
+                                        //         "bottom": 15
+                                        //     }
+                                        // },
+                                        {
+                                            "name": "Console_Dialog_FreeGamesAwarded_Lbl_WinsAddedBonus",
+                                            "prefab": "Console_Dialog_FreeGames_Body",
+                                            "text": "FreeGames_Lbl_WinsAddedBonus",
+                                            "behaviors": [
+                                                "bonusBalanceShow",
+                                                "bonusBalanceHide",
+                                                "freeGamesReplaceAndLocalizeTextBehavior"
+                                            ],
+                                            "margin": {
+                                                "bottom": 15
+                                            }
+                                        },
+                                        {
+                                            "name": "Console_Dialog_FreeGamesAwarded_Lbl_ProgWinsAddedCash",
+                                            "prefab": "Console_Dialog_FreeGames_Body",
+                                            "text": "FreeGames_Lbl_ProgressiveCash",
+                                            "behaviors": [
+                                                "progressiveBalanceShow",
+                                                "progressiveBalanceHide",
+                                                "freeGamesReplaceAndLocalizeTextBehavior"
+                                            ],
+                                            "margin": {
+                                                "bottom": 15
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGamesAwarded_ButtonContainer",
+                            "children": [
+                                {
+                                    "name": "Console_Dialog_FreeGamesAwarded_PlayNowButton",
+                                    "prefab": "Console_Generic_Button_3",
+                                    "postMessages": [
+                                        "CLOSE_ALL_DIALOGS",
+                                        "FREE_GAMES_ACTIVATE_OFFER",
+                                        "HIDE_CONSOLE_MENU"
+                                    ],
+                                    "behaviors": [
+                                        "FGPlayNowButtonRepositionWhenPlayLaterHidden",
+                                        "FGPlayNowButtonRepositionWhenPlayLaterShown"
+                                    ],
+                                    "children": [
+                                        {
+                                            "name": "Console_Dialog_FreeGamesAwarded_Lbl_PlayNow",
+                                            "prefab": "Console_Dialog_FreeGames_Lbl_Button",
+                                            "text": "FreeGames_BtnLbl_PlayNow"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "Console_Dialog_FreeGamesAwarded_PlayLaterButton",
+                                    "prefab": "Console_Generic_Button_3",
+                                    "postMessages": [
+                                        "PLAY_FREE_GAMES_LATER"
+                                    ],
+                                    "transform": {
+                                        "position": {
+                                            "x": 423
+                                        }
+                                    },
+                                    "children": [
+                                        {
+                                            "name": "Console_Dialog_FreeGamesAwarded_Lbl_PlayLater",
+                                            "prefab": "Console_Dialog_FreeGames_Lbl_Button",
+                                            "text": "FreeGames_BtnLbl_PlayLater"
+                                        }
+                                    ],
+                                    "behaviors": [
+                                        "freeGamesPlayLaterButtonShow",
+                                        "freeGamesPlayLaterButtonHide"
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGamesAwarded_FooterContainer",
+                            "children": [
+                                {
+                                    "prefab": "Console_Dialog_FreeGames_Footer",
+                                    "name": "Console_Dialog_FreeGamesAwarded_Lbl_FreeGameID",
+                                    "text": "ID ${FreeGames_ID}"
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGamesAwarded_Trash_Button",
+                            "prefab": "Console_Button",
+                            "type": "uiButton",
+                            "isActive": true,
+                            "isVisible": true,
+                            "autoCenterPivot": true,
+                            "displayComponents": {
+                                "enabled": "Console_Dialog_FreeGames_Trash_ButtonSprite",
+                                "over": "Console_Dialog_FreeGames_Trash_Over_ButtonSprite",
+                                "down": "Console_Dialog_FreeGames_Trash_ButtonSprite"
+                            },
+                            "size": {
+                                "width": 34,
+                                "height": 41
+                            },
+                            "postMessages": [
+                                "CLOSE_ALL_DIALOGS",
+                                "DIALOG_FREEGAMES_DISCARD",
+                                "HIDE_CONSOLE_MENU"
+                            ],
+                            "behaviors": [
+                                "consoleButtonTransitionBehavior",
+                                "FGRubbishShow",
+                                "FGRubbishHide",
+                                "freeGames_DestroyDiscard"
+                            ],
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 990,
+                                                "y": 600
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0
+                                            }
+                                        },
+                                        "size": {
+                                            "width": 70,
+                                            "height": 80
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 810,
+                                                "y": 830
+                                            },
+                                            "scale": {
+                                                "x": 1.75,
+                                                "y": 1.75
+                                            }
+                                        },
+                                        "size": {
+                                            "width": 70,
+                                            "height": 80
+                                        }
+                                    }
+                                },
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 990,
+                                            "y": 600
+                                        },
+                                        "scale": {
+                                            "x": 1.0,
+                                            "y": 1.0
+                                        }
+                                    }
+                                }
+                            },
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

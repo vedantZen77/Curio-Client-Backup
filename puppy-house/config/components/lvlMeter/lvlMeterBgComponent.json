@@ -1,0 +1,23 @@
+[
+    {
+        "name": "levelMeterBackground",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_LVLMeterBG.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_LVLMeterBG.json",
+                    "messages": [
+                        "${Zen.AssetManager.Messages.AssetSetLoaded}:${Game.AssetSetNames.FREE_SPINS_SECONDARY}"
+                    ]
+                }
+            ],
+            "skin": "default",
+            "animationId": "Idle",
+            "loop": true,
+            "autoPlay": true,
+            "isVisible": true
+        }
+    }
+]

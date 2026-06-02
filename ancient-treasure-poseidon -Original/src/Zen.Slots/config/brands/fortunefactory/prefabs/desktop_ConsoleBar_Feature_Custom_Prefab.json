@@ -1,0 +1,115 @@
+[
+    {
+        "name": "ConsoleBar_FeatureContainer_Active",
+        "description": "The bar elements that show while in the feature, a child of ConsoleBar_GameScreens.",
+        "override": "replace",
+        "isVisible": false,
+        "invalidateParent": false,
+        "type": "uiPanel",
+        "size": {
+            "width": 1260,
+            "height": 54
+        },
+        "behaviors": [
+            "ConsoleBarElementsDistributor",
+            "SetIsVisible_Consolebar_Feature"
+        ],
+        "children": [
+            {
+                "name": "ConsoleBar_Left_Feature",
+                "prefab": "ConsoleBar_Left",
+                "definition": {
+                    "children": [
+                        {
+                            "prefab": "Menu_Spacer"
+                        }
+                    ]
+                }
+            },
+            {
+                "name": "ConsoleBar_Center_Feature",
+                "prefab": "ConsoleBar_Center",
+                "children": [
+                    {
+                        "name": "Console_Credits_Container",
+                        "type": "uiPanel",
+                        "size": {
+                            "width": 200,
+                            "height": 42
+                        },
+                        "children": [
+                            {
+                                "name": "Console_Credits_Background",
+                                "type": "uiPanel",
+                                "displayComponents": [
+                                    "Console_Credits_Background"
+                                ],
+                                "autoCenterPivot": true,
+                                "size": {
+                                    "width": 200,
+                                    "height": 42
+                                }
+                            },
+                            {
+                                "prefab": "Console_Credits",
+                                "margin": {
+                                    "left": 26,
+                                    "right": 26
+                                },
+                                "behaviors": [
+                                    "Console_Transition_Enable",
+                                    "Console_Transition_Disable"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "name": "Console_Bet_Demo_Container",
+                        "type": "uiPanel",
+                        "size": {
+                            "width": 202,
+                            "height": 42
+                        },
+                        "children": [
+                            {
+                                "name": "Console_Bet_Background",
+                                "type": "uiPanel",
+                                "displayComponents": [
+                                    "Console_Bet_Background"
+                                ],
+                                "autoCenterPivot": true,
+                                "transform": {
+                                    "position": {
+                                        "x": 49
+                                    }
+                                },
+                                "size": {
+                                    "width": 115,
+                                    "height": 42
+                                }
+                            },
+                            {
+                                "prefab": "Console_Bet_Demo_Container_FF"
+                            }
+                        ]
+                    },
+                    {
+                        "prefab": "Console_FreeGames_Count"
+                    },
+                    {
+                        "name": "Console_Win",
+                        "prefab": "Console_Win"
+                    }
+                ],
+                "behaviors": [
+                    "ConsoleElementsFadeOut",
+                    "ConsoleElementsFadeIn"
+                ]
+            },
+            {
+                "name": "ConsoleBar_Right_Feature",
+                "prefab": "ConsoleBar_Right_BaseGame"
+            }
+        ]
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "name": "Mobile_ConsoleBar_Right",
+        "override": "merge",
+        "children": [
+            {
+                "deviceOverrides": {
+                    "mobile": {
+                        "portrait": {
+                            "margin": {
+                                "top": 0,
+                                "right": -68,
+                                "bottom": 0,
+                                "left": 16
+                            }
+                        },
+                        "landscape": {
+                            "margin": {
+                                "top": 0,
+                                "right": 16,
+                                "bottom": 0,
+                                "left": 16
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "deviceOverrides": {
+                    "mobile": {
+                        "portrait": {
+                            "margin": {
+                                "top": -66,
+                                "right": 16,
+                                "bottom": 0,
+                                "left": 16
+                            }
+                        },
+                        "landscape": {
+                            "margin": {
+                                "top": 0,
+                                "right": 16,
+                                "bottom": 0,
+                                "left": 16
+                            }
+                        }
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "name": "Mobile_ConsoleBar_Center",
+        "override": "merge",
+        "deviceOverrides": {
+            "mobile": {
+                "landscape": {
+                    "transform": {
+                        "position": {
+                            "y": -7
+                        }
+                    }
+                },
+                "portrait": {
+                    "transform": {
+                        "position": {
+                            "y": 0
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

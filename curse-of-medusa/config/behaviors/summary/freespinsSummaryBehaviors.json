@@ -1,0 +1,330 @@
+[
+    {
+        "name": "fadeInDuringFreeSpinsSummary",
+        "template": "fadeInDuringSummary",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                        ]
+                    }
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_OUTRO}"
+                        ]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "fadeOutDuringFreeSpinsSummary",
+        "template": "fadeInDuringFreeSpinsSummary",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "tweens": [
+                        {
+                            "to": {
+                                "isVisible": false,
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "tweens": [
+                        {
+                            "to": {
+                                "isVisible": true,
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "orientationChangeDuringSummaryConverter",
+        "type": "messageConverter",
+        "definition": {
+            "inputCodes": [
+                "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.PORTRAIT}",
+                "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.LANDSCAPE}"
+            ],
+            "messageStates": [
+                {
+                    "codes": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.Transition.Notifications.ON_ORIENTATION_CHANGE_DURING_SUMMARY"
+                        }
+                    ]
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsBackgroundCenterTweenBehavior",
+        "type": "tweenOnMessage",
+        "description": "Moves the free spins background to the center.",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}"
+                        ],
+                        "reverse": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "Config.Transition.Notifications.ON_ORIENTATION_CHANGE_DURING_SUMMARY"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "ease_out",
+                            "duration": 1,
+                            "from": {
+                                "transform.position.x": -80,
+                                "transform.position.y": -44,
+                                "transform.scale.x": 0.6,
+                                "transform.scale.y": 0.6
+                            },
+                            "to": {
+                                "transform.position.x": -228,
+                                "transform.position.y": 90,
+                                "transform.scale.x": 0.7,
+                                "transform.scale.y": 0.7
+                            },
+                            "deviceOverrides": {
+                                "desktop": {
+                                    "from": {
+                                        "transform.position.x": -80,
+                                        "transform.position.y": -44,
+                                        "transform.scale.x": 0.6,
+                                        "transform.scale.y": 0.6
+                                    },
+                                    "to": {
+                                        "transform.position.x": -228,
+                                        "transform.position.y": 90,
+                                        "transform.scale.x": 0.7,
+                                        "transform.scale.y": 0.7
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "from": {
+                                            "transform.position.x": -100,
+                                            "transform.position.y": -28,
+                                            "transform.scale.x": 0.6,
+                                            "transform.scale.y": 0.6
+                                        },
+                                        "to": {
+                                            "transform.position.x": -192,
+                                            "transform.position.y": 90,
+                                            "transform.scale.x": 0.7,
+                                            "transform.scale.y": 0.7
+                                        }
+                                    },
+                                    "portrait": {
+                                        "from": {
+                                            "transform.position.x": -162,
+                                            "transform.position.y": 0,
+                                            "transform.scale.x": 0.7,
+                                            "transform.scale.y": 0.7
+                                        },
+                                        "to": {
+                                            "transform.position.x": -160,
+                                            "transform.position.y": 0,
+                                            "transform.scale.x": 0.7,
+                                            "transform.scale.y": 0.7
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsCoinPileTweenBehavior",
+        "type": "tweenOnMessage",
+        "description": "Moves the free spins background to the center.",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}"
+                        ],
+                        "reverse": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                            "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}",
+                            "Config.Transition.Notifications.ON_ORIENTATION_CHANGE_DURING_SUMMARY"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "ease_out",
+                            "duration": 1,
+                            "from": {
+                                "transform.position.x": 677,
+                                "transform.position.y": 300,
+                                "transform.scale.x": 0.8,
+                                "transform.scale.y": 0.8
+                            },
+                            "to": {
+                                "transform.position.x": 86,
+                                "transform.position.y": 0,
+                                "transform.scale.x": 1.5,
+                                "transform.scale.y": 1.5
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "from": {
+                                            "transform.position.x": 698,
+                                            "transform.position.y": 280,
+                                            "transform.scale.x": 0.8,
+                                            "transform.scale.y": 0.8
+                                        },
+                                        "to": {
+                                            "transform.position.x": 481,
+                                            "transform.position.y": 184,
+                                            "transform.scale.x": 1,
+                                            "transform.scale.y": 1
+                                        }
+                                    },
+                                    "portrait": {
+                                        "from": {
+                                            "transform.position.x": 185,
+                                            "transform.position.y": 601,
+                                            "transform.scale.x": 0.8,
+                                            "transform.scale.y": 0.8
+                                        },
+                                        "to": {
+                                            "transform.position.x": 96,
+                                            "transform.position.y": 480,
+                                            "transform.scale.x": 1,
+                                            "transform.scale.y": 1
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "medusaEyeSummaryController",
+        "type": "changePropertiesOnMessage",
+        "description": "Shows the medusa eye glimmer only during the free-spins summary",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "alpha": 0.7
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                },
+                {
+                    "isDefault": true,
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "summaryFogController",
+        "type": "changePropertiesOnMessage",
+        "description": "Shows the fog effect only during the free-spins summary",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_NO_WIN}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH}",
+                        "${Game.Transition.Operations.DO_PLAY_FREE_SPINS_SUMMARY_REFRESH_NO_WIN}"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "alpha": 0.6
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                },
+                {
+                    "isDefault": true,
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                }
+            ]
+        }
+    }
+]

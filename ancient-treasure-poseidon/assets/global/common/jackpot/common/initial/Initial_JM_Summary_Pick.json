@@ -1,0 +1,1004 @@
+{
+    "skeleton": {
+        "hash": "LfOl0Txe244ZSjnkx5AxzQQ03F0",
+        "spine": "3.7.94",
+        "width": 794.66,
+        "height": 302.92
+    },
+    "bones": [
+        {
+            "name": "root",
+            "scaleX": 0.5,
+            "scaleY": 0.5
+        },
+        {
+            "name": "MAIN",
+            "parent": "root",
+            "x": 5.15,
+            "y": 0.5
+        },
+        {
+            "name": "Frame",
+            "parent": "MAIN",
+            "x": -5.15,
+            "y": -0.5
+        },
+        {
+            "name": "Topper",
+            "parent": "Frame",
+            "x": 26.35,
+            "y": 429.18
+        },
+        {
+            "name": "Text",
+            "parent": "Frame",
+            "y": 173.75,
+            "scaleX": 1.264,
+            "scaleY": 1.264
+        },
+        {
+            "name": "FrameGlow",
+            "parent": "MAIN",
+            "x": -5.15,
+            "y": -0.5,
+            "scaleX": 1.023,
+            "scaleY": 1.023
+        },
+        {
+            "name": "MeterColorAdjustments",
+            "parent": "Frame",
+            "x": 2.46,
+            "scaleX": -1
+        }
+    ],
+    "slots": [
+        {
+            "name": "FrameGlow_0",
+            "bone": "FrameGlow",
+            "attachment": "ColorSkinChange",
+            "blend": "additive"
+        },
+        {
+            "name": "NormalTexture",
+            "bone": "MeterColorAdjustments",
+            "attachment": "ColorAdjustment"
+        },
+        {
+            "name": "Add_1",
+            "bone": "MeterColorAdjustments",
+            "attachment": "ColorAdjustment",
+            "blend": "additive"
+        },
+        {
+            "name": "FrameRight",
+            "bone": "Frame",
+            "color": "ffffff00",
+            "attachment": "BaseMeter"
+        },
+        {
+            "name": "FrameRightGlow",
+            "bone": "Frame",
+            "color": "ffffff00",
+            "attachment": "BaseMeter",
+            "blend": "additive"
+        },
+        {
+            "name": "FrameLeft",
+            "bone": "Frame",
+            "color": "ffffff00",
+            "attachment": "BaseMeter"
+        },
+        {
+            "name": "FrameLeftGlow",
+            "bone": "Frame",
+            "color": "ffffff00",
+            "attachment": "BaseMeter",
+            "blend": "additive"
+        },
+        {
+            "name": "JP_Static_Top",
+            "bone": "Topper",
+            "color": "ffffff00",
+            "attachment": "TopperRight"
+        },
+        {
+            "name": "JP_Static_Top2",
+            "bone": "Topper",
+            "color": "ffffff00",
+            "attachment": "TopperLeft"
+        },
+        {
+            "name": "Txt",
+            "bone": "Text",
+            "color": "ffffff00",
+            "attachment": "JM_Title"
+        }
+    ],
+    "skins": {
+        "default": {
+            "FrameLeft": {
+                "BaseMeter": {
+                    "x": -327.65,
+                    "y": 10.24,
+                    "scaleX": -0.99,
+                    "scaleY": 0.986,
+                    "width": 684,
+                    "height": 352
+                }
+            },
+            "FrameLeftGlow": {
+                "BaseMeter": {
+                    "x": -327.65,
+                    "y": 10.24,
+                    "scaleX": -0.99,
+                    "scaleY": 0.986,
+                    "width": 684,
+                    "height": 352
+                }
+            },
+            "FrameRight": {
+                "BaseMeter": {
+                    "x": 337.95,
+                    "y": 10.24,
+                    "scaleX": 0.99,
+                    "scaleY": 0.986,
+                    "width": 684,
+                    "height": 352
+                }
+            },
+            "FrameRightGlow": {
+                "BaseMeter": {
+                    "x": 337.95,
+                    "y": 10.24,
+                    "scaleX": 0.99,
+                    "scaleY": 0.986,
+                    "width": 684,
+                    "height": 352
+                }
+            }
+        },
+        "Tier_0": {
+            "Add_1": {
+                "ColorAdjustment": {
+                    "name": "InnerTexture",
+                    "color": "f41550ff",
+                    "x": 5.15,
+                    "y": 0.5,
+                    "width": 1146,
+                    "height": 267
+                }
+            },
+            "JP_Static_Top": {
+                "TopperRight": {
+                    "name": "JP_Progressive_Top",
+                    "x": 390.55,
+                    "y": -281.3,
+                    "width": 837,
+                    "height": 871
+                }
+            },
+            "JP_Static_Top2": {
+                "TopperLeft": {
+                    "name": "JP_Progressive_Top",
+                    "x": -442.74,
+                    "y": -281.3,
+                    "scaleX": -1,
+                    "width": 837,
+                    "height": 871
+                }
+            },
+            "NormalTexture": {
+                "ColorAdjustment": {
+                    "name": "InnerTexture",
+                    "color": "f31550ff",
+                    "x": 5.15,
+                    "y": 0.5,
+                    "width": 1146,
+                    "height": 267
+                }
+            },
+            "FrameGlow_0": {
+                "ColorSkinChange": {
+                    "name": "FrameGlow_00",
+                    "color": "ffc300ff",
+                    "width": 1616,
+                    "height": 616
+                }
+            },
+            "Txt": {
+                "JM_Title": {
+                    "name": "Tier0Text",
+                    "x": 5.15,
+                    "y": 99.39,
+                    "scaleX": 0.5,
+                    "scaleY": 0.5,
+                    "width": 826,
+                    "height": 260
+                }
+            }
+        },
+        "Tier_1": {
+            "Add_1": {
+                "ColorAdjustment": {
+                    "name": "InnerTexture",
+                    "color": "1c4abeff",
+                    "x": 5.15,
+                    "y": 0.5,
+                    "width": 1146,
+                    "height": 267
+                }
+            },
+            "JP_Static_Top": {
+                "TopperRight": {
+                    "name": "Empty",
+                    "x": -28.98,
+                    "y": -416.15,
+                    "width": 1,
+                    "height": 1
+                }
+            },
+            "JP_Static_Top2": {
+                "TopperLeft": {
+                    "name": "Empty",
+                    "x": -28.98,
+                    "y": -416.15,
+                    "width": 1,
+                    "height": 1
+                }
+            },
+            "NormalTexture": {
+                "ColorAdjustment": {
+                    "name": "InnerTexture",
+                    "color": "1c4abeff",
+                    "x": 5.15,
+                    "y": 0.5,
+                    "width": 1146,
+                    "height": 267
+                }
+            },
+            "FrameGlow_0": {
+                "ColorSkinChange": {
+                    "name": "FrameGlow_00",
+                    "color": "e600ffff",
+                    "width": 1616,
+                    "height": 616
+                }
+            },
+            "Txt": {
+                "JM_Title": {
+                    "name": "Tier1Text",
+                    "x": 5.15,
+                    "y": -11.18,
+                    "scaleX": 0.75,
+                    "scaleY": 0.75,
+                    "width": 1222,
+                    "height": 228
+                }
+            }
+        },
+        "Tier_2": {
+            "Add_1": {
+                "ColorAdjustment": {
+                    "name": "InnerTexture",
+                    "color": "078758ff",
+                    "x": 5.15,
+                    "y": 0.5,
+                    "width": 1146,
+                    "height": 267
+                }
+            },
+            "JP_Static_Top": {
+                "TopperRight": {
+                    "name": "Empty",
+                    "x": -28.98,
+                    "y": -416.15,
+                    "width": 1,
+                    "height": 1
+                }
+            },
+            "JP_Static_Top2": {
+                "TopperLeft": {
+                    "name": "Empty",
+                    "x": -28.98,
+                    "y": -416.15,
+                    "width": 1,
+                    "height": 1
+                }
+            },
+            "NormalTexture": {
+                "ColorAdjustment": {
+                    "name": "InnerTexture",
+                    "color": "078758ff",
+                    "x": 5.15,
+                    "y": 0.5,
+                    "width": 1146,
+                    "height": 267
+                }
+            },
+            "FrameGlow_0": {
+                "ColorSkinChange": {
+                    "name": "FrameGlow_00",
+                    "color": "0033ffff",
+                    "width": 1616,
+                    "height": 616
+                }
+            },
+            "Txt": {
+                "JM_Title": {
+                    "name": "Tier2Text",
+                    "x": 5.15,
+                    "y": -11.18,
+                    "scaleX": 0.75,
+                    "scaleY": 0.75,
+                    "width": 1222,
+                    "height": 228
+                }
+            }
+        },
+        "Tier_3": {
+            "Add_1": {
+                "ColorAdjustment": {
+                    "name": "InnerTexture",
+                    "color": "078758ff",
+                    "x": 5.15,
+                    "y": 0.5,
+                    "width": 1146,
+                    "height": 267
+                }
+            },
+            "JP_Static_Top": {
+                "TopperRight": {
+                    "name": "Empty",
+                    "x": -28.98,
+                    "y": -416.15,
+                    "width": 1,
+                    "height": 1
+                }
+            },
+            "JP_Static_Top2": {
+                "TopperLeft": {
+                    "name": "Empty",
+                    "x": -28.98,
+                    "y": -416.15,
+                    "width": 1,
+                    "height": 1
+                }
+            },
+            "NormalTexture": {
+                "ColorAdjustment": {
+                    "name": "InnerTexture",
+                    "color": "9436e5ff",
+                    "x": 5.15,
+                    "y": 0.5,
+                    "width": 1146,
+                    "height": 267
+                }
+            },
+            "FrameGlow_0": {
+                "ColorSkinChange": {
+                    "name": "FrameGlow_00",
+                    "color": "00ffd9ff",
+                    "width": 1616,
+                    "height": 616
+                }
+            },
+            "Txt": {
+                "JM_Title": {
+                    "name": "Tier3Text",
+                    "x": 5.15,
+                    "y": -11.18,
+                    "scaleX": 0.75,
+                    "scaleY": 0.75,
+                    "width": 1222,
+                    "height": 228
+                }
+            }
+        }
+    },
+    "animations": {
+        "PickSummaryFadeIn": {
+            "slots": {
+                "Add_1": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        },
+                        {
+                            "time": 0.3333,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "FrameLeft": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        },
+                        {
+                            "time": 0.3333,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "FrameLeftGlow": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        },
+                        {
+                            "time": 0.3333,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "FrameRight": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        },
+                        {
+                            "time": 0.3333,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "FrameRightGlow": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        },
+                        {
+                            "time": 0.3333,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "JP_Static_Top": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        },
+                        {
+                            "time": 0.3333,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "JP_Static_Top2": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        },
+                        {
+                            "time": 0.3333,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "NormalTexture": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        },
+                        {
+                            "time": 0.3333,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "FrameGlow_0": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        },
+                        {
+                            "time": 0.3333,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Txt": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        },
+                        {
+                            "time": 0.3333,
+                            "color": "ffffffff"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "Frame": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        },
+                        {
+                            "time": 0.1,
+                            "x": 1.149,
+                            "y": 1.149,
+                            "curve": [
+                                0.25,
+                                0,
+                                0.766,
+                                0.34
+                            ]
+                        },
+                        {
+                            "time": 0.3333,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                },
+                "FrameGlow": {
+                    "translate": [
+                        {
+                            "time": 0,
+                            "x": 23.28,
+                            "y": 0
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 0.961,
+                            "y": 0.961
+                        }
+                    ]
+                },
+                "MeterColorAdjustments": {
+                    "translate": [
+                        {
+                            "time": 0,
+                            "x": -4.28,
+                            "y": 0
+                        }
+                    ]
+                }
+            }
+        },
+        "PickSummaryFadeOut": {
+            "slots": {
+                "Add_1": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.5333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FrameLeft": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.5333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FrameLeftGlow": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.5333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FrameRight": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.5333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FrameRightGlow": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.5333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "JP_Static_Top": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.5333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "JP_Static_Top2": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.5333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "NormalTexture": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.5333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FrameGlow_0": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.5333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "Txt": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        },
+                        {
+                            "time": 0.5333,
+                            "color": "ffffff00"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                },
+                "FrameGlow": {
+                    "translate": [
+                        {
+                            "time": 0,
+                            "x": 23.28,
+                            "y": 0
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 0.961,
+                            "y": 0.961
+                        }
+                    ]
+                },
+                "MeterColorAdjustments": {
+                    "translate": [
+                        {
+                            "time": 0,
+                            "x": -4.28,
+                            "y": 0
+                        }
+                    ]
+                }
+            }
+        },
+        "PickSummaryLoop": {
+            "slots": {
+                "Add_1": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "FrameLeft": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "FrameLeftGlow": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FrameRight": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "FrameRightGlow": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "JP_Static_Top": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "JP_Static_Top2": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "NormalTexture": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "FrameGlow_0": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Txt": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "Frame": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                },
+                "Text": {
+                    "translate": [
+                        {
+                            "time": 0,
+                            "x": 0,
+                            "y": 0
+                        }
+                    ]
+                },
+                "FrameGlow": {
+                    "translate": [
+                        {
+                            "time": 0,
+                            "x": 23.28,
+                            "y": 0
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 0.961,
+                            "y": 0.961
+                        }
+                    ]
+                },
+                "MeterColorAdjustments": {
+                    "translate": [
+                        {
+                            "time": 0,
+                            "x": -4.28,
+                            "y": 0
+                        }
+                    ]
+                }
+            },
+            "drawOrder": [
+                {
+                    "time": 0
+                }
+            ]
+        },
+        "PickSummaryRefresh": {
+            "slots": {
+                "Add_1": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "FrameLeft": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "FrameLeftGlow": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "FrameRight": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "FrameRightGlow": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ]
+                },
+                "JP_Static_Top": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "JP_Static_Top2": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "NormalTexture": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "FrameGlow_0": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Txt": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "Frame": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                },
+                "Text": {
+                    "translate": [
+                        {
+                            "time": 0,
+                            "x": 0,
+                            "y": 0
+                        }
+                    ]
+                },
+                "FrameGlow": {
+                    "translate": [
+                        {
+                            "time": 0,
+                            "x": 23.28,
+                            "y": 0
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 0.961,
+                            "y": 0.961
+                        }
+                    ]
+                },
+                "MeterColorAdjustments": {
+                    "translate": [
+                        {
+                            "time": 0,
+                            "x": -4.28,
+                            "y": 0
+                        }
+                    ]
+                }
+            },
+            "drawOrder": [
+                {
+                    "time": 0
+                }
+            ]
+        }
+    }
+}

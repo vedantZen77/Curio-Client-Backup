@@ -1,0 +1,146 @@
+[
+    // Selection Screen vvv
+    {
+        "name": "featureBuyTapped",
+        "type": "inputEvent",
+        "definition": {
+            "eventTypes": [
+                "tap"
+            ],
+            "triggeredBehaviors": [
+                "postFeatureBuyTapped"
+            ]
+        }
+    },
+    {
+        "name": "featureBuyClicked",
+        "type": "inputEvent",
+        "definition": {
+            "eventTypes": [
+                "click"
+            ],
+            "triggeredBehaviors": [
+                "postFeatureBuyClicked"
+            ]
+        }
+    },
+    {
+        "name": "postFeatureBuyTapped",
+        "type": "messagePost",
+        "definition": {
+            "postType": "postPriority",
+            "code": "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_HIDE_MENU",
+            "parcel": "Tap"
+        }
+    },
+    {
+        "name": "postFeatureBuyClicked",
+        "type": "messagePost",
+        "definition": {
+            "postType": "postPriority",
+            "code": "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_HIDE_MENU",
+            "parcel": "Click"
+        }
+    },
+    // Selection Screen ^^^
+    // ------
+    // Locked Screen vvv
+    {
+        "name": "featureBuyLockedTapped",
+        "type": "inputEvent",
+        "definition": {
+            "eventTypes": [
+                "tap"
+            ],
+            "triggeredBehaviors": [
+                "postFeatureBuyLockedTapped"
+            ]
+        }
+    },
+    {
+        "name": "featureBuyLockedClicked",
+        "type": "inputEvent",
+        "definition": {
+            "eventTypes": [
+                "click"
+            ],
+            "triggeredBehaviors": [
+                "postFeatureBuyLockedClicked"
+            ]
+        }
+    },
+    {
+        "name": "postFeatureBuyLockedTapped",
+        "type": "messagePost",
+        "definition": {
+            "postType": "postPriority",
+            "code": "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_LOCKED_MESSAGE",
+            "parcel": "Tap"
+        }
+    },
+    {
+        "name": "postFeatureBuyLockedClicked",
+        "type": "messagePost",
+        "definition": {
+            "postType": "postPriority",
+            "code": "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_LOCKED_MESSAGE",
+            "parcel": "Click"
+        }
+    },
+    // Locked Screen ^^^
+    {
+        "name": "FeatureBuyMenu_GameHitArea_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_NOT_AVAILABLE_IN_FREE_GAMES"
+                    ],
+                    "properties": {
+                        "interactive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+                    ],
+                    "properties": {
+                        "interactive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "triggerBuy_Selection0",
+        "type": "triggerFeatureBuy",
+        "definition": {
+            "purchaseIndex": 0,
+            "messages": [
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED"
+            ]
+        }
+    },
+    {
+        "name": "triggerBuy_Selection1",
+        "type": "triggerFeatureBuy",
+        "definition": {
+            "purchaseIndex": 1,
+            "messages": [
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED"
+            ]
+        }
+    },
+    {
+        "name": "triggerBuy_Selection2",
+        "type": "triggerFeatureBuy",
+        "definition": {
+            "purchaseIndex": 2,
+            "messages": [
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED"
+            ]
+        }
+    }
+]

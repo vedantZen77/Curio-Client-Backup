@@ -1,0 +1,27 @@
+Btn_Spin_Initial.png
+size: 175, 79
+format: png
+filter: Linear, Linear
+repeat: none
+Stop
+  rotate: false
+  xy: 1, 1
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+Main_Circle
+  rotate: false
+  xy: 38, 1
+  size: 77, 77
+  orig: 77, 77
+  offset: 0, 0
+  index: -1
+Arrow_Spin
+  rotate: false
+  xy: 117, 1
+  size: 57, 57
+  orig: 57, 57
+  offset: 0, 0
+  index: -1
+

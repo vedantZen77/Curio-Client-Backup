@@ -1,0 +1,27 @@
+Secondary_BaseBGParts-0.png
+size: 1966, 801
+format: png8
+filter: Linear, Linear
+repeat: none
+LavaFull
+  rotate: false
+  xy: 2, 2
+  size: 1918, 797
+  orig: 1918, 797
+  offset: 0, 0
+  index: -1
+ReelGlow
+  rotate: false
+  xy: 1922, 2
+  size: 7, 44
+  orig: 7, 44
+  offset: 0, 0
+  index: -1
+TravelGlow_00
+  rotate: false
+  xy: 1922, 48
+  size: 42, 39
+  orig: 42, 39
+  offset: 0, 0
+  index: -1
+

@@ -1,0 +1,106 @@
+[
+    {
+        "name": "consoleSpinButtonTarget1_Portrait",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.25,
+            "y": 0.825
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget2_Portrait",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.500,
+            "y": 0.825
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget3_Portrait",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.75,
+            "y": 0.825
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget1_Landscape",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.071,
+            "y": 0.122
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget2_Landscape",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.071,
+            "y": 0.311
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget3_Landscape",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.071,
+            "y": 0.500
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget4_Landscape",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.071,
+            "y": 0.689
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget5_Landscape",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.071,
+            "y": 0.878
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget6_Landscape",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.929,
+            "y": 0.122
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget7_Landscape",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.929,
+            "y": 0.311
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget8_Landscape",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.929,
+            "y": 0.500
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget9_Landscape",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.929,
+            "y": 0.689
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget10_Landscape",
+        "override": "merge",
+        "normalizedPosition": {
+            "x": 0.929,
+            "y": 0.878
+        }
+    }
+]

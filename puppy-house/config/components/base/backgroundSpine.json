@@ -1,0 +1,51 @@
+[
+    {
+        "name": "baseBgComponent",
+        "type": "spineAnimation",
+        "description": "Base Game Animated Background - Initial Low Res",
+        "definition": {
+            "assetName": "Initial_Background.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Background.json",
+                    "messages": [
+                        "${Zen.AssetManager.Messages.AssetSetLoaded}:${Game.AssetSetNames.BASE_SECONDARY}"
+                    ]
+                }
+            ],
+            "skin": "BaseBG",
+            "animationId": "BaseAnim",
+            "loop": true,
+            "autoPlay": true,
+            "isVisible": true,
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    },
+    {
+        "name": "baseBgSecondaryComponent",
+        "type": "spineAnimation",
+        "description": "Base Game Animated Background - Secondary High Quality",
+        "definition": {
+            "assetName": "Secondary_Background.json",
+            "skin": "default",
+            "animationId": "animation",
+            "loop": true,
+            "autoPlay": true,
+            "isVisible": true,
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "scale": {
+                    "x": 4,
+                    "y": 4
+                }
+            }
+        }
+    }
+]

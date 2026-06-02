@@ -1,0 +1,43 @@
+[
+    {
+        "name": "autoplayStopLabelAdjuster",
+        "type": "changePropertiesOnMessage",
+        "description": "",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "PORTRAIT_SPIN_BUTTON_RIGHT"
+                    ],
+                    "properties": {
+                        "transform": {
+                            "position": {
+                                "x": 6,
+                                "y": 14
+                            }
+                        },
+                        "size": {
+                            "width": 70
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "PORTRAIT_SPIN_BUTTON_LEFT"
+                    ],
+                    "properties": {
+                        "transform": {
+                            "position": {
+                                "x": 21,
+                                "y": 14
+                            }
+                        },
+                        "size": {
+                            "width": 70
+                        }
+                    }
+                }
+            ]
+        }
+    }
+]

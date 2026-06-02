@@ -1,0 +1,34 @@
+[
+    {
+        "name": "Console_Transition_Enable",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "FADE_IN_CONSOLE"
+                    ],
+                    "properties": {
+                        "isEnabled": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Transition_Disable",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "FADE_OUT_CONSOLE"
+                    ],
+                    "properties": {
+                        "isEnabled": false
+                    }
+                }
+            ]
+        }
+    }
+]

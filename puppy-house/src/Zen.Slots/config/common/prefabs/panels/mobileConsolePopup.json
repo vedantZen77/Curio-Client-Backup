@@ -1,0 +1,153 @@
+[
+    {
+        "name": "Mobile_Popup_Panel",
+        "definition": {
+            "isVisible": false,
+            "type": "uiPanel",
+            "size": {
+                "width": 450,
+                "height": 520
+            },
+            "displayComponents": [
+                "Panel_Popup"
+            ],
+            "children": [
+                {
+                    "prefab": "Mobile_Popup_Panel_Title"
+                },
+                {
+                    "prefab": "Mobile_Popup_Panel_Content"
+                },
+                {
+                    "prefab": "Mobile_Popup_Panel_Bottom_Content"
+                },
+                {
+                    "prefab": "Mobile_Popup_Panel_Accent"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Popup_Panel_Title",
+        "definition": {
+            "type": "uiLabel",
+            "text": "TITLE",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "fitToSize": true,
+            "style": {
+                "align": "center",
+                "fill": "#00a55a",
+                "fontSize": "18pt",
+                "fontWeight": "bold"
+            },
+            "transform": {
+                "position": {
+                    "x": 25,
+                    "y": 15
+                }
+            },
+            "size": {
+                "width": 400,
+                "height": 36
+            },
+            "components": [],
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Popup_Panel_Accent",
+        "definition": {
+            "type": "uiPanel",
+            "size": {
+                "width": 180,
+                "height": 4
+            },
+            "transform": {
+                "position": {
+                    "x": 135,
+                    "y": 56
+                }
+            },
+            "displayComponents": [
+                "Panel_Menu_AccentColor"
+            ],
+            "components": []
+        }
+    },
+    {
+        "name": "Mobile_Popup_Panel_Content",
+        "definition": {
+            "type": "uiPanel",
+            "size": {
+                "width": 350,
+                "height": 350
+            },
+            "transform": {
+                "position": {
+                    "x": 63,
+                    "y": 70
+                }
+            },
+            "components": []
+        }
+    },
+    {
+        "name": "Mobile_Popup_Panel_Bottom_Content",
+        "definition": {
+            "type": "uiPanel",
+            "layout": {
+                "layoutMode": "flow",
+                "horizontalOrigin": "center"
+            },
+            "size": {
+                "width": 378,
+                "height": 56
+            },
+            "transform": {
+                "position": {
+                    "x": 36,
+                    "y": 440
+                }
+            },
+            "components": []
+        }
+    },
+    {
+        "name": "Mobile_Popup_Panel_Bottom_Button",
+        "prefab": "Console_Generic_Button_3",
+        "definition": {
+            "margin": {
+                "left": 9,
+                "right": 9
+            },
+            "size": {
+                "width": 180,
+                "height": 56
+            },
+            "children": [
+                {
+                    "size": {
+                        "width": 160,
+                        "height": 46
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 10,
+                            "y": 5
+                        }
+                    },
+                    "style": {
+                        "fontSize": "18pt"
+                    }
+                }
+            ],
+            "behaviors": [
+                "consoleButtonTransitionBehavior",
+                "ConsoleView_Enabled_Base_RealDemo"
+            ]
+        }
+    }
+]

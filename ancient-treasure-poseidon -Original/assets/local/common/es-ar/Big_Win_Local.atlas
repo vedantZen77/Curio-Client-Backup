@@ -1,0 +1,27 @@
+Big_Win_Local.png
+size: 728, 548
+format: png8
+filter: Linear, Linear
+repeat: none
+Txt_Magma_Win
+  rotate: false
+  xy: 0, 0
+  size: 728, 183
+  orig: 728, 183
+  offset: 0, 0
+  index: -1
+Txt_Super_Win
+  rotate: false
+  xy: 0, 183
+  size: 728, 183
+  orig: 728, 183
+  offset: 0, 0
+  index: -1
+Txt_Big_Win
+  rotate: false
+  xy: 0, 366
+  size: 728, 182
+  orig: 728, 182
+  offset: 0, 0
+  index: -1
+

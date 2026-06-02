@@ -1,0 +1,299 @@
+Tertiary_Symbols.png
+size: 1353, 505
+format: png
+filter: Linear, Linear
+repeat: none
+Circle_Orange
+  rotate: false
+  xy: 2, 2
+  size: 220, 220
+  orig: 220, 220
+  offset: 0, 0
+  index: -1
+Block_Gem_Height2
+  rotate: false
+  xy: 2, 224
+  size: 128, 210
+  orig: 128, 210
+  offset: 0, 0
+  index: -1
+Block_Low_Height2
+  rotate: false
+  xy: 224, 2
+  size: 128, 210
+  orig: 128, 210
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height2
+  rotate: false
+  xy: 354, 2
+  size: 128, 210
+  orig: 128, 210
+  offset: 0, 0
+  index: -1
+Circle_Blue
+  rotate: false
+  xy: 484, 2
+  size: 163, 163
+  orig: 163, 163
+  offset: 0, 0
+  index: -1
+Sym11_2
+  rotate: false
+  xy: 649, 2
+  size: 142, 153
+  orig: 142, 153
+  offset: 0, 0
+  index: -1
+Sym11_5
+  rotate: false
+  xy: 793, 2
+  size: 136, 152
+  orig: 136, 152
+  offset: 0, 0
+  index: -1
+Sym11_1
+  rotate: false
+  xy: 931, 2
+  size: 131, 153
+  orig: 131, 153
+  offset: 0, 0
+  index: -1
+Sym11_4
+  rotate: false
+  xy: 1064, 2
+  size: 120, 152
+  orig: 120, 152
+  offset: 0, 0
+  index: -1
+Block_Gem_Height3
+  rotate: false
+  xy: 1186, 2
+  size: 128, 140
+  orig: 128, 140
+  offset: 0, 0
+  index: -1
+Sym11_3
+  rotate: false
+  xy: 132, 224
+  size: 102, 150
+  orig: 102, 150
+  offset: 0, 0
+  index: -1
+Block_Low_Height3
+  rotate: false
+  xy: 236, 214
+  size: 128, 140
+  orig: 128, 140
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height3
+  rotate: false
+  xy: 366, 214
+  size: 128, 140
+  orig: 128, 140
+  offset: 0, 0
+  index: -1
+Sym3
+  rotate: false
+  xy: 496, 167
+  size: 134, 123
+  orig: 134, 123
+  offset: 0, 0
+  index: -1
+Sym4
+  rotate: false
+  xy: 496, 292
+  size: 133, 123
+  orig: 133, 123
+  offset: 0, 0
+  index: -1
+Block_Gem_Height7
+  rotate: false
+  xy: 2, 436
+  size: 128, 60
+  orig: 128, 60
+  offset: 0, 0
+  index: -1
+Sym1
+  rotate: false
+  xy: 132, 376
+  size: 126, 127
+  orig: 126, 127
+  offset: 0, 0
+  index: -1
+Sym2
+  rotate: false
+  xy: 260, 356
+  size: 128, 126
+  orig: 128, 126
+  offset: 0, 0
+  index: -1
+Sym6
+  rotate: false
+  xy: 390, 356
+  size: 102, 109
+  orig: 102, 109
+  offset: 0, 0
+  index: -1
+Block_Gem_Height5
+  rotate: false
+  xy: 494, 417
+  size: 128, 84
+  orig: 128, 84
+  offset: 0, 0
+  index: -1
+Block_Uplight_Edge
+  rotate: false
+  xy: 2, 498
+  size: 128, 5
+  orig: 128, 5
+  offset: 0, 0
+  index: -1
+Block_Gem_Height4
+  rotate: false
+  xy: 1186, 144
+  size: 128, 105
+  orig: 128, 105
+  offset: 0, 0
+  index: -1
+Block_Gem_Height6
+  rotate: false
+  xy: 649, 157
+  size: 128, 70
+  orig: 128, 70
+  offset: 0, 0
+  index: -1
+Block_Low_Height4
+  rotate: false
+  xy: 632, 229
+  size: 128, 105
+  orig: 128, 105
+  offset: 0, 0
+  index: -1
+Block_Low_Height5
+  rotate: false
+  xy: 631, 336
+  size: 128, 84
+  orig: 128, 84
+  offset: 0, 0
+  index: -1
+Block_Low_Height6
+  rotate: false
+  xy: 624, 422
+  size: 128, 70
+  orig: 128, 70
+  offset: 0, 0
+  index: -1
+Block_Low_Height7
+  rotate: false
+  xy: 793, 156
+  size: 128, 60
+  orig: 128, 60
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height4
+  rotate: false
+  xy: 923, 157
+  size: 128, 105
+  orig: 128, 105
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height5
+  rotate: false
+  xy: 779, 218
+  size: 128, 84
+  orig: 128, 84
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height6
+  rotate: false
+  xy: 909, 264
+  size: 128, 70
+  orig: 128, 70
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height7
+  rotate: false
+  xy: 762, 304
+  size: 128, 60
+  orig: 128, 60
+  offset: 0, 0
+  index: -1
+Sym0_Backplate
+  rotate: false
+  xy: 761, 366
+  size: 128, 105
+  orig: 128, 105
+  offset: 0, 0
+  index: -1
+Block_Uplight
+  rotate: false
+  xy: 892, 336
+  size: 128, 45
+  orig: 128, 45
+  offset: 0, 0
+  index: -1
+Sym11_FS_Frame
+  rotate: false
+  xy: 891, 383
+  size: 128, 106
+  orig: 128, 106
+  offset: 0, 0
+  index: -1
+Sym0_Coin
+  rotate: false
+  xy: 1064, 156
+  size: 115, 117
+  orig: 115, 117
+  offset: 0, 0
+  index: -1
+Sym5
+  rotate: false
+  xy: 1039, 275
+  size: 111, 108
+  orig: 111, 108
+  offset: 0, 0
+  index: -1
+Sym8
+  rotate: false
+  xy: 1021, 385
+  size: 109, 113
+  orig: 109, 113
+  offset: 0, 0
+  index: -1
+Sym7
+  rotate: false
+  xy: 1152, 275
+  size: 100, 109
+  orig: 100, 109
+  offset: 0, 0
+  index: -1
+Sym9
+  rotate: false
+  xy: 1132, 386
+  size: 108, 91
+  orig: 108, 91
+  offset: 0, 0
+  index: -1
+Sym10
+  rotate: false
+  xy: 1254, 251
+  size: 94, 84
+  orig: 94, 84
+  offset: 0, 0
+  index: -1
+Sym11_FS_Bkgd
+  rotate: false
+  xy: 1242, 386
+  size: 109, 89
+  orig: 109, 89
+  offset: 0, 0
+  index: -1
+Sym11_FS_Explosion
+  rotate: false
+  xy: 1254, 337
+  size: 61, 35
+  orig: 61, 35
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,1511 @@
+{
+"skeleton": {
+	"hash": "0pXU1DmIddbPUhFPXEDfcgfTc9k",
+	"spine": "3.7.94",
+	"width": 2400,
+	"height": 1693.9,
+	"fps": 25,
+	"images": "",
+	"audio": "D:/Project Data/Studio/Glory Of Poseidon/Spine/Big_Win"
+},
+"bones": [
+	{ "name": "root", "x": -10, "y": -100 },
+	{ "name": "Main", "parent": "root" },
+	{ "name": "Crack", "parent": "Main" },
+	{ "name": "Text1_Shake", "parent": "Main" },
+	{ "name": "Text1", "parent": "Text1_Shake" },
+	{ "name": "Text1_Add", "parent": "Text1_Shake" },
+	{ "name": "Text2_Shake", "parent": "Main" },
+	{ "name": "Text2", "parent": "Text2_Shake" },
+	{ "name": "Text2_Add", "parent": "Text2_Shake" },
+	{ "name": "Text3_Shake", "parent": "Main" },
+	{ "name": "Text3", "parent": "Text3_Shake" },
+	{ "name": "Text3_Add", "parent": "Text3_Shake" },
+	{ "name": "Rays_Back", "parent": "Crack" },
+	{ "name": "Rays_Front", "parent": "Crack" },
+	{ "name": "FX", "parent": "Main", "x": -40, "y": -300, "scaleX": 5, "scaleY": 5 },
+	{ "name": "FX1", "parent": "Main", "x": 10, "y": 11.82 }
+],
+"slots": [
+	{ "name": "FX_00", "bone": "FX", "color": "00ff00ff", "attachment": "FX_50" },
+	{ "name": "Fx1_00", "bone": "FX1", "color": "e544f2ff", "attachment": "Fx1_29" },
+	{ "name": "Fx1_0", "bone": "FX1", "color": "e544f2ff", "attachment": "Fx1_29", "blend": "additive" },
+	{ "name": "Crack", "bone": "Crack" },
+	{ "name": "Mask", "bone": "Main", "attachment": "Mask" },
+	{ "name": "Rays_Back", "bone": "Rays_Back", "color": "3eff00ff" },
+	{ "name": "Rays_Front", "bone": "Rays_Front", "color": "3eff00ff", "blend": "screen" },
+	{ "name": "Big_Win", "bone": "Text1" },
+	{ "name": "Super_Win", "bone": "Text2" },
+	{ "name": "Magma_Win", "bone": "Text3" },
+	{ "name": "Big_Win_Add", "bone": "Text1_Add", "blend": "additive" },
+	{ "name": "Super_Win_Add", "bone": "Text2_Add" },
+	{ "name": "Magma_Win_Add", "bone": "Text3_Add" }
+],
+"skins": {
+	"default": {
+		"Big_Win": {
+			"Txt_Big_Win": { "width": 1092, "height": 273 }
+		},
+		"Big_Win_Add": {
+			"Txt_Big_Win": { "width": 1092, "height": 273 }
+		},
+		"Crack": {
+			"Crack": { "width": 2, "height": 2 }
+		},
+		"FX_00": {
+			"FX_00": { "width": 480, "height": 270 },
+			"FX_01": { "width": 480, "height": 270 },
+			"FX_02": { "width": 480, "height": 270 },
+			"FX_03": { "width": 480, "height": 270 },
+			"FX_04": { "width": 480, "height": 270 },
+			"FX_05": { "width": 480, "height": 270 },
+			"FX_06": { "width": 480, "height": 270 },
+			"FX_07": { "width": 480, "height": 270 },
+			"FX_08": { "width": 480, "height": 270 },
+			"FX_09": { "width": 480, "height": 270 },
+			"FX_10": { "width": 480, "height": 270 },
+			"FX_11": { "width": 480, "height": 270 },
+			"FX_12": { "width": 480, "height": 270 },
+			"FX_13": { "width": 480, "height": 270 },
+			"FX_14": { "width": 480, "height": 270 },
+			"FX_15": { "width": 480, "height": 270 },
+			"FX_16": { "width": 480, "height": 270 },
+			"FX_17": { "width": 480, "height": 270 },
+			"FX_18": { "width": 480, "height": 270 },
+			"FX_19": { "width": 480, "height": 270 },
+			"FX_20": { "width": 480, "height": 270 },
+			"FX_21": { "width": 480, "height": 270 },
+			"FX_22": { "width": 480, "height": 270 },
+			"FX_23": { "width": 480, "height": 270 },
+			"FX_24": { "width": 480, "height": 270 },
+			"FX_25": { "width": 480, "height": 270 },
+			"FX_26": { "width": 480, "height": 270 },
+			"FX_27": { "width": 480, "height": 270 },
+			"FX_28": { "width": 480, "height": 270 },
+			"FX_29": { "width": 480, "height": 270 },
+			"FX_30": { "width": 480, "height": 270 },
+			"FX_31": { "width": 480, "height": 270 },
+			"FX_32": { "width": 480, "height": 270 },
+			"FX_33": { "width": 480, "height": 270 },
+			"FX_34": { "width": 480, "height": 270 },
+			"FX_35": { "width": 480, "height": 270 },
+			"FX_36": { "width": 480, "height": 270 },
+			"FX_37": { "width": 480, "height": 270 },
+			"FX_38": { "width": 480, "height": 270 },
+			"FX_39": { "width": 480, "height": 270 },
+			"FX_40": { "width": 480, "height": 270 },
+			"FX_41": { "width": 480, "height": 270 },
+			"FX_42": { "width": 480, "height": 270 },
+			"FX_43": { "width": 480, "height": 270 },
+			"FX_44": { "width": 480, "height": 270 },
+			"FX_45": { "width": 480, "height": 270 },
+			"FX_46": { "width": 480, "height": 270 },
+			"FX_47": { "width": 480, "height": 270 },
+			"FX_48": { "width": 480, "height": 270 },
+			"FX_49": { "width": 480, "height": 270 },
+			"FX_50": { "width": 480, "height": 270 }
+		},
+		"Fx1_0": {
+			"Fx1_00": { "width": 650, "height": 650 },
+			"Fx1_01": { "width": 650, "height": 650 },
+			"Fx1_02": { "width": 650, "height": 650 },
+			"Fx1_03": { "width": 650, "height": 650 },
+			"Fx1_04": { "width": 650, "height": 650 },
+			"Fx1_05": { "width": 650, "height": 650 },
+			"Fx1_06": { "width": 650, "height": 650 },
+			"Fx1_07": { "width": 650, "height": 650 },
+			"Fx1_08": { "width": 650, "height": 650 },
+			"Fx1_09": { "width": 650, "height": 650 },
+			"Fx1_10": { "width": 650, "height": 650 },
+			"Fx1_11": { "width": 650, "height": 650 },
+			"Fx1_12": { "width": 650, "height": 650 },
+			"Fx1_13": { "width": 650, "height": 650 },
+			"Fx1_14": { "width": 650, "height": 650 },
+			"Fx1_15": { "width": 650, "height": 650 },
+			"Fx1_16": { "width": 650, "height": 650 },
+			"Fx1_17": { "width": 650, "height": 650 },
+			"Fx1_18": { "width": 650, "height": 650 },
+			"Fx1_19": { "width": 650, "height": 650 },
+			"Fx1_20": { "width": 650, "height": 650 },
+			"Fx1_21": { "width": 650, "height": 650 },
+			"Fx1_22": { "width": 650, "height": 650 },
+			"Fx1_23": { "width": 650, "height": 650 },
+			"Fx1_24": { "width": 650, "height": 650 },
+			"Fx1_25": { "width": 650, "height": 650 },
+			"Fx1_26": { "width": 650, "height": 650 },
+			"Fx1_27": { "width": 650, "height": 650 },
+			"Fx1_28": { "width": 650, "height": 650 },
+			"Fx1_29": { "scaleX": 2, "scaleY": 2, "rotation": -84.72, "width": 650, "height": 650 }
+		},
+		"Fx1_00": {
+			"Fx1_00": { "width": 650, "height": 650 },
+			"Fx1_01": { "width": 650, "height": 650 },
+			"Fx1_02": { "width": 650, "height": 650 },
+			"Fx1_03": { "width": 650, "height": 650 },
+			"Fx1_04": { "width": 650, "height": 650 },
+			"Fx1_05": { "width": 650, "height": 650 },
+			"Fx1_06": { "width": 650, "height": 650 },
+			"Fx1_07": { "width": 650, "height": 650 },
+			"Fx1_08": { "width": 650, "height": 650 },
+			"Fx1_09": { "width": 650, "height": 650 },
+			"Fx1_10": { "width": 650, "height": 650 },
+			"Fx1_11": { "width": 650, "height": 650 },
+			"Fx1_12": { "width": 650, "height": 650 },
+			"Fx1_13": { "width": 650, "height": 650 },
+			"Fx1_14": { "width": 650, "height": 650 },
+			"Fx1_15": { "width": 650, "height": 650 },
+			"Fx1_16": { "width": 650, "height": 650 },
+			"Fx1_17": { "width": 650, "height": 650 },
+			"Fx1_18": { "width": 650, "height": 650 },
+			"Fx1_19": { "width": 650, "height": 650 },
+			"Fx1_20": { "width": 650, "height": 650 },
+			"Fx1_21": { "width": 650, "height": 650 },
+			"Fx1_22": { "width": 650, "height": 650 },
+			"Fx1_23": { "width": 650, "height": 650 },
+			"Fx1_24": { "width": 650, "height": 650 },
+			"Fx1_25": { "width": 650, "height": 650 },
+			"Fx1_26": { "width": 650, "height": 650 },
+			"Fx1_27": { "width": 650, "height": 650 },
+			"Fx1_28": { "width": 650, "height": 650 },
+			"Fx1_29": { "scaleX": 2, "scaleY": 2, "rotation": -84.72, "width": 650, "height": 650 }
+		},
+		"Magma_Win": {
+			"Txt_Magma_Win": { "width": 1092, "height": 273 }
+		},
+		"Magma_Win_Add": {
+			"Txt_Magma_Win": { "width": 1092, "height": 273 }
+		},
+		"Mask": {
+			"Mask": {
+				"type": "clipping",
+				"end": "Rays_Back",
+				"vertexCount": 13,
+				"vertices": [ -1366.81, -1847.17, -249.93, -1841.42, -212.07, -1852.92, -171.06, -1841.42, -76.15, -1837.59, 6.24, -1854.83, 92.46, -1833.76, 153.08, -1833.76, 186.21, -1843.34, 213.03, -1831.84, 1966.16, -1833.76, 2002.27, 4319.78, -1357.51, 4301.71 ],
+				"color": "ce3a3aff"
+			}
+		},
+		"Rays_Back": {
+			"Light_Burst": { "width": 2000, "height": 1874 }
+		},
+		"Rays_Front": {
+			"Light_Burst": { "width": 2000, "height": 1874 }
+		},
+		"Super_Win": {
+			"Txt_Super_Win": { "width": 1092, "height": 273 }
+		},
+		"Super_Win_Add": {
+			"Txt_Super_Win": { "width": 1092, "height": 273 }
+		}
+	}
+},
+"events": {
+	"15X": {},
+	"30X": {},
+	"60X": {},
+	"Remove": {}
+},
+"animations": {
+	"Big_Win": {
+		"slots": {
+			"Big_Win": {
+				"color": [
+					{ "time": 2.6, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 2.92, "color": "ffffff00" },
+					{ "time": 3.2, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 2.6, "name": "Txt_Big_Win" }
+				]
+			},
+			"Big_Win_Add": {
+				"color": [
+					{
+						"time": 3.2,
+						"color": "ffffffff",
+						"curve": [ 0, 0, 0.46, 1 ]
+					},
+					{ "time": 4, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 3.2, "name": "Txt_Big_Win" }
+				]
+			},
+			"Crack": {
+				"attachment": [
+					{ "time": 2.6, "name": "Crack" }
+				]
+			},
+			"FX_00": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 2.56, "color": "ffffff00" },
+					{ "time": 2.6, "color": "00ff00ff", "curve": "stepped" },
+					{ "time": 4.32, "color": "00ff00ff" },
+					{ "time": 4.64, "color": "00ff0000" }
+				],
+				"attachment": [
+					{ "time": 2.6, "name": "FX_00" },
+					{ "time": 2.64, "name": "FX_01" },
+					{ "time": 2.68, "name": "FX_02" },
+					{ "time": 2.72, "name": "FX_03" },
+					{ "time": 2.76, "name": "FX_04" },
+					{ "time": 2.8, "name": "FX_05" },
+					{ "time": 2.84, "name": "FX_06" },
+					{ "time": 2.88, "name": "FX_07" },
+					{ "time": 2.92, "name": "FX_08" },
+					{ "time": 2.96, "name": "FX_09" },
+					{ "time": 3, "name": "FX_10" },
+					{ "time": 3.04, "name": "FX_11" },
+					{ "time": 3.08, "name": "FX_12" },
+					{ "time": 3.12, "name": "FX_13" },
+					{ "time": 3.16, "name": "FX_14" },
+					{ "time": 3.2, "name": "FX_15" },
+					{ "time": 3.24, "name": "FX_16" },
+					{ "time": 3.28, "name": "FX_17" },
+					{ "time": 3.32, "name": "FX_18" },
+					{ "time": 3.36, "name": "FX_19" },
+					{ "time": 3.4, "name": "FX_20" },
+					{ "time": 3.44, "name": "FX_21" },
+					{ "time": 3.48, "name": "FX_22" },
+					{ "time": 3.52, "name": "FX_23" },
+					{ "time": 3.56, "name": "FX_24" },
+					{ "time": 3.6, "name": "FX_25" },
+					{ "time": 3.64, "name": "FX_26" },
+					{ "time": 3.68, "name": "FX_27" },
+					{ "time": 3.72, "name": "FX_28" },
+					{ "time": 3.76, "name": "FX_29" },
+					{ "time": 3.8, "name": "FX_30" },
+					{ "time": 3.84, "name": "FX_31" },
+					{ "time": 3.88, "name": "FX_32" },
+					{ "time": 3.92, "name": "FX_33" },
+					{ "time": 3.96, "name": "FX_34" },
+					{ "time": 4, "name": "FX_35" },
+					{ "time": 4.04, "name": "FX_36" },
+					{ "time": 4.08, "name": "FX_37" },
+					{ "time": 4.12, "name": "FX_38" },
+					{ "time": 4.16, "name": "FX_39" },
+					{ "time": 4.2, "name": "FX_40" },
+					{ "time": 4.24, "name": "FX_41" },
+					{ "time": 4.28, "name": "FX_42" },
+					{ "time": 4.32, "name": "FX_43" },
+					{ "time": 4.36, "name": "FX_44" },
+					{ "time": 4.4, "name": "FX_45" },
+					{ "time": 4.44, "name": "FX_46" },
+					{ "time": 4.48, "name": "FX_47" },
+					{ "time": 4.52, "name": "FX_48" },
+					{ "time": 4.56, "name": "FX_49" },
+					{ "time": 4.6, "name": "FX_50" },
+					{ "time": 4.64, "name": null }
+				]
+			},
+			"Fx1_0": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"Fx1_00": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"Rays_Back": {
+				"color": [
+					{ "time": 0, "color": "3eff0000", "curve": "stepped" },
+					{
+						"time": 2.6,
+						"color": "3eff0000",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.72,
+						"color": "3eff00ff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.4,
+						"color": "3eff00c8",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "color": "3eff00ff" }
+				]
+			},
+			"Rays_Front": {
+				"color": [
+					{ "time": 0, "color": "3eff0000", "curve": "stepped" },
+					{
+						"time": 2.6,
+						"color": "3eff0000",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.72, "color": "3eff0040" }
+				]
+			}
+		},
+		"bones": {
+			"Text1": {
+				"scale": [
+					{ "time": 2.6, "x": 1, "y": 1 },
+					{
+						"time": 2.8,
+						"x": 5,
+						"y": 5,
+						"curve": [ 0.51, 0, 1, 1 ]
+					},
+					{ "time": 3.2, "x": 1, "y": 1 }
+				]
+			},
+			"Text1_Add": {
+				"scale": [
+					{
+						"time": 3.2,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0, 0, 0.46, 1 ]
+					},
+					{ "time": 4, "x": 1.5, "y": 1.5 }
+				]
+			},
+			"Rays_Back": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 4, "angle": -177.3 }
+				]
+			},
+			"Rays_Front": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 4, "angle": 174.9 }
+				]
+			},
+			"Text1_Shake": {
+				"translate": [
+					{
+						"time": 2.8,
+						"x": 0,
+						"y": 550,
+						"curve": [ 0.51, 0, 1, 1 ]
+					},
+					{
+						"time": 3,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.08,
+						"x": 17.02,
+						"y": 21.27,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.16,
+						"x": -29.78,
+						"y": -34.03,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.24,
+						"x": 8.51,
+						"y": -38.29,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.32,
+						"x": -17.02,
+						"y": -8.51,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.4,
+						"x": -4.25,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.48,
+						"x": -12.76,
+						"y": -17.02,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.56,
+						"x": -4.25,
+						"y": -17.02,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.64,
+						"x": -17.02,
+						"y": -8.51,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 3.72,
+						"x": -8.51,
+						"y": -4.25,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.8, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 2.6, "name": "15X" }
+		]
+	},
+	"Big_Win_Loop": {
+		"slots": {
+			"Big_Win_Add": {
+				"attachment": [
+					{ "time": 0, "name": "Txt_Big_Win" }
+				]
+			},
+			"Crack": {
+				"attachment": [
+					{ "time": 0, "name": "Crack" }
+				]
+			},
+			"FX_00": {
+				"color": [
+					{ "time": 0, "color": "00ff0000" }
+				]
+			},
+			"Fx1_0": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.36, "color": "ffffff00" },
+					{ "time": 0.4, "color": "00ff00ff", "curve": "stepped" },
+					{ "time": 2.72, "color": "00ff00ff" },
+					{ "time": 2.76, "color": "ffffff00" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.36, "color": "ffffff00" },
+					{ "time": 0.4, "color": "00ff00ff", "curve": "stepped" },
+					{ "time": 2.72, "color": "00ff00ff" },
+					{ "time": 2.76, "color": "ffffff00" }
+				]
+			},
+			"Fx1_00": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.36, "color": "ffffff00" },
+					{ "time": 0.4, "color": "00ff00ff", "curve": "stepped" },
+					{ "time": 2.72, "color": "00ff00ff" },
+					{ "time": 2.76, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.36, "name": null },
+					{ "time": 0.4, "name": "Fx1_00" },
+					{ "time": 0.48, "name": "Fx1_01" },
+					{ "time": 0.56, "name": "Fx1_02" },
+					{ "time": 0.64, "name": "Fx1_03" },
+					{ "time": 0.72, "name": "Fx1_04" },
+					{ "time": 0.8, "name": "Fx1_05" },
+					{ "time": 0.88, "name": "Fx1_06" },
+					{ "time": 0.96, "name": "Fx1_07" },
+					{ "time": 1.04, "name": "Fx1_08" },
+					{ "time": 1.12, "name": "Fx1_09" },
+					{ "time": 1.2, "name": "Fx1_10" },
+					{ "time": 1.28, "name": "Fx1_11" },
+					{ "time": 1.36, "name": "Fx1_12" },
+					{ "time": 1.44, "name": "Fx1_13" },
+					{ "time": 1.52, "name": "Fx1_14" },
+					{ "time": 1.6, "name": "Fx1_15" },
+					{ "time": 1.68, "name": "Fx1_16" },
+					{ "time": 1.76, "name": "Fx1_17" },
+					{ "time": 1.84, "name": "Fx1_18" },
+					{ "time": 1.92, "name": "Fx1_19" },
+					{ "time": 2, "name": "Fx1_20" },
+					{ "time": 2.08, "name": "Fx1_21" },
+					{ "time": 2.16, "name": "Fx1_22" },
+					{ "time": 2.24, "name": "Fx1_23" },
+					{ "time": 2.32, "name": "Fx1_24" },
+					{ "time": 2.4, "name": "Fx1_25" },
+					{ "time": 2.48, "name": "Fx1_26" },
+					{ "time": 2.56, "name": "Fx1_27" },
+					{ "time": 2.64, "name": "Fx1_28" },
+					{ "time": 2.72, "name": "Fx1_29" },
+					{ "time": 2.76, "name": null }
+				]
+			},
+			"Rays_Back": {
+				"color": [
+					{
+						"time": 0,
+						"color": "3eff00ff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8,
+						"color": "3eff00c8",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6,
+						"color": "3eff00ff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.4,
+						"color": "3eff00c8",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.2, "color": "3eff00ff" }
+				]
+			},
+			"Rays_Front": {
+				"color": [
+					{
+						"time": 0,
+						"color": "3eff0040",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8,
+						"color": "ffffff20",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6,
+						"color": "3eff0040",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.4,
+						"color": "3eff0020",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.2, "color": "3eff0040" }
+				]
+			}
+		},
+		"bones": {
+			"Text1_Add": {
+				"scale": [
+					{
+						"time": 0,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8,
+						"x": 1.1,
+						"y": 1.1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.2, "x": 1, "y": 1 }
+				]
+			},
+			"Rays_Back": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 3.2, "angle": -177.3 }
+				]
+			},
+			"Rays_Front": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 3.2, "angle": 174.9 }
+				]
+			}
+		}
+	},
+	"Magma_Win": {
+		"slots": {
+			"FX_00": {
+				"color": [
+					{ "time": 0, "color": "d04cc300", "curve": "stepped" },
+					{ "time": 0.92, "color": "d04cc300" },
+					{ "time": 0.96, "color": "d04cc4ff", "curve": "stepped" },
+					{ "time": 2.68, "color": "d04cc4ff" },
+					{ "time": 3, "color": "d04cc400" }
+				],
+				"attachment": [
+					{ "time": 0.96, "name": "FX_00" },
+					{ "time": 1, "name": "FX_01" },
+					{ "time": 1.04, "name": "FX_02" },
+					{ "time": 1.08, "name": "FX_03" },
+					{ "time": 1.12, "name": "FX_04" },
+					{ "time": 1.16, "name": "FX_05" },
+					{ "time": 1.2, "name": "FX_06" },
+					{ "time": 1.24, "name": "FX_07" },
+					{ "time": 1.28, "name": "FX_08" },
+					{ "time": 1.32, "name": "FX_09" },
+					{ "time": 1.36, "name": "FX_10" },
+					{ "time": 1.4, "name": "FX_11" },
+					{ "time": 1.44, "name": "FX_12" },
+					{ "time": 1.48, "name": "FX_13" },
+					{ "time": 1.52, "name": "FX_14" },
+					{ "time": 1.56, "name": "FX_15" },
+					{ "time": 1.6, "name": "FX_16" },
+					{ "time": 1.64, "name": "FX_17" },
+					{ "time": 1.68, "name": "FX_18" },
+					{ "time": 1.72, "name": "FX_19" },
+					{ "time": 1.76, "name": "FX_20" },
+					{ "time": 1.8, "name": "FX_21" },
+					{ "time": 1.84, "name": "FX_22" },
+					{ "time": 1.88, "name": "FX_23" },
+					{ "time": 1.92, "name": "FX_24" },
+					{ "time": 1.96, "name": "FX_25" },
+					{ "time": 2, "name": "FX_26" },
+					{ "time": 2.04, "name": "FX_27" },
+					{ "time": 2.08, "name": "FX_28" },
+					{ "time": 2.12, "name": "FX_29" },
+					{ "time": 2.16, "name": "FX_30" },
+					{ "time": 2.2, "name": "FX_31" },
+					{ "time": 2.24, "name": "FX_32" },
+					{ "time": 2.28, "name": "FX_33" },
+					{ "time": 2.32, "name": "FX_34" },
+					{ "time": 2.36, "name": "FX_35" },
+					{ "time": 2.4, "name": "FX_36" },
+					{ "time": 2.44, "name": "FX_37" },
+					{ "time": 2.48, "name": "FX_38" },
+					{ "time": 2.52, "name": "FX_39" },
+					{ "time": 2.56, "name": "FX_40" },
+					{ "time": 2.6, "name": "FX_41" },
+					{ "time": 2.64, "name": "FX_42" },
+					{ "time": 2.68, "name": "FX_43" },
+					{ "time": 2.72, "name": "FX_44" },
+					{ "time": 2.76, "name": "FX_45" },
+					{ "time": 2.8, "name": "FX_46" },
+					{ "time": 2.84, "name": "FX_47" },
+					{ "time": 2.88, "name": "FX_48" },
+					{ "time": 2.92, "name": "FX_49" },
+					{ "time": 2.96, "name": "FX_50" },
+					{ "time": 3, "name": null }
+				]
+			},
+			"Fx1_0": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"Fx1_00": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"Magma_Win": {
+				"color": [
+					{ "time": 0.92, "color": "ffffff00" },
+					{ "time": 1.52, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 1.16, "name": "Txt_Magma_Win" }
+				]
+			},
+			"Magma_Win_Add": {
+				"color": [
+					{
+						"time": 1.52,
+						"color": "ffffffff",
+						"curve": [ 0, 0, 0.46, 1 ]
+					},
+					{ "time": 2.32, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 1.52, "name": "Txt_Magma_Win" }
+				]
+			},
+			"Rays_Back": {
+				"color": [
+					{
+						"time": 0,
+						"color": "fa1ce1ff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.2, "color": "fa1ce17d", "curve": "stepped" },
+					{
+						"time": 0.92,
+						"color": "fa1ce179",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.04, "color": "fa1ce1ff" }
+				]
+			},
+			"Rays_Front": {
+				"color": [
+					{ "time": 0, "color": "fa1ce17b", "curve": "stepped" },
+					{
+						"time": 0.92,
+						"color": "fa1ce17c",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.04, "color": "fa1ce1bb" }
+				]
+			},
+			"Super_Win": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffffff",
+						"curve": [ 0, 0, 0.46, 1 ]
+					},
+					{ "time": 0.4, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"Crack": {
+				"scale": [
+					{ "time": 0, "x": 1.2, "y": 1, "curve": "stepped" },
+					{ "time": 0.92, "x": 1.3, "y": 1 }
+				]
+			},
+			"Text3": {
+				"scale": [
+					{
+						"time": 0.92,
+						"x": 5,
+						"y": 5,
+						"curve": [ 0.51, 0, 1, 1 ]
+					},
+					{ "time": 1.52, "x": 1, "y": 1 }
+				]
+			},
+			"Text3_Add": {
+				"scale": [
+					{
+						"time": 1.52,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0, 0, 0.46, 1 ]
+					},
+					{ "time": 2.32, "x": 1.5, "y": 1.5 }
+				]
+			},
+			"Rays_Back": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 4, "angle": -177.3 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1.5, "curve": "stepped" },
+					{
+						"time": 0.92,
+						"x": 1,
+						"y": 1.5,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.04, "x": 1, "y": 2 }
+				]
+			},
+			"Rays_Front": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 4, "angle": 174.9 }
+				]
+			},
+			"Text2": {
+				"scale": [
+					{
+						"time": 0,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0, 0, 0.46, 1 ]
+					},
+					{ "time": 0.4, "x": 0.5, "y": 0.5 }
+				]
+			},
+			"Text3_Shake": {
+				"translate": [
+					{
+						"time": 1.12,
+						"x": 0,
+						"y": 550,
+						"curve": [ 0.51, 0, 1, 1 ]
+					},
+					{
+						"time": 1.52,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6,
+						"x": 17.02,
+						"y": 21.27,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.68,
+						"x": -29.78,
+						"y": -34.03,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.76,
+						"x": 8.51,
+						"y": -38.29,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.84,
+						"x": -17.02,
+						"y": -8.51,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.92,
+						"x": -4.25,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"x": -12.76,
+						"y": -17.02,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.08,
+						"x": -4.25,
+						"y": -17.02,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.16,
+						"x": -17.02,
+						"y": -8.51,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.24,
+						"x": -8.51,
+						"y": -4.25,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.32, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.08, "name": "Remove" },
+			{ "time": 0.92, "name": "60X" }
+		]
+	},
+	"Magma_Win_Loop": {
+		"slots": {
+			"FX_00": {
+				"color": [
+					{ "time": 0, "color": "00ff0000" }
+				]
+			},
+			"Fx1_0": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.36, "color": "ffffff00" },
+					{ "time": 0.4, "color": "ff01e8ff", "curve": "stepped" },
+					{ "time": 2.68, "color": "ff01e8ff" },
+					{ "time": 2.72, "color": "ffffff00" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.36, "color": "ffffff00" },
+					{ "time": 0.4, "color": "ff01e8ff", "curve": "stepped" },
+					{ "time": 2.68, "color": "ff01e8ff" },
+					{ "time": 2.72, "color": "ffffff00" }
+				]
+			},
+			"Fx1_00": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.36, "color": "ffffff00" },
+					{ "time": 0.4, "color": "ff01e8ff", "curve": "stepped" },
+					{ "time": 2.68, "color": "ff01e8ff" },
+					{ "time": 2.72, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.36, "name": null },
+					{ "time": 0.4, "name": "Fx1_00" },
+					{ "time": 0.48, "name": "Fx1_01" },
+					{ "time": 0.56, "name": "Fx1_02" },
+					{ "time": 0.64, "name": "Fx1_03" },
+					{ "time": 0.72, "name": "Fx1_04" },
+					{ "time": 0.8, "name": "Fx1_05" },
+					{ "time": 0.88, "name": "Fx1_06" },
+					{ "time": 0.96, "name": "Fx1_07" },
+					{ "time": 1.04, "name": "Fx1_08" },
+					{ "time": 1.12, "name": "Fx1_09" },
+					{ "time": 1.2, "name": "Fx1_10" },
+					{ "time": 1.28, "name": "Fx1_11" },
+					{ "time": 1.36, "name": "Fx1_12" },
+					{ "time": 1.4, "name": "Fx1_13" },
+					{ "time": 1.48, "name": "Fx1_14" },
+					{ "time": 1.56, "name": "Fx1_15" },
+					{ "time": 1.64, "name": "Fx1_16" },
+					{ "time": 1.72, "name": "Fx1_17" },
+					{ "time": 1.8, "name": "Fx1_18" },
+					{ "time": 1.88, "name": "Fx1_19" },
+					{ "time": 1.96, "name": "Fx1_20" },
+					{ "time": 2.04, "name": "Fx1_21" },
+					{ "time": 2.12, "name": "Fx1_22" },
+					{ "time": 2.2, "name": "Fx1_23" },
+					{ "time": 2.28, "name": "Fx1_24" },
+					{ "time": 2.36, "name": "Fx1_25" },
+					{ "time": 2.44, "name": "Fx1_26" },
+					{ "time": 2.52, "name": "Fx1_27" },
+					{ "time": 2.6, "name": "Fx1_28" },
+					{ "time": 2.68, "name": "Fx1_29" },
+					{ "time": 2.72, "name": null }
+				]
+			},
+			"Magma_Win_Add": {
+				"attachment": [
+					{ "time": 0, "name": "Txt_Magma_Win" }
+				]
+			},
+			"Rays_Back": {
+				"color": [
+					{
+						"time": 0,
+						"color": "fa1ce1ff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8,
+						"color": "fa1ce1c2",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6,
+						"color": "fa1ce1ff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.4,
+						"color": "fa1ce1c5",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.2, "color": "fa1ce1ff" },
+					{ "time": 4, "color": "fa1ae0ff" }
+				]
+			},
+			"Rays_Front": {
+				"color": [
+					{
+						"time": 0,
+						"color": "fa1ce1bd",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8,
+						"color": "fa1ce1ff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6,
+						"color": "fa1ce1bb",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.4,
+						"color": "fa1ce15f",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.2, "color": "fa1ce1bd" }
+				]
+			}
+		},
+		"bones": {
+			"Crack": {
+				"scale": [
+					{ "time": 0, "x": 1.3, "y": 1 }
+				]
+			},
+			"Text3_Add": {
+				"scale": [
+					{
+						"time": 0,
+						"x": 1.2,
+						"y": 1.2,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 4, "x": 1.2, "y": 1.2 }
+				]
+			},
+			"Rays_Back": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 4, "angle": -177.3 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 2 }
+				]
+			},
+			"Rays_Front": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 4, "angle": 174.9 }
+				]
+			}
+		}
+	},
+	"Super_Win": {
+		"slots": {
+			"Big_Win": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffffff",
+						"curve": [ 0, 0, 0.46, 1 ]
+					},
+					{ "time": 0.4, "color": "ffffff00" }
+				]
+			},
+			"Crack": {
+				"attachment": [
+					{ "time": 0, "name": "Crack" }
+				]
+			},
+			"FX_00": {
+				"color": [
+					{ "time": 0, "color": "009afa00", "curve": "stepped" },
+					{ "time": 0.76, "color": "009afa00" },
+					{ "time": 0.8, "color": "009afaff", "curve": "stepped" },
+					{ "time": 2.52, "color": "009afaff" },
+					{ "time": 2.84, "color": "009afa00" }
+				],
+				"attachment": [
+					{ "time": 0.8, "name": "FX_00" },
+					{ "time": 0.84, "name": "FX_01" },
+					{ "time": 0.88, "name": "FX_02" },
+					{ "time": 0.92, "name": "FX_03" },
+					{ "time": 0.96, "name": "FX_04" },
+					{ "time": 1, "name": "FX_05" },
+					{ "time": 1.04, "name": "FX_06" },
+					{ "time": 1.08, "name": "FX_07" },
+					{ "time": 1.12, "name": "FX_08" },
+					{ "time": 1.16, "name": "FX_09" },
+					{ "time": 1.2, "name": "FX_10" },
+					{ "time": 1.24, "name": "FX_11" },
+					{ "time": 1.28, "name": "FX_12" },
+					{ "time": 1.32, "name": "FX_13" },
+					{ "time": 1.36, "name": "FX_14" },
+					{ "time": 1.4, "name": "FX_15" },
+					{ "time": 1.44, "name": "FX_16" },
+					{ "time": 1.48, "name": "FX_17" },
+					{ "time": 1.52, "name": "FX_18" },
+					{ "time": 1.56, "name": "FX_19" },
+					{ "time": 1.6, "name": "FX_20" },
+					{ "time": 1.64, "name": "FX_21" },
+					{ "time": 1.68, "name": "FX_22" },
+					{ "time": 1.72, "name": "FX_23" },
+					{ "time": 1.76, "name": "FX_24" },
+					{ "time": 1.8, "name": "FX_25" },
+					{ "time": 1.84, "name": "FX_26" },
+					{ "time": 1.88, "name": "FX_27" },
+					{ "time": 1.92, "name": "FX_28" },
+					{ "time": 1.96, "name": "FX_29" },
+					{ "time": 2, "name": "FX_30" },
+					{ "time": 2.04, "name": "FX_31" },
+					{ "time": 2.08, "name": "FX_32" },
+					{ "time": 2.12, "name": "FX_33" },
+					{ "time": 2.16, "name": "FX_34" },
+					{ "time": 2.2, "name": "FX_35" },
+					{ "time": 2.24, "name": "FX_36" },
+					{ "time": 2.28, "name": "FX_37" },
+					{ "time": 2.32, "name": "FX_38" },
+					{ "time": 2.36, "name": "FX_39" },
+					{ "time": 2.4, "name": "FX_40" },
+					{ "time": 2.44, "name": "FX_41" },
+					{ "time": 2.48, "name": "FX_42" },
+					{ "time": 2.52, "name": "FX_43" },
+					{ "time": 2.56, "name": "FX_44" },
+					{ "time": 2.6, "name": "FX_45" },
+					{ "time": 2.64, "name": "FX_46" },
+					{ "time": 2.68, "name": "FX_47" },
+					{ "time": 2.72, "name": "FX_48" },
+					{ "time": 2.76, "name": "FX_49" },
+					{ "time": 2.8, "name": "FX_50" },
+					{ "time": 2.84, "name": null }
+				]
+			},
+			"Fx1_0": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"Fx1_00": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" }
+				]
+			},
+			"Rays_Back": {
+				"color": [
+					{
+						"time": 0,
+						"color": "00a6feff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.2, "color": "00a6fe7c", "curve": "stepped" },
+					{
+						"time": 0.92,
+						"color": "00a6fe7d",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.04,
+						"color": "00a6feff",
+						"curve": [ 0.25, 0, 0.625, 0.5 ]
+					},
+					{
+						"time": 1.68,
+						"color": "00a6febd",
+						"curve": [ 0.375, 0.5, 0.75, 1 ]
+					},
+					{ "time": 2.32, "color": "00a6feff" }
+				]
+			},
+			"Rays_Front": {
+				"color": [
+					{ "time": 0, "color": "00a6fe40", "curve": "stepped" },
+					{
+						"time": 0.92,
+						"color": "00a6fe40",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.04,
+						"color": "00a6fe7e",
+						"curve": [ 0.25, 0, 0.625, 0.5 ]
+					},
+					{
+						"time": 1.68,
+						"color": "00a6fe40",
+						"curve": [ 0.375, 0.5, 0.75, 1 ]
+					},
+					{ "time": 2.32, "color": "00a6fe7d" }
+				]
+			},
+			"Super_Win": {
+				"color": [
+					{ "time": 1.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.52, "color": "ffffff00" },
+					{ "time": 1.8, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 1.2, "name": "Txt_Super_Win" }
+				]
+			},
+			"Super_Win_Add": {
+				"color": [
+					{ "time": 1.8, "color": "ffffffff" },
+					{ "time": 2.48, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 1.8, "name": "Txt_Super_Win" }
+				]
+			}
+		},
+		"bones": {
+			"Text1": {
+				"scale": [
+					{
+						"time": 0,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0, 0, 0.46, 1 ]
+					},
+					{ "time": 0.4, "x": 0.5, "y": 0.5 }
+				]
+			},
+			"Crack": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.92, "x": 1.2, "y": 1 }
+				]
+			},
+			"Rays_Back": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 2.32, "angle": -177.3 }
+				],
+				"scale": [
+					{
+						"time": 0.92,
+						"x": 1,
+						"y": 1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.04, "x": 1, "y": 1.5 }
+				]
+			},
+			"Rays_Front": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 2.32, "angle": 174.9 }
+				]
+			},
+			"Text2_Add": {
+				"scale": [
+					{ "time": 1.8, "x": 1, "y": 1 },
+					{ "time": 2.48, "x": 1.5, "y": 1.5 }
+				]
+			},
+			"Text2_Shake": {
+				"translate": [
+					{
+						"time": 1.4,
+						"x": 0,
+						"y": 550,
+						"curve": [ 0.51, 0, 1, 1 ]
+					},
+					{
+						"time": 1.6,
+						"x": 0,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.68,
+						"x": 17.02,
+						"y": 21.27,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.76,
+						"x": -29.78,
+						"y": -34.03,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.84,
+						"x": 8.51,
+						"y": -38.29,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.92,
+						"x": -17.02,
+						"y": -8.51,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2,
+						"x": -4.25,
+						"y": 0,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.08,
+						"x": -12.76,
+						"y": -17.02,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.16,
+						"x": -4.25,
+						"y": -17.02,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.24,
+						"x": -17.02,
+						"y": -8.51,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.32,
+						"x": -8.51,
+						"y": -4.25,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 2.4, "x": 0, "y": 0 }
+				]
+			},
+			"Text2": {
+				"scale": [
+					{ "time": 1.2, "x": 1, "y": 1 },
+					{
+						"time": 1.4,
+						"x": 5,
+						"y": 5,
+						"curve": [ 0.51, 0, 1, 1 ]
+					},
+					{ "time": 1.8, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.08, "name": "Remove" },
+			{ "time": 0.92, "name": "30X" }
+		]
+	},
+	"Super_Win_Loop": {
+		"slots": {
+			"Crack": {
+				"attachment": [
+					{ "time": 0, "name": "Crack" }
+				]
+			},
+			"FX_00": {
+				"color": [
+					{ "time": 0, "color": "00ff0000" }
+				]
+			},
+			"Fx1_0": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.36, "color": "ffffff00" },
+					{ "time": 0.4, "color": "26c0ecff", "curve": "stepped" },
+					{ "time": 2.76, "color": "26c0ecff" },
+					{ "time": 2.8, "color": "ffffff00" }
+				],
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.36, "color": "ffffff00" },
+					{ "time": 0.4, "color": "26c0ecff", "curve": "stepped" },
+					{ "time": 2.76, "color": "26c0ecff" },
+					{ "time": 2.8, "color": "ffffff00" }
+				]
+			},
+			"Fx1_00": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.36, "color": "ffffff00" },
+					{ "time": 0.4, "color": "26c0ecff", "curve": "stepped" },
+					{ "time": 2.76, "color": "26c0ecff" },
+					{ "time": 2.8, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.36, "name": null },
+					{ "time": 0.4, "name": "Fx1_00" },
+					{ "time": 0.48, "name": "Fx1_01" },
+					{ "time": 0.56, "name": "Fx1_02" },
+					{ "time": 0.64, "name": "Fx1_03" },
+					{ "time": 0.72, "name": "Fx1_04" },
+					{ "time": 0.8, "name": "Fx1_05" },
+					{ "time": 0.88, "name": "Fx1_06" },
+					{ "time": 0.96, "name": "Fx1_07" },
+					{ "time": 1.04, "name": "Fx1_08" },
+					{ "time": 1.12, "name": "Fx1_09" },
+					{ "time": 1.2, "name": "Fx1_10" },
+					{ "time": 1.28, "name": "Fx1_11" },
+					{ "time": 1.36, "name": "Fx1_12" },
+					{ "time": 1.44, "name": "Fx1_13" },
+					{ "time": 1.52, "name": "Fx1_14" },
+					{ "time": 1.6, "name": "Fx1_15" },
+					{ "time": 1.68, "name": "Fx1_16" },
+					{ "time": 1.76, "name": "Fx1_17" },
+					{ "time": 1.84, "name": "Fx1_18" },
+					{ "time": 1.92, "name": "Fx1_19" },
+					{ "time": 2, "name": "Fx1_20" },
+					{ "time": 2.08, "name": "Fx1_21" },
+					{ "time": 2.16, "name": "Fx1_22" },
+					{ "time": 2.24, "name": "Fx1_23" },
+					{ "time": 2.32, "name": "Fx1_24" },
+					{ "time": 2.4, "name": "Fx1_25" },
+					{ "time": 2.48, "name": "Fx1_26" },
+					{ "time": 2.56, "name": "Fx1_27" },
+					{ "time": 2.68, "name": "Fx1_28" },
+					{ "time": 2.76, "name": "Fx1_29" },
+					{ "time": 2.8, "name": null }
+				]
+			},
+			"Rays_Back": {
+				"color": [
+					{
+						"time": 0,
+						"color": "00a6feff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8,
+						"color": "00a6febd",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6,
+						"color": "00a6feff",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.4,
+						"color": "00a6febe",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.2, "color": "00a6feff" }
+				]
+			},
+			"Rays_Front": {
+				"color": [
+					{
+						"time": 0,
+						"color": "00a6fe7d",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 0.8,
+						"color": "00a6fe3f",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6,
+						"color": "00a6fe7e",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 2.4,
+						"color": "00a6fe3f",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.2, "color": "00a6fe7e" }
+				]
+			},
+			"Super_Win_Add": {
+				"attachment": [
+					{ "time": 0, "name": "Txt_Super_Win" }
+				]
+			}
+		},
+		"bones": {
+			"Crack": {
+				"scale": [
+					{ "time": 0, "x": 1.2, "y": 1 }
+				]
+			},
+			"Rays_Back": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 3.2, "angle": -177.3 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1.5 }
+				]
+			},
+			"Rays_Front": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 3.2, "angle": 174.9 }
+				]
+			},
+			"Text2_Add": {
+				"scale": [
+					{
+						"time": 0,
+						"x": 1.1,
+						"y": 1.1,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{
+						"time": 1.6,
+						"x": 1.25,
+						"y": 1.25,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 3.2, "x": 1.1, "y": 1.1 }
+				]
+			}
+		}
+	}
+}
+}

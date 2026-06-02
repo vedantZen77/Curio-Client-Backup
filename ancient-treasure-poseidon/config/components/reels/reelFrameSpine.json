@@ -1,0 +1,189 @@
+[
+    {
+        "name": "reelFrame",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_Reel_Frame.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Reel_Frame.json",
+                    "messages": [
+                        "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED"
+                    ]
+                }
+            ],
+            "skin": "Base",
+            "animationId": "Reels",
+            "loop": false,
+            "autoPlay": true,
+            "isVisible": true,
+            "skinChangeMessages": {
+                "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}": "Base",
+                "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}": "FS",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}": "FS"
+            },
+            "animationAliases": [
+                {
+                    "aliasName": "pickIntroCollapseAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+                    ],
+                    "animationName": "Collapse"
+                },
+                {
+                    "aliasName": "reelFameRestore",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_TRANSITION_FROM_PICK_BONUS}"
+                    ],
+                    "animationName": "Reels"
+                },
+                {
+                    "aliasName": "reelFrameTierGlow",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.WinPresentation.Notifications.ON_WIN_REACTION_TIER_INCREASE"
+                    ],
+                    "animationName": "ReelLightingGlow"
+                },
+                {
+                    // Tier 1 reel glow that happens during FS.
+                    "aliasName": "fsReelFrameGlow1",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_COIN_TIER_2",
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_COIN_TIER_2"
+                    ],
+                    "animationName": "FSGlow"
+                },
+                {
+                    // Tier 3 reel glow that happens during FS.
+                    "aliasName": "fsReelFrameGlow2",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_COIN_TIER_3"
+                    ],
+                    "animationName": "FSGlow2"
+                },
+                {
+                    // Tier 3 reel glow that happens during FS.
+                    "aliasName": "fsReelFrameGlow3",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_TRANSITION_TO_COIN_TIER_4"
+                    ],
+                    "animationName": "FSGlow3"
+                },
+                {
+                    // Tier 2 Refresh State.
+                    "aliasName": "fsGlow2Refresh",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_COIN_TIER_3"
+                    ],
+                    "animationName": "FSGlow2Refresh"
+                },
+                {
+                    // Tier 3 Refresh State.
+                    "aliasName": "fsGlow3Refresh",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.WinPresentation.Operations.DO_SNAP_TO_COIN_TIER_4"
+                    ],
+                    "animationName": "FSGlow3Refresh"
+                },
+                {
+                    // Reel build up animation for the FS intro
+                    "aliasName": "fsReelConstruct",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.Transition.Operations.DO_CONSTRUCT_REEL_FRAME"
+                    ],
+                    "animationName": "Construct"
+                }
+            ]
+        }
+    },
+    {
+        "name": "reelTopRowColumn",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_Reel_TopRowFrame.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Reel_TopRowFrame.json",
+                    "messages": [
+                        "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED"
+                    ]
+                }
+            ],
+            "skinChangeMessages": {
+                "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}": "ExtraReel",
+                "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}": "ExtraReel",
+                "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}": "ExtraReel"
+            },
+            "resetMessages": [],
+            "skin": "ExtraReel",
+            "animationId": "Reels",
+            "loop": false,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true
+        }
+    },
+    {
+        "name": "tierLightning",
+        "type": "spineAnimation",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "assetName": "Lighting.json",
+            "resetMessages": [],
+            "skin": "default",
+            "animationId": "LightingFX",
+            "loop": false,
+            "autoPlay": false,
+            "isVisible": false,
+            "setVisibleOnPlay": true,
+            "animationAliases": [
+                {
+                    "aliasName": "lightningAlias",
+                    "animationName": "LightingFX",
+                    "playMessages": [
+                        "Config.WinPresentation.Notifications.ON_WIN_REACTION_TIER_INCREASE"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "reelScrimComponent",
+        "type": "sprite",
+        "description": "scrim behind reels",
+        "definition": {
+            "assetName": "Main_Block.jpg",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    },
+    {
+    "name": "reelScrimLineComponent",
+    "type": "sprite",
+    "description": "designed line for reel scrim",
+    "definition": {
+        "assetName": "Line.png",
+        "anchor": {
+            "x": 0.5,
+            "y": 0.5
+        }
+    }
+}
+]

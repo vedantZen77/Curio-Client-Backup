@@ -1,0 +1,558 @@
+[
+    {
+        "name": "jackpotSpine",
+        "type": "spineAnimation",
+        "description": "Jackpot pot animator.",
+        "definition": {
+            "assetName": "Initial_Jackpot.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": true,
+                    "assetName": "Jackpot.json",
+                    "messages": [
+                        "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED"
+                    ],
+                    "animationId": "idleSequence"
+                }
+            ],
+            "animationId": "idleSequence",
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "animationAliases": [
+                {
+                    "aliasName": "DepositAlias",
+                    "trackIndex": 1,
+                    "loop": false,
+                    "animationName": [
+                        "Deposit_Anim_0",
+                        "Deposit_Anim_1",
+                        "Deposit_Anim_2"
+                    ]
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "Deposit",
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "DepositAlias",
+                            "loop": false,
+                            "messagesOnStart": [
+                                "Config.Jackpot.Operations.DO_PLAY_DEPOSIT_SOUND"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Grow_0",
+                    "sequenceEntries": [
+                        {
+                            "type": "clear",
+                            "trackIndex": 6
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Coin_Up_0-1",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 6,
+                            "animationName": "Peak",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Deposit_Tier",
+                            "loop": false,
+                            "messagesOnStart": [
+                                "Config.Jackpot.Operations.DO_PLAY_DEPOSIT_SOUND"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Grow_1",
+                    "sequenceEntries": [
+                        {
+                            "type": "clear",
+                            "trackIndex": 6
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Coin_Up_1-2",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 6,
+                            "animationName": "Peak",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Deposit_Tier",
+                            "loop": false,
+                            "messagesOnStart": [
+                                "Config.Jackpot.Operations.DO_PLAY_DEPOSIT_SOUND"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Grow_2",
+                    "sequenceEntries": [
+                        {
+                            "type": "clear",
+                            "trackIndex": 6
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Coin_Up_2-3",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 6,
+                            "animationName": "Peak",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Deposit_Tier",
+                            "loop": false,
+                            "messagesOnStart": [
+                                "Config.Jackpot.Operations.DO_PLAY_DEPOSIT_SOUND"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Grow_3",
+                    "sequenceEntries": [
+                        {
+                            "type": "clear",
+                            "trackIndex": 6
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Coin_Up_3-4",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 6,
+                            "animationName": "Peak",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Deposit_Tier",
+                            "loop": false,
+                            "messagesOnStart": [
+                                "Config.Jackpot.Operations.DO_PLAY_DEPOSIT_SOUND"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Grow_4",
+                    "sequenceEntries": [
+                        {
+                            "type": "clear",
+                            "trackIndex": 6
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Coin_Up_4-5",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 6,
+                            "animationName": "Peak",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Deposit_Tier",
+                            "loop": false,
+                            "messagesOnStart": [
+                                "Config.Jackpot.Operations.DO_PLAY_DEPOSIT_SOUND"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Grow_5",
+                    "sequenceEntries": [
+                        {
+                            "type": "clear",
+                            "trackIndex": 6
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Coin_Up_5-6",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 6,
+                            "animationName": "Peak",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Deposit_Tier",
+                            "loop": false,
+                            "messagesOnStart": [
+                                "Config.Jackpot.Operations.DO_PLAY_DEPOSIT_SOUND"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Grow_6",
+                    "sequenceEntries": [
+                        {
+                            "type": "clear",
+                            "trackIndex": 6
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "Coin_Up_6-7",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 6,
+                            "animationName": "Peak",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Deposit_Tier",
+                            "loop": false,
+                            "messagesOnStart": [
+                                "Config.Jackpot.Operations.DO_PLAY_DEPOSIT_SOUND"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "jackpotRevealIntro",
+                    "sequenceEntries": [
+                        {
+                            "type": "clear",
+                            "trackIndex": 5
+                        },
+                        {
+                            "type": "clear",
+                            "trackIndex": 7
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Reveal_Intro",
+                            "loop": false,
+                            "messagesOnStart": [
+                                "Config.Jackpot.Operations.DO_PLAY_JACKPOT_TRIGGER_SOUND"
+                            ]
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Reveal_Loop",
+                            "loop": true
+                        },
+                        {
+                            "type": "timer",
+                            "trackIndex": 1,
+                            "duration": 3.0
+                        }
+                    ]
+                },
+                {
+                    "name": "jackpotRevealOutro",
+                    "sequenceEntries": [
+                        {
+                            "type": "clear_all",
+                            "trackIndex": 1
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Reveal_Outro",
+                            "loop": false,
+                            "messagesOnStart": [
+                                "${Game.Jackpot.Notifications.ON_JACKPOT_OPEN}"
+                            ],
+                            "messagesOnCompletion": [
+                                "Config.Jackpot.Notifications.ON_JACKPOT_ANIMATIONS_COMPLETE"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "idleSequence",
+                    "playMessages": [],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 5,
+                            "animationName": "Idle_Sparkles",
+                            "loop": true
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 7,
+                            "animationName": "Idle_Glow",
+                            "loop": true
+                        }
+                    ]
+                },
+                {
+                    "name": "Reset",
+                    "playMessages": [
+                        "Game.Transition.Notifications.ON_RESET_POT_COLLECT"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Idle_FadeIn",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "CoinLvl_0",
+                            "loop": true
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "jackpotTrailSpine",
+        "type": "spineAnimation",
+        "description": "Coin Collect into the Jackpot --- TRACK 0 - Collect Anim, --- TRACK 1 and 2 - Column and Row Position in visarea ---  TRACK 3 Landscape / Portrait",
+        "definition": {
+            "assetName": "Initial_Jackpot_Collect.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Jackpot_Collect.json",
+                    "messages": [
+                        "SYMBOL_SECONDARY_LOADED"
+                    ]
+                },
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Tertiary_Jackpot_Collect.json",
+                    "messages": [
+                        "SYMBOL_TERTIARY_LOADED"
+                    ]
+                }
+            ],
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "animationId": "Desktop",
+            "loop": false,
+            "autoPlay": false,
+            "isVisible": false,
+            "setVisibleOnPlay": true,
+            "behaviors": [],
+            "animationAliases": [
+                {
+                    "aliasName": "desktopAlias",
+                    "trackIndex": 0,
+                    "loop": false,
+                    "playMessages": [
+                        "Config.General.Notifications.ON_LOAD_INTO_DESKTOP",
+                        "OrientationChanged:desktop"
+                    ],
+                    "animationName": "Desktop"
+                },
+                {
+                    "aliasName": "landscapeAlias",
+                    "trackIndex": 0,
+                    "loop": false,
+                    "playMessages": [
+                        "OrientationChanged:landscape"
+                    ],
+                    "animationName": "Landscape"
+                },
+                {
+                    "aliasName": "portraitAlias",
+                    "trackIndex": 0,
+                    "loop": false,
+                    "playMessages": [
+                        "OrientationChanged:portrait"
+                    ],
+                    "animationName": "Portrait"
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "TrailPosition0",
+                    "loop": false,
+                    "playMessages": [],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Collect",
+                            "messagesOnCompletion": [
+                                "Config.Jackpot.Operations.DO_TOKEN_COLLECT_COMPLETE_SOUND"
+                            ],
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Col_0",
+                            "loop": false
+                        }
+                    ]
+                },
+                {
+                    "name": "TrailPosition1",
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Collect",
+                            "messagesOnCompletion": [
+                                "Config.Jackpot.Operations.DO_TOKEN_COLLECT_COMPLETE_SOUND"
+                            ],
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Col_1",
+                            "loop": false
+                        }
+                    ]
+                },
+                {
+                    "name": "TrailPosition2",
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Collect",
+                            "messagesOnCompletion": [
+                                "Config.Jackpot.Operations.DO_TOKEN_COLLECT_COMPLETE_SOUND"
+                            ],
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Col_2",
+                            "loop": false
+                        }
+                    ]
+                },
+                {
+                    "name": "TrailPosition3",
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "Collect",
+                            "messagesOnCompletion": [
+                                "Config.Jackpot.Operations.DO_TOKEN_COLLECT_COMPLETE_SOUND"
+                            ],
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Col_3",
+                            "loop": false
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "lavaSplashTriggerComponent",
+        "type": "spineAnimation",
+        "description": "Splashes that happen around the Chest",
+        "definition": {
+            "assetName": "LargeSplash.json",
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "animationId": "Static",
+            "loop": false,
+            "autoPlay": false,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "behaviors": [],
+            "playMessages": [],
+            "animationAliases": [
+                {
+                    "aliasName": "TriggerSplashAlias",
+                    "trackIndex": 0,
+                    "loop": false,
+                    "playMessages": [
+                        "Config.Jackpot.Notifications.ON_JACKPOT_TRIGGER"
+                    ],
+                    "animationName": "TriggerSplash"
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "tokenCollectSplash",
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_TOKEN_COLLECT"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "timer",
+                            "trackIndex": 0,
+                            "duration": 0.5
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 0,
+                            "animationName": "GrowSplash",
+                            "loop": false
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

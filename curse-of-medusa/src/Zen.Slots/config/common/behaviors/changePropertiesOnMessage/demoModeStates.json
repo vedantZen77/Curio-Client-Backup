@@ -1,0 +1,52 @@
+[
+    {
+        "name": "DemoMode_BalanceContentWidths",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "properties": {
+                        "size.width": 118
+                    }
+                },
+                {
+                    "messages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "properties": {
+                        "size.width": 236
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "DemoMode_BalanceContentPositions",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "properties": {
+                        "transform.position.x": 123
+                    }
+                },
+                {
+                    "messages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "properties": {
+                        "transform.position.x": 246
+                    }
+                }
+            ]
+        }
+    }
+]

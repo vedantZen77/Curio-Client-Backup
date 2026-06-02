@@ -1,0 +1,9 @@
+[
+    {
+        "name": "SpinButton_Spine",
+        "override": "merge",
+        "boneTransformMessages": {
+            "ParticleBone": "update_SpinButton_Emitter"
+        }
+    }
+]

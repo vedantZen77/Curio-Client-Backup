@@ -1,0 +1,1869 @@
+{
+    "languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "en-us",
+        "es",
+        "es-ar",
+        "fi",
+        "fr",
+        "hi",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "lt",
+        "lv",
+        "nl",
+        "no",
+        "pl",
+        "pt-br",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sv",
+        "th",
+        "tr",
+        "vi",
+        "zh-cn"
+    ],
+    "sets": [
+        // Core Config
+        // Core Config
+        {
+            "sources": [
+                {
+                    "fileName": "config/core/paytableConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/assetSetConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/serviceConfig_Static.json",
+                    "shortName": "serviceConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/symbolsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/anticipationConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/slotEvalConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameData.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/taskConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/analyticsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/audioConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/deviceProperties.json",
+                    "type": "json"
+                }
+            ],
+            "isLocalized": false,
+            "target": "config/C_Config_21013.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "config/core/paytableConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/assetSetConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/serviceConfig_Static.json",
+                    "shortName": "serviceConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/symbolsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/anticipationConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/slotEvalConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameData.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/taskConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/analyticsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/audioConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/deviceProperties.json",
+                    "type": "json"
+                }
+            ],
+            "isLocalized": false,
+            "target": "config/C_Config_18709.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "config/core/paytableConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/assetSetConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/serviceConfig_Static.json",
+                    "shortName": "serviceConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/symbolsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/anticipationConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/slotEvalConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameData.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/taskConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/analyticsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/audioConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/deviceProperties.json",
+                    "type": "json"
+                }
+            ],
+            "isLocalized": false,
+            "target": "config/C_Config_18710.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "config/core/paytableConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/assetSetConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/serviceConfig_Static.json",
+                    "shortName": "serviceConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/symbolsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/anticipationConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/slotEvalConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameData.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/taskConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/analyticsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/audioConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/deviceProperties.json",
+                    "type": "json"
+                }
+            ],
+            "isLocalized": false,
+            "target": "config/C_Config_22453.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "config/core/paytableConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/assetSetConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/serviceConfig_Progressive.json",
+                    "shortName": "serviceConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/symbolsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/anticipationConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/slotEvalConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameData.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/taskConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/analyticsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/audioConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/deviceProperties.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/progressiveConfig.json",
+                    "type": "json"
+                }
+            ],
+            "isLocalized": false,
+            "target": "config/C_Config_21717.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "config/core/paytableConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/assetSetConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/serviceConfig_Progressive.json",
+                    "shortName": "serviceConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/symbolsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/anticipationConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/slotEvalConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameData.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/taskConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/analyticsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/audioConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/deviceProperties.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/progressiveConfig.json",
+                    "type": "json"
+                }
+            ],
+            "isLocalized": false,
+            "target": "config/C_Config_18829.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "config/core/paytableConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/assetSetConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/serviceConfig_Progressive.json",
+                    "shortName": "serviceConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/symbolsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/anticipationConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/slotEvalConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameData.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/taskConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/analyticsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/audioConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/deviceProperties.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/progressiveConfig.json",
+                    "type": "json"
+                }
+            ],
+            "isLocalized": false,
+            "target": "config/C_Config_18830.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "config/core/paytableConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/assetSetConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/serviceConfig_Progressive.json",
+                    "shortName": "serviceConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/symbolsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/anticipationConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/slotEvalConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameData.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/taskConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/analyticsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/audioConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/deviceProperties.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/progressiveConfig.json",
+                    "type": "json"
+                }
+            ],
+            "isLocalized": false,
+            "target": "config/C_Config_18833.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "config/core/paytableConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/assetSetConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/serviceConfig_Progressive.json",
+                    "shortName": "serviceConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/symbolsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/anticipationConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/slotEvalConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameData.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/taskConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/analyticsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/audioConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/deviceProperties.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/progressiveConfig.json",
+                    "type": "json"
+                }
+            ],
+            "isLocalized": false,
+            "target": "config/C_Config_18766.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "config/core/paytableConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/assetSetConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/serviceConfig_Progressive.json",
+                    "shortName": "serviceConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/symbolsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/anticipationConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/slotEvalConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/gameData.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/taskConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/analyticsConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/audioConfig.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/deviceProperties.json",
+                    "type": "json"
+                },
+                {
+                    "fileName": "config/core/progressiveConfig.json",
+                    "type": "json"
+                }
+            ],
+            "isLocalized": false,
+            "target": "config/C_Config_18767.json"
+        },
+        // Console
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/desktop/console/Btn_Spin_Initial.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/desktop/console/Btn_Spin_Initial.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Btn_Spin_Initial.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/Loading_Wheel.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/desktop/console/Console.png",
+                    "type": "spriteTexture"
+                },
+                {
+                    "fileName": "assets/global/desktop/console/Console.json",
+                    "type": "spriteSheet"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/desktop/C_Console.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/mobile/console/Btn_Spin_Initial.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/mobile/console/Btn_Spin_Initial.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Btn_Spin_Initial.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/Loading_Wheel.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/mobile/console/Console.png",
+                    "type": "spriteTexture"
+                },
+                {
+                    "fileName": "assets/global/mobile/console/Console.json",
+                    "type": "spriteSheet"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/mobile/C_Console.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/mobile/console/Btn_Spin.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/mobile/console/Btn_Spin_FX.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/mobile/console/Btn_Spin.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Btn_Spin.atlas",
+                        "Btn_Spin_FX.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/mobile/C_ConsoleSB.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/mobile/console/Btn_Spin.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/desktop/console/Btn_Spin_FX.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/mobileLowSpec/console/Btn_Spin_LowSpec.json",
+                    "shortName": "Btn_Spin.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Btn_Spin.atlas",
+                        "Btn_Spin_FX.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/mobile/C_ConsoleSB_LowSpec.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/desktop/console/Btn_Spin.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/desktop/console/Btn_Spin_FX.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/desktop/console/Btn_Spin.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Btn_Spin.atlas",
+                        "Btn_Spin_FX.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/desktop/C_ConsoleSB.json"
+        },
+        // Common
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/fonts/Fnt_Win.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/fonts/Fnt_Win.xml",
+                    "type": "bitmapFont"
+                },
+                {
+                    "fileName": "assets/global/common/fonts/JP_Tier0.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/fonts/JP_Tier0.xml",
+                    "type": "bitmapFont"
+                },
+                {
+                    "fileName": "assets/global/common/fonts/JP_LowerTiers.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/fonts/JP_LowerTiers.xml",
+                    "type": "bitmapFont"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_Common.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/common/Common_Fx.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_CommonSecondary_Prereq.json"
+        },
+        // Base
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/reels/TopRow_Block.jpg",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/symbols/initial/Initial_Symbols.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/symbols/initial/Initial_Symbol_FX.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/symbols/initial/Initial_Symbol_FX3.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/symbols/initial/Initial_Symbol_Blur.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/common/initial/Initial_Common_Fx.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/reels/initial/Initial_Reel_Frame.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/base/initial/Initial_BaseBGParts.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/progressive/WinHistoryScrimT0.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/progressive/WinHistoryScrimT1.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/progressive/WinHistoryScrimT2.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/progressive/WinHistoryScrimT3.png",
+                    "type": "image"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_BaseInitial_Prereq_Global.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/local/common/%lang%/jackpot/common/initial/Initial_JM_Common_Txt.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/local/common/%lang%/Modal.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/local/common/%lang%/logo/initial/Initial_Poseidon_Logo.png",
+                    "type": "image",
+                    "languages": {
+                        "containUniqueVariant": [
+                            "ko",
+                            "th",
+                            "vi",
+                            "zh-cn"
+                        ]
+                    }
+                }
+            ],
+            "isLocalized": true,
+            "target": "assets/local/common/%lang%/C_BaseInitial_Prereq_Local.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/base/initial/Initial_Base_FG.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/base/initial/Jackpot_LavaBase.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/base/initial/Base_BG_Initial.jpg",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/base/Scrim.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/base/Ways_Win_Scrim.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/reels/Reel_Frame.json",
+                    "shortName": "Initial_Reel_Frame.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_Reel_Frame.atlas",
+                        "Initial_BaseBGParts.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/reels/Reel_TopRowFrame.json",
+                    "shortName": "Initial_Reel_TopRowFrame.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_Reel_Frame.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/base/LavaReactionTiers.json",
+                    "shortName": "Initial_LavaReactionTiers.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_BaseBGParts.atlas",
+                        "Initial_Jackpot.atlas"
+                    ]
+                },
+                // FIXME: Is this the octopus on the chest or the one down in the lava? If the latter, we can remove it from initial.
+                {
+                    "fileName": "assets/global/common/base/HostOctopus.json",
+                    "shortName": "Initial_HostOctopus.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_BaseBGParts.atlas",
+                        "Initial_Jackpot.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_BaseInitial.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/base/Base_BG.jpg",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/anticipation/Anticipation_Front.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/anticipation/Anticipation_Back.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/anticipation/Anticipation_Rays.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/common/Secondary_Jackpot.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/reels/secondary/Secondary_Reel_Frame.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/reels/secondary/Secondary_LightingFX.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Particle_Sparkles.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/base/secondary/Secondary_BaseBGParts.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_BaseSecondary_Prereq.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/base/Base_FG.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/anticipation/Anticipation.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Anticipation_Front.atlas",
+                        "Anticipation_Back.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/anticipation/Anticipation_Rays.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Anticipation_Rays.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/common/Jackpot.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Secondary_Jackpot.atlas",
+                        "Particle_Sparkles.atlas",
+                        "Secondary_Symbol_FX.atlas",
+                        "Common_Fx.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/reels/Reel_Frame.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Secondary_Reel_Frame.atlas",
+                        "Secondary_BaseBGParts.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/reels/Reel_TopRowFrame.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Secondary_Reel_Frame.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/base/LavaReactionTiers.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Secondary_BaseBGParts.atlas",
+                        "Secondary_Jackpot.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/base/HostOctopus.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Secondary_BaseBGParts.atlas",
+                        "Secondary_Jackpot.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_BaseSecondary.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/reels/Lighting.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Secondary_LightingFX.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_BaseSecondary_HighSpec.json"
+        },
+        // Symbols
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/symbols/initial/Initial_Symbols.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_Symbols.atlas",
+                        "Initial_Symbol_Blur.atlas",
+                        "Initial_Symbol_FX.atlas",
+                        "Initial_Symbol_FX3.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_SymbolsInitial.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/symbols/secondary/Secondary_Symbols.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/symbols/secondary/Secondary_Symbol_FX.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/symbols/secondary/Secondary_Symbol_FX2.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/symbols/secondary/Secondary_Symbol_FX3.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/symbols/secondary/Secondary_Symbol_Blur.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_SymbolsSecondary_Prereq.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/symbols/Symbols.json",
+                    "shortName": "Secondary_Symbols.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Secondary_Symbols.atlas",
+                        "Secondary_Symbol_Blur.atlas",
+                        "Secondary_Symbol_FX.atlas",
+                        "Secondary_Symbol_FX2.atlas",
+                        "Secondary_Symbol_FX3.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/common/Jackpot_Collect.json",
+                    "shortName": "Secondary_Jackpot_Collect.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Secondary_Symbols.atlas",
+                        "Secondary_Symbol_FX3.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_SymbolsSecondary.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/symbols/tertiary/Tertiary_Symbols.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/symbols/tertiary/Tertiary_Symbol_FX.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/symbols/tertiary/Tertiary_Symbol_FX2.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/symbols/tertiary/Tertiary_Symbol_FX3.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/symbols/tertiary/Tertiary_Symbol_Blur.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_SymbolsTertiary_Prereq.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/symbols/Symbols.json",
+                    "shortName": "Tertiary_Symbols.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Tertiary_Symbols.atlas",
+                        "Tertiary_Symbol_Blur.atlas",
+                        "Tertiary_Symbol_FX.atlas",
+                        "Tertiary_Symbol_FX2.atlas",
+                        "Tertiary_Symbol_FX3.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/common/Jackpot_Collect.json",
+                    "shortName": "Tertiary_Jackpot_Collect.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Tertiary_Symbols.atlas",
+                        "Tertiary_Symbol_FX3.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_SymbolsTertiary.json"
+        },
+        {
+            "sources": [
+                // Megaways Art ONLY
+                {
+                    "fileName": "assets/global/common/megaways/Logo_Megaways.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/megaways/Fnt_Megaways_Num.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/megaways/Fnt_Megaways_Num.xml",
+                    "type": "bitmapFont"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_MegawaysInitial.json"
+        },
+        // Particles
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/particles/LavaSplashParticle.png",
+                    "type": "spriteTexture"
+                },
+                {
+                    "fileName": "assets/global/common/particles/LavaSplashParticle.json",
+                    "type": "spriteSheet"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Particle_Coin.png",
+                    "type": "spriteTexture"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Particle_Coin.json",
+                    "type": "spriteSheet"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Particle_Gem_A.png",
+                    "type": "spriteTexture"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Particle_Gem_A.json",
+                    "type": "spriteSheet"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Bubbles.png",
+                    "type": "spriteTexture"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Bubbles.json",
+                    "type": "spriteSheet"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Fish_Particles.png",
+                    "type": "spriteTexture"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Fish_Particles.json",
+                    "type": "spriteSheet"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Embers.png",
+                    "type": "spriteTexture"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Embers.json",
+                    "type": "spriteSheet"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Big_Win_Particles.jpg",
+                    "type": "spriteTexture"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Big_Win_Particles.json",
+                    "type": "spriteSheet"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Anticipation_Bubbles.jpg",
+                    "type": "spriteTexture"
+                },
+                {
+                    "fileName": "assets/global/common/particles/Anticipation_Bubbles.json",
+                    "type": "spriteSheet"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_Particles.json"
+        },
+        // Big Win
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/bigwin/Big_Win.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/bigwin/Big_Win2.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_BigWin_PrereqGlobal.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/local/common/%lang%/Big_Win_Local.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": true,
+            "target": "assets/local/common/%lang%/C_BigWin_Prereq.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/bigwin/Big_Win.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Big_Win.atlas",
+                        "Big_Win2.atlas",
+                        "Big_Win_Local.atlas",
+                        "Secondary_LightingFX.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_BigWin.json"
+        },
+        // Free Spins
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/freespins/FS_BG.jpg",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/freespins/FreeSpins_Poseidon.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/transition/Transition.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/transition/Transition2.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/freespins/MultiGlowAsset.png",
+                    "type": "image"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_Freespins_PrereqGlobal.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/local/common/%lang%/FS_MeterText.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/local/common/%lang%/FS_Message.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/local/common/%lang%/FS_Message.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "FS_Message.atlas",
+                        "Transition2.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": true,
+            "target": "assets/local/common/%lang%/C_Freespins_Prereq.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/fonts/Fnt_Meter.png",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/fonts/Fnt_Meter.xml",
+                    "type": "bitmapFont"
+                },
+                {
+                    "fileName": "assets/global/common/transition/Base_To_FS.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Transition.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/freespins/FSLavaFX.json",
+                    "shortName": "Initial_FSLavaFX.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_BaseBGParts.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/freespins/CoinReactionTiers.json",
+                    "shortName": "Initial_CoinReactionTiers.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_BaseBGParts.atlas",
+                        "Initial_Jackpot.atlas",
+                        "Initial_JM_GFX.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/transition/Flash.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Transition2.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/freespins/FS_FG.png",
+                    "type": "image"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_Freespins.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/freespins/CoinReactionTiers.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Secondary_Jackpot.atlas",
+                        "Secondary_BaseBGParts.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/freespins/FSLavaFX.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Secondary_BaseBGParts.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_Freespins_Secondary.json"
+        },
+        // Jackpot Common
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/jackpot/common/initial/Initial_Jackpot.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/common/initial/Initial_JM_GFX.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_JackpotCommon_Initial_Prereq.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/jackpot/common/initial/Initial_Jackpot.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_Jackpot.atlas",
+                        "Initial_Symbol_FX.atlas",
+                        "Initial_JM_GFX.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/common/initial/Initial_Jackpot_Collect.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_Symbols.atlas",
+                        "Initial_Symbol_FX3.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/common/initial/Initial_JM.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_JM_Common_Txt.atlas",
+                        "Initial_JM_GFX.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/common/initial/Initial_JM_FG.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_JM_GFX.atlas",
+                        "Initial_JM_Txt.atlas",
+                        "Initial_JM_Common_Txt.atlas",
+                        "Initial_Common_Fx.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_JackpotCommon_Initial.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/local/common/%lang%/jackpot/common/JM_Common_Txt.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/local/common/%lang%/logo/Poseidon_Logo.png",
+                    "type": "image",
+                    "languages": {
+                        "containUniqueVariant": [
+                            "ko",
+                            "th",
+                            "vi",
+                            "zh-cn"
+                        ]
+                    }
+                }
+            ],
+            "isLocalized": true,
+            "target": "assets/local/common/%lang%/C_JackpotCommon_Secondary_Prereq_Local.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/jackpot/common/JM_GFX.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/common/LavaSplashAnim.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_JackpotCommon_Secondary_Prereq_Global.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/jackpot/common/LargeSplash.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "LavaSplashAnim.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_JackpotCommon_Secondary.json"
+        },
+        // Jackpot Static/Progressive
+        {
+            "sources": [
+                {
+                    "fileName": "assets/local/common/%lang%/jackpot/static/initial/Initial_JM_Txt.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": true,
+            "target": "assets/local/common/%lang%/C_JackpotStatic_Initial.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/local/common/%lang%/jackpot/static/JM_Txt.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": true,
+            "target": "assets/local/common/%lang%/C_JackpotStatic_Secondary_Prereq_Local.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/jackpot/static/JM.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "JM_Txt.atlas",
+                        "JM_Common_Txt.atlas",
+                        "JM_GFX.atlas",
+                        "Common_Fx.atlas",
+                        "Secondary_LightingFX.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/static/JM_FG.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "JM_Txt.atlas",
+                        "JM_Common_Txt.atlas",
+                        "JM_GFX.atlas",
+                        "Common_Fx.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_JackpotStatic_Secondary.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/jackpot/static/JM.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "JM_Txt.atlas",
+                        "JM_Common_Txt.atlas",
+                        "JM_GFX.atlas",
+                        "Common_Fx.atlas",
+                        "Secondary_LightingFX.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/static/JM_FG.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "JM_Txt.atlas",
+                        "JM_Common_Txt.atlas",
+                        "JM_GFX.atlas",
+                        "Common_Fx.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_JackpotStatic_Secondary_LowSpec.json"
+        },
+        {
+            "sources": [
+                {
+                    // FIXME: For now this is here for equivalency with static for the common skeleton. 
+                    "fileName": "assets/local/common/%lang%/jackpot/progressive/initial/Initial_JM_Txt.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": true,
+            "target": "assets/local/common/%lang%/C_JackpotProgressive_Initial.json"
+        },
+        {
+            "sources": [
+                {
+                    // FIXME: For now this is here for equivalency with static for the common skeleton.
+                    "fileName": "assets/local/common/%lang%/jackpot/progressive/JM_Txt.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": true,
+            "target": "assets/local/common/%lang%/C_JackpotProgressive_Secondary_Prereq_Local.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/jackpot/progressive/JM_Progressive_Fire_BK.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/progressive/JM_Progressive_Fire_FG.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_JackpotProgressive_Secondary_Prereq_Global.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/jackpot/progressive/JM.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "JM_Txt.atlas",
+                        "JM_Common_Txt.atlas",
+                        "JM_GFX.atlas",
+                        "Common_Fx.atlas",
+                        "JM_Progressive_Fire_FG.atlas",
+                        "Secondary_LightingFX.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/progressive/JM_FG.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "JM_Txt.atlas",
+                        "JM_Common_Txt.atlas",
+                        "JM_GFX.atlas",
+                        "Common_Fx.atlas",
+                        "JM_Progressive_Fire_BK.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_JackpotProgressive_Secondary.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/jackpot/progressive/JM.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "JM_Txt.atlas",
+                        "JM_Common_Txt.atlas",
+                        "JM_GFX.atlas",
+                        "Common_Fx.atlas",
+                        "JM_Progressive_Fire_FG.atlas",
+                        "Secondary_LightingFX.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/progressive/JM_FG.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "JM_Txt.atlas",
+                        "JM_Common_Txt.atlas",
+                        "JM_GFX.atlas",
+                        "Common_Fx.atlas",
+                        "JM_Progressive_Fire_BK.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_JackpotProgressive_Secondary_LowSpec.json"
+        },
+        // Pick Bonus
+        // Match three text (differs based on markets and progressive/static)
+        {
+            // Standard match three text for the static jackpot version.
+            "sources": [
+                {
+                    "fileName": "assets/local/common/%lang%/pickbonus/static/MatchThreeText.png",
+                    "type": "image"
+                }
+            ],
+            "isLocalized": true,
+            "target": "assets/local/common/%lang%/C_PickBonusStatic_Prereq_Local.json"
+        },
+        {
+            // Alternate match three text with "special prize" wording.
+            "sources": [
+                {
+                    "fileName": "assets/local/common/%lang%/pickbonus/static/MatchThreeTextAlt.png",
+                    "shortName": "MatchThreeText.png",
+                    "type": "image",
+                    "languages": {
+                        "include": [
+                            "de",
+                            "en"
+                        ]
+                    }
+                },
+                {
+                    "fileName": "assets/local/common/%lang%/pickbonus/static/MatchThreeText.png",
+                    "type": "image",
+                    "languages": {
+                        "exclude": [
+                            "de",
+                            "en"
+                        ]
+                    }
+                }
+            ],
+            "isLocalized": true,
+            "target": "assets/local/common/%lang%/C_PickBonusStatic_Prereq_Local_Alt.json"
+        },
+        {
+            // Progressive special prize text
+            "sources": [
+                {
+                    "fileName": "assets/local/common/%lang%/pickbonus/progressive/MatchThreeTextProg.png",
+                    "shortName": "MatchThreeText.png",
+                    "type": "image"
+                }
+            ],
+            "isLocalized": true,
+            "target": "assets/local/common/%lang%/C_PickBonusProgressive_Prereq_Local.json"
+        },
+        // Main assets
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/pickbonus/PK_BG.jpg",
+                    "type": "image"
+                },
+                {
+                    "fileName": "assets/global/common/pickbonus/initial/Initial_PickItems.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_PickBonusInitial_Prereq.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/jackpot/common/Pips.json",
+                    "shortName": "Initial_Pips.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_PickItems.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/pickbonus/PickItems.json",
+                    "shortName": "Initial_PickItems.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_PickItems.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/common/initial/Initial_JM_Summary_Pick.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Initial_JM_Common_Txt.atlas",
+                        "Initial_JM_Txt.atlas",
+                        "Initial_JM_GFX.atlas",
+                        "Initial_BaseBGParts.atlas",
+                        "Initial_PickItems.atlas",
+                        "Initial_Jackpot.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_PickBonusInitial.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/pickbonus/secondary/Secondary_PickItems.atlas",
+                    "type": "spineAtlas"
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/common/Secondary_PosideonSummaryHost.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_PickBonus_Prereq.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/pickbonus/secondary/Secondary_LavaSplash.atlas",
+                    "type": "spineAtlas"
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_PickBonus_Prereq_HighSpec.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/jackpot/common/Pips.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Secondary_PickItems.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/pickbonus/PickItems.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Secondary_PickItems.atlas"
+                    ]
+                },
+                {
+                    "fileName": "assets/global/common/jackpot/common/JM_Summary_Pick.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "JM_Common_Txt.atlas",
+                        "JM_Txt.atlas",
+                        "JM_GFX.atlas",
+                        "Secondary_BaseBGParts.atlas",
+                        "Common_Fx.atlas",
+                        "Secondary_PickItems.atlas",
+                        "Secondary_PosideonSummaryHost.atlas",
+                        "Secondary_LightingFX.atlas",
+                        "Secondary_Jackpot.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_PickBonus.json"
+        },
+        {
+            "sources": [
+                {
+                    "fileName": "assets/global/common/pickbonus/BaseFGLavaSplash.json",
+                    "type": "spineSequence",
+                    "atlasList": [
+                        "Secondary_LavaSplash.atlas"
+                    ]
+                }
+            ],
+            "isLocalized": false,
+            "target": "assets/global/common/C_PickBonus_HighSpec.json"
+        }
+    ]
+}

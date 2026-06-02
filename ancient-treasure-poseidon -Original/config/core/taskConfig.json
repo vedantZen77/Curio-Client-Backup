@@ -1,0 +1,61 @@
+{
+    "initialTask": "StartupTask",
+    "taskMessageTriggers": [
+        {
+            "messages": [
+                "${Zen.Slots.GameplayMessage.ON_ACTION_ALLOWED}"
+            ],
+            "clearTasks": [
+                "FinishRound",
+                "FinishBonus"
+            ],
+            "startTask": "StartRound"
+        },
+        {
+            "messages": [
+                "${Zen.Slots.Messages.GAME_FINISH_ROUND}"
+            ],
+            "startTask": "FinishRound"
+        },
+        {
+            "messages": [
+                "${Game.Transition.Operations.DO_FINISH_PICK_BONUS_ROUND}"
+            ],
+            "startTask": "FinishBonus"
+        }
+    ],
+    "tasks": [
+        {
+            "name": "StartupTask",
+            "type": "startupTask",
+            "onCompleteTask": "StartGame",
+            "initialAssetSets": [
+                "${Game.AssetSetNames.BASE_INITIAL_PREREQ}",
+                "${Game.AssetSetNames.BASE_INITIAL}"
+            ],
+            "showFreeGamesStates": []
+        },
+        {
+            "name": "StartGame",
+            "type": "startGame",
+            "onCompleteTask": "ProcessRefresh"
+        },
+        {
+            "name": "ProcessRefresh",
+            "type": "baseProcessRefresh"
+        },
+        {
+            "name": "StartRound",
+            "type": "startRound",
+            "values": {}
+        },
+        {
+            "name": "FinishRound",
+            "type": "finishRound"
+        },
+        {
+            "name": "FinishBonus",
+            "type": "finishBonus"
+        }
+    ]
+}

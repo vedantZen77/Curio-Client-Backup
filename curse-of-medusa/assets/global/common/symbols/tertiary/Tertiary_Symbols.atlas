@@ -1,0 +1,272 @@
+Tertiary_Symbols.png
+size: 1981, 1918
+format: png
+filter: Linear, Linear
+repeat: none
+Block_Low_Height2
+  rotate: false
+  xy: 1, 1
+  size: 289, 473
+  orig: 289, 473
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height2
+  rotate: false
+  xy: 1, 476
+  size: 289, 473
+  orig: 289, 473
+  offset: 0, 0
+  index: -1
+Sym0_Coin
+  rotate: false
+  xy: 1, 951
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym0_Shine
+  rotate: false
+  xy: 1, 1289
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Block_Low_Height4
+  rotate: false
+  xy: 1, 1627
+  size: 289, 275
+  orig: 289, 275
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height4
+  rotate: false
+  xy: 292, 1627
+  size: 289, 275
+  orig: 289, 275
+  offset: 0, 0
+  index: -1
+Sym01
+  rotate: false
+  xy: 292, 1
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym02
+  rotate: false
+  xy: 292, 339
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_00
+  rotate: false
+  xy: 292, 677
+  size: 241, 246
+  orig: 241, 246
+  offset: 0, 0
+  index: -1
+Sym03
+  rotate: false
+  xy: 339, 925
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_01
+  rotate: false
+  xy: 535, 677
+  size: 241, 246
+  orig: 241, 246
+  offset: 0, 0
+  index: -1
+Sym04
+  rotate: false
+  xy: 339, 1263
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Block_Low_Height3
+  rotate: false
+  xy: 583, 1601
+  size: 289, 316
+  orig: 289, 316
+  offset: 0, 0
+  index: -1
+Sym05
+  rotate: false
+  xy: 677, 925
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym06
+  rotate: false
+  xy: 677, 1263
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height3
+  rotate: false
+  xy: 874, 1601
+  size: 289, 316
+  orig: 289, 316
+  offset: 0, 0
+  index: -1
+Sym07
+  rotate: false
+  xy: 630, 1
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym08
+  rotate: false
+  xy: 630, 339
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_02
+  rotate: false
+  xy: 778, 677
+  size: 241, 246
+  orig: 241, 246
+  offset: 0, 0
+  index: -1
+Sym09
+  rotate: false
+  xy: 1015, 925
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym10
+  rotate: false
+  xy: 1015, 1263
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_03
+  rotate: false
+  xy: 1165, 1601
+  size: 241, 246
+  orig: 241, 246
+  offset: 0, 0
+  index: -1
+Sym11_1
+  rotate: false
+  xy: 968, 1
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym11_2
+  rotate: false
+  xy: 968, 339
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Flip_04
+  rotate: false
+  xy: 1021, 677
+  size: 241, 246
+  orig: 241, 246
+  offset: 0, 0
+  index: -1
+Block_Low_Height5
+  rotate: false
+  xy: 1264, 677
+  size: 289, 190
+  orig: 289, 190
+  offset: 0, 0
+  index: -1
+Sym11_3
+  rotate: false
+  xy: 1306, 1
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym11_4
+  rotate: false
+  xy: 1306, 339
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym11_5
+  rotate: false
+  xy: 1353, 869
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height5
+  rotate: false
+  xy: 1555, 677
+  size: 289, 190
+  orig: 289, 190
+  offset: 0, 0
+  index: -1
+Sym11_FS
+  rotate: false
+  xy: 1644, 1
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym11_FS_Bkgd
+  rotate: false
+  xy: 1644, 339
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym11_FS_Frame
+  rotate: false
+  xy: 1353, 1207
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Sym11_FS_Glow
+  rotate: false
+  xy: 1408, 1545
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+Block_Low_Height6
+  rotate: false
+  xy: 1691, 869
+  size: 289, 158
+  orig: 289, 158
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height6
+  rotate: false
+  xy: 1691, 1029
+  size: 289, 158
+  orig: 289, 158
+  offset: 0, 0
+  index: -1
+Block_Low_Height7
+  rotate: false
+  xy: 1691, 1189
+  size: 289, 136
+  orig: 289, 136
+  offset: 0, 0
+  index: -1
+Block_Scatter_Height7
+  rotate: false
+  xy: 1691, 1327
+  size: 289, 136
+  orig: 289, 136
+  offset: 0, 0
+  index: -1
+

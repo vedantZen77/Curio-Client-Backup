@@ -1,0 +1,1139 @@
+[
+    {
+        "name": "freeSpinsRemainingTextHeader",
+        "description": "Displays the remaining free spins using the Maxways number font.",
+        "type": "systemText",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 26.5
+                }
+            },
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        // "fontSize": 18,
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 5
+                    }
+                },
+                "desktop:en_ss": {
+                    "style": {
+                        // "fontSize": 18,
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        // "breakWords":true,
+                        // "wordWrapWidth":1000,
+                        "fontWeight": "normal",
+                        "strokeThickness": 5
+                    }
+                },
+                "desktop:id": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:ru": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:vi": {
+                    "style": {
+                        "fontSize": 27.5,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "fontWeight": "bolder",
+                        "strokeThickness": 4,
+                        "fontFamily": "Helvetica"
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:th": {
+                    "style": {
+                        "fontSize": 35,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "mobile:en": {
+                    // "style"
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": true,
+                        "wordWrapWidth": 700,
+                        "breakWords": true,
+                        "stroke": "#880007",
+                        "strokeThickness": 4,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:en_ss": {
+                    // "style"
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": true,
+                        "wordWrapWidth": 1000,
+                        "breakWords": true,
+                        "stroke": "#880007",
+                        "strokeThickness": 4,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:ru": {
+                    "style": {
+                        // "fontSize": 180,
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 4
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5,
+                        // "fontWeight":"normal"
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        // "fontSize": 180,
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        // "strokeThickness": 15,
+                        "strokeThickness": 4,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:vi": {
+                    "style": {
+                        "fontSize": 25,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        // "fontSize": 200,
+                        // "fontSize":18,
+                        "fontSize": 25,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                }
+            },
+            "behaviors": [
+                "freeSpinsRemainingTextHeaderVisibilitySetter",
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "fsCard_SpinsLeft",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#E4080A",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 1000,
+                "align": "center",
+                // "fontWeight": "normal",
+                "fontWeight": "bolder",
+                "dropShadow": false,
+                "stroke": "#880007",
+                "strokeThickness": 20,
+                "wordWrap": true,
+                "wordWrapWidth": 1000,
+                "breakWords": true
+            }
+        }
+    },
+    {
+        "name": "freeSpinsRemainingText",
+        "description": "Displays the remaining free spins using the Maxways number font.",
+        "type": "systemText",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 135
+                }
+            },
+            "behaviors": [
+                "freeSpinsRemainingSetter",
+                "freeSpinsRemainingTextVisibilitySetter"
+            ],
+            "text": "",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 160,
+                "align": "center",
+                "fontWeight": "normal",
+                "dropShadow": false,
+                "stroke": "#E4080A",
+                "strokeThickness": 10
+            },
+            "clientAreaWidth": 120,
+            "clientAreaHeight": 120
+        }
+    },
+    {
+        "name": "freeSpinsLastSpinText",
+        "description": "Displays 'Last Free Spin' text when the last free spin is running.",
+        "type": "systemText",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 70
+                }
+            },
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 5
+                    }
+                },
+                "desktop:en_ss": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 5
+                    }
+                },
+                "desktop:id": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:ru": {
+                    "style": {
+                        // "fontSize": 700,
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        // "fontSize": 600,
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:vi": {
+                    "transform": {
+                        "scale": {
+                            "y": 1.2
+                        }
+                    },
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "fontWeight": "bolder",
+                        "strokeThickness": 4,
+                        "fontFamily": "Helvetica"
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        // "fontSize": 200,
+                        "fontSize": 30,
+                        "strokeThickness": 4,
+                        "wordWrap": false
+                    }
+                },
+                "desktop:th": {
+                    "style": {
+                        // "fontSize": 340,
+                        "fontSize": 35,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "mobile:en": {
+                    // "style"
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": true,
+                        "wordWrapWidth": 700,
+                        "breakWords": true,
+                        "stroke": "#880007",
+                        "strokeThickness": 4,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:en_ss": {
+                    // "style"
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": true,
+                        "wordWrapWidth": 1000,
+                        "breakWords": true,
+                        "stroke": "#880007",
+                        "strokeThickness": 4,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:ru": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 4
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        // "fontSize": 120,
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5,
+                        // "fontWeight":"normal"
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        // "fontSize": 900,
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        // "strokeThickness": 15,
+                        "strokeThickness": 5,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:vi": {
+                    "transform": {
+                        "scale": {
+                            "y": 1.2
+                        }
+                    },
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "fontWeight": "bolder",
+                        "strokeThickness": 4,
+                        "fontFamily": "Helvetica"
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        // "fontSize": 200,
+                        // "fontSize":18,
+                        "fontSize": 25,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                }
+            },
+            "behaviors": [
+                "freeSpinsLastSpinVisibilitySetter",
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "fsCard_LastFreeSpin",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#E4080A",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 1000,
+                "align": "center",
+                // "fontWeight": "normal",
+                "fontWeight": "bolder",
+                "dropShadow": false,
+                "stroke": "#880007",
+                "strokeThickness": 20,
+                "wordWrap": true,
+                // "wordWrapWidth": 200,
+                // "wordWrapWidth":1000,
+                "wordWrapWidth": 1000,
+                "breakWords": true
+            },
+            // "clientAreaWidth": 100,
+            // "clientAreaHeight": 130
+        }
+    },
+    {
+        "name": "freeSpinActiveMultipliersHeaderWild",
+        "description": "Displays 'WILD' text in the active multipliers header.",
+        "type": "systemText",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": -2
+                },
+                "scale": {
+                    "x": 1,
+                    "y": 1.3
+                }
+            },
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 5
+                    }
+                },
+                "desktop:en_ss": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 5
+                    }
+                },
+                "desktop:id": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:ru": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:vi": {
+                    "transform": {
+                        "position":{
+                            "y": 4.5
+                        },
+                        "scale": {
+                            "x": 1,
+                            "y": 1.55
+                        }
+                    },
+                    "style": {
+                        "fontSize": 25,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:th": {
+                    "style": {
+                        "fontSize": 35,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "mobile:en": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": true,
+                        "wordWrapWidth": 700,
+                        "breakWords": true,
+                        "stroke": "#880007",
+                        "strokeThickness": 4,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:en_ss": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": true,
+                        "wordWrapWidth": 1000,
+                        "breakWords": true,
+                        "stroke": "#880007",
+                        "strokeThickness": 4,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:ru": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 4
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 4,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:vi": {
+                    "style": {
+                        "fontSize": 25,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "fontSize": 25,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "fsCard_ActiveHeaderWild",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#E4080A",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 3000,
+                "align": "center",
+                // "fontWeight": "normal",
+                "fontWeight": "bolder",
+                "dropShadow": false,
+                "stroke": "#880007",
+                "strokeThickness": 20,
+                "wordWrap": false
+            }
+            // "clientAreaWidth": 100,
+            // "clientAreaHeight": 65
+        }
+    },
+    {
+        "name": "freeSpinActiveMultipliersHeaderMultiplier",
+        "description": "Displays 'MULTIPLIER' text in the active multipliers header.",
+        "type": "systemText",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 0,
+                    "y": 41
+                },
+                "scale": {
+                    "x": 0.6,
+                    "y": 1
+                }
+            },
+            "deviceOverrides": {
+                "desktop:en": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 5
+                    }
+                },
+                "desktop:en_ss": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 5
+                    }
+                },
+                "desktop:id": {
+                    "transform": {
+                        "scale": {
+                            "x": 0.925,
+                            "y": 1.45
+                        }
+                    }
+                },
+                "desktop:ja": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:ko": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:pt-br": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:ru": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:tr": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "fontWeight": "normal",
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:vi": {
+                    "transform": {
+                        "position":{
+                            "y": 44.5
+                        },
+                        "scale": {
+                            "x": 0.875,
+                            "y": 1.4
+                        }
+                    },
+                    "style": {
+                        "fontSize": 25,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "fontWeight": "bolder",
+                        "strokeThickness": 4,
+                        "fontFamily": "Helvetica"
+                    }
+                },
+                "desktop:zh-cn": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "desktop:th": {
+                    "style": {
+                        "fontSize": 35,
+                        "wordWrap": false,
+                        "breakWords": false,
+                        "strokeThickness": 4
+                    }
+                },
+                "mobile:en": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": true,
+                        "wordWrapWidth": 700,
+                        "breakWords": true,
+                        "stroke": "#880007",
+                        "strokeThickness": 4,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:en_ss": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": true,
+                        "wordWrapWidth": 1000,
+                        "breakWords": true,
+                        "stroke": "#880007",
+                        "strokeThickness": 4,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:ru": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:id": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 4
+                    }
+                },
+                "mobile:ja": {
+                    "style": {
+                        "fontSize": 22,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:ko": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:pt-br": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:th": {
+                    "style": {
+                        "fontSize": 30,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                },
+                "mobile:tr": {
+                    "style": {
+                        "fontSize": 20,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 4,
+                        "fontWeight": "normal"
+                    }
+                },
+                "mobile:vi": {
+                    "style": {
+                        "fontSize": 25,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5,
+                        "fontWeight": "bolder",
+                        "fontFamily": "Helvetica"
+                    }
+                },
+                "mobile:zh-cn": {
+                    "style": {
+                        "fontSize": 25,
+                        "wordWrap": false,
+                        "stroke": "#880007",
+                        "strokeThickness": 5
+                    }
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "fsCard_ActiveHeaderMultiplier",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#E4080A",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 3000,
+                "align": "center",
+                // "fontWeight": "normal",
+                "fontWeight": "bolder",
+                "lineJoin": "round",
+                "dropShadow": false,
+                "stroke": "#880007",
+                "strokeThickness": 20,
+                "wordWrap": false
+            }
+        }
+    },
+    {
+        "name": "freeSpinActiveMultipliersDisplay",
+        "description": "Displays the active wild multipliers provided by the service.",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "freeSpinActiveMultipliersSetter"
+            ],
+            "text": "",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 55,
+                "fontWeight": "normal",
+                "dropShadow": false,
+                "stroke": "#E4080A",
+                "strokeThickness": 4,
+                "lineJoin": "round",
+                "wordWrap": true,
+                "wordWrapWidth": 5000,
+                "align": "center",
+                "baseline": "alphabetic"
+            },
+            "clientAreaWidth": 140,
+            "clientAreaHeight": 120
+        }
+    },
+    {
+        "name": "fsIntroCongratulationsText",
+        "description": "Top headline for FS intro - 'CONGRATULATIONS'",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "visibleDuringFreeSpinsStarted",
+                "freeSpinsAwardedVisibleDuringSummary"
+            ],
+            "alpha": 0,
+            "isVisible": false,
+            "text": "CONGRATULATIONS",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#FFB300",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 220,
+                "align": "center",
+                "fontWeight": "normal",
+                "dropShadow": false,
+                "stroke": "#E06B00",
+                "strokeThickness": 20,
+                "wordWrap": false
+            },
+            "clientAreaWidth": 1000,
+            "clientAreaHeight": 250
+        }
+    },
+    {
+        "name": "fsIntroYouHaveWonText",
+        "description": "Middle sub-headline for FS intro - 'YOU HAVE WON'",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "visibleDuringFreeSpinsStarted",
+                "freeSpinsAwardedVisibleDuringSummary"
+            ],
+            "alpha": 0,
+            "isVisible": false,
+            "text": "YOU HAVE WON",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 140,
+                "align": "center",
+                "fontWeight": "normal",
+                "dropShadow": false,
+                "stroke": "#E4080A",
+                "strokeThickness": 20,
+                "wordWrap": false
+            },
+            "clientAreaWidth": 1000,
+            "clientAreaHeight": 180
+        }
+    },
+    {
+        "name": "fsIntroFreeSpinsText",
+        "description": "Bottom headline for FS intro - 'FREE SPINS' (visible only during intro, NOT during summary)",
+        "type": "systemText",
+        "definition": {
+            "behaviors": [
+                "visibleDuringFreeSpinsStarted",
+                "hiddenDuringSummary"
+            ],
+            "alpha": 0,
+            "isVisible": false,
+            "text": "FREE SPINS",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 140,
+                "align": "center",
+                "fontWeight": "normal",
+                "dropShadow": false,
+                "stroke": "#E4080A",
+                "strokeThickness": 20,
+                "wordWrap": false
+            },
+            "clientAreaWidth": 1000,
+            "clientAreaHeight": 180
+        }
+    },
+    {
+        "name": "fsOutroNoWinText",
+        "description": "Text shown in summary when free spins end with 0 win - 'FREESPINS ENDED'",
+        "type": "systemText",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 280,
+                    "y": 150
+                }
+            },
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ],
+            "text": "FreespinsEnded",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "The Last Shuriken",
+                "fontSize": 90,
+                "align": "center",
+                "fontWeight": "normal",
+                "dropShadow": false,
+                "stroke": "#E4080A",
+                "strokeThickness": 20,
+                "wordWrap": true,
+                "wordWrapWidth": 600
+            }
+        }
+    }
+]

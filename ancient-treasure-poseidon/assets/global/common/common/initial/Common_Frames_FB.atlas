@@ -1,0 +1,96 @@
+Common_Frames_FB.jpg
+size: 957, 687
+format: jpg
+filter: Linear, Linear
+repeat: none
+geo_01
+  rotate: false
+  xy: 3, 3
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+Common_Ring
+  rotate: false
+  xy: 519, 3
+  size: 435, 435
+  orig: 435, 435
+  offset: 0, 0
+  index: -1
+BW_Shine
+  rotate: false
+  xy: 519, 442
+  size: 250, 242
+  orig: 250, 242
+  offset: 0, 0
+  index: -1
+StarBurst
+  rotate: false
+  xy: 773, 442
+  size: 149, 99
+  orig: 149, 99
+  offset: 0, 0
+  index: -1
+Sparkle_Grey_1
+  rotate: false
+  xy: 926, 442
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+Sparkle
+  rotate: false
+  xy: 773, 545
+  size: 127, 128
+  orig: 127, 128
+  offset: 0, 0
+  index: -1
+Expand_Glow
+  rotate: false
+  xy: 3, 519
+  size: 248, 95
+  orig: 248, 95
+  offset: 0, 0
+  index: -1
+Neon_Glow
+  rotate: false
+  xy: 1, 1
+  size: 1,1
+  orig: 1,1
+  offset: 0, 0
+  index: -1
+Num
+  rotate: false
+  xy: 1, 1
+  size: 1,1
+  orig: 1,1
+  offset: 0, 0
+  index: -1
+Price_BK
+  rotate: false
+  xy: 1, 1
+  size: 1,1
+  orig: 1,1
+  offset: 0, 0
+  index: -1
+Price_BK_Disabled
+  rotate: false
+  xy: 1, 1
+  size: 1,1
+  orig: 1,1
+  offset: 0, 0
+  index: -1
+Scatter_Background
+  rotate: false
+  xy: 1, 1
+  size: 1,1
+  orig: 1,1
+  offset: 0, 0
+  index: -1
+Selection
+  rotate: false
+  xy: 1, 1
+  size: 1,1
+  orig: 1,1
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,103 @@
+{
+"skeleton": { "hash": "b9ggreXSLexqioKeGUEOC35l620", "spine": "3.7.94", "width": 1224, "height": 719, "images": "./images/", "audio": "D:/Games/PuppyHouse/Structure/01_SOURCE/Animation/Spine/SpineProjectFiles/Reel" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "Reel_Left", "parent": "root" },
+	{ "name": "Vertical_Bar", "parent": "Reel_Left", "x": -553.5, "y": -34 },
+	{ "name": "BaseFrame_HB", "parent": "Reel_Left", "x": -268.5, "y": -321.5 },
+	{ "name": "Horzontal_Bar", "parent": "Reel_Left", "x": -268.5, "y": 284.5 },
+	{ "name": "Paw_Frame_Bottom", "parent": "Reel_Left", "x": -557, "y": -302 },
+	{ "name": "Paw_Frame_Top", "parent": "Reel_Left", "x": -552.5, "y": 305 },
+	{ "name": "Reel_Right", "parent": "root", "scaleX": -1 },
+	{ "name": "Vertical_Bar2", "parent": "Reel_Right", "x": -553.5, "y": -34 },
+	{ "name": "BaseFrame_HB2", "parent": "Reel_Right", "x": -268.5, "y": -321.5 },
+	{ "name": "Horzontal_Bar2", "parent": "Reel_Right", "x": -268.5, "y": 284.5 },
+	{ "name": "Paw_Frame_Bottom2", "parent": "Reel_Right", "x": -557, "y": -302 },
+	{ "name": "Paw_Frame_Top2", "parent": "Reel_Right", "x": -552.5, "y": 305 }
+],
+"slots": [
+	{ "name": "Vertical_Bar", "bone": "Vertical_Bar", "attachment": "Vertical_Bar" },
+	{ "name": "Vertical_Bar2", "bone": "Vertical_Bar2", "attachment": "Vertical_Bar" },
+	{ "name": "BaseFrame_HB", "bone": "BaseFrame_HB", "attachment": "BaseFrame_HB" },
+	{ "name": "BaseFrame_HB2", "bone": "BaseFrame_HB2", "attachment": "BaseFrame_HB" },
+	{ "name": "Horzontal_Bar", "bone": "Horzontal_Bar", "attachment": "Horzontal_Bar" },
+	{ "name": "Horzontal_Bar2", "bone": "Horzontal_Bar2", "attachment": "Horzontal_Bar" },
+	{ "name": "Paw_Frame_Bottom", "bone": "Paw_Frame_Bottom", "attachment": "Paw_Frame_Bottom" },
+	{ "name": "Paw_Frame_Bottom2", "bone": "Paw_Frame_Bottom2", "attachment": "Paw_Frame_Bottom" },
+	{ "name": "Paw_Frame_Top", "bone": "Paw_Frame_Top", "attachment": "Paw_Frame_Top" },
+	{ "name": "Paw_Frame_Top2", "bone": "Paw_Frame_Top2", "attachment": "Paw_Frame_Top" }
+],
+"skins": {
+	"default": {},
+	"Base": {
+		"BaseFrame_HB": {
+			"BaseFrame_HB": { "x": 1.5, "width": 543, "height": 65 }
+		},
+		"BaseFrame_HB2": {
+			"BaseFrame_HB": { "x": 1.5, "width": 543, "height": 65 }
+		},
+		"Horzontal_Bar": {
+			"Horzontal_Bar": { "x": 1.5, "width": 543, "height": 65 }
+		},
+		"Horzontal_Bar2": {
+			"Horzontal_Bar": { "x": 1.5, "width": 543, "height": 65 }
+		},
+		"Paw_Frame_Bottom": {
+			"Paw_Frame_Bottom": { "width": 110, "height": 106 }
+		},
+		"Paw_Frame_Bottom2": {
+			"Paw_Frame_Bottom": { "width": 110, "height": 106 }
+		},
+		"Paw_Frame_Top": {
+			"Paw_Frame_Top": { "width": 93, "height": 118 }
+		},
+		"Paw_Frame_Top2": {
+			"Paw_Frame_Top": { "width": 93, "height": 118 }
+		},
+		"Vertical_Bar": {
+			"Vertical_Bar": { "width": 65, "height": 588 }
+		},
+		"Vertical_Bar2": {
+			"Vertical_Bar": { "width": 65, "height": 588 }
+		}
+	},
+	"FS": {
+		"BaseFrame_HB": {
+			"BaseFrame_HB": { "x": 1.5, "width": 543, "height": 65 }
+		},
+		"BaseFrame_HB2": {
+			"BaseFrame_HB": { "x": 1.5, "width": 543, "height": 65 }
+		},
+		"Horzontal_Bar": {
+			"Horzontal_Bar": { "x": 1.5, "width": 543, "height": 65 }
+		},
+		"Horzontal_Bar2": {
+			"Horzontal_Bar": { "x": 1.5, "width": 543, "height": 65 }
+		},
+		"Paw_Frame_Bottom": {
+			"Paw_Frame_Bottom": { "width": 110, "height": 106 }
+		},
+		"Paw_Frame_Bottom2": {
+			"Paw_Frame_Bottom": { "width": 110, "height": 106 }
+		},
+		"Paw_Frame_Top": {
+			"Paw_Frame_Top": { "width": 93, "height": 118 }
+		},
+		"Paw_Frame_Top2": {
+			"Paw_Frame_Top": { "width": 93, "height": 118 }
+		},
+		"Vertical_Bar": {
+			"Vertical_Bar": { "width": 65, "height": 588 }
+		},
+		"Vertical_Bar2": {
+			"Vertical_Bar": { "width": 65, "height": 588 }
+		}
+	}
+},
+"animations": {
+	"Collapse": {},
+	"Construct": {},
+	"FSGlow": {},
+	"Reels": {}
+}
+}

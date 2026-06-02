@@ -1,0 +1,228 @@
+{
+    "name": "mobile_ui",
+    "renderer": "ui",
+    "description": "base",
+    "scene": {
+        "objects": [
+            {
+                "name": "Console_Container",
+                "type": "uiPanel",
+                "layout": {},
+                "size": {
+                    "width": 1024,
+                    "height": 512
+                },
+                "displayComponents": [],
+                "children": [
+                    {
+                        "name": "Mobile_Letterbox_Top",
+                        "type": "uiPanel",
+                        "alpha": 0,
+                        "displayComponents": [
+                            "Panel_InfoBar_Background"
+                        ]
+                    },
+                    {
+                        "name": "Mobile_Letterbox_Bottom",
+                        "type": "uiPanel",
+                        "interactive": true,
+                        "postMessages": [
+                            "CONSOLE_HIDE_CONSOLE_MENU"
+                        ],
+                        "displayComponents": [
+                            "Panel_InfoBar_Background"
+                        ]
+                    },
+                    {
+                        "prefab": "Mobile_Bottom_Bar"
+                    },
+                    {
+                        "name": "Mobile_Screen_Overlay",
+                        "type": "uiPanel",
+                        "isVisible": false,
+                        "interactive": true,
+                        "alpha": 0.5,
+                        "invalidateParent": false,
+                        "size": {
+                            "width": 1,
+                            "height": 1
+                        },
+                        "transform": {
+                            "scale": {
+                                "x": 1,
+                                "y": 2
+                            }
+                        },
+                        "displayComponents": [
+                            "Panel_Black_Backing"
+                        ],
+                        "postMessages": [
+                            "HIDE_CONSOLE_MENU"
+                        ],
+                        "behaviors": [
+                            "Mobile_Screen_Overlay_Visibility",
+                            "fitToParent"
+                        ]
+                    },
+                    {
+                        "name": "Mobile_Content",
+                        "type": "uiPanel",
+                        "isVisible": true,
+                        "flowWhenNotVisible": true,
+                        "size": {
+                            "width": 128,
+                            "height": 128
+                        },
+                        "transform": {
+                            "position": {
+                                "y": 40
+                            }
+                        },
+                        "displayComponents": [],
+                        "children": [
+                            {
+                                "name": "Mobile_Console_GamePlayOnly_Content",
+                                "type": "uiPanel",
+                                "isVisible": true,
+                                "flowWhenNotVisible": true,
+                                "children": [
+                                    {
+                                        "name": "Mobile_Console_Butterfly",
+                                        "type": "uiPanel",
+                                        "isVisible": true,
+                                        "flowWhenNotVisible": true,
+                                        "behaviors": [
+                                            "ConsoleButterflyVisibility"
+                                        ],
+                                        "children": [
+                                            {
+                                                "prefab": "Landscape_Spin_Button_Container"
+                                            },
+                                            {
+                                                "prefab": "Portrait_Spin_Button_Container"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "prefab": "Mobile_Spin_Button_Config_Panel"
+                                    }
+                                ]
+                            },
+                            {
+                                "prefab": "Mobile_Panel_Settings"
+                            },
+                            {
+                                "prefab": "Mobile_Panel_Close_Button"
+                            }
+                        ],
+                        "behaviors": [
+                            "ConsoleVisibility"
+                        ]
+                    },
+                    {
+                        "prefab": "Mobile_Menu"
+                    },
+                    {
+                        "prefab": "Mobile_Panel_Bet"
+                    },
+                    {
+                        "prefab": "Mobile_Panel_Autoplay"
+                    },
+                    {
+                        "name": "Desktop_Dialog_Scrim_Black_Shadow",
+                        "type": "uiPanel",
+                        "isVisible": false,
+                        "interactive": true,
+                        "alpha": 0.7,
+                        "invalidateParent": false,
+                        "size": {
+                            "width": 1,
+                            "height": 1
+                        },
+                        "transform": {
+                            "scale": {
+                                "x": 1,
+                                "y": 2
+                            }
+                        },
+                        "displayComponents": [
+                            "Panel_Black_Backing"
+                        ],
+                        "postMessages": [
+                            "HIDE_CONSOLE_MENU",
+                            "CLOSE_ALL_DIALOGS"
+                        ],
+                        "behaviors": [
+                            "Dialog_Scrim_Visibility",
+                            "fitToParent"
+                        ]
+                    },
+                    {
+                        "name": "Mobile_Dialog_Scrim_Black_Solid",
+                        "type": "uiPanel",
+                        "isVisible": false,
+                        "interactive": true,
+                        "alpha": 1.0,
+                        "invalidateParent": false,
+                        "size": {
+                            "width": 1,
+                            "height": 1
+                        },
+                        "transform": {
+                            "scale": {
+                                "x": 1,
+                                "y": 2
+                            }
+                        },
+                        "displayComponents": [
+                            "Panel_Black_Backing"
+                        ],
+                        "behaviors": [
+                            "consoleDialogBackgroundShow",
+                            "consoleDialogBackgroundHide",
+                            "Dialog_Scrim_Visibility_Lobby",
+                            "fitToParent"
+                        ]
+                    }
+                ],
+                "components": [
+                    "consoleAudioSource"
+                ],
+                "behaviors": [
+                    "fitConsoleToScreen",
+                    "hideConsoleWhenIntroscreenActive"
+                ]
+            },
+            {
+                "name": "xpandexUIArea",
+                "size": {
+                    "width": 1920,
+                    "height": 1920
+                },
+                "behaviors": [
+                    "xpandexCompatibility_console"
+                ],
+                "children": [
+                    {
+                        "prefab": "Console_Dialogs"
+                    },
+                    {
+                        "prefab": "daisyWheel"
+                    }
+                ]
+            },
+            {
+                "prefab": "InfobarMobile",
+                "creationConditions": {
+                    "dataKeys": {
+                        "${Game.General.Data.IS_PROGRESSIVE}": true
+                    }
+                }
+            }
+        ]
+    },
+    "assetSets": [
+        "${Zen.Slots.AssetSetNames.CONSOLE}",
+        "${Zen.Slots.AssetSetNames.COMMON}"
+    ]
+}

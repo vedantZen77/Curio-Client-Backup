@@ -1,0 +1,171 @@
+[
+    {
+        "name": "Mobile_Panel_Bet",
+        "prefab": "Mobile_Popup_Panel",
+        "definition": {
+            "type": "betPopupPanel",
+            "scrollableContentName": "Bet_Panel_Scrollable_Content",
+            "buttonGridName": "Bet_Panel_Scrollable_Content",
+            "shadowTopName": "Bet_Panel_Shadow_Top",
+            "shadowBottomName": "Bet_Panel_Shadow_Bottom",
+            "numBetsNeededForBetScrollDisplay": 7,
+            "children": [
+                {
+                    "description": "title",
+                    "text": "Console_Bet_Lbl_TitleBet"
+                },
+                {
+                    "description": "content",
+                    "children": [
+                        {
+                            "prefab": "Bet_Panel_Scrollable_Content"
+                        }
+                    ]
+                },
+                {
+                    "description": "bottom buttons",
+                    "children": [
+                        {
+                            "description": "max bet button",
+                            "prefab": "Mobile_Popup_Panel_Bottom_Button",
+                            "postMessages": [
+                                "Proxy:BetMax",
+                                "Analytics:BetLastFromMax"
+                            ],
+                            "children": [
+                                {
+                                    "text": "Console_Bet_BtnLbl_MaxBet"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Bet_Panel_Shadow_Top",
+                    "prefab": "Console_Panel_Shadow_Top",
+                    "size": {
+                        "width": 340
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 50,
+                            "y": 68
+                        }
+                    }
+                },
+                {
+                    "name": "Bet_Panel_Shadow_Bottom",
+                    "prefab": "Console_Panel_Shadow_Bottom",
+                    "size": {
+                        "width": 340
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 50,
+                            "y": 384
+                        }
+                    }
+                }
+            ],
+            "behaviors": [
+                "Panel_Bet_Visibility",
+                "centerToParent"
+            ]
+        }
+    },
+    {
+        "name": "Bet_Panel_Scrollable_Content",
+        "definition": {
+            "type": "panelGridBet",
+            "layout": {
+                "layoutMode": "flow",
+                "flowPriority": "horizontal",
+                "overflowMode": "clip",
+                "overflowYMode": "scroll"
+            },
+            "size": {
+                "width": 350,
+                "height": 350
+            },
+            "labelConfig": {
+                "format": "currency",
+                "size": {
+                    "width": 110,
+                    "height": 52
+                },
+                "transform": {
+                    "position": {
+                        "x": 10,
+                        "y": 5
+                    }
+                },
+                "hAlign": "center",
+                "vAlign": "middle",
+                "fitToSize": true,
+                "style": {
+                    "fontFamily": "Helvetica",
+                    "fontWeight": "bold",
+                    "fontSize": "18pt",
+                    "fill": "#e8e8e8",
+                    "align": "center"
+                }
+            },
+            "children": [
+                {
+                    "prefab": "Mobile_Panel_Bet_Grid_Button"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Panel_Bet_Grid_Button",
+        "prefab": "Console_Generic_ToggleButton_3",
+        "definition": {
+            "allowToggleWithRadioGroup": false,
+            "alpha": 0.2,
+            "margin": {
+                "top": 16,
+                "right": 16,
+                "left": 16,
+                "bottom": 16
+            },
+            "size": {
+                "width": 130,
+                "height": 62
+            },
+            "radioGroup": "Console_Bet_Panel",
+            "postMessages": [
+                "UPDATE_BET_SIZE_IF_BET_CHANGED",
+                "Analytics:BetLastFromMenu"
+            ],
+            "children": [
+                {
+                    "name": "Bet_Panel_Label",
+                    "type": "uiLabel",
+                    "text": 0,
+                    "format": "currency",
+                    "style": {
+                        "fontFamily": "Helvetica",
+                        "fontWeight": "bold",
+                        "fontSize": "18pt",
+                        "fill": "#FFFFFF"
+                    },
+                    "size": {
+                        "width": 120,
+                        "height": 52
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 5,
+                            "y": 5
+                        }
+                    }
+                }
+            ],
+            "behaviors": [
+                "consoleBetButtonTransitionBehavior",
+                "ConsoleView_Enabled_Base_RealDemo"
+            ]
+        }
+    }
+]

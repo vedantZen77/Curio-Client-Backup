@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Panel_Black_Backing",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Panel_Black_Backing.png",
+      "top": 5,
+      "right": 5,
+      "bottom": 5,
+      "left": 5
+    }
+  },
+  {
+    "name": "Panel_InfoBar_Background",
+    "type": "nineSlicePlane",
+    "definition": {
+      "assetName": "Panel_InfoBar_Background.png",
+      "top": 1,
+      "right": 1,
+      "bottom": 1,
+      "left": 1
+    }
+  },
+  {
+    "name": "Panel_Black_Backing_LetterBox_Scrim",
+    "template": "Panel_Black_Backing",
+    "definition": {
+      "isVisible": false,
+      "behaviors": [
+        "consoleDialogBackgroundShow",
+        "consoleDialogBackgroundHide",
+        "Dialog_Scrim_Visibility_Lobby"
+      ]
+    }
+  },
+  {
+    "name": "Black_Shadow_LetterBox_Scrim",
+    "template": "Panel_Black_Backing",
+    "definition": {
+      "isVisible": false,
+      "alpha": 0.7,
+      "behaviors": [
+        "Dialog_Scrim_Visibility"
+      ]
+    }
+  },
+  {
+    "name": "spriteSettingsClose_enabledToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Close_Active.png",
+      "height": 74,
+      "width": 64
+    }
+  },
+  {
+    "name": "spriteSettingsClose_overToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Close_Active_Over.png",
+      "height": 74,
+      "width": 64
+    }
+  },
+  {
+    "name": "spriteSettingsClose_downToggle",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Btn_Close_Active.png",
+      "height": 74,
+      "width": 64
+    }
+  }
+]

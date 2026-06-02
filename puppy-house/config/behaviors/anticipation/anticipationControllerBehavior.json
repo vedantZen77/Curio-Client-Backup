@@ -1,0 +1,242 @@
+[
+    {
+        "name": "anticipationController",
+        "type": "anticipationController",
+        "definition": {
+            "messages": {
+                "post": {
+                    "onAnticipationStarted": [
+                        "${Zen.Slots.AnticipationMessages.ON_STARTED}",
+                        "${Game.Anticipation.Notifications.ON_ANTICIPATION_STARTED}"
+                    ],
+                    "onAnticipationStartedOnAnyReel": [
+                        "${Game.Anticipation.Notifications.ON_ANY_REEL_STARTED}"
+                    ],
+                    "onAnticipationStartedOnExplicitReel": [
+                        "${Game.Anticipation.Notifications.ON_EXPLICIT_REEL_STARTED}"
+                    ],
+                    "onAnticipationCompletedOnAnyReel": [
+                        "${Game.Anticipation.Notifications.ON_ANY_REEL_COMPLETED}"
+                    ],
+                    "onAnticipationCompletedOnExplicitReel": [
+                        "${Game.Anticipation.Notifications.ON_EXPLICIT_REEL_COMPLETED}"
+                    ],
+                    "onAnticipationCompleted": [
+                        "${Game.Anticipation.Notifications.ON_ANTICIPATION_COMPLETED}"
+                    ]
+                }
+            },
+            "symbolAnimationStates": {
+                "nonAnticipatedState": "nonwin",
+                "outroStateByAnticipationType": {
+                    "${Game.Anticipation.Types.SCATTER}": "static"
+                }
+            },
+            "assetDependencies": [
+                "${Game.AssetSetNames.BASE_SECONDARY}"
+            ]
+        }
+    },
+    {
+        "name": "anticipationTimingController",
+        "type": "anticipationTimingControl",
+        "definition": {
+            "symbolMatrixMode": "${Zen.SymbolMatrixModes.ANTICIPATION}",
+            "symbolMatrixSymbolGroupSet": "visAreaColumns",
+            "messages": [
+                "${Game.Anticipation.Operations.DO_UPDATE_TIMINGS}",
+                "${Zen.Slots.ReelMessage.SIGNAL_QUICK_STOP}",
+                "QUICK_SPIN_CLICKED"
+            ],
+            "timingPresets": {
+                "default": [
+                    {
+                        "delay": 1.5,
+                        "noHitDelay": 0.125,
+                        "conditions": {
+                            "dataKeys": {
+                                "${Zen.Slots.GameData.DO_QUICK_STOP_OR_QUICK_SPIN}": true
+                            }
+                        }
+                    },
+                    {
+                        "delay": 3.0,
+                        "noHitDelay": 0.25
+                    }
+                ]
+            },
+            "timingMap": [
+                {
+                    "anticipationIDs": [
+                        "${Game.Anticipation.Types.SCATTER}"
+                    ],
+                    "timingPresetName": "default"
+                }
+            ]
+        }
+    },
+    {
+        "name": "cascadeAnticipationTimeline",
+        "type": "messageTimeline",
+        "description": "Cascade heartbeat anticipation sequence.",
+        "definition": {
+            "startMessages": [
+                "${Game.Anticipation.Operations.DO_CASCADE_ANTICIPATION}"
+            ],
+            "stopMessages": [],
+            "restartOnStartMessage": true,
+            "maximumLoops": 1,
+            "timeline": [
+                {
+                    "time": 0.5,
+                    "messages": [
+                        {
+                            "code": "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_PULSE",
+                            "postType": "postPriority"
+                        },
+                        {
+                            "code": "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_IMPACT_LOW",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 0.7,
+                    "messages": [
+                        {
+                            "code": "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_PULSE",
+                            "postType": "postPriority"
+                        },
+                        {
+                            "code": "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_IMPACT_HIGH",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 1.5,
+                    "messages": [
+                        {
+                            "code": "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_PULSE",
+                            "postType": "postPriority"
+                        },
+                        {
+                            "code": "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_IMPACT_LOW",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 1.7,
+                    "messages": [
+                        {
+                            "code": "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_PULSE",
+                            "postType": "postPriority"
+                        },
+                        {
+                            "code": "Config.Anticipation.Operations.DO_CASCADE_ANTICIPATION_IMPACT_HIGH",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 3.0,
+                    "messages": [
+                        {
+                            "code": "${Game.Anticipation.Notifications.ON_CASCADE_ANTICIPATION_COMPLETED}",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "cascadeBonusAnticipationTimeline",
+        "type": "messageTimeline",
+        "description": "Retrigger cascade anticipation sequence.",
+        "definition": {
+            "startMessages": [
+                "${Game.Anticipation.Operations.DO_BONUS_REEL_CASCADE_ANTICIPATION}"
+            ],
+            "stopMessages": [],
+            "restartOnStartMessage": true,
+            "maximumLoops": 1,
+            "timeline": [
+                {
+                    "time": 0.1,
+                    "messages": [
+                        {
+                            "code": "Config.Anticipation.Operations.DO_CASCADE_TOP_ANTICIPATION_PULSE",
+                            "postType": "postPriority"
+                        },
+                        {
+                            "code": "Config.Anticipation.Operations.DO_CASCADE_TOP_ANTICIPATION_IMPACT_LOW",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 0.3,
+                    "messages": [
+                        {
+                            "code": "Config.Anticipation.Operations.DO_CASCADE_TOP_ANTICIPATION_PULSE",
+                            "postType": "postPriority"
+                        },
+                        {
+                            "code": "Config.Anticipation.Operations.DO_CASCADE_TOP_ANTICIPATION_IMPACT_HIGH",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 0.7,
+                    "messages": [
+                        {
+                            "code": "${Game.Anticipation.Notifications.ON_BONUS_REEL_CASCADE_ANTICIPATION_COMPLETED}",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "cascadeAnticipationSymbolController",
+        "type": "cascadeAnticipationSymbols",
+        "description": "Updates symbol animation states for cascade anticipating symbols.",
+        "definition": {
+            "anticipationStartedMessages": [
+                "${Game.Anticipation.Operations.DO_CASCADE_ANTICIPATION}"
+            ],
+            "anticipationCompletedMessages": [
+                "${Game.Anticipation.Notifications.ON_CASCADE_ANTICIPATION_COMPLETED}"
+            ],
+            "assetDependencies": [
+                "${Game.AssetSetNames.BASE_SECONDARY}"
+            ],
+            "nonAnticipatedState": "nonwin",
+            "outroState": "static"
+        }
+    },
+    {
+        "name": "cascadeRetriggerAnticipationSymbolController",
+        "type": "cascadeAnticipationSymbols",
+        "description": "Updates symbol animation states for cascade anticipating symbols.",
+        "definition": {
+            "anticipationStartedMessages": [
+                "${Game.Anticipation.Operations.DO_BONUS_REEL_CASCADE_ANTICIPATION}"
+            ],
+            "anticipationCompletedMessages": [
+                "${Game.Anticipation.Notifications.ON_BONUS_REEL_CASCADE_ANTICIPATION_COMPLETED}"
+            ],
+            "assetDependencies": [
+                "${Game.AssetSetNames.BASE_SECONDARY}"
+            ],
+            "nonAnticipatedState": "nonwin",
+            "outroState": "static",
+            //"symbolMatrix": "bonusSymbolMatrix",
+            "anticipatedState": "Game.Anticipation.Types.BONUS"
+        }
+    }
+]

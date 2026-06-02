@@ -1,0 +1,132 @@
+[
+  {
+    // Transition TO free spins choice menu timeline (BaseGame -> FreeSpinsChoice).
+    // This transition does NOT show free spins visuals - only the choice menu.
+    "name": "transitionToFreeSpinsChoiceTimeline",
+    "type": "messageTimeline",
+    "definition": {
+      "startMessages": [
+        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}"
+      ],
+      "stopMessages": [],
+      "restartOnStartMessage": true,
+      "maximumLoops": 1,
+      "timeline": [
+        {
+          "time": 4,
+          "messages": [
+            {
+              "code": "${Game.Transition.Notifications.ON_TRANSITION_TO_FREE_SPINS_CHOICE_COMPLETED}",
+              "postType": "postPriority"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    // Transition TO free spins timeline (FreeSpinsChoice -> FreeSpins).
+    "name": "transitionToFreeSpinsTimeline",
+    "type": "messageTimeline",
+    "definition": {
+      "startMessages": [
+        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}"
+      ],
+      "stopMessages": [],
+      "restartOnStartMessage": true,
+      "maximumLoops": 1,
+      "timeline": [
+        {
+          "time": 2.1,
+          "messages": [
+            {
+              "code": "Config.Transition.Operations.DO_CONSTRUCT_REEL_FRAME",
+              "postType": "postPriority"
+            }
+          ]
+        },
+        {
+          "time": 4,
+          "messages": [
+            {
+              "code": "${Game.Transition.Notifications.ON_TRANSITION_TO_FREE_SPINS_COMPLETED}",
+              "postType": "postPriority"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    // Transition TO base (FROM free spins) timeline.
+    "name": "transitionToBaseFromFreeSpinsTimeline",
+    "type": "messageTimeline",
+    "definition": {
+      "startMessages": ["${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"],
+      "stopMessages": [],
+      "restartOnStartMessage": true,
+      "maximumLoops": 1,
+      "timeline": [
+        {
+          "time": 0.5,
+          "messages": [
+            {
+              "code": "${Game.Transition.Notifications.ON_TRANSITION_TO_BASE_COMPLETED}",
+              "postType": "postPriority"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    // Transition TO pick bonus timeline.
+    // This timeline is used for entering the pick bonus in both base and free spins.
+    "name": "transitionToPickBonusTimeline",
+    "type": "messageTimeline",
+    "definition": {
+      "startMessages": [
+        "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+      ],
+      "stopMessages": [],
+      "restartOnStartMessage": true,
+      "maximumLoops": 1,
+      "timeline": [
+        {
+          "time": 3.75,
+          "messages": [
+            {
+              "code": "${Game.Transition.Notifications.ON_TRANSITION_TO_PICK_BONUS_COMPLETED}",
+              "postType": "postPriority"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    // Transition FROM pick bonus timeline.
+    // This timeline is used for exiting the pick bonus in both base and free spins.
+    "name": "transitionFromPickBonusTimeline",
+    "type": "messageTimeline",
+    "definition": {
+      "startMessages": [
+        "${Game.Transition.Operations.DO_TRANSITION_FROM_PICK_BONUS}"
+      ],
+      "stopMessages": [],
+      "restartOnStartMessage": true,
+      "maximumLoops": 1,
+      "timeline": [
+        {
+          "time": 0.5,
+          "messages": [
+            {
+              "code": "${Game.Transition.Notifications.ON_TRANSITION_FROM_PICK_BONUS_COMPLETED}",
+              "postType": "postPriority"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

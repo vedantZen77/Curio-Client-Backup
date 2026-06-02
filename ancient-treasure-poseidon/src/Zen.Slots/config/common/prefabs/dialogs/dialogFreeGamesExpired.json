@@ -1,0 +1,73 @@
+[
+    {
+        "name": "Console_Dialog_FreeGamesExpired",
+        "prefab": "Console_Dialog_FreeGames",
+        "definition": {
+            "children": [
+                {
+                    "name": "Console_Dialog_FreeGamesExpired_Container",
+                    "children": [
+                        {
+                            "name": "Console_Dialog_FreeGamesExpired_TextContainer",
+                            "layout": {
+                                "layoutMode": "flow",
+                                "horizontalOrigin": "center",
+                                "hAlign": "center",
+                                "padding": {
+                                    "top": 30
+                                }
+                            },
+                            "children": [
+                                {
+                                    "prefab": "Console_Dialog_FreeGames_Subtitle",
+                                    "name": "Console_Dialog_FreeGamesExpired_Lbl_SessionExpired",
+                                    "text": "FreeGames_Lbl_SessionExpired",
+                                    "size": {
+                                        "height": 100
+                                    },
+                                    "margin": {
+                                        "bottom": 30
+                                    }
+                                },
+                                {
+                                    "prefab": "Console_Dialog_FreeGames_Body",
+                                    "name": "Console_Dialog_FreeGamesExpired_Lbl_WinsAlreadyAdded",
+                                    "text": "FreeGames_Lbl_WinsAlreadyAdded",
+                                    "size": {
+                                        "height": 100
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGamesExpired_ButtonContainer",
+                            "layout": {
+                                "layoutMode": "flow",
+                                "horizontalOrigin": "center",
+                                "hAlign": "center"
+                            },
+                            "children": [
+                                {
+                                    "prefab": "Console_Generic_Button_3",
+                                    "name": "Console_Dialog_FreeGamesExpired_ContinueButton",
+                                    "postMessages": [
+                                        "CLOSE_ALL_DIALOGS",
+                                        "FREE_GAMES_CONTINUE",
+                                        "HIDE_CONSOLE_MENU"
+                                    ],
+                                    "children": [
+                                        {
+                                            "prefab": "Console_Dialog_FreeGames_Lbl_Button",
+                                            "name": "Console_Dialog_FreeGamesExpired_Lbl_Continue",
+                                            "text": "FreeGames_BtnLbl_Continue"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

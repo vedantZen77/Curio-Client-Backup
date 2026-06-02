@@ -1,0 +1,241 @@
+[
+    {
+        "name": "VisAreaTapped",
+        "type": "inputEvent",
+        "definition": {
+            "eventTypes": [
+                "tap"
+            ],
+            "triggeredBehaviors": [
+                "PostTapToClickAreaMessage"
+            ]
+        }
+    },
+    {
+        "name": "VisAreaClicked",
+        "type": "inputEvent",
+        "definition": {
+            "eventTypes": [
+                "click"
+            ],
+            "triggeredBehaviors": [
+                "PostTapToClickAreaMessage",
+                "PostVisAreaClicked"
+            ]
+        }
+    },
+    {
+        "name": "PostTapToClickAreaMessage",
+        "type": "messagePost",
+        "definition": {
+            "postType": "postPriority",
+            "code": "${Game.General.Notifications.ON_GAME_AREA_CLICKED}"
+        }
+    },
+    {
+        "name": "PostTapToStopAnalytics",
+        "type": "messagePost",
+        "definition": {
+            "postType": "postPriority",
+            "code": "Analytics:StopOriginReels"
+        }
+    },
+    {
+        "name": "PostTapToSpin",
+        "type": "messagePost",
+        "definition": {
+            "postType": "postPriority",
+            "code": "TAP_TO_SPIN"
+        }
+    },
+    {
+        "name": "PostVisAreaClicked",
+        "type": "messagePost",
+        "definition": {
+            "postType": "postPriority",
+            "code": "VisAreaClicked"
+        }
+    },
+    {
+        "name": "VisAreaClickableController",
+        "type": "changePropertiesOnMessage",
+        "description": "Controls the area that covers the game allowing the player to dismiss the summary",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Zen.Slots.WinPresentationMessage.COUNT_UP_START}"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "interactive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "${Zen.WinPresentationMessage.WIN_PRESENTATION_CLEAR}",
+                        "${Zen.WinPresentationMessage.WIN_INTERRUPT}",
+                        "${Zen.Slots.ReelMessage.SPIN_START}"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "interactive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "EnableTapOrSpaceBarToQuickStopOnSpinMessageProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.ReelMessage.SPIN_START}"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.ClientData.QUICK_STOP_AVAILABLE}": true,
+                    "${Zen.Slots.GameData.DO_QUICK_SPIN}": false
+                }
+            },
+            "outputs": [
+                {
+                    "code": "${Zen.Slots.ReelMessage.DO_ALLOW_TAP_OR_KEY_PRESS_TO_QUICK_STOP}",
+                    "postType": "postPriority"
+                }
+            ]
+        }
+    },
+    {
+        "name": "EnableTapOrSpaceBarToQuickStopOnAnticipationMessageProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Game.Anticipation.Notifications.ON_ANY_REEL_STARTED}"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.ClientData.QUICK_STOP_AVAILABLE}": true
+                }
+            },
+            "outputs": [
+                {
+                    "code": "${Zen.Slots.ReelMessage.DO_ALLOW_TAP_OR_KEY_PRESS_TO_QUICK_STOP}",
+                    "postType": "postPriority"
+                }
+            ]
+        }
+    },
+    {
+        "name": "DisableTapOrSpaceBarToQuickStopMessageProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.ReelMessage.SPIN_STOP}",
+                "${Zen.Slots.ReelMessage.SIGNAL_QUICK_STOP}",
+                "${Zen.Slots.WinPresentationMessage.COUNT_UP_START}"
+            ],
+            "outputs": [
+                {
+                    "code": "${Zen.Slots.ReelMessage.DO_DISALLOW_TAP_OR_KEY_PRESS_TO_QUICK_STOP}",
+                    "postType": "postPriority"
+                }
+            ]
+        }
+    },
+    {
+        "name": "KeyPressToQuickStopBehavior",
+        "type": "keyPressToQuickStopBehavior",
+        "definition": {
+            "keyCode": 32,
+            "conditionsForKeyPress": {
+                "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                "${Zen.Console.ConsoleOptions.SPACE_TO_SPIN_AVAILABLE}": true,
+                "${Zen.Slots.SystemSettingData.SPACE_TO_SPIN}": true,
+                "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                "${Zen.Slots.ClientData.IS_UI_BLOCKED}": false,
+                "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false
+            }
+        }
+    },
+    {
+        "name": "ReelVisAreaClickableController",
+        "type": "changePropertiesOnMessage",
+        "description": "Allows for quick stop by clicking in the reel area",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Zen.Slots.ReelMessage.DO_ALLOW_TAP_OR_KEY_PRESS_TO_QUICK_STOP}"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "interactive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "${Zen.Slots.ReelMessage.DO_DISALLOW_TAP_OR_KEY_PRESS_TO_QUICK_STOP}"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "interactive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "DisableSpinButtonOnQuickStopMessageProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Slots.ReelMessage.SIGNAL_QUICK_STOP}"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Game.General.Data.GAME_STATE_AT_START_OF_ROUND}": [
+                        "${Zen.Slots.GameStates.BASE_GAME}",
+                        "${Zen.Slots.GameStates.FREE_SPINS_COMPLETE}"
+                    ]
+                }
+            },
+            "outputs": [
+                {
+                    "code": "${Zen.Console.SpinButtonMessages.CHANGE_STATE_MESSAGE}",
+                    "postType": "postPriority",
+                    "parcel": {
+                        "newState": "${Zen.Console.SpinButtonStates.STATE_DISABLED}"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "EnableSpinButtonOnAnticipationMessageProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Game.Anticipation.Notifications.ON_ANY_REEL_STARTED}"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Game.General.Data.GAME_STATE_AT_START_OF_ROUND}": [
+                        "${Zen.Slots.GameStates.BASE_GAME}",
+                        "${Zen.Slots.GameStates.FREE_SPINS_COMPLETE}"
+                    ],
+                    "${Zen.Slots.ClientData.QUICK_STOP_AVAILABLE}": true
+                }
+            },
+            "outputs": [
+                {
+                    "code": "${Zen.Console.SpinButtonMessages.CHANGE_STATE_MESSAGE}",
+                    "postType": "postPriority",
+                    "parcel": {
+                        "newState": "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}"
+                    }
+                }
+            ]
+        }
+    }
+]

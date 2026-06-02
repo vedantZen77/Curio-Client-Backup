@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Console_Autoplay_Buttons_Container",
+        "description": "Positions and holds the autoplay start and autoplay stop bttons (only one shows at a time).",
+        "type": "uiPanel",
+        "definition": {
+            "flowWhenNotVisible": true,
+            "autoCenterPivot": true,
+            "size": {
+                "width": 76,
+                "height": 44
+            },
+            "margin": {
+                "top": 39
+            },
+            "children": [
+                {
+                    "prefab": "Console_Autoplay_Stop_Button"
+                },
+                {
+                    "prefab": "Console_Autoplay_Start_Button"
+                }
+            ]
+        }
+    }
+]

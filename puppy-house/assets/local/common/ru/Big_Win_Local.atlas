@@ -1,0 +1,55 @@
+Big_Win_Local.png
+size: 1955, 1734
+format: png
+filter: Linear, Linear
+repeat: none
+Txt_Epic_Win
+  rotate: false
+  xy: 1, 1
+  size: 1525, 467
+  orig: 1525, 467
+  offset: 0, 0
+  index: -1
+Txt_Big_Win
+  rotate: false
+  xy: 1, 470
+  size: 1204, 437
+  orig: 1204, 437
+  offset: 0, 0
+  index: -1
+Txt_Super_Win
+  rotate: false
+  xy: 1, 909
+  size: 1525, 431
+  orig: 1525, 431
+  offset: 0, 0
+  index: -1
+Txt_Magma_Win
+  rotate: false
+  xy: 1, 1342
+  size: 1953, 391
+  orig: 1953, 391
+  offset: 0, 0
+  index: -1
+Light_Burst
+  rotate: false
+  xy: 1207, 470
+  size: 360, 337
+  orig: 360, 337
+  offset: 0, 0
+  index: -1
+_Empty
+  rotate: false
+  xy: 1528, 1
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+Crack
+  rotate: false
+  xy: 1528, 1
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+

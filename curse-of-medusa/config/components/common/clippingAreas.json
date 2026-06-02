@@ -1,0 +1,170 @@
+[
+    {
+        "name": "xpandex_clipAreaComponent",
+        "type": "clippingArea",
+        "description": "Clips the area around the outermost bounds of the xpandex to prevent overflow.  Should be placed on all objects that have an xpandex behavior.",
+        "definition": {
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": -320,
+                            "y": -600
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": -320,
+                                "y": -600
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "x": -600,
+                                "y": -320
+                            }
+                        }
+                    }
+                }
+            },
+            "mask": {
+                "shapeType": "rectangle",
+                "size": {
+                    "width": 1920,
+                    "height": 1920
+                }
+            }
+        }
+    },
+    {
+        "name": "reelClipArea",
+        "type": "clippingArea",
+        "description": "The main reel clipping area which defines the area within which symbols are visible.",
+        "definition": {
+            "mask": {
+                "shapeType": "rectangle",
+                "position": {
+                    "x": -82,
+                    "y": 0
+                },
+                "size": {
+                    "width": 840,
+                    "height": 420
+                }
+            }
+        }
+    },
+    {
+        "name": "bonusMatrixClipArea",
+        "type": "clippingArea",
+        "definition": {
+            "mask": {
+                "shapeType": "rectangle",
+                // "transform": {
+                //     "y": 9
+                // },
+                "position": {
+                    "x": -66,
+                    "y": 0
+                },
+                "size": {
+                    "width": 525,
+                    "height": 120
+                }
+            }
+        }
+    },
+    {
+        "name": "anticipationClipAreaComponent",
+        "type": "clippingArea",
+        "definition": {
+            "mask": {
+                "shapeType": "polygon",
+                "points": [
+                    {
+                        "x": -397,
+                        "y": 205
+                    },
+                    {
+                        "x": -397,
+                        "y": -213
+                    },
+                    {
+                        "x": 363,
+                        "y": -213
+                    },
+                    {
+                        "x": 363,
+                        "y": 205
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "name": "reelAnticipationClipAreaComponent",
+        "type": "clippingArea",
+        "definition": {
+            "transform": {
+                "position": {
+                    "y": 17
+                },
+                "scale": {
+                    "y": 0.95
+                }
+            },
+            "mask": {
+                "shapeType": "polygon",
+                "points": [
+                    {
+                        "x": -397,
+                        "y": 205
+                    },
+                    {
+                        "x": -397,
+                        "y": -213
+                    },
+                    {
+                        "x": 363,
+                        "y": -213
+                    },
+                    {
+                        "x": 363,
+                        "y": 205
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "name": "pickBonusClipArea",
+        "type": "clippingArea",
+        "definition": {
+            "mask": {
+                "shapeType": "rectangle",
+                "size": {
+                    "x": 1600,
+                    "y": 1250
+                },
+                "position": {
+                    "x": -785,
+                    "y": -1375
+                }
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "mask": {
+                        "size": {
+                            "y": 1220
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

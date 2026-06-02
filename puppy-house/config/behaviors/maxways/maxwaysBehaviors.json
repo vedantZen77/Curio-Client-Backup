@@ -1,0 +1,194 @@
+[
+  {
+    "name": "maxwaysNumberDisplay",
+    "type": "updateMaxwaysNumberDisplay",
+    "definition": {
+      "messages": [
+        "${Zen.Slots.SymbolMessages.ON_SYMBOL_GROUP_BOUNCE_STARTED}",
+        "${Zen.ClientServiceMessage.GAME_READY}",
+        "${Zen.Slots.ReelMessage.SPIN_STOP}"
+      ],
+      "resetMessages": [
+        "${Zen.Slots.ReelMessage.SPIN_START}",
+        // TODO: When proper transitions are in, these may need to be changed so you don't see the snap update.
+        "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}"
+      ]
+    }
+  },
+  {
+    // Tweens the Maxways logo in and out with the numerical display.
+    "name": "showMaxwaysLogo",
+    "type": "tweenOnMessage",
+    "definition": {
+      "tweenEntries": [
+        {
+          "messages": {
+            "start": [
+              "${Zen.Slots.SymbolMessages.ON_SYMBOL_GROUP_BOUNCE_STARTED}",
+              "${Zen.ClientServiceMessage.GAME_READY}",
+              "${Zen.Slots.ReelMessage.SPIN_STOP}"
+            ]
+          },
+          "tweens": [
+            {
+              "ease": "linear",
+              "duration": 0,
+              "to": {
+                "alpha": 1.0
+              }
+            }
+          ]
+        },
+        {
+          "messages": {
+            "start": [
+              "${Zen.Slots.ReelMessage.SPIN_START}",
+              // TODO: When proper transitions are in, these may need to be changed so you don't see the snap update.
+              "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}",
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+              "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}"
+            ]
+          },
+          "tweens": [
+            {
+              "ease": "linear",
+              "duration": 0.25,
+              "to": {
+                "alpha": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "ultimateMaxwaysDetectionBehavior",
+    "type": "ultimateMaxwaysDetectionBehavior",
+    "description": "Detects when ultimate maxways (262144 ways or all 8 symbols per reel) is reached",
+    "definition": {}
+  },
+  {
+    "name": "ultimateMaxwaysVisibilityController",
+    "type": "changePropertiesOnMessage",
+    "description": "Shows/hides ultimate maxways container based on animation trigger",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "Game.Maxways.Operations.DO_PLAY_ULTIMATE_MAXWAYS_ANIMATION"
+          ],
+          "properties": {
+            "isVisible": true,
+            "alpha": 1
+          },
+          "completeImmediately": true
+        },
+        {
+          "messages": [
+            "Game.Maxways.Operations.DO_HIDE_ULTIMATE_MAXWAYS_ANIMATION"
+          ],
+          "properties": {
+            "isVisible": false,
+            "alpha": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "ultimateMaxwaysScrimVisibilityController",
+    "type": "changePropertiesOnMessage",
+    "description": "Shows/hides scrim behind ultimate maxways animation",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "Game.Maxways.Operations.DO_PLAY_ULTIMATE_MAXWAYS_ANIMATION"
+          ],
+          "properties": {
+            "isVisible": true,
+            "alpha": 0.8
+          }
+        },
+        {
+          "messages": [
+            "Game.Maxways.Operations.DO_HIDE_ULTIMATE_MAXWAYS_ANIMATION"
+          ],
+          "properties": {
+            "isVisible": false,
+            "alpha": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "ultimateMaxwaysAnimationController",
+    "type": "tweenOnMessage",
+    "description": "Controls animation timing - hides container after animation completes",
+    "definition": {
+      "tweenEntries": [
+        {
+          "messages": {
+            "start": [
+              "Game.Maxways.Operations.DO_PLAY_ULTIMATE_MAXWAYS_ANIMATION"
+            ]
+          },
+          "tweens": [
+            {
+              "ease": "linear",
+              "duration": 0,
+              "to": {
+                "isVisible": true,
+                "alpha": 1
+              },
+              "completeImmediately": true
+            }
+          ]
+        },
+        {
+          "messages": {
+            "start": [
+              "Game.Maxways.Operations.DO_HIDE_ULTIMATE_MAXWAYS_ANIMATION"
+            ]
+          },
+          "tweens": [
+            {
+              "ease": "linear",
+              "duration": 0.1,
+              "to": {
+                "isVisible": false,
+                "alpha": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "reparentUltimateMaxwaysToUpperLayer",
+    "type": "changeParentingOnMessage",
+    "description": "Sets z-index of ultimate maxways container to appear above multiplier (same level as winMultiplierValueContainer)",
+    "definition": {
+      "entries": [
+        {
+          "triggerMessages": [
+            "Game.Maxways.Operations.DO_PLAY_ULTIMATE_MAXWAYS_ANIMATION"
+          ],
+          "parent": "slidingContainerUpper",
+          "index": 1000
+        }
+      ]
+    }
+  },
+  {
+    "name": "ultimateMaxwaysCompletionBehavior",
+    "type": "ultimateMaxwaysCompletionBehavior",
+    "description": "Waits for both animations (anim + text) to complete before hiding container",
+    "definition": {}
+  }
+]

@@ -1,0 +1,854 @@
+[
+    {
+        "name": "UpdateSpinButtonPosition_Portrait",
+        "type": "updateSpinButtonPanelConfiguration",
+        "override": "replace",
+        "spinButtonName": "Portrait_Spin_Button",
+        "panelConfigurations": [
+            {
+                "postMessages": [
+                    "HIDE_LEFT_HAND_SPIN_BUTTON",
+                    "HIDE_RIGHT_HAND_SPIN_BUTTON",
+                    "TUTORIAL_SHOW_PORTRAIT_SIDE_PANEL",
+                    "PORTRAIT_SPIN_BUTTON_LEFT"
+                ],
+                "config": [
+                    {
+                        "name": "Tutorial_Panel_Portrait_Side",
+                        "offset": {
+                            "x": 209,
+                            "y": -78
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Tutorial_Panel_Label",
+                        "offset": {
+                            "x": 185,
+                            "y": -156
+                        }
+                    },
+                    {
+                        "name": "Portrait_AutoplayStart_Button",
+                        "offset": {
+                            "x": 190,
+                            "y": 5
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Portrait_AutoplayStop_Button",
+                        "offset": {
+                            "x": 190,
+                            "y": 5
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Portrait_Bet_Button",
+                        "offset": {
+                            "x": 105,
+                            "y": 5
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    }
+                ]
+            },
+            {
+                "postMessages": [
+                    "HIDE_LEFT_HAND_SPIN_BUTTON",
+                    "HIDE_RIGHT_HAND_SPIN_BUTTON",
+                    "TUTORIAL_HIDE_PORTRAIT_SIDE_PANEL",
+                    "PORTRAIT_SPIN_BUTTON_LEFT"
+                ],
+                "config": [
+                    {
+                        "name": "Tutorial_Panel_Portrait",
+                        "offset": {
+                            "x": 0,
+                            "y": -78
+                        }
+                    },
+                    {
+                        "name": "Tutorial_Panel_Label",
+                        "offset": {
+                            "x": 0,
+                            "y": -156
+                        }
+                    },
+                    {
+                        "name": "Portrait_AutoplayStart_Button",
+                        "offset": {
+                            "x": 105,
+                            "y": 5
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Portrait_AutoplayStop_Button",
+                        "offset": {
+                            "x": 105,
+                            "y": 5
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Portrait_Bet_Button",
+                        "offset": {
+                            "x": -105,
+                            "y": 5
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    }
+                ]
+            },
+            {
+                "postMessages": [
+                    "HIDE_LEFT_HAND_SPIN_BUTTON",
+                    "HIDE_RIGHT_HAND_SPIN_BUTTON",
+                    "TUTORIAL_SHOW_PORTRAIT_SIDE_PANEL",
+                    "PORTRAIT_SPIN_BUTTON_RIGHT"
+                ],
+                "config": [
+                    {
+                        "name": "Tutorial_Panel_Portrait_Side",
+                        "offset": {
+                            "x": -209,
+                            "y": -78
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Tutorial_Panel_Label",
+                        "offset": {
+                            "x": -185,
+                            "y": -156
+                        }
+                    },
+                    {
+                        "name": "Portrait_AutoplayStart_Button",
+                        "offset": {
+                            "x": -190,
+                            "y": 5
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Portrait_AutoplayStop_Button",
+                        "offset": {
+                            "x": -190,
+                            "y": 5
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Portrait_Bet_Button",
+                        "offset": {
+                            "x": -105,
+                            "y": 5
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "messages": [
+            "DraggableSpinButton:SpinButtonPositionChanged:TutorialSpinButton_Portrait"
+        ]
+    },
+    {
+        "name": "UpdateSpinButtonPosition_Landscape",
+        "type": "updateSpinButtonPanelConfiguration",
+        "override": "replace",
+        "spinButtonName": "Landscape_Spin_Button",
+        "panelConfigurations": [
+            {
+                "postMessages": [
+                    "SHOW_LEFT_HAND_SPIN_BUTTON",
+                    "HIDE_RIGHT_HAND_SPIN_BUTTON"
+                ],
+                "config": [
+                    {
+                        "name": "Tutorial_Panel_Landscape",
+                        "offset": {
+                            "x": 290,
+                            "y": 0
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Tutorial_Panel_Label",
+                        "offset": {
+                            "x": 320,
+                            "y": 0
+                        }
+                    },
+                    {
+                        "name": "Landscape_AutoplayStart_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": 190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Landscape_AutoplayStop_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": 190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Landscape_Bet_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": 105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Landscape_Spin_Button",
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "rotation": 90
+                    }
+                ]
+            },
+            {
+                "postMessages": [
+                    "SHOW_LEFT_HAND_SPIN_BUTTON",
+                    "HIDE_RIGHT_HAND_SPIN_BUTTON"
+                ],
+                "config": [
+                    {
+                        "name": "Tutorial_Panel_Landscape",
+                        "offset": {
+                            "x": 290,
+                            "y": 0
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Tutorial_Panel_Label",
+                        "offset": {
+                            "x": 320,
+                            "y": 0
+                        }
+                    },
+                    {
+                        "name": "Landscape_AutoplayStart_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": 190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Landscape_AutoplayStop_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": 190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Landscape_Bet_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": 105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Landscape_Spin_Button",
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "rotation": 90
+                    }
+                ]
+            },
+            {
+                "postMessages": [
+                    "SHOW_LEFT_HAND_SPIN_BUTTON",
+                    "HIDE_RIGHT_HAND_SPIN_BUTTON"
+                ],
+                "config": [
+                    {
+                        "name": "Tutorial_Panel_Landscape",
+                        "offset": {
+                            "x": 290,
+                            "y": 0
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Tutorial_Panel_Label",
+                        "offset": {
+                            "x": 320,
+                            "y": 0
+                        }
+                    },
+                    {
+                        "name": "Landscape_Bet_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": -105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Landscape_AutoplayStart_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": 105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Landscape_AutoplayStop_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": 105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Landscape_Spin_Button",
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "rotation": 90
+                    }
+                ]
+            },
+            {
+                "postMessages": [
+                    "SHOW_LEFT_HAND_SPIN_BUTTON",
+                    "HIDE_RIGHT_HAND_SPIN_BUTTON"
+                ],
+                "config": [
+                    {
+                        "name": "Tutorial_Panel_Landscape",
+                        "offset": {
+                            "x": 290,
+                            "y": 0
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Tutorial_Panel_Label",
+                        "offset": {
+                            "x": 320,
+                            "y": 0
+                        }
+                    },
+                    {
+                        "name": "Landscape_AutoplayStart_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": -190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Landscape_AutoplayStop_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": -190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Landscape_Bet_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": -105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Landscape_Spin_Button",
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "rotation": 90
+                    }
+                ]
+            },
+            {
+                "postMessages": [
+                    "SHOW_LEFT_HAND_SPIN_BUTTON",
+                    "HIDE_RIGHT_HAND_SPIN_BUTTON"
+                ],
+                "config": [
+                    {
+                        "name": "Tutorial_Panel_Landscape",
+                        "offset": {
+                            "x": 290,
+                            "y": 0
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Tutorial_Panel_Label",
+                        "offset": {
+                            "x": 320,
+                            "y": 0
+                        }
+                    },
+                    {
+                        "name": "Landscape_AutoplayStart_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": -190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Landscape_AutoplayStop_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": -190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Landscape_Bet_Button",
+                        "offset": {
+                            "x": -5,
+                            "y": -105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ]
+                    },
+                    {
+                        "name": "Landscape_Spin_Button",
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "rotation": 90
+                    }
+                ]
+            },
+            {
+                "postMessages": [
+                    "HIDE_LEFT_HAND_SPIN_BUTTON",
+                    "SHOW_RIGHT_HAND_SPIN_BUTTON"
+                ],
+                "config": [
+                    {
+                        "name": "Tutorial_Panel_Landscape",
+                        "offset": {
+                            "x": -290,
+                            "y": 0
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Tutorial_Panel_Label",
+                        "offset": {
+                            "x": -320,
+                            "y": 0
+                        }
+                    },
+                    {
+                        "name": "Landscape_AutoplayStart_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": 190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true,
+                        "mirrorVertical": true
+                    },
+                    {
+                        "name": "Landscape_AutoplayStop_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": 190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true,
+                        "mirrorVertical": true
+                    },
+                    {
+                        "name": "Landscape_Bet_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": 105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true,
+                        "mirrorVertical": true
+                    },
+                    {
+                        "name": "Landscape_Spin_Button",
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "rotation": -90
+                    }
+                ]
+            },
+            {
+                "postMessages": [
+                    "HIDE_LEFT_HAND_SPIN_BUTTON",
+                    "SHOW_RIGHT_HAND_SPIN_BUTTON"
+                ],
+                "config": [
+                    {
+                        "name": "Tutorial_Panel_Landscape",
+                        "offset": {
+                            "x": -290,
+                            "y": 0
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Tutorial_Panel_Label",
+                        "offset": {
+                            "x": -320,
+                            "y": 0
+                        }
+                    },
+                    {
+                        "name": "Landscape_AutoplayStart_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": 190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true,
+                        "mirrorVertical": true
+                    },
+                    {
+                        "name": "Landscape_AutoplayStop_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": 190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true,
+                        "mirrorVertical": true
+                    },
+                    {
+                        "name": "Landscape_Bet_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": 105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true,
+                        "mirrorVertical": true
+                    },
+                    {
+                        "name": "Landscape_Spin_Button",
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "rotation": -90
+                    }
+                ]
+            },
+            {
+                "postMessages": [
+                    "HIDE_LEFT_HAND_SPIN_BUTTON",
+                    "SHOW_RIGHT_HAND_SPIN_BUTTON"
+                ],
+                "config": [
+                    {
+                        "name": "Tutorial_Panel_Landscape",
+                        "offset": {
+                            "x": -290,
+                            "y": 0
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Tutorial_Panel_Label",
+                        "offset": {
+                            "x": -320,
+                            "y": 0
+                        }
+                    },
+                    {
+                        "name": "Landscape_AutoplayStart_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": 105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorVertical": true,
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Landscape_AutoplayStop_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": 105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorVertical": true,
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Landscape_Bet_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": -105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorVertical": true
+                    },
+                    {
+                        "name": "Landscape_Spin_Button",
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "rotation": -90
+                    }
+                ]
+            },
+            {
+                "postMessages": [
+                    "HIDE_LEFT_HAND_SPIN_BUTTON",
+                    "SHOW_RIGHT_HAND_SPIN_BUTTON"
+                ],
+                "config": [
+                    {
+                        "name": "Tutorial_Panel_Landscape",
+                        "offset": {
+                            "x": -290,
+                            "y": 0
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Tutorial_Panel_Label",
+                        "offset": {
+                            "x": -320,
+                            "y": 0
+                        }
+                    },
+                    {
+                        "name": "Landscape_AutoplayStart_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": -190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorVertical": true
+                    },
+                    {
+                        "name": "Landscape_AutoplayStop_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": -190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorVertical": true
+                    },
+                    {
+                        "name": "Landscape_Bet_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": -105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorVertical": true
+                    },
+                    {
+                        "name": "Landscape_Spin_Button",
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "rotation": -90
+                    }
+                ]
+            },
+            {
+                "postMessages": [
+                    "SHOW_RIGHT_HAND_SPIN_BUTTON",
+                    "HIDE_LEFT_HAND_SPIN_BUTTON"
+                ],
+                "config": [
+                    {
+                        "name": "Tutorial_Panel_Landscape",
+                        "offset": {
+                            "x": -290,
+                            "y": 0
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorHorizontal": true
+                    },
+                    {
+                        "name": "Tutorial_Panel_Label",
+                        "offset": {
+                            "x": -320,
+                            "y": 0
+                        }
+                    },
+                    {
+                        "name": "Landscape_AutoplayStart_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": -190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorVertical": true
+                    },
+                    {
+                        "name": "Landscape_AutoplayStop_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": -190
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorVertical": true
+                    },
+                    {
+                        "name": "Landscape_Bet_Button",
+                        "offset": {
+                            "x": 5,
+                            "y": -105
+                        },
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "mirrorVertical": true
+                    },
+                    {
+                        "name": "Landscape_Spin_Button",
+                        "displayComponentNames": [
+                            "enabled"
+                        ],
+                        "rotation": -90
+                    }
+                ]
+            }
+        ],
+        "messages": [
+            "DraggableSpinButton:SpinButtonPositionChanged:TutorialSpinButton_Landscape"
+        ]
+    }
+]

@@ -1,0 +1,623 @@
+[
+    {
+        "name": "pickBonus_Tier_0_Pips",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_Pips.json",
+            "secondaryAssets": [
+                {
+                    "assetName": "Pips.json",
+                    "messages": [
+                        "Config.Loading.Notifications.ON_JACKPOT_SECONDARY_LOADED"
+                    ],
+                    "animationId": "Static"
+                }
+            ],
+            "animationId": "Static",
+            "loop": false,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "skin": "Tier_0",
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "x": -4,
+                            "y": 4
+                        }
+                    }
+                }
+            },
+            "transform": {
+                    "position": {
+                        "x": -3.5
+                    }
+                },
+            "animationAliases": [
+                {
+                    "aliasName": "pipFadeInAlias",
+                    "trackIndex": 1,
+                    "playMessages": [
+                        "${Game.Transition.Notifications.ON_TRANSITION_TO_PICK_BONUS_COMPLETED}"
+                    ],
+                    "animationName": [
+                        "PipPickFadeIn"
+                    ]
+                },
+                {
+                    "aliasName": "pipFill1",
+                    "trackIndex": 1,
+                    "animationName": [
+                        "PipPickOne"
+                    ]
+                },
+                {
+                    "aliasName": "pipFill2",
+                    "trackIndex": 1,
+                    "animationName": [
+                        "PipPickTwo"
+                    ]
+                },
+                {
+                    "aliasName": "pipFill3",
+                    "trackIndex": 1,
+                    "animationName": [
+                        "PipPickThree"
+                    ]
+                },
+                {
+                    "aliasName": "pipEmptyAll",
+                    "trackIndex": 1,
+                    "animationName": [
+                        "PipEmptyStatic"
+                    ],
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_REFRESH_TO_PICK_BONUS}"
+                    ]
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "pipFadeOutSequence",
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "clearSequence",
+                            "trackIndex": 1
+                        },
+                        {
+                            "type": "set_properties",
+                            "trackIndex": 1,
+                            "properties": {
+                                "timeScale": 10
+                            }
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "PipPickFadeOut"
+                        },
+                        {
+                            "type": "set_properties",
+                            "trackIndex": 1,
+                            "properties": {
+                                "timeScale": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "pickBonus_Tier_1_Pips",
+        "template": "pickBonus_Tier_0_Pips",
+        "definition": {
+            "skin": "Tier_1",
+            "animationAliases": [],
+            "animationSequences": [
+                {
+                    "playMessages": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "pickBonus_Tier_2_Pips",
+        "template": "pickBonus_Tier_0_Pips",
+        "definition": {
+            "skin": "Tier_2",
+            "animationAliases": [],
+            "animationSequences": [
+                {
+                    "playMessages": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "pickBonus_Tier_3_Pips",
+        "template": "pickBonus_Tier_0_Pips",
+        "definition": {
+            "skin": "Tier_3",
+            "animationAliases": [],
+            "animationSequences": [
+                {
+                    "playMessages": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "jackpotMeter_Tier_0_BK",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_JM.json",
+            "secondaryAssets": [
+                {
+                    "assetName": "JM.json",
+                    "messages": [
+                        "Config.Loading.Notifications.ON_JACKPOT_SECONDARY_LOADED"
+                    ],
+                    "animationId": "Static"
+                }
+            ],
+            "animationId": "Static",
+            "loop": false,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "skin": "Tier_0",
+            "animationAliases": [
+                {
+                    "aliasName": "attract0TimerAlias",
+                    "trackIndex": 4,
+                    "loop": false,
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_0"
+                    ],
+                    "animationName": [
+                        "Attract_Timer"
+                    ]
+                },
+                {
+                    "aliasName": "attractCollectAlias",
+                    "trackIndex": 4,
+                    "loop": false,
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_COLLECT_METER_0",
+                        "${Game.Jackpot.Notifications.ON_JACKPOT_OPEN}"
+                    ],
+                    "animationName": [
+                        "Attract_Collect"
+                    ]
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "hotnessSequence",
+                    "playMessages": [],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Fire_Intro",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Fire_Loop",
+                            "loop": true
+                        },
+                        {
+                            "type": "message_listen",
+                            "trackIndex": 2,
+                            "messages": []
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Fire_Outro",
+                            "loop": false
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    // A custom component to fit the new JM_GFX
+    {
+        "name": "jackpotMeter_Tier_0_BK_Custom",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_JM.json",
+            "secondaryAssets": [
+                {
+                    "assetName": "JM.json",
+                    "messages": [
+                        "Config.Loading.Notifications.ON_JACKPOT_SECONDARY_LOADED"
+                    ],
+                    "animationId": "Static"
+                }
+            ],
+            "animationId": "Static",
+            "loop": false,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "skin": "Tier_0",
+            "animationAliases": [
+                {
+                    "aliasName": "attract0TimerAlias",
+                    "trackIndex": 4,
+                    "loop": false,
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_0"
+                    ],
+                    "animationName": [
+                        "Attract_Timer"
+                    ]
+                },
+                {
+                    "aliasName": "attractCollectAlias",
+                    "trackIndex": 4,
+                    "loop": false,
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_COLLECT_METER_0",
+                        "${Game.Jackpot.Notifications.ON_JACKPOT_OPEN}"
+                    ],
+                    "animationName": [
+                        "Attract_Collect"
+                    ]
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "hotnessSequence",
+                    "playMessages": [],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Fire_Intro",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Fire_Loop",
+                            "loop": true
+                        },
+                        {
+                            "type": "message_listen",
+                            "trackIndex": 2,
+                            "messages": []
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Fire_Outro",
+                            "loop": false
+                        }
+                    ]
+                }
+            ],
+            "deviceOverrides": {
+                "desktop": {
+                    "transform": {
+                        "position": {
+                            "y": -19
+                        }
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "y": -20
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "position": {
+                                "y": -20
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "jackpotMeter_Tier_0_FG",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_JM_FG.json",
+            "secondaryAssets": [
+                {
+                    "assetName": "JM_FG.json",
+                    "messages": [
+                        "Config.Loading.Notifications.ON_JACKPOT_SECONDARY_LOADED"
+                    ]
+                }
+            ],
+            "animationId": "FG",
+            "loop": false,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "skin": "Tier_0",
+            "animationAliases": [
+                {
+                    "aliasName": "attractTimerAlias",
+                    "trackIndex": 1,
+                    "loop": false,
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_0"
+                    ],
+                    "animationName": [
+                        "Attract_Timer"
+                    ]
+                },
+                {
+                    "aliasName": "attractCollectAlias",
+                    "trackIndex": 1,
+                    "loop": false,
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_COLLECT_METER_0"
+                    ],
+                    "animationName": [
+                        "Attract_Collect"
+                    ]
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "hotnessSequence",
+                    "playMessages": [
+                        "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryMessage.ON_HOTNESS_ACTIVATED}:0"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Flame_Intro",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Flame_Loop",
+                            "loop": true
+                        },
+                        {
+                            "type": "message_listen",
+                            "trackIndex": 2,
+                            "messages": [
+                                "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryMessage.ON_HOTNESS_DEACTIVATED}:0"
+                            ]
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 2,
+                            "animationName": "Flame_Outro",
+                            "loop": false
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "jackpotMeter_Tier_1_BK",
+        "template": "jackpotMeter_Tier_0_BK",
+        "definition": {
+            "skin": "Tier_1",
+            "animationAliases": [
+                {
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_1"
+                    ]
+                },
+                {
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_COLLECT_METER_1"
+                    ]
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "hotnessSequence",
+                    "playMessages": [
+                        "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryMessage.ON_HOTNESS_ACTIVATED}:1"
+                    ],
+                    "sequenceEntries": [
+                        {},
+                        {},
+                        {
+                            "messages": [
+                                "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryMessage.ON_HOTNESS_DEACTIVATED}:1"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "jackpotMeter_Tier_1_FG",
+        "template": "jackpotMeter_Tier_0_FG",
+        "definition": {
+            "secondaryAssets": [
+                {
+                    "animationId": "FG"
+                }
+            ],
+            "animationId": "FG",
+            "skin": "Tier_1",
+            "animationAliases": [
+                {
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_1"
+                    ]
+                },
+                {
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_COLLECT_METER_1"
+                    ]
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "hotnessSequence",
+                    "playMessages": [
+                        "NotNeededAnimation"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "jackpotMeter_Tier_2_BK",
+        "template": "jackpotMeter_Tier_0_BK",
+        "definition": {
+            "skin": "Tier_2",
+            "animationAliases": [
+                {
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_2"
+                    ]
+                },
+                {
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_COLLECT_METER_2"
+                    ]
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "hotnessSequence",
+                    "playMessages": [
+                        "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryMessage.ON_HOTNESS_ACTIVATED}:2"
+                    ],
+                    "sequenceEntries": [
+                        {},
+                        {},
+                        {
+                            "messages": [
+                                "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryMessage.ON_HOTNESS_DEACTIVATED}:2"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "jackpotMeter_Tier_2_FG",
+        "template": "jackpotMeter_Tier_0_FG",
+        "definition": {
+            "secondaryAssets": [
+                {
+                    "animationId": "FG"
+                }
+            ],
+            "animationId": "FG",
+            "skin": "Tier_2",
+            "animationAliases": [
+                {
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_2"
+                    ]
+                },
+                {
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_COLLECT_METER_2"
+                    ]
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "hotnessSequence",
+                    "playMessages": [
+                        "NotNeededAnimation"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "jackpotMeter_Tier_3_BK",
+        "template": "jackpotMeter_Tier_0_BK",
+        "definition": {
+            "skin": "Tier_3",
+            "animationAliases": [
+                {
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_3"
+                    ]
+                },
+                {
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_COLLECT_METER_3"
+                    ]
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "hotnessSequence",
+                    "playMessages": [
+                        "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryMessage.ON_HOTNESS_ACTIVATED}:3"
+                    ],
+                    "sequenceEntries": [
+                        {},
+                        {},
+                        {
+                            "messages": [
+                                "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryMessage.ON_HOTNESS_DEACTIVATED}:3"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "jackpotMeter_Tier_3_FG",
+        "template": "jackpotMeter_Tier_0_FG",
+        "definition": {
+            "secondaryAssets": [
+                {
+                    "animationId": "FG"
+                }
+            ],
+            "animationId": "FG",
+            "skin": "Tier_3",
+            "animationAliases": [
+                {
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_3"
+                    ]
+                },
+                {
+                    "playMessages": [
+                        "Config.Jackpot.Operations.DO_ATTRACT_COLLECT_METER_3"
+                    ]
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "hotnessSequence",
+                    "playMessages": [
+                        "NotNeededAnimation"
+                    ]
+                }
+            ]
+        }
+    }
+]

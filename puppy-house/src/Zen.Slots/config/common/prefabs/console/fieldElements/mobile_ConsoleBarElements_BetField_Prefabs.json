@@ -1,0 +1,39 @@
+[
+    {
+        "name": "Mobile_Console_Bet_Demo_Container",
+        "prefab": "Console_Container",
+        "definition": {
+            "size": {
+                "width": 148,
+                "height": 90
+            },
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "width": 148,
+                            "height": 90
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "width": 168,
+                            "height": 66
+                        }
+                    }
+                }
+            },
+            "children": [
+                {
+                    "prefab": "Console_Bet"
+                },
+                {
+                    "prefab": "Console_Win_Real_Money_Button_Mobile"
+                }
+            ],
+            "behaviors": [
+                "ConsoleView_Visible_BaseFreeSpinsPicks_RealDemo"
+            ]
+        }
+    }
+]

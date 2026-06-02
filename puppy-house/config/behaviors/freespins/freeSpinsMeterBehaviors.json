@@ -1,0 +1,165 @@
+[
+    {
+        "name": "freeSpinsSpinCountSetter",
+        "type": "setUILabelText",
+        "definition": {
+            "messages": [
+                "${Game.FreeSpin.Operations.DO_SET_SPIN_COUNT_METER}"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsRemainingSetter",
+        "type": "setUILabelText",
+        "definition": {
+            "messages": [
+                "${Game.FreeSpin.Operations.DO_SET_SPINS_REMAINING_METER}"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsLastSpinVisibilitySetter",
+        "type": "setUIVisibility",
+        "definition": {
+            "messages": [
+                "${Game.FreeSpin.Operations.DO_SET_LAST_FREE_SPIN_VISIBILITY}"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsRemainingTextHeaderVisibilitySetter",
+        "type": "setUIVisibilityInverted",
+        "definition": {
+            "messages": [
+                "${Game.FreeSpin.Operations.DO_SET_LAST_FREE_SPIN_VISIBILITY}"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsRemainingTextVisibilitySetter",
+        "type": "setUIVisibilityInverted",
+        "definition": {
+            "messages": [
+                "${Game.FreeSpin.Operations.DO_SET_LAST_FREE_SPIN_VISIBILITY}"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinActiveMultipliersSetter",
+        "type": "setUILabelText",
+        "definition": {
+            "messages": [
+                "${Game.FreeSpin.Operations.DO_SET_ACTIVE_MULTIPLIERS}"
+            ]
+        }
+    },
+    {
+        "name": "tweenFreeSpinsMeterValue",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.FreeSpin.Operations.DO_PULSE_TOTAL_SPINS_METER}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "tweenBounceText",
+                            "ease": "linear",
+                            "autoRun": false,
+                            "delay": 0,
+                            "duration": 0.20,
+                            "bounce": true,
+                            "to": {
+                                "transform": {
+                                    "scale": {
+                                        "x": "0.09",
+                                        "y": "0.09"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Multiplier.Operations.DO_PULSE_TOTAL_SPINS_METER_DELAYED"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "transform.scale.x": "0.035",
+                                "transform.scale.y": "0.035"
+                            },
+                            "options": {
+                                "delay": 0.65,
+                                "loop": true,
+                                "maximumLoops": 2,
+                                "bounce": true
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "bonusCompleteFreeSpinsMessageProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Game.Transition.Notifications.ON_TRANSITION_FROM_PICK_BONUS_COMPLETED}"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameServiceData.GAME_STATE}": "${Game.GameStates.BONUS_COMPLETE_FREE_SPINS}"
+                }
+            },
+            "outputs": [
+                "Config.Multiplier.Operations.DO_PULSE_MULTIPLIER_METER",
+                "Config.Multiplier.Operations.DO_PULSE_TOTAL_SPINS_METER_DELAYED"
+            ]
+        }
+    },
+    {
+        "name": "freeSpinsCardSkinSwitcher",
+        "type": "changePropertiesOnMessage",
+        "description": "Switches skin when receiving last spin visibility message",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.FreeSpin.Operations.DO_SET_LAST_FREE_SPIN_VISIBILITY}"
+                    ],
+                    "conditions": {
+                        "parcel": {
+                            "show": true
+                        }
+                    },
+                    "properties": {
+                        "skin": "fsLastSpin"
+                    }
+                },
+                {
+                    "messages": [
+                        "${Game.FreeSpin.Operations.DO_SET_LAST_FREE_SPIN_VISIBILITY}"
+                    ],
+                    "conditions": {
+                        "parcel": {
+                            "show": false
+                        }
+                    },
+                    "properties": {
+                        "skin": "fsSpinsLeft"
+                    }
+                }
+            ]
+        }
+    }
+]

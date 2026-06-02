@@ -1,0 +1,255 @@
+{"frames": {
+
+"Seq_Coin_00.png":
+{
+	"frame": {"x":1,"y":507,"w":24,"h":21},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":24,"h":21},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_01.png":
+{
+	"frame": {"x":1,"y":599,"w":24,"h":20},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":24,"h":20},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_02.png":
+{
+	"frame": {"x":1,"y":621,"w":24,"h":20},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":24,"h":20},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_03.png":
+{
+	"frame": {"x":1,"y":643,"w":24,"h":20},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":24,"h":20},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_04.png":
+{
+	"frame": {"x":1,"y":530,"w":24,"h":21},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":24,"h":21},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_05.png":
+{
+	"frame": {"x":1,"y":157,"w":24,"h":23},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":24,"h":23},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_06.png":
+{
+	"frame": {"x":1,"y":1,"w":24,"h":24},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":24,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_07.png":
+{
+	"frame": {"x":1,"y":257,"w":23,"h":24},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":23,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_08.png":
+{
+	"frame": {"x":1,"y":282,"w":23,"h":24},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":23,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_09.png":
+{
+	"frame": {"x":1,"y":307,"w":23,"h":24},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":23,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_10.png":
+{
+	"frame": {"x":1,"y":332,"w":23,"h":24},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":23,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_11.png":
+{
+	"frame": {"x":1,"y":357,"w":23,"h":24},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":23,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_12.png":
+{
+	"frame": {"x":1,"y":27,"w":24,"h":24},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":24,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_13.png":
+{
+	"frame": {"x":1,"y":53,"w":24,"h":24},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":24,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_14.png":
+{
+	"frame": {"x":1,"y":182,"w":24,"h":23},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":24,"h":23},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_15.png":
+{
+	"frame": {"x":1,"y":553,"w":24,"h":21},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":24,"h":21},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_16.png":
+{
+	"frame": {"x":1,"y":665,"w":24,"h":20},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":24,"h":20},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_17.png":
+{
+	"frame": {"x":1,"y":687,"w":24,"h":20},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":24,"h":20},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_18.png":
+{
+	"frame": {"x":1,"y":709,"w":24,"h":20},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":24,"h":20},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_19.png":
+{
+	"frame": {"x":1,"y":576,"w":24,"h":21},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":24,"h":21},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_20.png":
+{
+	"frame": {"x":1,"y":207,"w":24,"h":23},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":24,"h":23},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_21.png":
+{
+	"frame": {"x":1,"y":79,"w":24,"h":24},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":24,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_22.png":
+{
+	"frame": {"x":1,"y":382,"w":23,"h":24},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":23,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_23.png":
+{
+	"frame": {"x":1,"y":407,"w":23,"h":24},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":23,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_24.png":
+{
+	"frame": {"x":1,"y":432,"w":23,"h":24},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":23,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_25.png":
+{
+	"frame": {"x":1,"y":457,"w":23,"h":24},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":23,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_26.png":
+{
+	"frame": {"x":1,"y":482,"w":23,"h":24},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":23,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_27.png":
+{
+	"frame": {"x":1,"y":105,"w":24,"h":24},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":24,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_28.png":
+{
+	"frame": {"x":1,"y":131,"w":24,"h":24},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":24,"h":24},
+	"sourceSize": {"w":24,"h":24}
+},
+"Seq_Coin_29.png":
+{
+	"frame": {"x":1,"y":232,"w":24,"h":23},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":24,"h":23},
+	"sourceSize": {"w":24,"h":24}
+}},
+"animations": {
+	"Seq_Coin": ["Seq_Coin_00.png","Seq_Coin_01.png","Seq_Coin_02.png","Seq_Coin_03.png","Seq_Coin_04.png","Seq_Coin_05.png","Seq_Coin_06.png","Seq_Coin_07.png","Seq_Coin_08.png","Seq_Coin_09.png","Seq_Coin_10.png","Seq_Coin_11.png","Seq_Coin_12.png","Seq_Coin_13.png","Seq_Coin_14.png","Seq_Coin_15.png","Seq_Coin_16.png","Seq_Coin_17.png","Seq_Coin_18.png","Seq_Coin_19.png","Seq_Coin_20.png","Seq_Coin_21.png","Seq_Coin_22.png","Seq_Coin_23.png","Seq_Coin_24.png","Seq_Coin_25.png","Seq_Coin_26.png","Seq_Coin_27.png","Seq_Coin_28.png","Seq_Coin_29.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "Particle_Coin.png",
+	"format": "RGBA8888",
+	"size": {"w":26,"h":730},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:2be733a0b5aff85f96048e2949e82862:dd6a9e2daf66e823bc2415d7bd71043e:5505db9225d7c9fc22d0cb23cb4cf7f9$"
+}
+}

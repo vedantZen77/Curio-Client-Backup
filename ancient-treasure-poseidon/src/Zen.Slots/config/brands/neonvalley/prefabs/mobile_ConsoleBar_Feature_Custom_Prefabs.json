@@ -1,0 +1,158 @@
+[
+    {
+        "name": "Mobile_ConsoleBar_FeatureContainer_Exit",
+        "description": "The bar elements that show while in the feature, a child of Mobile_ConsoleBar_GameScreens.",
+        "override": "merge",
+        "children": [
+            {
+                "name": "Mobile_ConsoleBar_Left_Feature_Exit",
+                "description": "Name used by consoleBarDistributor",
+                "prefab": "Mobile_ConsoleBar_Left",
+                "children": [
+                    {
+                        "name": "Console_LeftPadding",
+                        "prefab": "ConsoleSpinButton_HandedMode_Panel",
+                        "deviceOverrides": {
+                            "mobile": {
+                                "landscape": {
+                                    "size": {
+                                        "width": 83
+                                    }
+                                },
+                                "portrait": {
+                                    "size": {
+                                        "width": 0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "prefab": "Mobile_Console_Menu_Buttons_Container",
+                        "deviceOverrides": {
+                            "mobile": {
+                                "landscape": {
+                                    "margin": {
+                                        "left": 67
+                                    }
+                                },
+                                "portrait": {
+                                    "margin": {
+                                        "left": 10
+                                    }
+                                }
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "Mobile_ConsoleBar_Center_Feature_Exit",
+                "description": "Name used by consoleBarDistributor",
+                "prefab": "Console_Flow_Container",
+                "layout": {
+                    "layoutMode": "none",
+                    "horizontalOrigin": "center"
+                },
+                "children": [
+                    {
+                        "prefab": "Console_Continue_Button",
+                        "deviceOverrides": {
+                            "mobile": {
+                                "landscape": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 385,
+                                            "y": 10
+                                        }
+                                    }
+                                },
+                                "portrait":{
+                                    "transform": {
+                                        "position": {
+                                            "x": 385,
+                                            "y": -40
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "Mobile_ConsoleBar_Right_Feature_Exit",
+                "description": "Name used by consoleBarDistributor",
+                "prefab": "Mobile_ConsoleBar_Right",
+                "children": [
+                    {
+                        "name": "Console_Sounds_Button",
+                        "prefab": "Console_Sounds_Button",
+                        "description": "Toggles on and off sound.  Name used by automation.",
+                        "size": {
+                            "width": 52,
+                            "height": 66
+                        },
+                        "deviceOverrides": {
+                            "mobile": {
+                                "landscape": {
+                                    "margin": {
+                                        "top": 0,
+                                        "right": 42,
+                                        "bottom": 0,
+                                        "left": 0
+                                    },
+                                    "isVisible": true
+                                },
+                                "portrait": {
+                                    "isVisible": false
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "name": "Console_RightPadding",
+                        "prefab": "ConsoleSpinButton_HandedMode_Panel",
+                        "deviceOverrides": {
+                            "mobile": {
+                                "landscape": {
+                                    "size": {
+                                        "width": 83
+                                    }
+                                },
+                                "portrait": {
+                                    "size": {
+                                        "width": 0
+                                    }
+                                }
+                            }
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Mobile_ConsoleBar_FeatureContainer_Active",
+        "description": "The bar elements that show while in the feature, a child of Mobile_ConsoleBar_GameScreens.",
+        "type": "uiPanel",
+        "override": "merge",
+        "children": [
+            {
+                "name": "Mobile_ConsoleBar_Left_Feature",
+                "description": "Name used by consoleBarDistributor",
+                "prefab": "Mobile_ConsoleBar_Left"
+            },
+            {
+                "name": "Mobile_ConsoleBar_Center_Feature",
+                "description": "Name used by consoleBarDistributor",
+                "prefab": "Mobile_ConsoleBar_Center"
+            },
+            {
+                "name": "Mobile_ConsoleBar_Right_Feature",
+                "description": "Name used by consoleBarDistributor",
+                "prefab": "Mobile_ConsoleBar_Right"
+            }
+        ]
+    }
+]

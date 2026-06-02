@@ -1,0 +1,21 @@
+[
+    {
+        "name": "TutorialSpinButton_Portrait",
+        "override": "merge",
+        "prefab": "DraggableSpinButton",
+        "targetPositions": [
+            {
+                "x": 0.25,
+                "y": 0.805
+            },
+            {
+                "x": 0.500,
+                "y": 0.805
+            },
+            {
+                "x": 0.75,
+                "y": 0.805
+            }
+        ]
+    }
+]

@@ -1,0 +1,406 @@
+{
+	"skeleton": {
+		"hash": "vI24Yv302BdqdMWh6ycpjHALVmU",
+		"spine": "3.7.94",
+		"width": 377,
+		"height": 512,
+		"images": "./images/",
+		"audio": ""
+	},
+	"bones": [
+		{
+			"name": "root"
+		},
+		{
+			"name": "MAIN",
+			"parent": "root"
+		}
+	],
+	"slots": [
+		{
+			"name": "BK",
+			"bone": "MAIN",
+			"color": "1e5c60ff",
+			"attachment": "Btn_BuyFree_BK"
+		},
+		{
+			"name": "BK_ADD",
+			"bone": "MAIN",
+			"color": "1e5c60ff",
+			"attachment": "Btn_BuyFree_BK",
+			"blend": "screen"
+		},
+		{
+			"name": "BK_ADD_Unlock",
+			"bone": "MAIN",
+			"attachment": "Btn_BuyFree_BK",
+			"blend": "screen"
+		},
+		{
+			"name": "Txt",
+			"bone": "MAIN",
+			"attachment": "Txt_Btn_BONUSBUY"
+		},
+		{
+			"name": "Txt_ADD",
+			"bone": "MAIN",
+			"attachment": "Txt_Btn_BONUSBUY"
+		},
+		{
+			"name": "BK_Top",
+			"bone": "MAIN",
+			"attachment": "Btn_BuyFree_BK_Top"
+		}
+	],
+	"skins": {
+		"default": {
+			"BK": {
+				"Btn_BuyFree_BK": {
+					"width": 377,
+					"height": 510
+				}
+			},
+			"BK_ADD": {
+				"Btn_BuyFree_BK": {
+					"width": 377,
+					"height": 510
+				}
+			},
+			"BK_ADD_Unlock": {
+				"Btn_BuyFree_BK": {
+					"width": 377,
+					"height": 510
+				}
+			},
+			"BK_Top": {
+				"Btn_BuyFree_BK_Top": {
+					"width": 377,
+					"height": 510
+				}
+			},
+			"Txt": {
+				"Txt_Btn_BONUSBUY": {
+					"y": -2,
+					"width": 377,
+					"height": 510
+				}
+			},
+			"Txt_ADD": {
+				"Txt_Btn_BONUSBUY": {
+					"y": -2,
+					"width": 377,
+					"height": 510
+				}
+			}
+		}
+	},
+	"animations": {
+		"Active": {
+			"slots": {
+				"BK_ADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"BK_ADD_Unlock": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Txt_ADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				}
+			}
+		},
+		"Attract": {
+			"slots": {
+				"BK_ADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "1e5c6000",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.5,
+							"color": "1e5c606e",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.8333,
+							"color": "1e5c606e",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.3333,
+							"color": "1e5c6000"
+						}
+					]
+				},
+				"BK_ADD_Unlock": {
+					"color": [
+						{
+							"time": 0,
+							"color": "1e5c6000",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.5,
+							"color": "1e5c606e",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.8333,
+							"color": "1e5c606e",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.3333,
+							"color": "1e5c6000"
+						}
+					]
+				},
+				"Txt_ADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.5,
+							"color": "ffffff1f",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.8333,
+							"color": "ffffff1f",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				}
+			},
+			"bones": {
+				"MAIN": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.6667,
+							"x": 1.025,
+							"y": 1.025,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1.3333,
+							"x": 1,
+							"y": 1
+						}
+					]
+				}
+			}
+		},
+		"Dep": {
+			"slots": {
+				"BK": {
+					"color": [
+						{
+							"time": 0,
+							"color": "174b4dff"
+						}
+					]
+				},
+				"BK_ADD_Unlock": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"BK_Top": {
+					"color": [
+						{
+							"time": 0,
+							"color": "d5d5d5ff"
+						}
+					]
+				},
+				"Txt": {
+					"color": [
+						{
+							"time": 0,
+							"color": "d5d5d5ff"
+						}
+					]
+				},
+				"Txt_ADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				}
+			},
+			"bones": {
+				"MAIN": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 0.959,
+							"y": 0.959
+						}
+					]
+				}
+			}
+		},
+		"Dim": {
+			"slots": {
+				"BK": {
+					"color": [
+						{
+							"time": 0,
+							"color": "15484bff"
+						}
+					]
+				},
+				"BK_ADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"BK_ADD_Unlock": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"BK_Top": {
+					"color": [
+						{
+							"time": 0,
+							"color": "d5d5d5ff"
+						}
+					]
+				},
+				"Txt": {
+					"color": [
+						{
+							"time": 0,
+							"color": "d5d5d5ff"
+						}
+					]
+				},
+				"Txt_ADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				}
+			}
+		},
+		"Over": {
+			"slots": {
+				"BK": {
+					"color": [
+						{
+							"time": 0,
+							"color": "0b6468ff"
+						}
+					]
+				},
+				"BK_ADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "0a646837"
+						}
+					]
+				},
+				"BK_ADD_Unlock": {
+					"color": [
+						{
+							"time": 0,
+							"color": "0a646837"
+						}
+					]
+				},
+				"Txt_ADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff38"
+						}
+					]
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,18 @@
+[
+    {
+        "name": "consoleAudioSource",
+        "type": "audioSource",
+        "description": "The audio source which listens for console interaction messages to play UI sounds.",
+        "definition": {
+            "messageActions": {
+                "Reel.SpinStart": "playSpinButtonStart",
+                "UIButton::CLICKED": "optionPanelButtonSelect:play",
+                "PLAY_CONSOLE_CLICK_SOUND": "optionPanelButtonSelect:play",
+                "UIToggleButton::TOGGLED_ON": "toggleOn:play",
+                "UIToggleButton::TOGGLED_OFF": "toggleOff:play",
+                "Proxy:BetMax": "maxBetSound:play",
+                "SimplifiedPaytableManager.Close": "optionPanelButtonSelect:play"
+            }
+        }
+    }
+]

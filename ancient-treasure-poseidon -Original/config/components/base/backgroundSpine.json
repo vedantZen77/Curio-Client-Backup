@@ -1,0 +1,115 @@
+[
+    {
+        "name": "baseBgComponent",
+        "type": "sprite",
+        "description": "Pick Bonus Background",
+        "definition": {
+            "assetName": "Base_BG_Initial.jpg",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "transform": {
+                "scale": {
+                    "x": 2,
+                    "y": 2
+                }
+            },
+            "behaviors": [
+                "baseBG_SpriteSize"
+            ]
+        }
+    },
+    {
+        "name": "lavaSplashRow1Component",
+        "type": "spineAnimation",
+        "definition": {
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "assetName": "BaseFGLavaSplash.json",
+            "skin": "default",
+            "animationId": "Static",
+            "loop": true,
+            "autoPlay": true,
+            "animationAliases": [
+                {
+                    "aliasName": "LavaSplashAlias",
+                    "trackIndex": 0,
+                    "loop": false,
+                    "skin": "default",
+                    "playMessages": [
+                        "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH_ROW_1",
+                        "Config.PickBonus.Operation.DO_PLAY_PICK_COMET_TRAIL"
+                    ],
+                    "animationName": "LavaSplash"
+                }
+            ],
+            "transform": {
+                "position": {
+                    "x": -104,
+                    "y": 256
+                }
+            }
+        }
+    },
+    {
+        "name": "lavaSplashRow2Component",
+        "template": "lavaSplashRow1Component",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 82,
+                    "y": 256
+                }
+            },
+            "animationAliases": [
+                {
+                    "playMessages": [
+                        "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH_ROW_2"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "lavaSplashRow3Component",
+        "template": "lavaSplashRow1Component",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 272,
+                    "y": 256
+                }
+            },
+            "animationAliases": [
+                {
+                    "playMessages": [
+                        "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH_ROW_3"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "lavaSplashRow4Component",
+        "template": "lavaSplashRow1Component",
+        "definition": {
+            "transform": {
+                "position": {
+                    "x": 455,
+                    "y": 256
+                }
+            },
+            "animationAliases": [
+                {
+                    "playMessages": [
+                        "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH_ROW_4"
+                    ]
+                }
+            ]
+        }
+    }
+]

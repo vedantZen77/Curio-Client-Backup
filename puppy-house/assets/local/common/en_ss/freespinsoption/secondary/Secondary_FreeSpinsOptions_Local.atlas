@@ -1,0 +1,139 @@
+Secondary_FreeSpinsOptions_Local-0.png
+size: 1992, 479
+format: png
+filter: Linear, Linear
+repeat: none
+Txt_FeatureBuy_Menu_FREEGAMES
+  rotate: false
+  xy: 4, 4
+  size: 1984, 223
+  orig: 1984, 223
+  offset: 0, 0
+  index: -1
+Txt_FreeSpin_2Line
+  rotate: false
+  xy: 4, 231
+  size: 300, 140
+  orig: 300, 140
+  offset: 0, 0
+  index: -1
+Num_Multi_Myst
+  rotate: false
+  xy: 4, 375
+  size: 300, 100
+  orig: 300, 100
+  offset: 0, 0
+  index: -1
+Num_Multi_10
+  rotate: false
+  xy: 308, 231
+  size: 300, 130
+  orig: 300, 130
+  offset: 0, 0
+  index: -1
+Num_Header_20
+  rotate: false
+  xy: 308, 365
+  size: 100, 70
+  orig: 100, 70
+  offset: 0, 0
+  index: -1
+Num_Header_13
+  rotate: false
+  xy: 412, 365
+  size: 90, 70
+  orig: 90, 70
+  offset: 0, 0
+  index: -1
+Num_Header_10
+  rotate: false
+  xy: 506, 365
+  size: 80, 70
+  orig: 80, 70
+  offset: 0, 0
+  index: -1
+Num_Header_15
+  rotate: false
+  xy: 590, 365
+  size: 80, 70
+  orig: 80, 70
+  offset: 0, 0
+  index: -1
+Txt_FreeSpin_1Line
+  rotate: false
+  xy: 612, 231
+  size: 500, 120
+  orig: 500, 120
+  offset: 0, 0
+  index: -1
+Num_Multi_07
+  rotate: false
+  xy: 674, 355
+  size: 250, 120
+  orig: 250, 120
+  offset: 0, 0
+  index: -1
+Num_Multi_13
+  rotate: false
+  xy: 928, 355
+  size: 230, 120
+  orig: 230, 120
+  offset: 0, 0
+  index: -1
+Num_Multi_15
+  rotate: false
+  xy: 1116, 231
+  size: 220, 120
+  orig: 220, 120
+  offset: 0, 0
+  index: -1
+Num_Multi_20
+  rotate: false
+  xy: 1162, 355
+  size: 200, 120
+  orig: 200, 120
+  offset: 0, 0
+  index: -1
+Num_Multi_25
+  rotate: false
+  xy: 1340, 231
+  size: 170, 120
+  orig: 170, 120
+  offset: 0, 0
+  index: -1
+Num_Multi_05
+  rotate: false
+  xy: 1366, 355
+  size: 260, 112
+  orig: 260, 112
+  offset: 0, 0
+  index: -1
+Num_Header_07
+  rotate: false
+  xy: 1514, 231
+  size: 60, 70
+  orig: 60, 70
+  offset: 0, 0
+  index: -1
+Num_Header_05
+  rotate: false
+  xy: 1578, 231
+  size: 60, 66
+  orig: 60, 66
+  offset: 0, 0
+  index: -1
+Num_Header_Myst
+  rotate: false
+  xy: 1642, 231
+  size: 300, 60
+  orig: 300, 60
+  offset: 0, 0
+  index: -1
+Num_Header_25
+  rotate: false
+  xy: 1630, 301
+  size: 94, 60
+  orig: 94, 60
+  offset: 0, 0
+  index: -1
+

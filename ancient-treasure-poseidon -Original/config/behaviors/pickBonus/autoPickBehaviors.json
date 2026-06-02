@@ -1,0 +1,82 @@
+[
+    {
+        "name": "autoPickStartButtonController",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Zen.PickBonus.PickBonusMessage.DO_AUTO_PICK_STOP}",
+                        "${Zen.PickBonus.PickBonusMessage.BONUS_ACTIVATE}"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "isEnabled": true
+                    }
+                },
+                {
+                    "isDefault": true,
+                    "messages": [
+                        "${Zen.PickBonus.PickBonusMessage.DO_AUTO_PICK_START}"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "isEnabled": false
+                    }
+                },
+                {
+                    "messages": [
+                        "${Zen.PickBonus.PickBonusMessage.ON_BONUS_COMPLETE}"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "isEnabled": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "autoPickStopButtonController",
+        "template": "autoPickStartButtonController",
+        "definition": {
+            "states": [
+                {
+                    "isDefault": true,
+                    "properties": {
+                        "isVisible": false,
+                        "isEnabled": false
+                    }
+                },
+                {
+                    "isDefault": false,
+                    "properties": {
+                        "isVisible": true,
+                        "isEnabled": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "autoPickButtonTransitionController",
+        "type": "uiControlTransition",
+        "definition": {
+            "states": {
+                "enabled": {
+                    "displayComponent": "enabled"
+                },
+                "disabled": {
+                    "displayComponent": "enabled",
+                    "alpha": 0.50
+                },
+                "over": {
+                    "displayComponent": "over"
+                },
+                "down": {
+                    "displayComponent": "down"
+                }
+            }
+        }
+    }
+]

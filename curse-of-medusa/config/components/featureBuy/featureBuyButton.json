@@ -1,0 +1,135 @@
+[
+    {
+        // Hit area for the feature buy button
+        "name": "featureBuyButtonHitArea",
+        "type": "graphics",
+        "definition": {
+            "shapeType": "rectangle",
+            "alpha": 0.5,
+            "color": "0x00ff00",
+            "transform": {
+                "position": {
+                    "x": -90,
+                    "y": -50
+                }
+            },
+            "width": 180,
+            "height": 100
+        }
+    },
+    {
+        // Feature buy button - MAIN version
+        "name": "featureBuy_MainButton",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_Btn_FeatureBuy.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Btn_FeatureBuy.json",
+                    "autoUpdate": true,
+                    "messages": [
+                        "Config.Loading.Notifications.ON_BASE_SECONDARY_LOADED"
+                    ],
+                    "additionalFramesBeforeSecondarySwap": 3
+                }
+            ],
+            "behaviors": [],
+            "resetMessages": [],
+            "skin": "default",
+            "animationId": "Active",
+            "loop": false,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "animationAliases": [
+                {
+                    "aliasName": "attractAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.FeatureBuy.Operations.DO_PLAY_FEATURE_BUY_BUTTON_ATTRACT"
+                    ],
+                    "animationName": [
+                        "Attract"
+                    ]
+                },
+                {
+                    "aliasName": "dimAlias",
+                    "trackIndex": 5,
+                    "playMessages": [
+                        "${Game.Anticipation.Notifications.ON_ANTICIPATION_STARTED}"
+                    ],
+                    "animationName": [
+                        "Dim"
+                    ]
+                },
+                {
+                    "aliasName": "dimOffAlias",
+                    "trackIndex": 5,
+                    "playMessages": [
+                        "${Game.Anticipation.Notifications.ON_ANTICIPATION_COMPLETED}"
+                    ],
+                    "animationName": [
+                        "Active"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        // Flare behind the main feature buy button
+        "name": "featureBuy_MainButton_BKFlare",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_Btn_FeatureBuy_Flare.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Btn_FeatureBuy_Flare.json",
+                    "autoUpdate": true
+                }
+            ],
+            "behaviors": [],
+            "resetMessages": [],
+            "skin": "default",
+            "animationId": "flareLoopAlias",
+            "loop": false,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "animationAliases": [
+                {
+                    "aliasName": "flareLoopAlias",
+                    "trackIndex": 0,
+                    "loop": true,
+                    "playMessages": [],
+                    "animationName": [
+                        "Flare_Idle"
+                    ]
+                },
+                {
+                    "aliasName": "dimAlias",
+                    "trackIndex": 1,
+                    "loop": false,
+                    "playMessages": [
+                        "${Game.Anticipation.Notifications.ON_ANTICIPATION_STARTED}"
+                    ],
+                    "animationName": [
+                        "Flare_Off"
+                    ]
+                },
+                {
+                    "aliasName": "dimOffAlias",
+                    "trackIndex": 1,
+                    "loop": true,
+                    "playMessages": [
+                        "${Game.Anticipation.Notifications.ON_ANTICIPATION_COMPLETED}"
+                    ],
+                    "animationName": [
+                        "Flare_Idle"
+                    ]
+                }
+            ]
+        }
+    }
+]

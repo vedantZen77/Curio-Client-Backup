@@ -1,0 +1,546 @@
+[
+    {
+        // Presentation of multiplier increment in free spins.
+        "name": "multiplierIncrementTimeline",
+        "type": "messageTimeline",
+        "definition": {
+            "startMessages": [
+                "${Game.Multiplier.Operations.DO_PRESENT_MULTIPLIER_INCREMENT}"
+            ],
+            "stopMessages": [],
+            "restartOnStartMessage": true,
+            "maximumLoops": 1,
+            "timeline": [
+                {
+                    "time": 2,
+                    "messages": [
+                        {
+                            "code": "Config.Multiplier.Operations.TWEEN_OUT_MULTIPLIER_VALUE",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 2.125,
+                    "doComplexParsing": false,
+                    "messages": [
+                        {
+                            "code": "Config.Multiplier.Operations.DO_SET_MULTIPLIER_METER_VALUE",
+                            "postType": "postPriority",
+                            "doComplexParsing": true,
+                            "parcel": {
+                                "text": "x${DataManager:Game.General.Data.CURRENT_MULTIPLIER}",
+                                "multiplierValue": "${DataManager:Game.General.Data.CURRENT_MULTIPLIER}"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "time": 2.25,
+                    "messages": [
+                        {
+                            "code": "${Game.Multiplier.Notifications.ON_MULTIPLIER_PRESENTATION_COMPLETE}",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        // Sets the current multiplier text when the multiplier increment operation is received.
+        "name": "setMultiplierTextOnMessage",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "${Game.Multiplier.Operations.DO_PRESENT_MULTIPLIER_INCREMENT}",
+                        "${Game.Multiplier.Operations.DO_SET_MULTIPLIER_TEXT}",
+                        "${Game.Transition.Operations.DO_SET_MULTIPLIER_TEXT}"
+                    ],
+                    "getPropertiesFromParcel": true
+                }
+            ]
+        }
+    },
+    {
+        // Sets the current multiplier text in the meter when the multiplier increment operation is received.
+        "name": "setMultiplierMeterTextOnMessage",
+        "template": "setMultiplierTextOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.Multiplier.Operations.DO_SET_MULTIPLIER_METER_VALUE"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        // Does a pop on the multiplier meter when it increments.
+        "name": "popMultiplierOnIncrement",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Multiplier.Operations.DO_SET_MULTIPLIER_METER_VALUE"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "transform.scale.x": "0.25",
+                                "transform.scale.y": "0.25"
+                            },
+                            "options": {
+                                "bounce": true
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Multiplier.Operations.DO_PULSE_MULTIPLIER_METER"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "transform.scale.x": "0.175",
+                                "transform.scale.y": "0.175"
+                            },
+                            "options": {
+                                "delay": 0.65,
+                                "loop": true,
+                                "maximumLoops": 2,
+                                "bounce": true
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        // Performs tweens to display the owner while the free spins multiplier is presented.
+        "name": "showDuringMultiplier",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Multiplier.Operations.DO_PRESENT_MULTIPLIER_INCREMENT}"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.GameData.DO_TURBO_SPIN}": false,
+                            "${Game.General.Data.FORCED_TURBO_ACTIVE}": false
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "alpha": 1.0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.Multiplier.Operations.TWEEN_OUT_MULTIPLIER_VALUE"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "alpha": 0.0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        // Performs tweens on the multiplier value directly when it should be presented.
+        "name": "tweenMultiplierOnMessage",
+        "template": "showDuringMultiplier",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "tweens": [
+                        {
+                            "delay": 0.25,
+                            "messagesOnComplete": [
+                                {
+                                    "code": "Config.Generic.Operations.PLAY_MULTIPLIER_HIT_EFFECTS",
+                                    "postType": "postPriority"
+                                }
+                            ],
+                            "from": {
+                                "transform.position.x": 0,
+                                "transform.position.y": 0,
+                                "transform.scale.x": 2.5,
+                                "transform.scale.y": 2.5
+                            },
+                            "to": {
+                                "transform.position.x": 0,
+                                "transform.position.y": 0,
+                                "transform.scale.x": 0.8,
+                                "transform.scale.y": 0.8
+                            }
+                        }
+                    ]
+                },
+                {
+                    "tweens": [
+                        {
+                            "ease": "ease_in_quartic",
+                            "duration": 0.15
+                        },
+                        {
+                            "ease": "linear",
+                            "duration": 0.1,
+                            "to": {
+                                "transform.scale.x": 0.5,
+                                "transform.scale.y": 0.5,
+                                "transform.position.x": 300,
+                                "transform.position.y": -200
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        // Reparents the multiplier value container above the top-layer scrim during multiplier presentation.
+        "name": "reparentMultiplierValueToUpperLayer",
+        "type": "changeParentingOnMessage",
+        "definition": {
+            "entries": [
+                {
+                    "triggerMessages": [
+                        "${Game.Multiplier.Operations.DO_PRESENT_MULTIPLIER_INCREMENT}"
+                    ],
+                    "parent": "slidingContainerUpper",
+                    "index": 999
+                },
+                {
+                    "triggerMessages": [
+                        "Config.Multiplier.Operations.TWEEN_OUT_MULTIPLIER_VALUE"
+                    ],
+                    "parent": "winPresentationContainer"
+                }
+            ]
+        }
+    },
+    {
+        "name": "multiplierHitEffectsProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.Generic.Operations.PLAY_MULTIPLIER_HIT_EFFECTS"
+            ],
+            "cases": [
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.CURRENT_MULTIPLIER}": "<4"
+                        }
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Generic.Operations.PLAY_MULTIPLIER_HIT_EFFECTS_TIER_1",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.CURRENT_MULTIPLIER}": ">=4 && <8"
+                        }
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Generic.Operations.PLAY_MULTIPLIER_HIT_EFFECTS_TIER_2",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "conditions": {
+                        "dataKeys": {
+                            "${Game.General.Data.CURRENT_MULTIPLIER}": ">=8"
+                        }
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Generic.Operations.PLAY_MULTIPLIER_HIT_EFFECTS_TIER_3",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "multiplierShakeTier1",
+        "template": "baseShake",
+        "definition": {
+            "messages": {
+                "subscribe": {
+                    "start": [
+                        "Config.Generic.Operations.PLAY_MULTIPLIER_HIT_EFFECTS_TIER_1"
+                    ]
+                }
+            },
+            "amplitudeMultiplierKeyFrames": [
+                {},
+                {
+                    "elapsedTime": 0.3
+                }
+            ],
+            "maxAmplitude": {
+                "x": 5,
+                "y": 1
+            }
+        }
+    },
+    {
+        "name": "multiplierShakeTier2",
+        "template": "multiplierShakeTier1",
+        "definition": {
+            "messages": {
+                "subscribe": {
+                    "start": [
+                        "Config.Generic.Operations.PLAY_MULTIPLIER_HIT_EFFECTS_TIER_2"
+                    ]
+                }
+            },
+            "maxAmplitude": {
+                "x": 8,
+                "y": 1
+            }
+        }
+    },
+    {
+        "name": "multiplierShakeTier3",
+        "template": "multiplierShakeTier1",
+        "definition": {
+            "messages": {
+                "subscribe": {
+                    "start": [
+                        "Config.Generic.Operations.PLAY_MULTIPLIER_HIT_EFFECTS_TIER_3"
+                    ]
+                }
+            },
+            "maxAmplitude": {
+                "x": 10,
+                "y": 2
+            }
+        }
+    },
+    {
+        "name": "multiplierMeterGlowHandler",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}"
+                        ],
+                        "interrupt": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BASE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "linear",
+                            "duration": 1.125,
+                            "to": {
+                                "alpha": 0.3
+                            },
+                            "options": {
+                                "bounce": true,
+                                "loop": true
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "multiplierScaleProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.Multiplier.Operations.DO_SET_MULTIPLIER_METER_VALUE",
+                "${Game.Multiplier.Operations.DO_SET_MULTIPLIER_TEXT}",
+                "${Game.Transition.Operations.DO_SET_MULTIPLIER_TEXT}"
+            ],
+            "cases": [
+                {
+                    "conditions": {
+                        "context": {
+                            "multiplierValue": "<10"
+                        }
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Multiplier.Operations.APPLY_SCALE_TIER_1",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "conditions": {
+                        "context": {
+                            "multiplierValue": ">=10 && <100"
+                        }
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Multiplier.Operations.APPLY_SCALE_TIER_2",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "conditions": {
+                        "context": {
+                            "multiplierValue": ">=100"
+                        }
+                    },
+                    "outputs": [
+                        {
+                            "code": "Config.Multiplier.Operations.APPLY_SCALE_TIER_3",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "multiplierDisplayValueScaler",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.Multiplier.Operations.APPLY_SCALE_TIER_1"
+                    ],
+                    "properties": {
+                        "transform.scale.x": 1.45,
+                        "transform.scale.y": 1.45
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.Multiplier.Operations.APPLY_SCALE_TIER_2"
+                    ],
+                    "properties": {
+                        "transform.scale.x": 1,
+                        "transform.scale.y": 1
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.Multiplier.Operations.APPLY_SCALE_TIER_3"
+                    ],
+                    "properties": {
+                        "transform.scale.x": 0.82,
+                        "transform.scale.y": 0.9
+                    }
+                }
+            ],
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "states": [
+                            {
+                                "messages": [
+                                    "Config.Multiplier.Operations.APPLY_SCALE_TIER_1"
+                                ],
+                                "properties": {
+                                    "transform.scale.x": 1.45,
+                                    "transform.scale.y": 1.45
+                                }
+                            },
+                            {
+                                "messages": [
+                                    "Config.Multiplier.Operations.APPLY_SCALE_TIER_2"
+                                ],
+                                "properties": {
+                                    "transform.scale.x": 1,
+                                    "transform.scale.y": 1
+                                }
+                            },
+                            {
+                                "messages": [
+                                    "Config.Multiplier.Operations.APPLY_SCALE_TIER_3"
+                                ],
+                                "properties": {
+                                    "transform.scale.x": 0.82,
+                                    "transform.scale.y": 0.9
+                                }
+                            }
+                        ]
+                    },
+                    "portrait": {
+                        "states": [
+                            {
+                                "messages": [
+                                    "Config.Multiplier.Operations.APPLY_SCALE_TIER_1"
+                                ],
+                                "properties": {
+                                    "transform.scale.x": 1.45,
+                                    "transform.scale.y": 1.45
+                                }
+                            },
+                            {
+                                "messages": [
+                                    "Config.Multiplier.Operations.APPLY_SCALE_TIER_2"
+                                ],
+                                "properties": {
+                                    "transform.scale.x": 1,
+                                    "transform.scale.y": 1
+                                }
+                            },
+                            {
+                                "messages": [
+                                    "Config.Multiplier.Operations.APPLY_SCALE_TIER_3"
+                                ],
+                                "properties": {
+                                    "transform.scale.x": 0.82,
+                                    "transform.scale.y": 0.9
+                                }
+                            }
+                        ]
+                    }
+                }
+            }
+        }
+    }
+]

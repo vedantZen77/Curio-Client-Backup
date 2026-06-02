@@ -1,0 +1,17 @@
+[
+    {
+        "name": "baseBgComponent",
+        "type": "sprite",
+        "description": "Pick Bonus Background",
+        "definition": {
+            "assetName": "Base_BG_Initial.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "behaviors": [
+                "baseBG_SpriteSize"
+            ]
+        }
+    }
+]

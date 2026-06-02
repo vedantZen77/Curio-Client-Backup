@@ -1,0 +1,546 @@
+[
+    {
+        "name": "featureBuyMenuTimeline",
+        "type": "messageTimeline",
+        "definition": {
+            "startMessages": [
+                "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+            ],
+            "stopMessages": [],
+            "restartOnStartMessage": true,
+            "maximumLoops": 1,
+            "timeline": [
+                {
+                    "time": 0,
+                    "messages": [
+                        {
+                            "code": "Config.FeatureBuy.Operations.DO_FADE_ON_FEATURE_MENU",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 1,
+                    "messages": [
+                        {
+                            "code": "Config.FeatureBuy.Operations.DO_ENABLE_FEATURE_BUY_MENU_BUTTONS",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyBetIncreaseProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "BetProxy.IncreaseBet"
+            ],
+            "conditions": {
+                "dataKeys": [
+                    {
+                        "${Zen.Slots.ClientData.FEATURE_BUY_MENU_ACTIVE}": true,
+                        "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": "!true",
+                        "${Zen.Slots.GameData.IS_REEL_SPINNING}": false
+                    }
+                ]
+            },
+            "outputs": [
+                "FinancialMessage.IncreaseBet",
+                "BET_UPDATED",
+                "Analytics:BetLastFromBottom"
+            ]
+        }
+    },
+    {
+        "name": "featureBuyBetDecreaseProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "BetProxy.DecreaseBet"
+            ],
+            "conditions": {
+                "dataKeys": [
+                    {
+                        "${Zen.Slots.ClientData.FEATURE_BUY_MENU_ACTIVE}": true,
+                        "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": "!true",
+                        "${Zen.Slots.GameData.IS_REEL_SPINNING}": false
+                    }
+                ]
+            },
+            "outputs": [
+                "FinancialMessage.DecreaseBet",
+                "BET_UPDATED",
+                "Analytics:BetLastFromBottom"
+            ]
+        }
+    },
+    {
+        "name": "showFeatureBuyScrimDuringMenu",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeIn",
+                            "ease": "linear",
+                            "autoRun": false,
+                            "delay": 0,
+                            "duration": 0.01,
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                            "AUTOPLAY_CLICKED",
+                            "SHOW_AUTOPLAY_PANEL",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BONUS_CHOICE}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeOut",
+                            "ease": "linear",
+                            "autoRun": false,
+                            "delay": 0,
+                            "duration": 0.01,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "reparentFeatureBuyMenuToUpperLayer",
+        "type": "changeParentingOnMessage",
+        "definition": {
+            "entries": [
+                {
+                    "triggerMessages": [
+                        "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_OPENED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_SELECTION_MENU_OPEN"
+                    ],
+                    "parent": "slidingContainerUpper",
+                    "index": 2002
+                }
+            ]
+        }
+    },
+    {
+        "name": "reparentFeatureBuyScrimToUpperLayer",
+        "type": "changeParentingOnMessage",
+        "definition": {
+            "entries": [
+                {
+                    "triggerMessages": [
+                        "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+                    ],
+                    "parent": "slidingContainerUpper",
+                    "index": 15
+                }
+            ]
+        }
+    },
+    {
+        "name": "buyMenuStates",
+        "type": "changePropertiesOnMessage",
+        "description": "Turns on visibility of the feature buy menu",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "isEnabled": true,
+                        "isActive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "isEnabled": false,
+                        "isActive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "buyMenuTweens",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU",
+                            "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED"
+                        ],
+                        "onAllTweensComplete": [
+                            "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_OPENED"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "popIn",
+                            "ease": "ease_out",
+                            "autoRun": false,
+                            "delay": 0,
+                            "duration": 0.28,
+                            "from": {
+                                "alpha": 0,
+                                "transform.scale.x": 0,
+                                "transform.scale.y": 0
+                            },
+                            "to": {
+                                "alpha": 1,
+                                "transform.scale.x": 1,
+                                "transform.scale.y": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                            "AUTOPLAY_CLICKED",
+                            "SHOW_AUTOPLAY_PANEL",
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_BONUS_CHOICE}",
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+                        ],
+                        "onAllTweensComplete": [
+                            "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED",
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_RESET_MENU",
+                            "Config.FeatureBuy.Notifications.ON_BUTTON_FEATURE_BUY_ENABLE_BUTTON"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "popOut",
+                            "ease": "ease_out",
+                            "autoRun": false,
+                            "delay": 0,
+                            "duration": 0.28,
+                            "from": {
+                                "alpha": 1,
+                                "transform.scale.x": 1,
+                                "transform.scale.y": 1
+                            },
+                            "to": {
+                                "alpha": 0,
+                                "transform.scale.x": 0,
+                                "transform.scale.y": 0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "hideWhenFeatureBuyMenuActiveTweens",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeOut",
+                            "ease": "linear",
+                            "autoRun": false,
+                            "delay": 0,
+                            "duration": 0,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeIn",
+                            "ease": "linear",
+                            "autoRun": false,
+                            "delay": 0,
+                            "duration": 0,
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyMenuMessageConverter",
+        "type": "messageConverter",
+        "definition": {
+            "inputCodes": [
+                "${Zen.Slots.ReelMessage.SPIN_START}",
+                "AUTOPLAY_CLICKED",
+                "SHOW_AUTOPLAY_PANEL",
+                "DIALOG_FREEGAMES_OPEN",
+                "MENU_SETTINGS_CLICKED",
+                "${Zen.Paytable.SimplifiedPaytableManager.PAYTABLE_OPEN}"
+            ],
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+                    ],
+                    "outputMessage": {
+                        "code": "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+                    }
+                },
+                {
+                    "codes": [
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+                    ],
+                    "isDefault": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyToggleOffMessageProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_BUTTON_PRESSED",
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_HIDE_MENU"
+            ],
+            "outputs": [
+                {
+                    "code": "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuySelectionMenuMessageProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+            ],
+            "outputs": [
+                {
+                    "code": "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_SELECTION_MENU_OPEN"
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyReEnableButtonsOnCancelConfirmation",
+        "type": "messageTimeline",
+        "definition": {
+            "startMessages": [
+                "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED"
+            ],
+            "stopMessages": [],
+            "restartOnStartMessage": true,
+            "maximumLoops": 1,
+            "timeline": [
+                {
+                    "time": 0.1,
+                    "messages": [
+                        {
+                            "code": "Config.FeatureBuy.Operations.DO_ENABLE_FEATURE_BUY_MENU_BUTTONS",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyKeyboardIncreaseBet",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "FeatureBuy.Keyboard.IncreaseBet"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.ClientData.FEATURE_BUY_MENU_ACTIVE}": true,
+                    "${Zen.Slots.GameData.IS_SPINNING}": false
+                }
+            },
+            "outputs": [
+                "FinancialMessage.IncreaseBet",
+                "BET_UPDATED",
+                "Analytics:BetLastFromBottom"
+            ]
+        }
+    },
+    {
+        "name": "featureBuyKeyboardDecreaseBet",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "FeatureBuy.Keyboard.DecreaseBet"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.ClientData.FEATURE_BUY_MENU_ACTIVE}": true,
+                    "${Zen.Slots.GameData.IS_SPINNING}": false
+                }
+            },
+            "outputs": [
+                "FinancialMessage.DecreaseBet",
+                "BET_UPDATED",
+                "Analytics:BetLastFromBottom"
+            ]
+        }
+    },
+    {
+        "name": "featureBuySelection_EscapeStackPush",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU",
+                "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_OPENED"
+            ],
+            "outputs": [
+                {
+                    "code": "Console.EscapeDialogStack.PUSH",
+                    "parcel": {
+                        "id": "featureBuy.selectionMenu",
+                        "closeMessages": [
+                            "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                            "Config.Audio.Notifications.ON_FEATURE_BUY_MENU_CLOSE_KEYBOARD_ESC"
+                        ],
+                        "priority": 200
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuySelection_EscapeStackRemove",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED",
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_RESET_MENU"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": false
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Console.EscapeDialogStack.REMOVE",
+                    "parcel": {
+                        "id": "featureBuy.selectionMenu"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmation_EscapeStackPush",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+            ],
+            "outputs": [
+                {
+                    "code": "Console.EscapeDialogStack.PUSH",
+                    "parcel": {
+                        "id": "featureBuy.confirmation",
+                        "closeMessages": [
+                            "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED"
+                        ],
+                        "priority": 150
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmation_EscapeStackRemove",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED"
+            ],
+            "outputs": [
+                {
+                    "code": "Console.EscapeDialogStack.REMOVE",
+                    "parcel": {
+                        "id": "featureBuy.confirmation"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmation_EscapeStackRemoveOnMenuClose",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+            ],
+            "outputs": [
+                {
+                    "code": "Console.EscapeDialogStack.REMOVE",
+                    "parcel": {
+                        "id": "featureBuy.confirmation"
+                    }
+                }
+            ]
+        }
+    }
+]

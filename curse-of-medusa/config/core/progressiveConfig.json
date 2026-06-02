@@ -1,0 +1,36 @@
+{
+    "allowedFeatures": [
+        "BASE_GAME",
+        "BONUS_STARTED_BASE_GAME",
+        "BONUS_COMPLETE_BASE_GAME",
+        "FREE_SPINS_STARTED",
+        "FREE_SPINS",
+        "FREE_SPINS_COMPLETE",
+        "BONUS_STARTED_FREE_SPINS",
+        "BONUS_COMPLETE_FREE_SPINS",
+        "BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME",
+        "BONUS_ACTIVE",
+        "BONUS_ACTIVE_FREE_SPINS"
+    ],
+    "updateTriggerMessages": [
+        "ForceProgressiveUpdate"
+    ],
+    "progressiveCounters": [
+        {
+            "id": "0",
+            "valueUpdateMessageCode": "SET_ODOMETER_VALUE:odometer_Tier_0"
+        },
+        {
+            "id": "1",
+            "valueUpdateMessageCode": "SET_ODOMETER_VALUE:odometer_Tier_1"
+        },
+        {
+            "id": "2",
+            "valueUpdateMessageCode": "SET_ODOMETER_VALUE:odometer_Tier_2"
+        },
+        {
+            "id": "3",
+            "valueUpdateMessageCode": "SET_ODOMETER_VALUE:odometer_Tier_3"
+        }
+    ]
+}

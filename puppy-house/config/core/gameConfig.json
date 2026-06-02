@@ -1,0 +1,1243 @@
+{
+    "name": "Poseidon",
+    "shortName": "G47",
+    "modes": [
+        "desktop",
+        "mobile"
+    ],
+    "coreAssets": [
+        "config/core/assetSetConfig.json",
+        "config/core/serviceConfig.json",
+        "config/core/gameData.json",
+        "config/core/taskConfig.json",
+        "config/levels/%CLIENT_MODE%/levels.json",
+        "assets/local/common/%LANGUAGE%/Strings.json",
+        "assets/local/common/%LANGUAGE%/GameStrings.json",
+        "RuleSet.json"
+    ],
+    "stateLevelInfo": {
+        "STARTUP": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ]
+            }
+        ],
+        "BASE_GAME": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ]
+            }
+        ],
+        "FREE_SPINS_CHOICE_STARTED": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS_CHOICE_INITIAL}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS_CHOICE_INITIAL}"
+                ]
+            }
+        ],
+        "FREE_SPINS_CHOICE": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS_CHOICE_INITIAL}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS_CHOICE_INITIAL}"
+                ]
+            }
+        ],
+        "FREE_SPINS_STARTED": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            }
+        ],
+        "FREE_SPINS": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            }
+        ],
+        "FREE_SPINS_COMPLETE": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            }
+        ],
+        "SUPER_FREE_SPINS_STARTED": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            }
+        ],
+        "SUPER_FREE_SPINS": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            }
+        ],
+        "SUPER_FREE_SPINS_COMPLETE": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            }
+        ],
+        "MAX_FREE_SPINS_STARTED": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            }
+        ],
+        "MAX_FREE_SPINS": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            }
+        ],
+        "MAX_FREE_SPINS_COMPLETE": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}"
+                ]
+            }
+        ],
+        "BONUS_STARTED_BASE_GAME": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            }
+        ],
+        "BONUS_STARTED_FREE_SPINS": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            }
+        ],
+        "BONUS_ACTIVE": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            }
+        ],
+        "BONUS_ACTIVE_FREE_SPINS": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}",
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.FREE_SPINS}",
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            }
+        ],
+        "BONUS_COMPLETE_BASE_GAME": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.JACKPOT_INITIAL}",
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.JACKPOT_INITIAL}",
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            }
+        ],
+        "BONUS_COMPLETE_FREE_SPINS": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.JACKPOT_INITIAL}",
+                    "${Game.AssetSetNames.FREE_SPINS}",
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.JACKPOT_INITIAL}",
+                    "${Game.AssetSetNames.FREE_SPINS}",
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            }
+        ],
+        "BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME": [
+            {
+                "modes": [
+                    "desktop"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "desktop_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.JACKPOT_INITIAL}",
+                    "${Game.AssetSetNames.FREE_SPINS}",
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            },
+            {
+                "modes": [
+                    "mobile"
+                ],
+                "levels": [
+                    "background",
+                    "base",
+                    "mobile_ui"
+                ],
+                "assetSets": [
+                    "${Game.AssetSetNames.JACKPOT_INITIAL}",
+                    "${Game.AssetSetNames.FREE_SPINS}",
+                    "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+                ]
+            }
+        ]
+    },
+    "masterObject": {
+        "name": "MasterObject",
+        "components": [
+            "masterAudioSource"
+        ],
+        "behaviors": [
+            "gameSettings",
+            "winInterruptMessageProxy",
+            "DEBUG:timeScaleKeystrokeToggle",
+            "DEBUG:timeScaleKeystrokeUpNonZero",
+            "DEBUG:timeScaleKeystrokeUpZero",
+            "DEBUG:timeScaleKeystrokeDown",
+            "DEBUG:timeScaleKeystrokeLeft",
+            "DEBUG:timeScaleKeystrokeRight"
+        ]
+    },
+    "browserSettings": {
+        "resetScrollOnResize": true,
+        "overrides": {
+            "UC Browser": {
+                "resetScrollOnResize": false
+            },
+            "Safari": {
+                "resetScrollOnResize": false
+            },
+            "Safari (Mobile)": {
+                "resetScrollOnResize": false
+            }
+        }
+    },
+    "supportedResolutions": [
+        {
+            "width": 1280,
+            "height": 720,
+            "assetPath": "desktop",
+            "type": "desktop"
+        },
+        {
+            "width": 1280,
+            "height": 720,
+            "assetPath": "mobile",
+            "type": "phone"
+        },
+        {
+            "width": 1280,
+            "height": 720,
+            "assetPath": "mobile",
+            "type": "tablet"
+        }
+    ],
+    "configSettings": [
+        {
+            "name": "viewportName",
+            "value": "gameCanvas"
+        },
+        {
+            "name": "spineGlobalAutoUpdate",
+            "value": false
+        },
+        {
+            "name": "defaultMessagePool",
+            "value": "generalMessage"
+        },
+        {
+            "name": "topBarUpdate_Balance",
+            "value": []
+        },
+        {
+            "name": "topBarUpdate_WinAmount",
+            "value": [
+                "SET_CONSOLE_WIN_TEXT"
+            ]
+        },
+        {
+            "name": "topBarUpdate_MenuOpen",
+            "value": [
+                "SHOW_CONSOLE_MENU"
+            ]
+        },
+        {
+            "name": "topBarUpdate_MenuClose",
+            "value": [
+                "HIDE_CONSOLE_MENU"
+            ]
+        },
+        {
+            "name": "continueToLoadRemainingDelay",
+            "value": 0.5
+        },
+        // Set to "initial" to load only the initial assets, "secondary" to load the secondary assets, or "full" to load all assets
+        {
+            "name": "maxAssetLoadLevel",
+            "value": "full"
+        },
+        {
+            "name": "quickSpinDefault",
+            "value": false
+        },
+        {
+            "name": "symbolDepthOrder",
+            "value": [
+                [
+                    "Low6",
+                    "Low5",
+                    "Low4",
+                    "Low3",
+                    "Low2",
+                    "Low1",
+                    "High5",
+                    "High4",
+                    "High3",
+                    "High2"
+                ],
+                "Wild",
+                "High1",
+                [
+                    "Scatter",
+                    "SuperScatter",
+                    "Scatter1",
+                    "Scatter2",
+                    "Scatter3",
+                    "Scatter4",
+                    "Scatter5"
+                ]
+            ]
+        },
+        {
+            "name": "progressiveMap",
+            "value": {}
+        }
+    ],
+    "objectPools": [
+        {
+            "name": "generalMessage",
+            "poolType": "Message",
+            "initialCount": 2000,
+            "recyclePercentage": 75,
+            "growthRate": 1000,
+            "recycleMessages": [
+                "GAME_FINISH_ROUND",
+                "PoolRecycleCheck",
+                "updatePayLinePosition"
+            ]
+        }
+    ],
+    "renderers": {
+        "pixi": [
+            {
+                "name": "game",
+                "type": "webgl",
+                "elementName": "gameCanvas",
+                "antiAlias": false,
+                "transparent": true,
+                "xpandex": true,
+                "width": 1280,
+                "height": 720,
+                "renderTextures": [],
+                "backgroundColor": "#000"
+            }
+        ]
+    },
+    "glyphMap": [
+        {
+            "_comment": "Kroner space",
+            "codeValues": [
+                160
+            ],
+            "mapping": " "
+        },
+        {
+            "_comment": "Swiss Franc (New)",
+            "code": "CHF",
+            "mapping": "S"
+        },
+        {
+            "_comment": "Hong Kong Dollar",
+            "code": "HK$",
+            "mapping": "H"
+        },
+        {
+            "_comment": "Swiss Franc",
+            "code": "SFr.",
+            "mapping": "S"
+        },
+        {
+            "_comment": "Icelenadic Krona",
+            "code": "kr.",
+            "mapping": "r"
+        },
+        {
+            "_comment": "Czechoslovakia Koruna",
+            "code": "Kč",
+            "mapping": "k"
+        },
+        {
+            "_comment": "Hungary Forint",
+            "code": "Ft",
+            "mapping": "F"
+        },
+        {
+            "_comment": "Real",
+            "code": "R$",
+            "mapping": "q"
+        },
+        {
+            "_comment": "Croatian Kuna",
+            "code": "kn",
+            "mapping": "n"
+        },
+        {
+            "_comment": "Kroner",
+            "code": "kr",
+            "mapping": "K"
+        },
+        {
+            "_comment": "Polish Zloty",
+            "code": "zł",
+            "mapping": "z"
+        },
+        {
+            "_comment": "Euro",
+            "code": "€",
+            "mapping": "c"
+        },
+        {
+            "_comment": "Pound",
+            "code": "£",
+            "mapping": "L"
+        },
+        {
+            "_comment": "Ruble",
+            "code": "₽",
+            "mapping": "P"
+        },
+        {
+            "_comment": "Yen",
+            "code": "¥",
+            "mapping": "Y"
+        },
+        {
+            "_comment": "Yen",
+            "code": "￥",
+            "mapping": "Y"
+        },
+        {
+            "_comment": "Yen",
+            "code": "Ұ",
+            "mapping": "Y"
+        },
+        {
+            "_comment": "South Korean Won",
+            "code": "₩",
+            "mapping": "W"
+        },
+        {
+            "_comment": "Thai Baht",
+            "code": "฿",
+            "mapping": "B"
+        },
+        {
+            "code": "X",
+            "mapping": "x"
+        }
+    ],
+    "components": {
+        "audioSource": [
+            {
+                "name": "masterAudioSource",
+                "messageActions": {
+                    "Config.Audio.Notifications.DUCK_BASE_MUSIC_FOR_WIN": "duckBaseGameMusicDuringWin",
+                    "Config.Audio.Notifications.DUCK_FREE_SPINS_MUSIC_FOR_WIN": "duckFreeSpinsMusicDuringWin",
+                    "Config.Audio.Notifications.RESTORE_BASE_MUSIC_AFTER_WIN": "restoreBaseGameMusicAfterWin",
+                    "Config.Audio.Notifications.RESTORE_FREE_SPINS_MUSIC_AFTER_WIN": "restoreFreeSpinsMusicAfterWin"
+                },
+                "behaviors": [
+                    "musicLayerHandler",
+                    "musicLayerHandlerUC"
+                ]
+            }
+        ]
+    },
+    "behaviors": {
+        "musicLayers": [
+            {
+                "name": "musicLayerHandler",
+                "description": "The behavior for managing the music tracks. Evaluation messages should be set to any point where music should potentially change.",
+                "creationConditions": {
+                    "dataKeys": {
+                        "${Zen.DeviceInformationData.IS_UC}": false
+                    }
+                },
+                "messages": [
+                    "${Zen.Slots.GameMessages.MUSIC_LAYER_TRIGGER}"
+                ],
+                "pauseTimerMessages": [
+                    "${Game.WinPresentation.Operations.DO_START_PRESENTATION}"
+                ],
+                "playTimerMessages": [
+                    "${Zen.Slots.ReelMessage.SPIN_START}",
+                    "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}",
+                    "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}"
+                ],
+                "fadeByTier": false,
+                "defaultTierFadeInDuration": 0.5,
+                "defaultTierFadeOutDuration": 0.9,
+                "tiers": {
+                    "defaultBaseTier": {
+                        "clips": [
+                            "baseLayer1"
+                        ]
+                    },
+                    "freeSpinTier": {
+                        "clips": [
+                            "freeSpinsMusic"
+                        ]
+                    },
+                    "pickBonusTier": {
+                        "clips": [
+                            "baseLayer1"
+                        ]
+                    }
+                },
+                "tierProfiles": [
+                    {
+                        "triggerConditions": {
+                            "dataKeys": {
+                                "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                    "FREE_SPINS_CHOICE_STARTED",
+                                    "FREE_SPINS_CHOICE",
+                                    "FREE_SPINS_STARTED",
+                                    "FREE_SPINS",
+                                    "BONUS_COMPLETE_FREE_SPINS",
+                                    "BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME",
+                                    "FREE_SPINS_COMPLETE",
+                                    "SUPER_FREE_SPINS_STARTED",
+                                    "SUPER_FREE_SPINS",
+                                    "SUPER_FREE_SPINS_COMPLETE",
+                                    "MAX_FREE_SPINS_STARTED",
+                                    "MAX_FREE_SPINS",
+                                    "MAX_FREE_SPINS_COMPLETE"
+                                ]
+                            },
+                            "context": {
+                                // Both this and the base-game profile handle FREE_SPINS_COMPLETE, but this profile's
+                                // conditions will fail in the post-FS-summary music layer trigger where this field is true.
+                                // This causes the FS music to play until after the summary, after which it swaps to base.
+                                "ignoreFreeSpinsState": [
+                                    false,
+                                    "undefined"
+                                ]
+                            }
+                        },
+                        "triggeredTiers": [
+                            "freeSpinTier"
+                        ]
+                    },
+                    {
+                        "triggerConditions": {
+                            "dataKeys": {
+                                "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                    "BONUS_STARTED_BASE_GAME",
+                                    "BONUS_STARTED_FREE_SPINS",
+                                    "BONUS_ACTIVE",
+                                    "BONUS_ACTIVE_FREE_SPINS",
+                                    "BONUS_COMPLETE_BASE_GAME",
+                                    "BONUS_COMPLETE_FREE_SPINS",
+                                    "BONUS_COMPLETE_FREE_SPINS_TO_BASE_GAME"
+                                ]
+                            },
+                            "context": {
+                                // Both this and the base-game profile handle the bonus complete states, but this profile's
+                                // conditions will fail in the post-bonus-summary music layer trigger where this field is true.
+                                // This causes the bonus music to play until after the summary, after which it swaps to base.
+                                "postBonusSummary": [
+                                    false,
+                                    "undefined"
+                                ]
+                            }
+                        },
+                        "triggeredTiers": [
+                            "pickBonusTier"
+                        ]
+                    },
+                    {
+                        "triggerConditions": {
+                            "dataKeys": {
+                                "${Zen.Slots.GameServiceData.GAME_STATE}": [
+                                    "BASE_GAME",
+                                    "BONUS_STARTED_BASE_GAME",
+                                    "BONUS_STARTED_FREE_SPINS",
+                                    "BONUS_ACTIVE",
+                                    "BONUS_ACTIVE_FREE_SPINS",
+                                    "BONUS_COMPLETE_BASE_GAME",
+                                    "FREE_SPINS_COMPLETE",
+                                    "SUPER_FREE_SPINS_COMPLETE",
+                                    "MAX_FREE_SPINS_COMPLETE"
+                                ]
+                            }
+                        },
+                        "triggeredTiers": [
+                            "defaultBaseTier"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "musicLayerHandlerUC",
+                "description": "The behavior for managing the music tracks. Evaluation messages should be set to any point where music should potentially change.",
+                "creationConditions": {
+                    "dataKeys": {
+                        "${Zen.DeviceInformationData.IS_UC}": true
+                    }
+                },
+                "messages": [
+                    "${Zen.Slots.GameMessages.MUSIC_LAYER_TRIGGER}"
+                ],
+                "pauseTimerMessages": [
+                    "${Game.WinPresentation.Operations.DO_START_PRESENTATION}"
+                ],
+                "playTimerMessages": [
+                    "${Zen.Slots.WinPresentationMessage.COUNT_UP_COMPLETE}",
+                    "${Zen.Slots.WinPresentationMessage.WIN_PRESENTATION_CLEAR}"
+                ],
+                "fadeByTier": false,
+                "defaultTierFadeInDuration": 0.5,
+                "defaultTierFadeOutDuration": 0.9,
+                "tiers": {
+                    "defaultBaseTier": {
+                        "clips": [
+                            "baseLayer1"
+                        ]
+                    }
+                },
+                "tierProfiles": [
+                    {
+                        "triggeredTiers": [
+                            "defaultBaseTier"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "gameSettings": [
+            {
+                "name": "gameSettings",
+                "settings": {
+                    "quickSpin": {
+                        "dataKey": "System.QuickSpin",
+                        "enabledMessage": "QUICK_SPIN_ENABLED",
+                        "disabledMessage": "QUICK_SPIN_DISABLED"
+                    },
+                    "spaceToSpin": {
+                        "dataKey": "System.SpaceToSpin",
+                        "enabledMessage": "SPACE_TO_SPIN_ENABLED",
+                        "disabledMessage": "SPACE_TO_SPIN_DISABLED"
+                    },
+                    "enterToSpin": {
+                        "dataKey": "System.EnterToSpin",
+                        "enabledMessage": "ENTER_TO_SPIN_ENABLED",
+                        "disabledMessage": "ENTER_TO_SPIN_DISABLED"
+                    },
+                    "enableAllSounds": {
+                        "dataKey": "System.SoundsAll",
+                        "enabledMessage": "ALL_SOUNDS_ENABLED",
+                        "disabledMessage": "ALL_SOUNDS_DISABLED"
+                    },
+                    "enableGameSounds": {
+                        "dataKey": "System.SoundsGame",
+                        "enabledMessage": "GAME_SOUNDS_ENABLED",
+                        "disabledMessage": "GAME_SOUNDS_DISABLED"
+                    },
+                    "enableBackgroundSounds": {
+                        "dataKey": "System.SoundsBackground",
+                        "enabledMessage": "BACKGROUND_SOUNDS_ENABLED",
+                        "disabledMessage": "BACKGROUND_SOUNDS_DISABLED"
+                    },
+                    "enableTutorial": {
+                        "dataKey": "System.Tutorial",
+                        "enabledMessage": "SHOW_TUTORIAL_ENABLED",
+                        "disabledMessage": "SHOW_TUTORIAL_DISABLED"
+                    }
+                }
+            }
+        ],
+        "messageProxy": [
+            {
+                "name": "winInterruptMessageProxy",
+                "inputs": [
+                    "Reel.WinPresentationEnd"
+                ],
+                "outputs": [
+                    {
+                        "code": "SKIP_CONSOLE_WIN_TEXT_INTERPOLATION"
+                    }
+                ]
+            }
+        ],
+        "keystroke": [
+            {
+                "name": "DEBUG:timeScaleKeystrokeToggle",
+                "creationConditions": {
+                    "dataKeys": {
+                        "${Zen.Data.Diagnostics.IS_ZEN_DEBUG}": true
+                    }
+                },
+                "keystrokes": [
+                    "t"
+                ],
+                "triggerConditions": {
+                    "dataKeys": {
+                        "Config.Engine.Data.TIME_SCALE_ADJUSTMENT_ENABLED": true
+                    }
+                },
+                "onDownMessages": [
+                    {
+                        "code": "${Zen.Messages.Data.Operations.DO_SET_VALUE}",
+                        "parcel": {
+                            "dataKey": "Config.Engine.Data.TIME_SCALE_ADJUSTMENT_ENABLED",
+                            "value": false
+                        }
+                    }
+                ],
+                "onDownMessagesOnFailure": [
+                    {
+                        "code": "${Zen.Messages.Data.Operations.DO_SET_VALUE}",
+                        "parcel": {
+                            "dataKey": "Config.Engine.Data.TIME_SCALE_ADJUSTMENT_ENABLED",
+                            "value": true
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "DEBUG:timeScaleKeystrokeUpNonZero",
+                "creationConditions": {
+                    "dataKeys": {
+                        "${Zen.Data.Diagnostics.IS_ZEN_DEBUG}": true
+                    }
+                },
+                "keystrokes": [
+                    38 // Up Arrow
+                ],
+                "triggerConditions": {
+                    "dataKeys": {
+                        "Config.Engine.Data.TIME_SCALE_ADJUSTMENT_ENABLED": true,
+                        "${Zen.Data.Engine.TIME_SCALE}": "!0"
+                    }
+                },
+                "onDownMessages": [
+                    {
+                        "code": "${Zen.Messages.Data.Operations.DO_SET_VALUE}",
+                        "parcel": {
+                            "dataKey": "${Zen.Data.Engine.TIME_SCALE}",
+                            "dataParam": "multiply",
+                            "value": 2
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "DEBUG:timeScaleKeystrokeUpZero",
+                "creationConditions": {
+                    "dataKeys": {
+                        "${Zen.Data.Diagnostics.IS_ZEN_DEBUG}": true
+                    }
+                },
+                "keystrokes": [
+                    38 // Up Arrow
+                ],
+                "triggerConditions": {
+                    "dataKeys": {
+                        "Config.Engine.Data.TIME_SCALE_ADJUSTMENT_ENABLED": true,
+                        "${Zen.Data.Engine.TIME_SCALE}": 0
+                    }
+                },
+                "onDownMessages": [
+                    {
+                        "code": "${Zen.Messages.Data.Operations.DO_SET_VALUE}",
+                        "parcel": {
+                            "dataKey": "${Zen.Data.Engine.TIME_SCALE}",
+                            "value": 0.0009765625 // If trying to double when time scale is zero, set it to 1/1024
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "DEBUG:timeScaleKeystrokeDown",
+                "creationConditions": {
+                    "dataKeys": {
+                        "${Zen.Data.Diagnostics.IS_ZEN_DEBUG}": true
+                    }
+                },
+                "keystrokes": [
+                    40 // Down Arrow
+                ],
+                "triggerConditions": {
+                    "dataKeys": {
+                        "Config.Engine.Data.TIME_SCALE_ADJUSTMENT_ENABLED": true
+                    }
+                },
+                "onDownMessages": [
+                    {
+                        "code": "${Zen.Messages.Data.Operations.DO_SET_VALUE}",
+                        "parcel": {
+                            "dataKey": "${Zen.Data.Engine.TIME_SCALE}",
+                            "dataParam": "multiply",
+                            "value": 0.5
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "DEBUG:timeScaleKeystrokeLeft",
+                "creationConditions": {
+                    "dataKeys": {
+                        "${Zen.Data.Diagnostics.IS_ZEN_DEBUG}": true
+                    }
+                },
+                "keystrokes": [
+                    37 // Left Arrow
+                ],
+                "triggerConditions": {
+                    "dataKeys": {
+                        "Config.Engine.Data.TIME_SCALE_ADJUSTMENT_ENABLED": true
+                    }
+                },
+                "onDownMessages": [
+                    {
+                        "code": "${Zen.Messages.Data.Operations.DO_SET_VALUE}",
+                        "parcel": {
+                            "dataKey": "${Zen.Data.Engine.TIME_SCALE}",
+                            "value": 0
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "DEBUG:timeScaleKeystrokeRight",
+                "creationConditions": {
+                    "dataKeys": {
+                        "${Zen.Data.Diagnostics.IS_ZEN_DEBUG}": true
+                    }
+                },
+                "keystrokes": [
+                    39 // Right Arrow
+                ],
+                "triggerConditions": {
+                    "dataKeys": {
+                        "Config.Engine.Data.TIME_SCALE_ADJUSTMENT_ENABLED": true
+                    }
+                },
+                "onDownMessages": [
+                    {
+                        "code": "${Zen.Messages.Data.Operations.DO_SET_VALUE}",
+                        "parcel": {
+                            "dataKey": "${Zen.Data.Engine.TIME_SCALE}",
+                            "value": 1
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}

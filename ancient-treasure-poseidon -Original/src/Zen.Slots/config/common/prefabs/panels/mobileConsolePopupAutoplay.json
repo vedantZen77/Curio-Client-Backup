@@ -1,0 +1,194 @@
+[
+    {
+        "name": "Mobile_Autoplay_Panel_Button_Custom",
+        "prefab": "Mobile_Popup_Panel_Bottom_Button",
+        "definition": {
+            "userData": "custom",
+            "postMessages": [
+                "AutoPlay.Configure"
+            ],
+            "children": [
+                {
+                    "text": "Console_Autoplay_BtnLbl_Custom"
+                }
+            ],
+            "behaviors": [
+                "consoleButtonTransitionBehavior",
+                "ConsoleView_Enabled_Base_RealDemo",
+                "ConsoleView_Visible_BaseFreeSpins_RealDemo",
+                "ConsoleRuleset_AutoplayCustom"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Autoplay_Panel_Button_UntilStop",
+        "prefab": "Mobile_Popup_Panel_Bottom_Button",
+        "definition": {
+            "userData": "untilstop",
+            "postMessages": [
+                "AutoPlay.Configure"
+            ],
+            "children": [
+                {
+                    "text": "Console_Autoplay_BtnLbl_UntilStop"
+                }
+            ],
+            "behaviors": [
+                "consoleButtonTransitionBehavior",
+                "ConsoleRuleset_AutoplayUntilStop",
+                "ConsoleView_Enabled_Base_RealDemoFreeGames"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Panel_Autoplay",
+        "prefab": "Mobile_Popup_Panel",
+        "definition": {
+            "type": "basePopupPanel",
+            "scrollableContentName": "Autoplay_Panel_Scrollable_Content",
+            "shadowTopName": "Autoplay_Panel_Shadow_Top",
+            "shadowBottomName": "Autoplay_Panel_Shadow_Bottom",
+            "children": [
+                {
+                    "text": "Console_Autoplay_Lbl_AutoplayTitle"
+                },
+                {
+                    "description": "content",
+                    "children": [
+                        {
+                            "name": "Autoplay_Panel_Scrollable_Content",
+                            "prefab": "Mobile_Autoplay_Panel_Scrollable_Content"
+                        }
+                    ]
+                },
+                {
+                    "children": [
+                        {
+                            "prefab": "Mobile_Autoplay_Panel_Button_Custom"
+                        },
+                        {
+                            "prefab": "Mobile_Autoplay_Panel_Button_UntilStop"
+                        }
+                    ]
+                },
+                {
+                    "name": "Autoplay_Panel_Shadow_Top",
+                    "prefab": "Console_Panel_Shadow_Top",
+                    "size": {
+                        "width": 340
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 50,
+                            "y": 68
+                        }
+                    }
+                },
+                {
+                    "name": "Autoplay_Panel_Shadow_Bottom",
+                    "prefab": "Console_Panel_Shadow_Bottom",
+                    "size": {
+                        "width": 340
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 50,
+                            "y": 384
+                        }
+                    }
+                }
+            ],
+            "behaviors": [
+                "Panel_Autoplay_Visibility",
+                "centerToParent"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Autoplay_Panel_Scrollable_Content",
+        "definition": {
+            "type": "panelGridAutoplay",
+            "layout": {
+                "layoutMode": "flow",
+                "overflowMode": "clip",
+                "overflowYMode": "scroll"
+            },
+            "size": {
+                "width": 350,
+                "height": 350
+            },
+            "labelConfig": {
+                "format": "none",
+                "size": {
+                    "width": 130,
+                    "height": 62
+                },
+                "hAlign": "center",
+                "vAlign": "middle",
+                "fitToSize": true,
+                "style": {
+                    "fontFamily": "Helvetica",
+                    "fontWeight": "bold",
+                    "fontSize": "18pt",
+                    "fill": "#e8e8e8",
+                    "align": "center"
+                },
+                "components": []
+            },
+            "children": [
+                {
+                    "prefab": "Mobile_Panel_Autoplay_Grid_Button"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Panel_Autoplay_Grid_Button",
+        "prefab": "Console_Generic_Button_3",
+        "definition": {
+            "margin": {
+                "top": 16,
+                "right": 16,
+                "left": 16,
+                "bottom": 16
+            },
+            "size": {
+                "width": 130,
+                "height": 62
+            },
+            "postMessages": [
+                "AutoPlay.Configure"
+            ],
+            "children": [
+                {
+                    "doComplexParsing": false,
+                    "name": "Autoplay_Panel_Spin_Label",
+                    "type": "uiLabel",
+                    "text": "${Console_Autoplay_Lbl_XPrefix}0${Console_Autoplay_Lbl_XSuffix}",
+                    "style": {
+                        "fontFamily": "Helvetica",
+                        "fontWeight": "bold",
+                        "fontSize": 18,
+                        "fill": "#FFFFFF"
+                    },
+                    "size": {
+                        "width": 59,
+                        "height": 33
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 5
+                        }
+                    },
+                    "behaviors": [
+                        "simpleLocalizeTextBehavior"
+                    ]
+                }
+            ],
+            "behaviors": [
+                "consoleButtonTransitionBehavior",
+                "ConsoleView_Enabled_Base_RealDemoFreeGames"
+            ]
+        }
+    }
+]

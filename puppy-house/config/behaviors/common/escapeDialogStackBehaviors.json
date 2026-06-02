@@ -1,0 +1,43 @@
+[
+    {
+        "name": "paytableEscapeStackPush",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Paytable.SimplifiedPaytableManager.PAYTABLE_OPEN}"
+            ],
+            "outputs": [
+                {
+                    "code": "Console.EscapeDialogStack.PUSH",
+                    "parcel": {
+                        "id": "paytable",
+                        "closeMessages": [
+                            "${Zen.Paytable.SimplifiedPaytableManager.PAYTABLE_CLOSE}"
+                        ],
+                        "priority": 400
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "paytableEscapeStackRemove",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.Paytable.SimplifiedPaytableManager.PAYTABLE_CLOSE}",
+                "${Zen.Slots.CasinoAdapterMessage.PAYTABLE_CLOSED}"
+            ],
+            "outputs": [
+                {
+                    "code": "Console.EscapeDialogStack.REMOVE",
+                    "parcel": {
+                        "id": "paytable"
+                    }
+                }
+            ]
+        }
+    }
+]
+
+

@@ -1,0 +1,62 @@
+[
+    {
+        "name": "ConsoleView_Visible_NonFreeGames",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "mode"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleView_Visible_FreeGames",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "mode": {
+                    "trueMessages": [
+                        "CONSOLE_MODE_FREEGAMES"
+                    ],
+                    "falseMessages": [
+                        "CONSOLE_MODE_REAL",
+                        "CONSOLE_MODE_DEMO"
+                    ]
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "mode"
+                    ],
+                    "allTrue": {
+                        "isVisible": true
+                    },
+                    "anyFalse": {
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    }
+]

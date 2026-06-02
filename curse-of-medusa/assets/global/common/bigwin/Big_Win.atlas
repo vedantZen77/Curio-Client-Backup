@@ -1,0 +1,47 @@
+Big_Win.png
+size: 1496, 825
+format: png
+filter: Linear, Linear
+repeat: none
+Light_Burst
+  rotate: false
+  xy: 1095, 1
+  size: 400, 375
+  orig: 400, 375
+  offset: 0, 0
+  index: -1
+Crack
+  rotate: false
+  xy: 1095, 378
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+Txt_Borders
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Txt_Borders_00
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Txt_Borders1_00
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Txt_Borders1
+   rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

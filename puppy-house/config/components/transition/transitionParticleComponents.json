@@ -1,0 +1,196 @@
+[
+    {
+        "name": "baseToFSParticleComponent",
+        "type": "particleEmitter",
+        "description": "bubbles overlaid on top of water vortex",
+        "definition": {
+            "autoEmit": false,
+            "assetDependencies": [
+                "${Game.AssetSetNames.PARTICLES}"
+            ],
+            "duration": 1.33,
+            "emitStartMessages": [
+                "Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE",
+                "Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS"
+            ],
+            "emitStopMessages": [],
+            "artJson": [
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Big_Bubble.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Streak.png"
+                    ]
+                },
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Streak.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "list": [
+                        {
+                            "value": 0,
+                            "time": 0
+                        },
+                        {
+                            "value": 0,
+                            "time": 0.25
+                        },
+                        {
+                            "value": 0.6,
+                            "time": 0.5
+                        },
+                        {
+                            "value": 1,
+                            "time": 0.75
+                        },
+                        {
+                            "value": 0.25,
+                            "time": 1
+                        }
+                    ],
+                    "isStepped": false
+                },
+                "scale": {
+                    "start": 0.001,
+                    "end": 1,
+                    "minimumScaleMultiplier": 2
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 100,
+                    "end": 1000,
+                    "minimumSpeedMultiplier": 1.5
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": 0
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": -180,
+                    "max": 180
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 0
+                },
+                "lifetime": {
+                    "min": 0.5,
+                    "max": 0.5
+                },
+                "blendMode": "normal",
+                "frequency": 0.0033,
+                "emitterLifetime": -1,
+                "maxParticles": 125,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": true,
+                "spawnType": "point"
+            }
+        }
+    },
+    {
+        "name": "flashParticlesComponent",
+        "type": "particleEmitter",
+        "description": "bubbles overlaid on top of water vortex",
+        "definition": {
+            "autoEmit": false,
+            "assetDependencies": [
+                "${Game.AssetSetNames.PARTICLES}"
+            ],
+            "creationConditions": {
+                "dataKeys": {
+                    "${Zen.DeviceInformationData.IS_LOW_SPEC}": false
+                }
+            },
+            "startDelay": 0,
+            "duration": 0.25,
+            "emitStartMessages": [
+                "Config.FreeSpins.Notifications.ON_FREE_SPINS_STARTED_SPIN_OUT"
+            ],
+            "emitStopMessages": [],
+            "artJson": [
+                {
+                    "framerate": 1,
+                    "loop": false,
+                    "textures": [
+                        "Big_Bubble.png"
+                    ]
+                }
+            ],
+            "configJson": {
+                "alpha": {
+                    "start": 1,
+                    "end": 1
+                },
+                "scale": {
+                    "start": 0.25,
+                    "end": 0.125,
+                    "minimumScaleMultiplier": 1.5
+                },
+                "color": {
+                    "start": "#ffffff",
+                    "end": "#ffffff"
+                },
+                "speed": {
+                    "start": 300,
+                    "end": 0,
+                    "minimumSpeedMultiplier": 1
+                },
+                "acceleration": {
+                    "x": 0,
+                    "y": -300
+                },
+                "maxSpeed": 0,
+                "startRotation": {
+                    "min": 0,
+                    "max": 0
+                },
+                "noRotation": false,
+                "rotationSpeed": {
+                    "min": 0,
+                    "max": 0
+                },
+                "lifetime": {
+                    "min": 1,
+                    "max": 1
+                },
+                "blendMode": "screen",
+                "frequency": 0.00083,
+                "emitterLifetime": -1,
+                "maxParticles": 300,
+                "pos": {
+                    "x": 0,
+                    "y": 0
+                },
+                "addAtBack": true,
+                "spawnType": "ring",
+                "spawnCircle": {
+                    "x": 0,
+                    "y": 0,
+                    "r": 50,
+                    "minR": 50
+                }
+            }
+        }
+    }
+]

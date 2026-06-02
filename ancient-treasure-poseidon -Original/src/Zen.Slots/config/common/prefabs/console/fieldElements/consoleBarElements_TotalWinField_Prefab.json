@@ -1,0 +1,43 @@
+[
+    {
+        "name": "Console_TotalWin",
+        "prefab": "Console_Title_Value_Container",
+        "definition": {
+            "children": [
+                {
+                    "name": "Console_Win_Title_Label",
+                    "prefab": "Console_Total_Win_Title_Label"
+                },
+                {
+                    "name": "Console_Win_Value_Label",
+                    "prefab": "Console_Total_Win_Value_Label"
+                }
+            ],
+            "behaviors": []
+        }
+    },
+    {
+        "name": "Console_Total_Win_Title_Label",
+        "prefab": "Consolebar_Field_Title_Lable",
+        "description": "Total Win field title.",
+        "definition": {
+            "text": "ConsoleBar_Lbl_TotalWin"
+        }
+    },
+    {
+        "name": "Console_Total_Win_Value_Label",
+        "prefab": "Consolebar_Field_Value_Lable",
+        "description": "Total Win field value.",
+        "definition": {
+            "autoCenterPivot": true,
+            "notifyOnTextChanges": true,
+            "notifyDuringTweens": true,
+            "behaviors": [
+                "setUILabelText_Win",
+                "Console_Win_Visibility",
+                "Console_ZeroWin_Proxy",
+                "winAmountPulseOnMessage"
+            ]
+        }
+    }
+]

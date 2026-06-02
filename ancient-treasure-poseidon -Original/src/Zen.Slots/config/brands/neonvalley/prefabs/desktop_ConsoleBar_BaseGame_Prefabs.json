@@ -1,0 +1,183 @@
+[
+    {
+        "name": "Console",
+        "override": "merge",
+        "transform": {
+            "position": {
+                "x": 10,
+                "y": 648
+            }
+        }
+    },
+    {
+        "name": "ConsoleBar_Left_BaseGame",
+        "prefab": "ConsoleBar_Left",
+        "description": "Flows content relative to the left edge of the base game console bar.",
+        "override": "merge",
+        "children": [
+            {},
+            {
+                "margin": {
+                    "left": 66,
+                    "right": 12
+                }
+            },
+            {
+                "margin": {
+                    "left": 19
+                }
+            }
+        ]
+    },
+    {
+        "name": "ConsoleBar_Center_BaseGame",
+        "prefab": "ConsoleBar_Center",
+        "description": "Flows content relative to the center of the base game console bar.",
+        "override": "replace",
+        "type": "uiPanel",
+        "layout": {
+            "layoutMode": "flow",
+            "horizontalOrigin": "center",
+            "verticalAlignment": "top",
+            "verticalOrigin": "middle"
+        },
+        "behaviors": [
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn",
+            "ConsoleButterflyVisibility"
+        ],
+        "size": {
+            "width": 1260,
+            "height": 54
+        },
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "size": {
+                        "height": 90
+                    }
+                },
+                "landscape": {
+                    "size": {
+                        "height": 66
+                    }
+                }
+            }
+        },
+        "children": [
+            {
+                "prefab": "Console_Max_Bet_Container",
+                "margin": {
+                    "top": 50
+                },
+                "children": [
+                    {
+                        "prefab": "Console_Max_Bet_Button",
+                        "children": [
+                            {
+                                "name": "Console_Max_Bet_Label",
+                                "text": "ConsoleBar_BtnLbl_MaxBet",
+                                "size": {
+                                    "width": 50,
+                                    "height": 45
+                                },
+                                "transform": {
+                                    "position": {
+                                        "x": 14,
+                                        "y": -1
+                                    }
+                                },
+                                "style": {
+                                    "fontSize": "10pt"
+                                },
+                                "components": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "prefab": "Console_AutoPick_Buttons_Container",
+                "margin": {
+                    "top": 50
+                }
+            },
+            {
+                "prefab": "Console_Autoplay_Buttons_Container",
+                "margin": {
+                    "top": 50,
+                    "left": 90,
+                    "right": -90
+                }
+            },
+            {
+                "name": "Spin_Button_Visibility_Box",
+                "type": "uiPanel",
+                "autoCenterPivot": true,
+                "size": {
+                    "width": 88,
+                    "height": 88
+                },
+                "margin": {
+                    "top": 25,
+                    "right": 74,
+                    "left": -74,
+                    "bottom": 26
+                },
+                "description": "This extra layer lets the spin button hide in response to older game systems without disrupting newer ones.",
+                "behaviors": [
+                    "ConsoleStates_FreeSpins_Enable",
+                    "ConsoleStates_Base_On",
+                    "ConsoleStates_FreeSpins_On",
+                    "ConsoleStates_Picks_Off"
+                ],
+                "children": [
+                    {
+                        "prefab": "Console_Spin_Button"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "ConsoleBar_CenterOverRight_BaseGame",
+        "prefab": "ConsoleBar_CenterOverRight",
+        "description": "Flows content relative to the center of the base game rightmost third of the console bar.",
+        "override": "merge",
+        "behaviors": [
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn"
+        ],
+        "children": [
+            {
+                "margin": {
+                    "left": 0,
+                    "right": 30
+                }
+            },
+            {
+                "margin": {
+                    "left": 21,
+                    "right": 40
+                },
+                "behaviors": [
+                    "ConsoleView_Visible_FreeGames"
+                ]
+            },
+            {
+                "name": "Console_Win_No_FreeGames",
+                "displayComponents": [
+                    "Outer_Console_Panel_Win"
+                ],
+                "prefab": "Console_Win",
+                "behaviors": [
+                    "ConsoleView_Visible_NonFreeGames"
+                ],
+                "margin": {
+                    "left": 10,
+                    "right": 52
+                }
+            }
+        ]
+    }
+]

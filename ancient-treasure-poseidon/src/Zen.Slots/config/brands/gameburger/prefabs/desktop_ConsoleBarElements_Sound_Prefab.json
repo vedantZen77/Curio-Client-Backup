@@ -1,0 +1,21 @@
+[
+    {
+        "name": "Console_Sounds_Button",
+        "prefab": "Console_Button",
+        "description": "The toggle sounds button for the console",
+        "override": "merge",
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "isVisible": true
+                },
+                "landscape": {
+                    "isVisible": true
+                }
+            },
+            "desktop": {
+                "isVisible": true
+            }
+        }
+    }
+]

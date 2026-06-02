@@ -1,0 +1,175 @@
+{"frames": {
+
+"Fish_00.png":
+{
+	"frame": {"x":421,"y":1,"w":57,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":57,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_01.png":
+{
+	"frame": {"x":1,"y":1,"w":58,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":58,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_02.png":
+{
+	"frame": {"x":61,"y":1,"w":58,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":58,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_03.png":
+{
+	"frame": {"x":121,"y":1,"w":58,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":58,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_04.png":
+{
+	"frame": {"x":181,"y":1,"w":58,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":58,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_05.png":
+{
+	"frame": {"x":241,"y":1,"w":58,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":58,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_06.png":
+{
+	"frame": {"x":301,"y":1,"w":58,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":58,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_07.png":
+{
+	"frame": {"x":361,"y":1,"w":58,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":58,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_08.png":
+{
+	"frame": {"x":480,"y":1,"w":57,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":57,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_09.png":
+{
+	"frame": {"x":539,"y":1,"w":57,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":57,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_10.png":
+{
+	"frame": {"x":1106,"y":1,"w":56,"h":29},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":1,"w":56,"h":29},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_11.png":
+{
+	"frame": {"x":598,"y":1,"w":56,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":0,"w":56,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_12.png":
+{
+	"frame": {"x":656,"y":1,"w":56,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":0,"w":56,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_13.png":
+{
+	"frame": {"x":714,"y":1,"w":55,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":0,"w":55,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_14.png":
+{
+	"frame": {"x":828,"y":1,"w":54,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":0,"w":54,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_15.png":
+{
+	"frame": {"x":996,"y":1,"w":53,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":0,"w":53,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_16.png":
+{
+	"frame": {"x":1051,"y":1,"w":53,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":0,"w":53,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_17.png":
+{
+	"frame": {"x":884,"y":1,"w":54,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":0,"w":54,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_18.png":
+{
+	"frame": {"x":940,"y":1,"w":54,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":0,"w":54,"h":30},
+	"sourceSize": {"w":58,"h":30}
+},
+"Fish_19.png":
+{
+	"frame": {"x":771,"y":1,"w":55,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":0,"w":55,"h":30},
+	"sourceSize": {"w":58,"h":30}
+}},
+"animations": {
+	"Fish": ["Fish_00.png","Fish_01.png","Fish_02.png","Fish_03.png","Fish_04.png","Fish_05.png","Fish_06.png","Fish_07.png","Fish_08.png","Fish_09.png","Fish_10.png","Fish_11.png","Fish_12.png","Fish_13.png","Fish_14.png","Fish_15.png","Fish_16.png","Fish_17.png","Fish_18.png","Fish_19.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "Fish_Particles.png",
+	"format": "RGBA8888",
+	"size": {"w":1163,"h":32},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:3b67f0dcd12c461216882a68f4154e22:4993c9be0c0247bee9cdbbdd434da241:383654e712775e142f83b42cff5d352a$"
+}
+}

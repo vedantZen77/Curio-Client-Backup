@@ -1,0 +1,52 @@
+{
+"skeleton": { "hash": "OBIAz4BX9tFdN+Fj0bNE9X/8IRc", "spine": "3.7.94", "width": 961, "height": 653, "images": "./images/", "audio": "C:/Users/Administrator/OneDrive - Red Cypress Technologies Co. Ltd/Desktop/Btn_FeatureBuy" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "MAIN", "parent": "root" },
+	{ "name": "BK", "parent": "MAIN" },
+	{ "name": "Btn", "parent": "MAIN" },
+	{ "name": "Title", "parent": "MAIN" }
+],
+"slots": [
+	{ "name": "BK", "bone": "BK", "attachment": "BonusBuy_BK" },
+	{ "name": "Title", "bone": "Title", "attachment": "Title" },
+	{ "name": "Txt", "bone": "MAIN" },
+	{ "name": "BK1", "bone": "Btn" },
+	{ "name": "Txt2", "bone": "Btn" }
+],
+"skins": {
+	"default": {
+		"BK": {
+			"BonusBuy_BK": { "width": 961, "height": 653 }
+		}
+	},
+	"FreeGames": {
+		"BK1": {
+			"BK1": { "name": "Btn_BonusBuy_BK", "y": -7, "width": 425, "height": 390 }
+		},
+		"Title": {
+			"Title": { "name": "_empty", "y": 0.59, "scaleX": 0.397, "scaleY": 0.397, "width": 1, "height": 2 }
+		},
+		"Txt": {
+			"Txt": { "name": "Txt_FeatureBuy_Menu_FREEGAMES", "y": 240, "width": 422, "height": 72 }
+		},
+		"Txt2": {
+			"Txt2": { "name": "Txt_Btn_BONUSBUY", "y": -3.04, "scaleX": 2, "scaleY": 2, "width": 200, "height": 184 }
+		}
+	},
+	"Selection": {
+		"BK1": {
+			"BK1": { "name": "_empty", "x": 0.35, "y": -205.4, "width": 1, "height": 2 }
+		},
+		"Title": {
+			"Title": { "name": "Txt_FeatureBuy_Menu_FREEGAMES", "y": 240, "width": 422, "height": 72 }
+		},
+		"Txt2": {
+			"Txt2": { "name": "_empty", "x": 0.35, "y": -205.4, "width": 1, "height": 2 }
+		}
+	}
+},
+"animations": {
+	"Static": {}
+}
+}

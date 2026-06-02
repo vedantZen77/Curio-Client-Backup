@@ -1,0 +1,175 @@
+[
+    {
+        "name": "pickBonusSelectComponent",
+        "type": "spineAnimation",
+        "description": "Pick Bonus Select Items",
+        "definition": {
+            "assetName": "Initial_PickItems.json",
+            "secondaryAssets": [
+                {
+                    "assetName": "PickItems.json",
+                    "messages": [
+                        "${Zen.AssetManager.Messages.AssetLoaded}:C_PickBonus.json"
+                    ]
+                }
+            ],
+            "assetDependencies": [
+                "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+            ],
+            "animationId": "StaticAlias",
+            "skin": "Coin",
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "alpha": 1,
+            "animationAliases": [
+                {
+                    "aliasName": "StaticAlias",
+                    "animationName": "Static"
+                },
+                {
+                    "aliasName": "DepressedAlias",
+                    "animationName": "Depressed"
+                },
+                {
+                    "aliasName": "ResetStateAlias",
+                    "animationName": "Static"
+                },
+                {
+                    "aliasName": "OverAlias",
+                    "animationName": "Over"
+                },
+                {
+                    "aliasName": "DimmedAlias",
+                    "animationName": "Dimmed",
+                    "trackIndex": 1,
+                    "loop": false
+                },
+                {
+                    "aliasName": "IdleAlias",
+                    "animationName": "Idle",
+                    "loop": false
+                },
+                {
+                    "aliasName": "MegaGlowLoopAlias",
+                    "animationName": "MegaGlowLoop",
+                    "trackIndex": 1,
+                    "loop": true
+                }
+            ],
+            "animationSequences": [
+                {
+                    "name": "DepressedSequence",
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "animationName": "Depressed",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "animationName": "DepressedSecondaryAction",
+                            "loop": false
+                        },
+                        {
+                            "type": "timer",
+                            "duration": 0.5,
+                            "trackIndex": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "SelectSequence",
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "animationName": "Select",
+                            "loop": false
+                        },
+                        {
+                            "type": "timer",
+                            "duration": 1,
+                            "trackIndex": 1
+                        },
+                        {
+                            "type": "animation",
+                            "trackIndex": 1,
+                            "animationName": "MegaGlowLoop",
+                            "loop": true
+                        }
+                    ]
+                },
+                {
+                    "name": "ResetSequence",
+                    "sequenceEntries": [
+                        {
+                            "type": "reset"
+                        },
+                        {
+                            "type": "clearSequence",
+                            "trackIndex": 0
+                        },
+                        {
+                            "type": "clearSequence",
+                            "trackIndex": 1
+                        },
+                        {
+                            "type": "set_properties",
+                            "properties": {
+                                "alpha": 0.5
+                            }
+                        },
+                        {
+                            "type": "animation",
+                            "animationName": "Static",
+                            "skin": "Coin",
+                            "loop": false
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "pickBonusBackgroundSprite",
+        "type": "sprite",
+        "description": "Pick Bonus Background",
+        "definition": {
+            "assetName": "PK_BG.jpg",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    },
+    {
+        "name": "match3Text",
+        "type": "sprite",
+        "description": "Match 3 Text for the Pick Bonus",
+        "definition": {
+            "assetName": "MatchThreeText.png",
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    },
+    {
+        "name": "pickItemHitArea",
+        "type": "graphics",
+        "definition": {
+            "shapeType": "circle",
+            "alpha": 0,
+            "radius": 70,
+            "color": 0,
+            "anchor": {
+                "x": 0.5,
+                "y": 0.5
+            }
+        }
+    }
+]

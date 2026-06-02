@@ -1,0 +1,48 @@
+JM_GFX.png
+size: 1575, 446
+format: png8
+filter: Linear, Linear
+repeat: none
+JP_Progressive_Top
+  rotate: false
+  xy: 1, 1
+  size: 419, 436
+  orig: 419, 436
+  offset: 0, 0
+  index: -1
+Empty
+  rotate: false
+  xy: 1, 439
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+FrameGlow_00
+  rotate: false
+  xy: 422, 1
+  size: 808, 308
+  orig: 808, 308
+  offset: 0, 0
+  index: -1
+BaseMeter
+  rotate: false
+  xy: 1232, 1
+  size: 342, 176
+  orig: 342, 176
+  offset: 0, 0
+  index: -1
+BaseMeterUpLight
+  rotate: false
+  xy: 1232, 179
+  size: 342, 176
+  orig: 342, 176
+  offset: 0, 0
+  index: -1
+InnerTexture
+  rotate: false
+  xy: 422, 311
+  size: 573, 134
+  orig: 573, 134
+  offset: 0, 0
+  index: -1
+

@@ -1,0 +1,515 @@
+[
+    {
+        "name": "Console_Enable_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "SHOW_TUTORIAL_SCREEN"
+            ],
+            "outputs": [
+                "ENABLE_CONSOLE_CONTROLS"
+            ]
+        }
+    },
+    {
+        "name": "Console_Disable_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "HIDE_TUTORIAL_SCREEN"
+            ],
+            "outputs": [
+                "DISABLE_CONSOLE_CONTROLS"
+            ]
+        }
+    },
+    {
+        "name": "Console_HidePanels_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "SPIN_CLICKED",
+                "QUICK_SPIN_CLICKED",
+                "ALL_SOUNDS_CLICKED",
+                "AutoPlay.Start",
+                "AutoPlay.Configure"
+            ],
+            "outputs": [
+                "HIDE_CONSOLE_MENU",
+                "CLOSE_ALL_DIALOGS"
+            ]
+        }
+    },
+    {
+        "name": "Console_ZeroWin_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "BET_UPDATED",
+                "FinancialMessage.BetChanged"
+            ],
+            "outputs": [
+                {
+                    "code": "SET_CONSOLE_WIN_TEXT",
+                    "parcel": {
+                        "text": 0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "FreeGames_AlwaysCustom_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "CONSOLE_MODE_FREEGAMES"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.AutoPlayData.HAS_CUSTOM_ALWAYS}": true,
+                    "${Zen.Slots.AutoPlayData.ALLOW_CUSTOM_IN_FREEGAMES}": false
+                }
+            },
+            "outputs": [
+                "CONSOLE_MODE_FREEGAMES_CUSTOM_AUTOPLAY"
+            ]
+        }
+    },
+    {
+        "name": "FreeGames_PanelOpen_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "DIALOG_FREEGAMES_COMPLETE",
+                "DIALOG_FREEGAMES_COMPLETE_ALL",
+                "DIALOG_FREEGAMES_COMPLETE_WINS",
+                "DIALOG_FREEGAMES_COMPLETE_ALL_WINS",
+                "DIALOG_FREEGAMES_AWARDED",
+                "DIALOG_FREEGAMES_RESUME",
+                "DIALOG_FREEGAMES_DISCARD",
+                "DIALOG_FREEGAMES_EXPIRED",
+                "DIALOG_FREEGAMES_REMAINING"
+            ],
+            "outputs": [
+                "DIALOG_FREEGAMES_OPEN"
+            ]
+        }
+    },
+    {
+        "name": "Credits_Panel_ClickProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "CREDITS_CLICKED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "balance"
+                }
+            },
+            "outputs": [
+                "HIDE_CONSOLE_MENU",
+                "CLOSE_ALL_DIALOGS"
+            ],
+            "outputsOnFailure": [
+                "HIDE_CONSOLE_MENU",
+                "CLOSE_ALL_DIALOGS"
+            ]
+        }
+    },
+    {
+        "name": "Lobby_Dialog_ClickProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "LOBBY_CLICKED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "home"
+                }
+            },
+            "outputs": [
+                "HIDE_CONSOLE_MENU",
+                "CLOSE_ALL_DIALOGS",
+                "SHOW_CONSOLE_MENU"
+            ],
+            "outputsOnFailure": [
+                "AutoPlay.Stop",
+                "DIALOG_EXIT_TO_LOBBY"
+            ]
+        }
+    },
+    {
+        "name": "Lobby_Dialog_ClickProxy_Mobile",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "LOBBY_CLICKED"
+            ],
+            "outputs": [
+                "AutoPlay.Stop",
+                "DIALOG_EXIT_TO_LOBBY"
+            ]
+        }
+    },
+    {
+        "name": "Settings_Panel_ClickProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "MENU_SETTINGS_CLICKED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "settings"
+                }
+            },
+            "outputs": [
+                "HIDE_CONSOLE_MENU",
+                "SHOW_CONSOLE_MENU"
+            ],
+            "outputsOnFailure": [
+                "HIDE_CONSOLE_BALANCE",
+                "CLOSE_ALL_DIALOGS",
+                "SHOW_CONSOLE_SETTINGS",
+                "SHOW_SETTINGS_PANEL",
+                "SHOW_CONSOLE_MENU"
+            ]
+        }
+    },
+    {
+        "name": "Settings_Panel_ClickProxy_Mobile",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "OPEN_CONSOLE_SETTINGS"
+            ],
+            "outputs": [
+                "SHOW_SETTINGS_PANEL"
+            ]
+        }
+    },
+    {
+        "name": "Menu_Bet_Panel_ClickProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "MENU_BET_CLICKED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "bet"
+                }
+            },
+            "outputs": [
+                "HIDE_CONSOLE_MENU",
+                "SHOW_CONSOLE_MENU"
+            ],
+            "outputsOnFailure": [
+                "CLOSE_ALL_DIALOGS",
+                "HIDE_CONSOLE_BALANCE",
+                "SHOW_CONSOLE_SETTINGS",
+                "BET_CHANGED",
+                "SHOW_BET_PANEL",
+                "SELECT_MENU_SETTINGS",
+                "SHOW_CONSOLE_MENU"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Menu_Bet_Panel_ClickProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "MENU_BET_CLICKED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "bet"
+                }
+            },
+            "outputs": [
+                "HIDE_CONSOLE_MENU",
+                "SHOW_CONSOLE_MENU"
+            ],
+            "outputsOnFailure": [
+                "CLOSE_ALL_DIALOGS",
+                "HIDE_CONSOLE_BALANCE",
+                "SHOW_CONSOLE_SETTINGS",
+                "BET_CHANGED",
+                "SELECT_MENU_SETTINGS",
+                "HIDE_CONSOLE_MENU",
+                "SHOW_BET_PANEL"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Console_Close_Menu",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "CONSOLE_HIDE_CONSOLE_MENU"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "none"
+                }
+            },
+            "outputs": [],
+            "outputsOnFailure": [
+                "HIDE_CONSOLE_MENU"
+            ]
+        }
+    },
+    {
+        "name": "Menu_ReelBet_Panel_ClickProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "MENU_REELBET_CLICKED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "reelbet"
+                }
+            },
+            "outputs": [
+                "HIDE_CONSOLE_MENU",
+                "SHOW_CONSOLE_MENU"
+            ],
+            "outputsOnFailure": [
+                "CLOSE_ALL_DIALOGS",
+                "HIDE_CONSOLE_BALANCE",
+                "SHOW_CONSOLE_SETTINGS",
+                "SHOW_REELBET_PANEL",
+                "SHOW_CONSOLE_MENU"
+            ]
+        }
+    },
+    {
+        "name": "ReelBet_Panel_ClickProxy_Mobile",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "MENU_REELBET_CLICKED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "reelbet"
+                }
+            },
+            "outputsOnFailure": [
+                "HIDE_CONSOLE_SETTINGS",
+                "SHOW_REELBET_PANEL"
+            ]
+        }
+    },
+    {
+        "name": "Bet_Panel_ClickProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "BET_CLICKED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "bet"
+                }
+            },
+            "outputs": [
+                "HIDE_CONSOLE_MENU"
+            ],
+            "outputsOnFailure": [
+                "HIDE_CONSOLE_BALANCE",
+                "SHOW_CONSOLE_SETTINGS",
+                "CLOSE_ALL_DIALOGS",
+                "BET_CHANGED",
+                "SHOW_BET_PANEL",
+                "SELECT_MENU_SETTINGS",
+                "SHOW_CONSOLE_MENU"
+            ]
+        }
+    },
+    {
+        "name": "Bet_Panel_ClickProxy_Mobile",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "BET_CLICKED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "bet"
+                }
+            },
+            "outputs": [
+                "HIDE_CONSOLE_MENU"
+            ],
+            "outputsOnFailure": [
+                "SHOW_BET_PANEL",
+                "BET_CHANGED"
+            ]
+        }
+    },
+    {
+        "name": "Close_Exit_To_Lobby_Dialog_Proxy",
+        "type": "messageProxy",
+        "description": "Sends the 'CLOSE_ALL_DIALOGS' whenever one of the input messages is heard if the exit to lobby dialog is up.",
+        "definition": {
+            "inputs": [
+                "SELECT_MENU_ITEM_SETTINGS",
+                "SELECT_MENU_ITEM_AUTOPLAY",
+                "SELECT_MENU_ITEM_BET"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "home"
+                }
+            },
+            "outputs": [
+                "CLOSE_ALL_DIALOGS",
+                "SHOW_CONSOLE_MENU"
+            ]
+        }
+    },
+    {
+        "name": "Mobile_Menu_ClickProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "SHOW_CONSOLE_MENU"
+            ],
+            "outputs": [
+                "SHOW_SETTINGS_PANEL",
+                "SELECT_MENU_ITEM_SETTINGS",
+                "ClientManager.MenuOpened"
+            ]
+        }
+    },
+    {
+        "name": "Console_Dialog_Proxy",
+        "type": "messageProxy",
+        "description": "Sends out a single message to let us know of when any dialogs are shown.",
+        "definition": {
+            "inputs": [
+                "DIALOG_ALERT",
+                "DIALOG_AUTOPLAY_STOPPED",
+                "DIALOG_EXIT_TO_LOBBY",
+                "DIALOG_GAME_RESTORED",
+                "DIALOG_INVALID_COINSIZE",
+                "DIALOG_LOADING_FEATURE",
+                "DIALOG_FREEGAMES_COMPLETE",
+                "DIALOG_FREEGAMES_COMPLETE_ALL",
+                "DIALOG_FREEGAMES_COMPLETE_WINS",
+                "DIALOG_FREEGAMES_COMPLETE_ALL_WINS",
+                "DIALOG_FREEGAMES_AWARDED",
+                "DIALOG_FREEGAMES_RESUME",
+                "DIALOG_FREEGAMES_DISCARD",
+                "DIALOG_FREEGAMES_EXPIRED",
+                "DIALOG_FREEGAMES_REMAINING"
+            ],
+            "outputs": [
+                "SHOW_CONSOLE_DIALOG"
+            ]
+        }
+    },
+    {
+        "name": "Console_AutoHideBetPanelOnFeatureBuy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU",
+                "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_SELECTION_MENU_OPEN",
+                "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED"
+            ],
+            "outputs": [
+                "HIDE_CONSOLE_MENU",
+                "HIDE_CONSOLE_BET_PANEL"
+            ]
+        }
+    },
+    {
+        "name": "Console_Mode_Changed_Proxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "CONSOLE_MODE_REAL",
+                "CONSOLE_MODE_DEMO",
+                "CONSOLE_MODE_FREEGAMES"
+            ],
+            "outputs": [
+                "CONSOLE_MODE_CHANGED"
+            ]
+        }
+    },
+    {
+        "name": "Console_Bet_Max_Proxy",
+        "type": "messageProxy",
+        "description": "Manages if the bet max messages should be sent out. Will not be sent out if we're already at max bet.",
+        "definition": {
+            "inputs": [
+                "Proxy:BetMax"
+            ],
+            "outputs": [
+                "FinancialMessage.SetMaxBet",
+                "BET_UPDATED"
+            ],
+            "conditions": {
+                "dataKeys": {
+                    "${Zen.Slots.BetData.MAX_BET}": false
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Select_Setting_Proxy",
+        "type": "messageProxy",
+        "description": "Desktop counterpart to the fancier mobile version, closes the exit dialog on message.",
+        "definition": {
+            "inputs": [
+                "CLOSED_EXIT_TO_LOBBY"
+            ],
+            "outputs": [
+                "HIDE_CONSOLE_MENU",
+                "CLOSE_ALL_DIALOGS",
+                "SHOW_CONSOLE_MENU"
+            ]
+        }
+    },
+    {
+        "name": "Console_Select_Setting_Proxy_Mobile",
+        "type": "messageProxy",
+        "description": "Show the settings panel when aborting the exit to lobby dialog unless in intro screen.",
+        "definition": {
+            "inputs": [
+                "CLOSED_EXIT_TO_LOBBY"
+            ],
+            "outputs": [
+                "HIDE_CONSOLE_MENU",
+                "CLOSE_ALL_DIALOGS",
+                "SHOW_CONSOLE_MENU",
+                "SELECT_MENU_ITEM_SETTINGS"
+            ]
+        }
+    },
+    {
+        "name": "Console_Proxy_HideBonusBubble",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "BET_CLICKED",
+                "SHOW_CONSOLE_MENU",
+                "HIDE_CONSOLE_MENU",
+                "SPIN_CLICKED",
+                "AutoPlay.Start",
+                "AutoPlay.Configure",
+                "CLOSE_ALL_DIALOGS"
+            ],
+            "outputs": [
+                "HIDE_BONUS_BUBBLE"
+            ]
+        }
+    }
+]

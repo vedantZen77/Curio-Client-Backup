@@ -1,0 +1,534 @@
+[
+  {
+    "name": "gameTitleMIDProxy_Static",
+    "type": "messageProxy",
+    "definition": {
+      "creationConditions": {
+        "dataKeys": {
+          "${Game.General.Data.IS_PROGRESSIVE}": false
+        }
+      },
+      "inputs": ["${Zen.ClientServiceMessage.GAME_READY}"],
+      "outputs": [
+        {
+          "code": "Config.GameTitle.Notifications.ON_STATIC_POSEIDON_MAXWAYS"
+        }
+      ]
+    }
+  },
+  {
+    "name": "gameTitleMIDProxy_Progressive",
+    "type": "messageProxy",
+    "definition": {
+      "creationConditions": {
+        "dataKeys": {
+          "${Game.General.Data.IS_PROGRESSIVE}": true
+        }
+      },
+      "inputs": ["${Zen.ClientServiceMessage.GAME_READY}"],
+      "outputs": [
+        {
+          "code": "Config.GameTitle.Notifications.ON_PROGRESSIVE_MAXWAYS"
+        }
+      ]
+    }
+  },
+  {
+    "name": "gameTitleMIDController",
+    "type": "changePropertiesOnMessage",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "Config.GameTitle.Notifications.ON_STATIC_POSEIDON_MAXWAYS"
+          ],
+          "properties": {
+            "text": "5 Lions Power Maxways",
+            "transform.position.x": -5,
+            "transform.position.y": -2
+          }
+        },
+        {
+          "messages": [
+            "Config.GameTitle.Notifications.ON_STATIC_ANCIENT_MAXWAYS"
+          ],
+          "properties": {
+            "text": "5 Lions Power Maxways",
+            "transform.position.x": 25
+          }
+        },
+        {
+          "messages": ["Config.GameTitle.Notifications.ON_PROGRESSIVE_MAXWAYS"],
+          "properties": {
+            "text": "5 Lions Power Maxways",
+            "transform.position.x": -30,
+            "transform.position.y": -2
+          }
+        },
+        {
+          "messages": ["Config.GameTitle.Notifications.ON_PROGRESSIVE"],
+          "properties": {
+            "text": "5 Lions Power Maxways",
+            "transform.position.x": -5
+          }
+        }
+      ],
+      "deviceOverrides": {
+        "desktop:ko": {
+          "states": [
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_POSEIDON_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5라이언즈 파워 맥스웨이즈"
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_ANCIENT_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5라이언즈 파워 맥스웨이즈"
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_PROGRESSIVE_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5라이언즈 파워 맥스웨이즈",
+                "transform": {
+                  "position": {
+                    "x": -20
+                  }
+                }
+              }
+            },
+            {
+              "messages": ["Config.GameTitle.Notifications.ON_PROGRESSIVE"],
+              "properties": {
+                "text": "5라이언즈 파워 맥스웨이즈",
+                "transform": {
+                  "position": {
+                    "x": -5
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "desktop:th": {
+          "states": [
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_POSEIDON_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 พลังสิงโต Maxways"
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_ANCIENT_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 พลังสิงโต Maxways"
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_PROGRESSIVE_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 พลังสิงโต Maxways",
+                "transform": {
+                  "position": {
+                    "x": -20
+                  }
+                }
+              }
+            },
+            {
+              "messages": ["Config.GameTitle.Notifications.ON_PROGRESSIVE"],
+              "properties": {
+                "text": "5 พลังสิงโต Maxways",
+                "transform": {
+                  "position": {
+                    "x": -5
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "desktop:vi": {
+          "states": [
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_POSEIDON_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 MÃNH SƯ Maxways"
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_ANCIENT_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 MÃNH SƯ Maxways"
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_PROGRESSIVE_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 MÃNH SƯ Maxways",
+                "transform": {
+                  "position": {
+                    "x": -30
+                  }
+                }
+              }
+            },
+            {
+              "messages": ["Config.GameTitle.Notifications.ON_PROGRESSIVE"],
+              "properties": {
+                "text": "5 MÃNH SƯ Maxways",
+                "transform": {
+                  "position": {
+                    "x": -5
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "desktop:zh-cn": {
+          "states": [
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_POSEIDON_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 金狮 Maxways",
+                "transform.position.x": 20
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_ANCIENT_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 金狮 Maxways"
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_PROGRESSIVE_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 金狮 Maxways",
+                "transform": {
+                  "position": {
+                    "x": -20
+                  }
+                }
+              }
+            },
+            {
+              "messages": ["Config.GameTitle.Notifications.ON_PROGRESSIVE"],
+              "properties": {
+                "text": "5 金狮 Maxways",
+                "transform": {
+                  "position": {
+                    "x": -5
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "mobile": {
+          "states": [
+            {
+              "properties": {
+                "transform.position.x": -30,
+                "transform.scale.x": 1.65,
+                "transform.scale.y": 1.65
+              }
+            },
+            {
+              "properties": {
+                "transform.position.x": 5,
+                "transform.scale.x": 1.25,
+                "transform.scale.y": 1.25
+              }
+            },
+            {
+              "properties": {
+                "transform.position.x": -30,
+                "transform.scale.x": 1.85,
+                "transform.scale.y": 1.85
+              }
+            },
+            {
+              "properties": {
+                "transform.position.x": -30,
+                "transform.scale.x": 1.25,
+                "transform.scale.y": 1.25
+              }
+            }
+          ]
+        },
+        "mobile:ko": {
+          "states": [
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_POSEIDON_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5라이언즈 파워 맥스웨이즈",
+                "transform.position.x": -15,
+                "transform.scale.x": 1.65,
+                "transform.scale.y": 1.65
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_ANCIENT_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5라이언즈 파워 맥스웨이즈",
+                "transform.position.x": 25,
+                "transform.scale.x": 1.25,
+                "transform.scale.y": 1.25
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_PROGRESSIVE_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5라이언즈 파워 맥스웨이즈",
+                "transform.position.x": -30,
+                "transform.scale.x": 1.85,
+                "transform.scale.y": 1.85
+              }
+            },
+            {
+              "messages": ["Config.GameTitle.Notifications.ON_PROGRESSIVE"],
+              "properties": {
+                "text": "5라이언즈 파워 맥스웨이즈",
+                "transform.position.x": -5,
+                "transform.scale.x": 1.25,
+                "transform.scale.y": 1.25
+              }
+            }
+          ]
+        },
+        "mobile:th": {
+          "states": [
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_POSEIDON_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 พลังสิงโต Maxways",
+                "transform.position.x": -25,
+                "transform.scale.x": 1.65,
+                "transform.scale.y": 1.65
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_ANCIENT_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 พลังสิงโต Maxways",
+                "transform.position.x": 5,
+                "transform.scale.x": 1.25,
+                "transform.scale.y": 1.25
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_PROGRESSIVE_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 พลังสิงโต Maxways",
+                "transform.position.x": -30,
+                "transform.scale.x": 1.85,
+                "transform.scale.y": 1.85
+              }
+            },
+            {
+              "messages": ["Config.GameTitle.Notifications.ON_PROGRESSIVE"],
+              "properties": {
+                "text": "5 พลังสิงโต Maxways",
+                "transform.position.x": -25,
+                "transform.scale.x": 1.25,
+                "transform.scale.y": 1.25
+              }
+            }
+          ]
+        },
+        "mobile:vi": {
+          "states": [
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_POSEIDON_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 MÃNH SƯ Maxways",
+                "transform.position.x": -25,
+                "transform.scale.x": 1.65,
+                "transform.scale.y": 1.65
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_ANCIENT_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 MÃNH SƯ Maxways",
+                "transform.position.x": 5,
+                "transform.scale.x": 1.25,
+                "transform.scale.y": 1.25
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_PROGRESSIVE_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 MÃNH SƯ Maxways",
+                "transform.position.x": -30,
+                "transform.scale.x": 1.85,
+                "transform.scale.y": 1.85
+              }
+            },
+            {
+              "messages": ["Config.GameTitle.Notifications.ON_PROGRESSIVE"],
+              "properties": {
+                "text": "5 MÃNH SƯ Maxways",
+                "transform.position.x": -25,
+                "transform.scale.x": 1.25,
+                "transform.scale.y": 1.25
+              }
+            }
+          ]
+        },
+        "mobile:zh-cn": {
+          "states": [
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_POSEIDON_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 金狮 Maxways",
+                "transform.position.x": -5,
+                "transform.scale.x": 1.5,
+                "transform.scale.y": 1.5
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_STATIC_ANCIENT_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 金狮 Maxways",
+                "transform.position.x": 30,
+                "transform.scale.x": 1.25,
+                "transform.scale.y": 1.25
+              }
+            },
+            {
+              "messages": [
+                "Config.GameTitle.Notifications.ON_PROGRESSIVE_MAXWAYS"
+              ],
+              "properties": {
+                "text": "5 金狮 Maxways",
+                "transform.position.x": -30,
+                "transform.scale.x": 1.85,
+                "transform.scale.y": 1.85
+              }
+            },
+            {
+              "messages": ["Config.GameTitle.Notifications.ON_PROGRESSIVE"],
+              "properties": {
+                "text": "5 金狮 Maxways",
+                "transform.position.x": -5,
+                "transform.scale.x": 1.25,
+                "transform.scale.y": 1.25
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "name": "gameTitleFreeGamesController",
+    "type": "changePropertiesOnMessage",
+    "definition": {
+      "states": [
+        {
+          "messages": [
+            "${Zen.Console.ConsoleStateMessage.CONSOLE_MODE_FREEGAMES}",
+            "Config.General.Operations.MOVE_GAME_TITLE_ABOVE_FREE_GAMES"
+          ],
+          "conditions": {
+            "dataKeys": {
+              "${Zen.DeviceInformationData.ORIENTATION}": "${Zen.Orientation.PORTRAIT}"
+            }
+          },
+          "properties": {
+            "transform.position.y": -35
+          }
+        },
+        {
+          "messages": [
+            "${Zen.Console.ConsoleStateMessage.CONSOLE_MODE_DEMO}",
+            "${Zen.Console.ConsoleStateMessage.CONSOLE_MODE_REAL}",
+            "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.LANDSCAPE}"
+          ],
+          "properties": {
+            "transform.position.y": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "gameTitleFreeGamesMessageConverter",
+    "type": "messageConverter",
+    "definition": {
+      "inputCodes": [
+        "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.PORTRAIT}"
+      ],
+      "messageStates": [
+        {
+          "isDefault": true,
+          "codes": [
+            "${Zen.Console.ConsoleStateMessage.CONSOLE_MODE_DEMO}",
+            "${Zen.Console.ConsoleStateMessage.CONSOLE_MODE_REAL}"
+          ]
+        },
+        {
+          "codes": [
+            "${Zen.Console.ConsoleStateMessage.CONSOLE_MODE_FREEGAMES}"
+          ],
+          "outputMessages": [
+            {
+              "code": "Config.General.Operations.MOVE_GAME_TITLE_ABOVE_FREE_GAMES",
+              "postType": "postPriority"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

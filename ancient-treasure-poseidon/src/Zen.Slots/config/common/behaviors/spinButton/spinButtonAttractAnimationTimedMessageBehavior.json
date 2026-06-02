@@ -1,0 +1,38 @@
+[
+    {
+        "name": "freeSpinAttractTimedMessage",
+        "type": "messageTimed",
+        "description": "Draws attention to the spin button during free spin mode.",
+        "definition": {
+            "waitTime": 15,
+            "selfDriving": false,
+            "triggerMessages": [
+                "spinButton_freeSpin_attract_control"
+            ],
+            "loop": true,
+            "outputMessages": [
+                {
+                    "code": "spinButton_freeSpin_attract"
+                }
+            ]
+        }
+    },
+    {
+        "name": "baseGameAttractTimedMessage",
+        "type": "messageTimed",
+        "description": "Draws attention to the spin button during base game mode",
+        "definition": {
+            "waitTime": 15,
+            "selfDriving": false,
+            "triggerMessages": [
+                "spinButton_baseGame_attract_control"
+            ],
+            "loop": true,
+            "outputMessages": [
+                {
+                    "code": "spinButton_baseGame_attract"
+                }
+            ]
+        }
+    }
+]

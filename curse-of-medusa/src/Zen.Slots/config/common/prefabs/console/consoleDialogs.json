@@ -1,0 +1,91 @@
+[
+    {
+        "name": "Console_Dialogs",
+        "definition": {
+            "type": "consoleDialogs",
+            "invalidateParent": false,
+            "dialogs": {
+                "DIALOG_ALERT": "Console_Dialog_Alert",
+                "DIALOG_AUTOPLAY_STOPPED": "Console_Dialog_AutoplayStopped",
+                "DIALOG_EXIT_TO_LOBBY": "Console_Dialog_ExitToLobby",
+                "DIALOG_GAME_RESTORED": "Console_Dialog_GameRestored",
+                "DIALOG_INVALID_COINSIZE": "Console_Dialog_InvalidCoinSize",
+                "DIALOG_LOADING_FEATURE": "Console_Dialog_LoadingFeature",
+                "DIALOG_FREEGAMES_COMPLETE": "Console_Dialog_FreeGamesComplete",
+                "DIALOG_FREEGAMES_COMPLETE_ALL": "Console_Dialog_FreeGamesCompleteAll",
+                "DIALOG_FREEGAMES_COMPLETE_WINS": "Console_Dialog_FreeGamesCompleteWins",
+                "DIALOG_FREEGAMES_COMPLETE_ALL_WINS": "Console_Dialog_FreeGamesCompleteAllWins",
+                "DIALOG_FREEGAMES_AWARDED": "Console_Dialog_FreeGamesAwarded",
+                "DIALOG_FREEGAMES_RESUME": "Console_Dialog_FreeGamesResume",
+                "DIALOG_FREEGAMES_DISCARD": "Console_Dialog_FreeGamesDiscard",
+                "DIALOG_FREEGAMES_EXPIRED": "Console_Dialog_FreeGamesExpired",
+                "DIALOG_FREEGAMES_REMAINING": "Console_Dialog_FreeGamesRemaining"
+            },
+            "children": [
+                {
+                    "name": "Console_Dialog_Alert",
+                    "prefab": "Console_Dialog_Alert"
+                },
+                {
+                    "name": "Console_Dialog_ExitToLobby",
+                    "prefab": "Console_Dialog_ExitToLobby"
+                },
+                {
+                    "name": "Console_Dialog_AutoplayStopped",
+                    "prefab": "Console_Dialog_AutoplayStopped"
+                },
+                {
+                    "name": "Console_Dialog_GameRestored",
+                    "prefab": "Console_Dialog_GameRestored"
+                },
+                {
+                    "name": "Console_Dialog_LoadingFeature",
+                    "prefab": "Console_Dialog_LoadingFeature"
+                },
+                {
+                    "name": "Console_Dialog_InvalidCoinSize",
+                    "prefab": "Console_Dialog_InvalidCoinSize"
+                },
+                {
+                    "name": "Console_Dialog_FreeGamesComplete",
+                    "prefab": "Console_Dialog_FreeGamesComplete"
+                },
+                {
+                    "name": "Console_Dialog_FreeGamesCompleteWins",
+                    "prefab": "Console_Dialog_FreeGamesCompleteWins"
+                },
+                {
+                    "name": "Console_Dialog_FreeGamesCompleteAll",
+                    "prefab": "Console_Dialog_FreeGamesCompleteAll"
+                },
+                {
+                    "name": "Console_Dialog_FreeGamesCompleteAllWins",
+                    "prefab": "Console_Dialog_FreeGamesCompleteAllWins"
+                },
+                {
+                    "name": "Console_Dialog_FreeGamesAwarded",
+                    "prefab": "Console_Dialog_FreeGamesAwarded"
+                },
+                {
+                    "name": "Console_Dialog_FreeGamesResume",
+                    "prefab": "Console_Dialog_FreeGamesResume"
+                },
+                {
+                    "name": "Console_Dialog_FreeGamesDiscard",
+                    "prefab": "Console_Dialog_FreeGamesDiscard"
+                },
+                {
+                    "name": "Console_Dialog_FreeGamesExpired",
+                    "prefab": "Console_Dialog_FreeGamesExpired"
+                },
+                {
+                    "name": "Console_Dialog_FreeGamesRemaining",
+                    "prefab": "Console_Dialog_FreeGamesRemaining"
+                }
+            ],
+            "behaviors": [
+                "Console_Dialog_Proxy"
+            ]
+        }
+    }
+]

@@ -1,0 +1,296 @@
+[
+    {
+        "name": "featureBuyButtonContainer_Tweens",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    // Hide
+                    "messages": {
+                        "start": [
+                            "${Game.FeatureBuy.Operations.DO_FADE_OUT_FEATURE_BUY_BUTTON}",
+                            "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_REFRESH_TO_BONUS_CHOICE}",
+                            "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}"
+                        ],
+                        "onAllTweensComplete": [
+                            "Config.FeatureBuy.Notifications.ON_FEATUREBUY_BUTTON_FADE_OUT_COMPLETE"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeOut",
+                            "autoRun": false,
+                            "ease": "linear",
+                            "duration": 0.01,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    // Show
+                    "messages": {
+                        "start": [
+                            "${Game.FeatureBuy.Operations.DO_FADE_IN_FEATURE_BUY_BUTTON}",
+                             "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_CLOSED"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeIn",
+                            "autoRun": false,
+                            "ease": "linear",
+                            "duration": 0.01,
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        // Mouse over effect
+        "name": "selectionBtnContainer_0_Tweens",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_OVER"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "desktop"
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "name": "overOnTween",
+                            "ease": "linear",
+                            "autoRun": false,
+                            "delay": 0,
+                            "duration": 0.01,
+                            "to": {
+                                "transform": {
+                                    "scale": {
+                                        "x": 1.25,
+                                        "y": 1.25
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_OVER_OFF"
+                        ],
+                        "skip": [
+                            // This ensures the button is no longer in its over state when the player returns to the menu screen
+                            "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_BUTTON_PRESSED",
+                            "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED"
+                        ]
+                    },
+                    "triggerConditions": {
+                        "dataKeys": {
+                            "${Zen.Console.ConsoleOptions.CURRENT_ORIENTATION}": [
+                                "desktop"
+                            ]
+                        }
+                    },
+                    "tweens": [
+                        {
+                            "name": "overOffTween",
+                            "ease": "linear",
+                            "autoRun": false,
+                            "duration": 0.01,
+                            "to": {
+                                "transform": {
+                                    "scale": {
+                                        "x": 1.24,
+                                        "y": 1.24
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        // Mouse over effect
+        "name": "selectionBtnContainer_1_Tweens",
+        "template": "selectionBtnContainer_0_Tweens",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_OVER"
+                        ]
+                    }
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_OVER_OFF"
+                        ]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        // Mouse over effect
+        "name": "selectionBtnContainer_2_Tweens",
+        "template": "selectionBtnContainer_0_Tweens",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_OVER"
+                        ]
+                    }
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_OVER_OFF"
+                        ]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        // Mouse over effect
+        "name": "confirmationBtnContainer_0_Tweens",
+        "template": "selectionBtnContainer_0_Tweens",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_OVER"
+                        ]
+                    }
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_OVER_OFF"
+                        ]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        // Mouse over effect
+        "name": "confirmationBtnContainer_1_Tweens",
+        "template": "selectionBtnContainer_0_Tweens",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_OVER"
+                        ]
+                    }
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_OVER_OFF"
+                        ]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        // Mouse over effect
+        "name": "confirmationBtnContainer_2_Tweens",
+        "template": "selectionBtnContainer_0_Tweens",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_OVER"
+                        ]
+                    }
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_OVER_OFF"
+                        ]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        // Turns on and off the background flare when the menu is open.
+        "name": "featureBuyButton_BKFlare_Tweens",
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_NOT_AVAILABLE_IN_FREE_GAMES",
+                            "Config.FeatureBuy.Operations.DO_OPEN_FEATURE_BUY_MENU"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeOut",
+                            "ease": "linear",
+                            "autoRun": false,
+                            "delay": 0,
+                            "duration": 0.5,
+                            "to": {
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_NOT_AVAILABLE_IN_FREE_GAMES",
+                            "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeIn",
+                            "ease": "linear",
+                            "autoRun": false,
+                            "delay": 0,
+                            "duration": 0.5,
+                            "to": {
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

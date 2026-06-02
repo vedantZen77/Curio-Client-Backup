@@ -1,0 +1,143 @@
+[
+    {
+        "name": "Console_Bet_Demo_Container",
+        "prefab": "Console_Container",
+        "description": "Holds the bet field elements along with the demo 'play for real' button.",
+        "definition": {
+            "size": {
+                "width": 202,
+                "height": 54
+            },
+            "children": [
+                {
+                    "prefab": "Console_Bet_Container"
+                },
+                {
+                    "prefab": "Console_Win_Real_Money_Button",
+                    "transform": {
+                        "position": {
+                            "y": -5
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Bet_Container",
+        "prefab": "Console_Container",
+        "description": "Holds the standard and free game bet field elements.",
+        "definition": {
+            "size": {
+                "width": 200,
+                "height": 54
+            },
+            "layout": {
+                "layoutMode": "flow",
+                "verticalAlignment": "middle"
+            },
+            "margin": {
+                "left": 20,
+                "right": 20
+            },
+            "children": [
+                {
+                    "prefab": "Console_Bet_Down_Fade_Container"
+                },
+                {
+                    "prefab": "Console_Bet",
+                    "size": {
+                        "width": 120
+                    },
+                    "children": [
+                        {
+                            "size": {
+                                "width": 120
+                            }
+                        },
+                        {
+                            "margin": {
+                                "left": 10
+                            },
+                            "size": {
+                                "width": 100
+                            }
+                        }
+                    ]
+                },
+                {
+                    "prefab": "Console_Bet_FreeGames",
+                    "size": {
+                        "width": 120
+                    },
+                    "children": [
+                        {
+                            "size": {
+                                "width": 120
+                            }
+                        },
+                        {
+                            "size": {
+                                "width": 120
+                            }
+                        }
+                    ]
+                },
+                {
+                    "prefab": "Console_Bet_Up_Fade_Container"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Bet_Down_Fade_Container",
+        "description": "Positions bet down button and fades it in and out.",
+        "type": "uiPanel",
+        "definition": {
+            "flowWhenNotVisible": true,
+            "layout": {
+                "horizontalAlignment": "right",
+                "horizontalOrigin": "left"
+            },
+            "size": {
+                "width": 26,
+                "height": 26
+            },
+            "children": [
+                {
+                    "prefab": "Console_Bet_Down_Button"
+                }
+            ],
+            "behaviors": [
+                "ConsoleElementsFadeOut",
+                "ConsoleElementsFadeIn"
+            ]
+        }
+    },
+    {
+        "name": "Console_Bet_Up_Fade_Container",
+        "description": "Positions bet up button and fades it in and out.",
+        "type": "uiPanel",
+        "definition": {
+            "flowWhenNotVisible": true,
+            "size": {
+                "width": 26,
+                "height": 26
+            },
+            "transform": {
+                "position": {
+                    "y": 13
+                }
+            },
+            "children": [
+                {
+                    "prefab": "Console_Bet_Up_Button"
+                }
+            ],
+            "behaviors": [
+                "ConsoleElementsFadeOut",
+                "ConsoleElementsFadeIn"
+            ]
+        }
+    }
+]

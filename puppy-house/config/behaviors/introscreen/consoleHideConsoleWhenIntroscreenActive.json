@@ -1,0 +1,29 @@
+[
+    {
+        "name": "hideConsoleWhenIntroscreenActive",
+        "type": "changePropertiesOnMessage",
+        "description": "Hides the console when intro screen is active and shows it when intro screen is closed",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.IntroScreen.Operations.DO_SHOW_INTRO_SCREEN"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.IntroScreen.Operations.DO_CLOSE_INTRO_SCREEN"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "alpha": 1
+                    }
+                }
+            ]
+        }
+    }
+]

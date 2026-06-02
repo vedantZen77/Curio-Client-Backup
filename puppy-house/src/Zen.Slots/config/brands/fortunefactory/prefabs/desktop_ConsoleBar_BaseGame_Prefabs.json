@@ -1,0 +1,441 @@
+[
+    {
+        "name": "ConsoleBar_Left_BaseGame",
+        "prefab": "ConsoleBar_Left",
+        "type": "uiPanel",
+        "override": "replace",
+        "size": {
+            "width": 1260,
+            "height": 42
+        },
+        "margin": {
+            "left": 25,
+            "top": 12
+        },
+        "layout": {
+            "layoutMode": "flow",
+            "horizontalOrigin": "left",
+            "verticalAlignment": "top",
+            "verticalOrigin": "middle"
+        },
+        "behaviors": [
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn"
+        ],
+        "children": [
+            {
+                "prefab": "Menu_Spacer"
+            },
+            {
+                "name": "Console_Credits_Container",
+                "type": "uiPanel",
+                "size": {
+                    "width": 200,
+                    "height": 42
+                },
+                "children": [
+                    {
+                        "name": "Console_Credits_Background",
+                        "type": "uiPanel",
+                        "displayComponents": [
+                            "Console_Credits_Background"
+                        ],
+                        "autoCenterPivot": true,
+                        "size": {
+                            "width": 200,
+                            "height": 42
+                        }
+                    },
+                    {
+                        "prefab": "Console_Credits",
+                        "margin": {
+                            "left": 26,
+                            "right": 26
+                        },
+                        "behaviors": [
+                            "Console_Transition_Enable",
+                            "Console_Transition_Disable"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Console_Bet_Demo_Container",
+                "type": "uiPanel",
+                "size": {
+                    "width": 202,
+                    "height": 42
+                },
+                "children": [
+                    {
+                        "name": "Console_Bet_Background",
+                        "type": "uiPanel",
+                        "displayComponents": [
+                            "Console_Bet_Background"
+                        ],
+                        "autoCenterPivot": true,
+                        "transform": {
+                            "position": {
+                                "x": 49
+                            }
+                        },
+                        "size": {
+                            "width": 115,
+                            "height": 42
+                        }
+                    },
+                    {
+                        "prefab": "Console_Bet_Demo_Container_FF"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "ConsoleBar_Center_BaseGame",
+        "prefab": "ConsoleBar_Center",
+        "description": "Flows content relative to the center of the base game console bar.",
+        "override": "replace",
+        "type": "uiPanel",
+        "layout": {
+            "layoutMode": "flow",
+            "horizontalOrigin": "center",
+            "verticalAlignment": "top",
+            "verticalOrigin": "middle"
+        },
+        "behaviors": [
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn",
+            "ConsoleButterflyVisibility"
+        ],
+        "size": {
+            "width": 1260,
+            "height": 54
+        },
+        "margin": {
+            "left": 11
+        },
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "size": {
+                        "height": 90
+                    }
+                },
+                "landscape": {
+                    "size": {
+                        "height": 66
+                    }
+                }
+            }
+        },
+        "children": [
+            {
+                "prefab": "Console_Max_Bet_Container",
+                "margin": {
+                    "left": -10
+                }
+            },
+            {
+                "prefab": "Console_AutoPick_Buttons_Container"
+            },
+            {
+                "prefab": "Console_Autoplay_Buttons_Container",
+                "margin": {
+                    "left": 60,
+                    "right": -75
+                }
+            },
+            {
+                "name": "Spin_Button_Visibility_Box",
+                "type": "uiPanel",
+                "autoCenterPivot": true,
+                "size": {
+                    "width": 88,
+                    "height": 88
+                },
+                "margin": {
+                    "top": 9,
+                    "right": 74,
+                    "left": -74,
+                    "bottom": 26
+                },
+                "description": "This extra layer lets the spin button hide in response to older game systems without disrupting newer ones.",
+                "behaviors": [
+                    "ConsoleStates_FreeSpins_Enable",
+                    "ConsoleStates_Base_On",
+                    "ConsoleStates_FreeSpins_On",
+                    "ConsoleStates_Picks_Off"
+                ],
+                "children": [
+                    {
+                        "prefab": "Console_Spin_Button"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "ConsoleBar_CenterOverRight_BaseGame",
+        "prefab": "ConsoleBar_CenterOverRight",
+        "override": "replace",
+        "type": "uiPanel",
+        "size": {
+            "width": 1260,
+            "height": 54
+        },
+        "layout": {
+            "layoutMode": "flow",
+            "horizontalOrigin": "center",
+            "verticalAlignment": "top",
+            "verticalOrigin": "middle"
+        },
+        "behaviors": [
+            "ConsoleElementsFadeOut",
+            "ConsoleElementsFadeIn"
+        ],
+        "children": [
+            {
+                "name": "Win_Container",
+                "type": "uiPanel",
+                "layout": {
+                    "layoutMode": "flow",
+                    "horizontalOrigin": "center",
+                    "verticalAlignment": "top",
+                    "verticalOrigin": "middle"
+                },
+                "size": {
+                    "width": 600,
+                    "height": 42
+                },
+                "margin": {
+                    "left": 700
+                },
+                "children": [
+                    {
+                        "prefab": "Console_Win"
+                    },
+                    {
+                        "prefab": "Console_Desktop_FreeGames_Count",
+                        "margin": {
+                            "right": 45
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "ConsoleBar_Right_BaseGame",
+        "prefab": "ConsoleBar_Right",
+        "description": "Flows content relative to the right most edge of the base game console bar.",
+        "override": "merge",
+        "type": "uiPanel",
+        "layout": {
+            "horizontalOrigin": "right"
+        },
+        "deviceOverrides": {
+            "desktop": {
+                "margin": {
+                    "top": 6
+                }
+            }
+        },
+        "children": [
+            {
+                "prefab": "Console_Quick_Spin_Button",
+                "margin": {
+                    "right": 8
+                }
+            },
+            {
+                "prefab": "Console_Sounds_Button",
+                "margin": {
+                    "right": 22
+                }
+            }
+        ]
+    },
+    {
+        "name": "Console_Bet_Demo_Container_FF",
+        "prefab": "Console_Container",
+        "description": "Holds the bet field elements along with the demo 'play for real' button.",
+        "definition": {
+            "size": {
+                "width": 202,
+                "height": 42
+            },
+            "children": [
+                {
+                    "prefab": "Console_Bet_Container",
+                    "size": {
+                        "height": 42
+                    }
+                },
+                {
+                    "prefab": "Console_Win_Real_Money_Button",
+                    "size": {
+                        "height": 42,
+                        "width": 180
+                    },
+                    "margin": {
+                        "top": 0,
+                        "bottom": 5,
+                        "left": 20
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_Win",
+        "prefab": "Console_Title_Value_Container",
+        "type": "uiPanel",
+        "override": "replace",
+        "layout": {
+            "verticalOrigin": "middle",
+            "horizontalOrigin": "right"
+        },
+        "children": [
+            {
+                "name": "Console_Win_Background",
+                "type": "uiPanel",
+                "autoCenterPivot": true,
+                "margin": {
+                    "left": -20
+                },
+                "behaviors": [
+                    "changeSizeOnFreeGames"
+                ],
+                "deviceOverrides": {
+                    "desktop": {
+                        "displayComponents": [
+                            "Console_Bet_Background"
+                        ],
+                        "size": {
+                            "width": 250,
+                            "height": 42
+                        }
+                    },
+                    "mobile": {
+                        "portrait": {
+                            "displayComponents": [],
+                            "size": {
+                                "width": 0,
+                                "height": 28
+                            }
+                        }
+                    }
+                }
+            },
+            {
+                "prefab": "Console_Win_Title_Label"
+            },
+            {
+                "prefab": "Console_Win_Value_Label",
+                "deviceOverrides": {
+                    "desktop": {
+                        "size": {
+                            "width": 250,
+                            "height": 42
+                        }
+                    },
+                    "mobile": {
+                        "portrait": {
+                            "size": {
+                                "width": 200,
+                                "height": 28
+                            },
+                            "margin": {
+                                "left": 0
+                            }
+                        }
+                    }
+                },
+                "behaviors": [
+                    "setUILabelText_Win",
+                    "Console_Win_Visibility",
+                    "Console_ZeroWin_Proxy",
+                    "winAmountPulseOnMessage",
+                    "changeSizeOnFreeGames",
+                    "turboSpinEarlyWinDisplay"
+                ]
+            }
+        ],
+        "deviceOverrides": {
+            "desktop": {
+                "size": {
+                    "width": 250,
+                    "height": 42
+                },
+                "margin": {
+                    "right": 20
+                }
+            },
+            "mobile": {
+                "portrait": {
+                    "size": {
+                        "width": 200,
+                        "height": 28
+                    },
+                    "margin": {
+                        "right": 0
+                    }
+                }
+            }
+        },
+        "behaviors": [
+            "changeSizeOnFreeGamesParent"
+        ]
+    },
+    {
+        "name": "Console_Win_Real_Money_Label",
+        "override": "merge",
+        "deviceOverrides": {
+            "desktop": {
+                "size": {
+                    "width": 165
+                },
+                "transform": {
+                    "position": {
+                        "x": 2,
+                        "y": 0
+                    }
+                },
+                "margin": {
+                    "left": 5
+                }
+            },
+            "mobile": {
+                "landscape": {
+                    "size": {
+                        "width": 180
+                    },
+                    "transform": {
+                        "position": {
+                            "x": 12,
+                            "y": 8
+                        }
+                    },
+                    "margin": {
+                        "left": 0
+                    }
+                },
+                "portrait": {
+                    "size": {
+                        "width": 160
+                    },
+                    "transform": {
+                        "position": {
+                            "x": -2,
+                            "y": 8
+                        }
+                    },
+                    "margin": {
+                        "left": 5
+                    }
+                }
+            }
+        }
+    }
+]

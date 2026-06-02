@@ -1,0 +1,356 @@
+[
+    {
+        "name": "Console_Dialog_FreeGames",
+        "description": "Base dialog for free games dialogs.",
+        "type": "uiPanel",
+        "definition": {
+            "isVisible": false,
+            "interactive": true,
+            "displayComponents": {
+                "enabled": "Panel_Black_Backing"
+            },
+            "deviceOverrides": {
+                "transform": {
+                    "position": {
+                        "x": 0,
+                        "y": 0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0
+                    }
+                },
+                "mobile": {
+                    "landscape": {
+                        "transform": {
+                            "position": {
+                                "x": 0,
+                                "y": 0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0
+                            }
+                        }
+                    },
+                    "portrait": {
+                        "transform": {
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0
+                            },
+                            "position": {
+                                "x": 0,
+                                "y": -100
+                            }
+                        }
+                    }
+                }
+            },
+            "size": {
+                "width": 1280,
+                "height": 720
+            },
+            "children": [
+                {
+                    "name": "Console_Dialog_FreeGames_Container",
+                    "type": "uiPanel",
+                    "transform": {
+                        "position": {
+                            "x": 215,
+                            "y": 40
+                        }
+                    },
+                    "size": {
+                        "width": 850,
+                        "height": 680
+                    },
+                    "children": [
+                        {
+                            "name": "Console_Dialog_FreeGames_TextContainer",
+                            "type": "uiPanel",
+                            "doComplexParsing": false,
+                            "transform": {
+                                "position": {
+                                    "x": 0,
+                                    "y": 272
+                                }
+                            },
+                            "size": {
+                                "width": 850,
+                                "height": 253
+                            }
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGames_ButtonContainer",
+                            "type": "uiPanel",
+                            "transform": {
+                                "position": {
+                                    "x": 32,
+                                    "y": 545
+                                }
+                            },
+                            "size": {
+                                "width": 779,
+                                "height": 62
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 32,
+                                                "y": 545
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": -40,
+                                                "y": 650
+                                            },
+                                            "scale": {
+                                                "x": 1.2,
+                                                "y": 1.2
+                                            }
+                                        }
+                                    }
+                                },
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 32,
+                                            "y": 545
+                                        },
+                                        "scale": {
+                                            "x": 1.0,
+                                            "y": 1.0
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGames_FooterContainer",
+                            "type": "uiPanel",
+                            "doComplexParsing": false,
+                            "layout": {
+                                "layoutMode": "flow"
+                            },
+                            "transform": {
+                                "position": {
+                                    "x": 247,
+                                    "y": 638
+                                }
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 247,
+                                                "y": 638
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0
+                                            }
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 120,
+                                                "y": 800
+                                            },
+                                            "scale": {
+                                                "x": 1.75,
+                                                "y": 1.75
+                                            }
+                                        }
+                                    }
+                                },
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 247,
+                                            "y": 638
+                                        },
+                                        "scale": {
+                                            "x": 1.0,
+                                            "y": 1.0
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGames_Trash_Button",
+                            "prefab": "Console_Button",
+                            "type": "uiButton",
+                            "isActive": false,
+                            "isVisible": false,
+                            "autoCenterPivot": true,
+                            "displayComponents": {
+                                "enabled": "Console_Dialog_FreeGames_Trash_ButtonSprite",
+                                "over": "Console_Dialog_FreeGames_Trash_Over_ButtonSprite",
+                                "down": "Console_Dialog_FreeGames_Trash_ButtonSprite"
+                            },
+                            "size": {
+                                "width": 34,
+                                "height": 41
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 990,
+                                                "y": 600
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0
+                                            }
+                                        },
+                                        "size": {
+                                            "width": 70,
+                                            "height": 80
+                                        }
+                                    },
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 810,
+                                                "y": 830
+                                            },
+                                            "scale": {
+                                                "x": 1.75,
+                                                "y": 1.75
+                                            }
+                                        },
+                                        "size": {
+                                            "width": 70,
+                                            "height": 80
+                                        }
+                                    }
+                                },
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 990,
+                                            "y": 600
+                                        },
+                                        "scale": {
+                                            "x": 1.0,
+                                            "y": 1.0
+                                        }
+                                    }
+                                }
+                            },
+                            "behaviors": [
+                                "consoleButtonTransitionBehavior"
+                            ]
+                        },
+                        {
+                            "name": "Console_Dialog_FreeGames_Logo",
+                            "type": "uiPanel",
+                            "displayComponents": {
+                                "enabled": "Dialog_Game_Logo"
+                            },
+                            "deviceOverrides": {
+                                "desktop": {
+                                    "transform": {
+                                        "position": {
+                                            "x": 263,
+                                            "y": 7.5
+                                        },
+                                        "scale": {
+                                            "x": 0.7,
+                                            "y": 0.7
+                                        }
+                                    }
+                                },
+                                "mobile": {
+                                    "portrait": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 250,
+                                                "y": -25
+                                            },
+                                            "scale": {
+                                                "x": 0.8,
+                                                "y": 0.8
+                                            }
+                                        }
+                                    },
+                                    "landscape": {
+                                        "transform": {
+                                            "position": {
+                                                "x": 263,
+                                                "y": 7.5
+                                            },
+                                            "scale": {
+                                                "x": 0.7,
+                                                "y": 0.7
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "deviceOverrides": {
+                        "mobile": {
+                            "portrait": {
+                                "transform": {
+                                    "position": {
+                                        "x": 140,
+                                        "y": 40
+                                    },
+                                    "scale": {
+                                        "x": 1.18,
+                                        "y": 1.18
+                                    }
+                                }
+                            },
+                            "landscape": {
+                                "transform": {
+                                    "position": {
+                                        "x": 215,
+                                        "y": 40
+                                    },
+                                    "scale": {
+                                        "x": 1,
+                                        "y": 1
+                                    }
+                                }
+                            }
+                        },
+                        "desktop": {
+                            "transform": {
+                                "position": {
+                                    "x": 215,
+                                    "y": 40
+                                },
+                                "scale": {
+                                    "x": 1,
+                                    "y": 1
+                                }
+                            }
+                        }
+                    },
+                    "components": [],
+                    "behaviors": [
+                        "centerToParentHorizontally"
+                    ]
+                }
+            ]
+        }
+    }
+]

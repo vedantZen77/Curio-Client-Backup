@@ -1,0 +1,14 @@
+[
+    {
+        "name": "symbolMatrixBoundaryDebugShape",
+        "type": "debugSymbolMatrixBoundaryShape",
+        "definition": {
+            "shapeType": "rectangle",
+            "color": "#FF0000",
+            "alpha": 0.7,
+            "width": 64,
+            "height": 64,
+            "isVisible": true
+        }
+    }
+]

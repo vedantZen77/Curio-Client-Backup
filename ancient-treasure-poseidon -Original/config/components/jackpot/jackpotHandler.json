@@ -1,0 +1,71 @@
+[
+    {
+        "name": "JackpotHandler",
+        "type": "jackpotComponent",
+        "description": "The handler component for the jackpot.",
+        "definition": {
+            "isListening": true,
+            "tokenConfig": {
+                "tokenAwardAnimatorName": "jackpotTrailSpine",
+                "setupMessages": [
+                    "${Game.JackpotToken.Operations.DO_SETUP_TOKEN_COLLECTION}"
+                ],
+                "tokenDirectAwardMessages": [
+                    "${Game.JackpotToken.Operations.DO_FLAG_JACKPOT_TOKEN_SYMBOL}"
+                ],
+                "playTokenAwardMessages": [
+                    "${Game.JackpotToken.Operations.DO_JACKPOT_COLLECTION}"
+                ],
+                "tokenDepositAnimationMappings": {
+                    "0": "TrailPosition0",
+                    "1": "TrailPosition1",
+                    "2": "TrailPosition2",
+                    "3": "TrailPosition3"
+                },
+                "numberTokenAwardAnimators": 5,
+                "numberRandomDepositAnimations": 3,
+                "tokensToGrowPot": 5,
+                "tokensToGrowOverrides": {
+                    "0": 1
+                },
+                "potGrowthTiers": 7
+            },
+            "potAnimatorName": "jackpotSpine",
+            "awardConfig": {
+                "assetSetName": "${Game.AssetSetNames.PICK_BONUS_INITIAL}"
+            },
+            "messages": {
+                "onStart": [
+                    {
+                        "code": "Config.Jackpot.Notifications.ON_JACKPOT_TRIGGER",
+                        "postType": "postPriority"
+                    }
+                ],
+                "onTokenAward": [
+                    {
+                        "code": "Config.Jackpot.Operations.DO_TOKEN_COLLECT_SOUND"
+                    },
+                    {
+                        "code": "Config.Jackpot.Operations.DO_TOKEN_COLLECT"
+                    }
+                ],
+                "onPotGrowth": [
+                    {
+                        "code": "Config.Jackpot.Notifications.ON_POT_GROWTH",
+                        "postType": "postPriority"
+                    }
+                ]
+            },
+            "animationConfig": {
+                "growAnimationPrefix": "Grow",
+                "tierAnimationPrefix": "Coin_Lvl",
+                "depositAnimationName": "Deposit",
+                "triggerAnimationName": "jackpotRevealIntro",
+                "unlockAnimationName": "jackpotRevealOutro",
+                "revealPrefix": "Jackpot",
+                "awardPrefix": "JackpotAward",
+                "awardOutro": "Jackpot_Outro"
+            }
+        }
+    }
+]

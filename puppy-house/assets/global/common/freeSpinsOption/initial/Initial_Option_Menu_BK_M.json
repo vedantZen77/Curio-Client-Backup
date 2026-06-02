@@ -1,0 +1,161 @@
+{
+	"skeleton": {
+		"hash": "/285ZF79pC/dxfxDb6P+t2Nf4E8",
+		"spine": "3.7.94",
+		"width": 620,
+		"height": 523.75,
+		"images": "./images/",
+		"audio": "D:/ProjectData/003_5LinonMaxways/Spine/FeatureBuy/"
+	},
+	"bones": [
+		{
+			"name": "root"
+		},
+		{
+			"name": "MAIN",
+			"parent": "root"
+		},
+		{
+			"name": "BK",
+			"parent": "MAIN",
+			"scaleX": 1.35,
+			"scaleY": 1.35
+		},
+		{
+			"name": "Btn",
+			"parent": "MAIN"
+		},
+		{
+			"name": "Title",
+			"parent": "MAIN",
+			"y": 305,
+			"scaleX": 0.75,
+			"scaleY": 0.75
+		},
+		{
+			"name": "BK_Left",
+			"parent": "BK",
+			"x": -318
+		},
+		{
+			"name": "BK_Right",
+			"parent": "BK",
+			"x": 318,
+			"scaleX": -1
+		},
+		{
+			"name": "Txt",
+			"parent": "MAIN"
+		}
+	],
+	"slots": [
+		{
+			"name": "BK_Left",
+			"bone": "BK_Left",
+			"attachment": "BonusBuy_BK_M"
+		},
+		{
+			"name": "BK_Right",
+			"bone": "BK_Right",
+			"attachment": "BonusBuy_BK_M"
+		},
+		{
+			"name": "Title",
+			"bone": "Title"
+		},
+		{
+			"name": "Txt",
+			"bone": "Txt",
+			"attachment": "Txt"
+		},
+		{
+			"name": "BK1",
+			"bone": "Btn",
+			"attachment": "BK1"
+		},
+		{
+			"name": "Txt2",
+			"bone": "Btn"
+		}
+	],
+	"skins": {
+		"default": {
+			"BK_Left": {
+				"BonusBuy_BK_M": {
+					"width": 638,
+					"height": 2095
+				}
+			},
+			"BK_Right": {
+				"BonusBuy_BK_M": {
+					"width": 638,
+					"height": 2095
+				}
+			}
+		},
+		"FreeGames": {
+			"BK1": {
+				"BK1": {
+					"name": "_empty",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Title": {
+				"Title": {
+					"name": "_empty",
+					"y": 0.59,
+					"scaleX": 0.397,
+					"scaleY": 0.397,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Txt": {
+				"Txt": {
+					"name": "Txt_FeatureBuy_Menu_FREEGAMES",
+					"width": 2480,
+					"height": 279
+				}
+			},
+			"Txt2": {
+				"Txt2": {
+					"name": "_empty",
+					"y": -3.04,
+					"scaleX": 2,
+					"scaleY": 2,
+					"width": 1,
+					"height": 1
+				}
+			}
+		},
+		"Selection": {
+			"BK1": {
+				"BK1": {
+					"name": "_empty",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Title": {
+				"Title": {
+					"name": "Txt_FeatureBuy_Menu_FREEGAMES",
+					"y": 240,
+					"width": 1337,
+					"height": 150
+				}
+			},
+			"Txt": {
+				"Txt": {
+					"name": "Txt_FeatureBuy_Menu_FREEGAMES",
+					"y": 1230,
+					"width": 1800,
+					"height": 210
+				}
+			}
+		}
+	},
+	"animations": {
+		"Static": {}
+	}
+}

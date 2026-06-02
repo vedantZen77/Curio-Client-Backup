@@ -1,0 +1,69 @@
+[
+    {
+        "name": "Desktop_Console_Menu",
+        "prefab": "Console_Menu_Desktop",
+        "definition": {
+            "type": "desktopConsoleMenu",
+            "tooltipName": "Console_Menu_Tooltip",
+            "backgroundAsset": "Console_Menu_Background",
+            "tooltipLabelName": "Console_Menu_Tooltip_Label",
+            "tooltipHideTimeout": 120,
+            "tooltipOffsetY": -12,
+            "tooltipBorderThickness": 5,
+            "includeChevron": true,
+            "extraCountNeededForChevron": 3,
+            "padding": 10,
+            "flowPriority": "vertical",
+            "invalidateParent": false,
+            "initialSize": {
+                "x": 42,
+                "y": 0
+            },
+            "menuCellSize": {
+                "x": 28,
+                "y": 28
+            },
+            "size": {
+                "width": 42,
+                "height": 0
+            },
+            "children": [
+                {
+                    "name": "Console_Menu_Tooltip",
+                    "type": "uiPanel",
+                    "isVisible": false,
+                    "interactive": false,
+                    "transform": {
+                        "position": {
+                            "x": 50
+                        }
+                    },
+                    "displayComponents": {
+                        "enabled": "Tooltip_Background"
+                    },
+                    "children": [
+                        {
+                            "name": "Console_Menu_Tooltip_Label",
+                            "prefab": "Console_Title_Label",
+                            "text": "tooltip",
+                            "hAlign": "left",
+                            "fitToSize": false,
+                            "style": {
+                                "fontSize": "11pt",
+                                "fontColor": "#e8e8e8",
+                                "align": "left"
+                            },
+                            "transform": {
+                                "position": {
+                                    "x": 5,
+                                    "y": 5
+                                }
+                            },
+                            "behaviors": []
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

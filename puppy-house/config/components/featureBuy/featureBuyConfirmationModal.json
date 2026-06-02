@@ -1,0 +1,126 @@
+[
+    {
+        // Feature buy confirmation modal - Background
+        "name": "featureBuy_ConfirmationModal_BK",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_Free_Spins_Confirm.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Free_Spins_Confirm.json",
+                    "autoUpdate": true,
+                    "additionalFramesBeforeSecondarySwap": 3
+                }
+            ],
+            "skin": "default",
+            "animationId": "Static",
+            "loop": false,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "behaviors": [
+                "featureBuyConfirmationModalSkinSwitcher"
+            ]
+        }
+    },
+    {
+        // Feature buy confirmation modal - Buy Button
+        "name": "featureBuy_ConfirmationModal_BuyButton",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_Btn_FeatureBuy_Menu_Nav.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Btn_FeatureBuy_Menu_Nav.json",
+                    "autoUpdate": true,
+                    "additionalFramesBeforeSecondarySwap": 3
+                }
+            ],
+            "skin": "Buy",
+            "animationId": "Active",
+            "loop": true,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "animationAliases": [
+                {
+                    "aliasName": "overAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CONFIRMATION_BUY_BUTTON_OVER"
+                    ],
+                    "animationName": [
+                        "Over"
+                    ]
+                },
+                {
+                    "aliasName": "overOffAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CONFIRMATION_BUY_BUTTON_OVER_OFF"
+                    ],
+                    "animationName": [
+                        "Active"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        // Feature buy confirmation modal - Cancel Button
+        "name": "featureBuy_ConfirmationModal_CancelButton",
+        "type": "spineAnimation",
+        "definition": {
+            "assetName": "Initial_Btn_FeatureBuy_Menu_Nav.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "Secondary_Btn_FeatureBuy_Menu_Nav.json",
+                    "autoUpdate": true,
+                    "additionalFramesBeforeSecondarySwap": 3
+                }
+            ],
+            "skin": "Cancel",
+            "animationId": "Active",
+            "loop": true,
+            "autoPlay": true,
+            "isVisible": true,
+            "setVisibleOnPlay": true,
+            "animationAliases": [
+                {
+                    "aliasName": "overAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CONFIRMATION_CANCEL_BUTTON_OVER"
+                    ],
+                    "animationName": [
+                        "Over"
+                    ]
+                },
+                {
+                    "aliasName": "overOffAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CONFIRMATION_CANCEL_BUTTON_OVER_OFF"
+                    ],
+                    "animationName": [
+                        "Active"
+                    ]
+                },
+                {
+                    "aliasName": "resetOnConfirmationOpenAlias",
+                    "trackIndex": 0,
+                    "playMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_SELECTION_MENU_OPEN"
+                    ],
+                    "animationName": [
+                        "Active"
+                    ]
+                }
+            ]
+        }
+    }
+]
+

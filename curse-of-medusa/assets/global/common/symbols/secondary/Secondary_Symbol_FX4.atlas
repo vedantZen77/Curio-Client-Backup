@@ -1,0 +1,174 @@
+Secondary_Symbol_FX4.png
+size: 1208, 1884
+format: png
+filter: Linear, Linear
+repeat: none
+Crack_22
+  rotate: false
+  xy: 1, 1
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_23
+  rotate: false
+  xy: 1, 315
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_24
+  rotate: false
+  xy: 1, 629
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_25
+  rotate: false
+  xy: 1, 943
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_26
+  rotate: false
+  xy: 1, 1257
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_27
+  rotate: false
+  xy: 1, 1571
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_28
+  rotate: false
+  xy: 315, 1
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Crack_29
+  rotate: false
+  xy: 315, 315
+  size: 312, 312
+  orig: 312, 312
+  offset: 0, 0
+  index: -1
+Sym02_Glow
+  rotate: false
+  xy: 315, 629
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym03_Glow
+  rotate: false
+  xy: 605, 629
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym04_Glow
+  rotate: false
+  xy: 629, 1
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym05_Glow
+  rotate: false
+  xy: 629, 291
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym06_Glow
+  rotate: false
+  xy: 895, 581
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym07_Glow
+  rotate: false
+  xy: 919, 1
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym08_Glow
+  rotate: false
+  xy: 919, 291
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym09_Glow
+  rotate: false
+  xy: 895, 871
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym10_Glow
+  rotate: false
+  xy: 315, 919
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym11_1_Glow
+  rotate: false
+  xy: 605, 919
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym11_2_Glow
+  rotate: false
+  xy: 895, 1161
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym11_3_Glow
+  rotate: false
+  xy: 315, 1209
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym11_4_Glow
+  rotate: false
+  xy: 605, 1209
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym11_5_Glow
+  rotate: false
+  xy: 895, 1451
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym11_FS_Frame
+  rotate: false
+  xy: 315, 1499
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+Sym11_FS_Glow
+  rotate: false
+  xy: 605, 1499
+  size: 288, 288
+  orig: 288, 288
+  offset: 0, 0
+  index: -1
+

@@ -1,0 +1,118 @@
+Initial_Symbol_Blur.png
+size: 1708, 1322
+format: png
+filter: Linear, Linear
+repeat: none
+Sym14_Blur
+  rotate: false
+  xy: 1, 1
+  size: 640, 640
+  orig: 640, 640
+  offset: 0, 0
+  index: -1
+Sym12_Blur
+  rotate: false
+  xy: 643, 1
+  size: 614, 614
+  orig: 614, 614
+  offset: 0, 0
+  index: -1
+Sym13_Blur
+  rotate: false
+  xy: 643, 617
+  size: 614, 614
+  orig: 614, 614
+  offset: 0, 0
+  index: -1
+Sym05_Blur
+  rotate: false
+  xy: 1, 643
+  size: 274, 360
+  orig: 274, 360
+  offset: 0, 0
+  index: -1
+Sym01_Blur
+  rotate: false
+  xy: 277, 643
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+Sym02_Blur
+  rotate: false
+  xy: 1, 1005
+  size: 205, 306
+  orig: 205, 306
+  offset: 0, 0
+  index: -1
+Sym0_Coin_Blur
+  rotate: false
+  xy: 208, 1014
+  size: 280, 307
+  orig: 280, 307
+  offset: 0, 0
+  index: -1
+Sym03_Blur
+  rotate: false
+  xy: 1259, 1
+  size: 256, 369
+  orig: 256, 369
+  offset: 0, 0
+  index: -1
+Sym06_Blur
+  rotate: false
+  xy: 1259, 372
+  size: 201, 307
+  orig: 201, 307
+  offset: 0, 0
+  index: -1
+Sym07_Blur
+  rotate: false
+  xy: 1259, 681
+  size: 201, 307
+  orig: 201, 307
+  offset: 0, 0
+  index: -1
+Sym08_Blur
+  rotate: false
+  xy: 1259, 990
+  size: 201, 307
+  orig: 201, 307
+  offset: 0, 0
+  index: -1
+Sym0_Wild_Blur
+  rotate: false
+  xy: 490, 1233
+  size: 205, 80
+  orig: 205, 80
+  offset: 0, 0
+  index: -1
+Sym09_Blur
+  rotate: false
+  xy: 1462, 372
+  size: 201, 307
+  orig: 201, 307
+  offset: 0, 0
+  index: -1
+Sym04_Blur
+  rotate: false
+  xy: 1517, 1
+  size: 190, 298
+  orig: 190, 298
+  offset: 0, 0
+  index: -1
+Sym10_Blur
+  rotate: false
+  xy: 1462, 681
+  size: 201, 307
+  orig: 201, 307
+  offset: 0, 0
+  index: -1
+Sym11_Blur
+  rotate: false
+  xy: 1462, 990
+  size: 201, 307
+  orig: 201, 307
+  offset: 0, 0
+  index: -1
+

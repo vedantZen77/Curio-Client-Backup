@@ -1,0 +1,611 @@
+[
+    {
+        "name": "featureBuyConfirmationMenuStates",
+        "type": "changePropertiesOnMessage",
+        "description": "Turns on visibility of the buy feature menu confirmation panel",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "isVisible": true,
+                        "isActive": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                        
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED",
+                        "${Zen.Slots.GameplayMessage.FEATURE_STARTED}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS_CHOICE}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS_CHOICE}",
+                        "${Game.Transition.Operations.DO_REFRESH_TO_FREE_SPINS}",
+                        "${Game.Transition.Operations.DO_TRANSITION_TO_BONUS_CHOICE}",
+                        "Config.Transition.BaseToFreeSpins.Notifications.ON_TRANSITION_STARTED"
+                    ],
+                    "properties": {
+                        "alpha": 0,
+                        "isVisible": false,
+                        "isActive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_ConfirmationButton_EnabilityController_Selection0",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "betValid": {
+                    "trueMessages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION0_BUTTON"
+                    ],
+                    "falseMessages": [
+                        "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION0_BUTTON"
+                    ],
+                    "initialState": true
+                },
+                "showingMenu": {
+                    "falseMessages": [
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED"
+                    ],
+                    "trueMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_MENU_OPENED",
+                        
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                        
+                        
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_SELECTION_MENU_OPEN"
+                    ],
+                    "initialState": true
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "betValid",
+                        "showingMenu"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true,
+                        "interactive": true,
+                        "isActive": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false,
+                        "interactive": false,
+                        "isActive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_ConfirmationButton_EnabilityController_Selection1",
+        "template": "featureBuy_ConfirmationButton_EnabilityController_Selection0",
+        "definition": {
+            "flags": {
+                "betValid": {
+                    "trueMessages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION1_BUTTON"
+                    ],
+                    "falseMessages": [
+                        "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION1_BUTTON"
+                    ],
+                    "initialState": true
+                }
+            }
+        }
+    },
+    {
+        "name": "featureBuy_ConfirmationButton_EnabilityController_Selection2",
+        "template": "featureBuy_ConfirmationButton_EnabilityController_Selection0",
+        "definition": {
+            "flags": {
+                "betValid": {
+                    "trueMessages": [
+                        "Config.FeatureBuy.Operations.DO_ENABLE_SELECTION2_BUTTON"
+                    ],
+                    "falseMessages": [
+                        "Config.FeatureBuy.Operations.DO_DISABLE_SELECTION2_BUTTON"
+                    ],
+                    "initialState": true
+                }
+            }
+        }
+    },
+    {
+        "name": "featureBuyConfirmationSelection0_States",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "alpha": 1,
+                        "interactive": true,
+                        "isActive": true,
+                        "isVisible": true
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+                    ],
+                    "properties": {
+                        "alpha": 0,
+                        "interactive": false,
+                        "isActive": false,
+                        "isVisible": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmationSelection1_States",
+        "template": "featureBuyConfirmationSelection0_States",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED"
+                    ]
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmationSelection2_States",
+        "template": "featureBuyConfirmationSelection0_States",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+                    ]
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuy_ConfirmationButton_MessageProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED"
+            ],
+            "outputs": [
+                {
+                    "code": "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION_BUTTON_DEPRESSED",
+                    "postType": "postPriority"
+                }
+            ]
+        }
+    },
+    {
+        "name": "buyFeature_BetControlDisableProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+            ],
+            "outputs": [
+                {
+                    "code": "${Zen.Console.ConsoleMessage.DISABLE_CONSOLE_CONTROLS}",
+                    "postType": "postPriority"
+                }
+            ]
+        }
+    },
+    {
+        "name": "buyFeature_AttemptBetControlEnableProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU"
+            ],
+            "outputs": [
+                {
+                    "code": "Config.FeatureBuy.Operations.DO_ATTEMPT_ENABLE_CONSOLE_CONTROLS",
+                    "postType": "postPriority"
+                }
+            ]
+        }
+    },
+    {
+        "name": "buyFeature_BetControlEnableConverter",
+        "type": "messageConverter",
+        "description": "",
+        "definition": {
+            "inputCode": "Config.FeatureBuy.Operations.DO_ATTEMPT_ENABLE_CONSOLE_CONTROLS",
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+                    ],
+                    "outputMessage": {
+                        "code": "${Zen.Console.ConsoleMessage.ENABLE_CONSOLE_CONTROLS}",
+                        "postType": "postPriority"
+                    }
+                },
+                {
+                    "codes": [
+                        "${Zen.Console.ConsoleMessage.ENABLE_CONSOLE_CONTROLS}",
+                        "${Zen.Console.ConsoleMessage.DISABLE_CONSOLE_CONTROLS}",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED"
+                    ],
+                    "isDefault": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmationPrice0_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "alpha": 1
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmationPrice1_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "alpha": 1
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmationPrice2_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "alpha": 1
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmationBuyButton_MessageRouter",
+        "type": "messageConverter",
+        "definition": {
+            "inputCode": "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CONFIRMATION_BUY_BUTTON_DEPRESSED",
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED"
+                    ],
+                    "outputMessage": {
+                        "code": "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "postType": "postPriority"
+                    }
+                },
+                {
+                    "codes": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED"
+                    ],
+                    "outputMessage": {
+                        "code": "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "postType": "postPriority"
+                    }
+                },
+                {
+                    "codes": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+                    ],
+                    "outputMessage": {
+                        "code": "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED",
+                        "postType": "postPriority"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmationBuyButton_EnabilityController",
+        "type": "changePropertiesOnState",
+        "definition": {
+            "flags": {
+                "showingConfirmation": {
+                    "trueMessages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+                    ],
+                    "falseMessages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED"
+                    ],
+                    "initialState": false
+                }
+            },
+            "modifiers": [
+                {
+                    "whenFlags": [
+                        "showingConfirmation"
+                    ],
+                    "allTrue": {
+                        "isEnabled": true,
+                        "interactive": true,
+                        "isActive": true
+                    },
+                    "anyFalse": {
+                        "isEnabled": false,
+                        "interactive": false,
+                        "isActive": false
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmationText2_Selection0",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "text": "FeatureBuy_FreeSpins"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmationText2_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "alpha": 1
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmationSuper_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "alpha": 1
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmationMystery_Visibility",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "alpha": 1
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "isVisible": false,
+                        "alpha": 0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "featureBuyConfirmationModalSkinSwitcher",
+        "type": "changePropertiesOnMessage",
+        "description": "Switches feature buy confirmation modal skin based on selected option",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "skin": "Selection_BuyFS"
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "skin": "Selection_BuyFSSuper"
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "skin": "Selection_BuyFSMystery"
+                    }
+                },
+                {
+                    "messages": [
+                        "Config.FeatureBuy.Notifications.ON_FEATURE_BUY_CANCEL_CONFIRMATION_BUTTON_PRESSED",
+                        "Config.FeatureBuy.Operations.DO_CLOSE_FEATURE_BUY_MENU",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION0_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION1_CONFIRMATION_BUTTON_DEPRESSED",
+                        "Config.FeatureBuy.Notifications.ON_MENU_FEATURE_BUY_SELECTION2_CONFIRMATION_BUTTON_DEPRESSED"
+                    ],
+                    "properties": {
+                        "skin": "default"
+                    }
+                }
+            ]
+        }
+    }
+]

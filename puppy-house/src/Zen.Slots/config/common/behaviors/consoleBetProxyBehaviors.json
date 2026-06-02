@@ -1,0 +1,452 @@
+[
+    {
+        "name": "Console_BetProxy_MaxBet",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "BetProxy.MaxBet"
+            ],
+            "outputs": [
+                "Proxy:BetMax",
+                "Analytics:BetLastFromMax",
+                "CLOSE_ALL_DIALOGS",
+                "HIDE_CONSOLE_MENU"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetProxy_BetClicked",
+        "type": "messageProxy",
+        "definition": {
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.FEATURE_BUY_MENU_ACTIVE}": "!true",
+                    "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": "!true",
+                    "${Zen.Slots.ClientData.FEATURE_BUY_MENU_ACTIVE}": "!true",
+                    "${Game.General.Data.IS_FEATURE_BUY_MENU_OPENABLE}": true,
+                    "${Game.General.Data.ANTIBET_MODE}": 0
+                }
+            },
+            "inputs": [
+                "BetProxy.BetClicked"
+            ],
+            "outputs": [
+                "resetConsoleMenuRadioGroup",
+                "BET_CLICKED",
+                "SELECT_MENU_ITEM_BET",
+                "AutoPlay.Stop"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetProxy_IncreaseBet",
+        "type": "messageProxy",
+        "definition": {
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.ClientData.FEATURE_BUY_MENU_ACTIVE}": "!true",
+                    "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": "!true",
+                    "${Game.General.Data.ANTIBET_MODE}": 0
+                }
+            },
+            "inputs": [
+                "BetProxy.IncreaseBet"
+            ],
+            "outputs": [
+                "FinancialMessage.IncreaseBet",
+                "BET_UPDATED",
+                "Analytics:BetLastFromBottom",
+                "CLOSE_ALL_DIALOGS",
+                "HIDE_CONSOLE_MENU"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetProxy_DecreaseBet",
+        "type": "messageProxy",
+        "definition": {
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.ClientData.FEATURE_BUY_MENU_ACTIVE}": "!true",
+                    "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": "!true",
+                    "${Game.General.Data.ANTIBET_MODE}": 0
+                }
+            },
+            "inputs": [
+                "BetProxy.DecreaseBet"
+            ],
+            "outputs": [
+                "FinancialMessage.DecreaseBet",
+                "BET_UPDATED",
+                "Analytics:BetLastFromBottom",
+                "CLOSE_ALL_DIALOGS",
+                "HIDE_CONSOLE_MENU"
+            ]
+        }
+    },
+    {
+        "name": "Console_FeatureBuyKeyboardNavigateLeft",
+        "type": "keystroke",
+        "definition": {
+            "keystrokes": [
+                37,
+                65,
+                "a",
+                "A"
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                    "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                    "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false,
+                    "${Zen.Slots.ClientData.FEATURE_BUY_MENU_ACTIVE}": true,
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "!bet",
+                    "${Zen.Slots.GameData.IS_SPINNING}": false,
+                    "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": false
+                }
+            },
+            "onDownMessages": [
+                "FeatureBuy.Keyboard.NavigateLeft"
+            ]
+        }
+    },
+    {
+        "name": "Console_FeatureBuyKeyboardNavigateRight",
+        "type": "keystroke",
+        "definition": {
+            "keystrokes": [
+                39,
+                68,
+                "d",
+                "D"
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                    "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                    "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false,
+                    "${Zen.Slots.ClientData.FEATURE_BUY_MENU_ACTIVE}": true,
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "!bet",
+                    "${Zen.Slots.GameData.IS_SPINNING}": false,
+                    "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": false
+                }
+            },
+            "onDownMessages": [
+                "FeatureBuy.Keyboard.NavigateRight"
+            ]
+        }
+    },
+    {
+        "name": "Console_FeatureBuyKeyboardEnter",
+        "type": "keystroke",
+        "definition": {
+            "keystrokes": [
+                13
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                    "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                    "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false,
+                    "${Zen.Slots.ClientData.FEATURE_BUY_MENU_ACTIVE}": true,
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "!bet",
+                    "${Zen.Slots.GameData.IS_SPINNING}": false,
+                    "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": false
+                }
+            },
+            "onDownMessages": [
+                "FeatureBuy.Keyboard.Enter"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetKeyboardOpenOnArrow",
+        "type": "keystroke",
+        "definition": {
+            "keystrokes": [
+                37,
+                38,
+                39,
+                40
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                    "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                    "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false,
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "!bet",
+                    "${Game.General.Data.INTRO_SCREEN_ACTIVE}": false,
+                    "${Zen.Slots.GameData.IS_SPINNING}": false,
+                    "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_STATE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_OPTION_STATE}": false,
+                    "${Game.General.Data.IS_FEATURE_BUY_MENU_OPENABLE}": true,
+                    "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": "!true",
+                    "${Game.General.Data.ANTIBET_MODE}": 0,
+                    // "${Zen.Slots.AutoPlayData.IS_ACTIVE}": "!true"
+                }
+            },
+            "onDownMessages": [
+                "BetProxy.BetClicked"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetKeyboardNavigateLeft",
+        "type": "keystroke",
+        "definition": {
+            "keystrokes": [
+                37
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                    "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                    "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false,
+                    "${Game.General.Data.INTRO_SCREEN_ACTIVE}": false,
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "bet",
+                    "${Zen.Slots.GameData.IS_SPINNING}": false,
+                    "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_STATE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_OPTION_STATE}": false,
+                    "${Game.General.Data.IS_FEATURE_BUY_MENU_OPENABLE}": true,
+                    "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": "!true",
+                    "${Game.General.Data.ANTIBET_MODE}": 0,
+                    // "${Zen.Slots.AutoPlayData.IS_ACTIVE}": "!true"
+                }
+            },
+            "onDownMessages": [
+                "BET_PANEL_MOVE_LEFT"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetKeyboardNavigateRight",
+        "type": "keystroke",
+        "definition": {
+            "keystrokes": [
+                39
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                    "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                    "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false,
+                    "${Game.General.Data.INTRO_SCREEN_ACTIVE}": false,
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "bet",
+                    "${Zen.Slots.GameData.IS_SPINNING}": false,
+                    "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_STATE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_OPTION_STATE}": false,
+                    "${Game.General.Data.IS_FEATURE_BUY_MENU_OPENABLE}": true,
+                    "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": "!true",
+                    "${Game.General.Data.ANTIBET_MODE}": 0,
+                    // "${Zen.Slots.AutoPlayData.IS_ACTIVE}": "!true"
+                }
+            },
+            "onDownMessages": [
+                "BET_PANEL_MOVE_RIGHT"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetKeyboardIncrease",
+        "type": "keystroke",
+        "definition": {
+            "keystrokes": [
+                38
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                    "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                    "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false,
+                    "${Zen.Slots.ClientData.FEATURE_BUY_MENU_ACTIVE}": false,
+                    "${Game.General.Data.INTRO_SCREEN_ACTIVE}": false,
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "!bet",
+                    "${Zen.Slots.GameData.IS_SPINNING}": false,
+                    "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_STATE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_OPTION_STATE}": false,
+                    "${Game.General.Data.IS_FEATURE_BUY_MENU_OPENABLE}": true,
+                    "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": "!true",
+                    "${Game.General.Data.ANTIBET_MODE}": 0,
+                    // "${Zen.Slots.AutoPlayData.IS_ACTIVE}": "!true"
+                }
+            },
+            "onDownMessages": [
+                "BetProxy.IncreaseBet"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetKeyboardNavigateUp",
+        "type": "keystroke",
+        "definition": {
+            "keystrokes": [
+                38
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                    "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                    "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false,
+                    "${Game.General.Data.INTRO_SCREEN_ACTIVE}": false,
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "bet",
+                    "${Zen.Slots.GameData.IS_SPINNING}": false,
+                    "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_STATE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_OPTION_STATE}": false,
+                    "${Game.General.Data.IS_FEATURE_BUY_MENU_OPENABLE}": true,
+                    "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": "!true",
+                    "${Game.General.Data.ANTIBET_MODE}": 0,
+                    // "${Zen.Slots.AutoPlayData.IS_ACTIVE}": "!true"
+                }
+            },
+            "onDownMessages": [
+                "BET_PANEL_MOVE_UP"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetKeyboardDecrease",
+        "type": "keystroke",
+        "definition": {
+            "keystrokes": [
+                40
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                    "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                    "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false,
+                    "${Zen.Slots.ClientData.FEATURE_BUY_MENU_ACTIVE}": false,
+                    "${Game.General.Data.INTRO_SCREEN_ACTIVE}": false,
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "!bet",
+                    "${Zen.Slots.GameData.IS_SPINNING}": false,
+                    "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_STATE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_OPTION_STATE}": false,
+                    "${Game.General.Data.IS_FEATURE_BUY_MENU_OPENABLE}": true,
+                    "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": "!true",
+                    "${Game.General.Data.ANTIBET_MODE}": 0,
+                    // "${Zen.Slots.AutoPlayData.IS_ACTIVE}": "!true"
+                }
+            },
+            "onDownMessages": [
+                "BetProxy.DecreaseBet"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetKeyboardNavigateDown",
+        "type": "keystroke",
+        "definition": {
+            "keystrokes": [
+                40
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                    "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                    "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false,
+                    "${Game.General.Data.INTRO_SCREEN_ACTIVE}": false,
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "bet",
+                    "${Zen.Slots.GameData.IS_SPINNING}": false,
+                    "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_STATE}": false,
+                    "${Zen.Slots.GameData.IS_FREE_SPINS_OPTION_STATE}": false,
+                    "${Game.General.Data.IS_FEATURE_BUY_MENU_OPENABLE}": true,
+                    "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": "!true",
+                    // "${Zen.Slots.AutoPlayData.IS_ACTIVE}": "!true"
+                }
+            },
+            "onDownMessages": [
+                "BET_PANEL_MOVE_DOWN"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetKeyboardConfirm",
+        "type": "keystroke",
+        "definition": {
+            "keystrokes": [
+                13
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.GAME_PLAYABLE}": true,
+                    "${Zen.Console.ConsoleOptions.PAYTABLE_OPEN}": false,
+                    "${Zen.Slots.FreeGamesDataKey.FREEGAMES_IS_DIALOGUE_DISPLAYED}": false,
+                    "${Game.General.Data.INTRO_SCREEN_ACTIVE}": false,
+                    "${Zen.Console.ConsoleOptions.ACTIVE_PANEL}": "bet",
+                    "${Zen.Slots.GameData.IS_SPINNING}": false,
+                    "${Zen.Slots.WinPresentationData.WIN_PRESENTATION_ACTIVE}": false,
+                    "${Game.General.Data.IS_FEATURE_BUY_MENU_OPENABLE}": true,
+                    "${Game.General.Data.FEATURE_BUY_CONFIRMATION_ACTIVE}": "!true",
+                    "${Game.General.Data.ANTIBET_MODE}": 0,
+                    // "${Zen.Slots.AutoPlayData.IS_ACTIVE}": "!true"
+                }
+            },
+            "onDownMessages": [
+                "BET_PANEL_CONFIRM_SELECTION"
+            ]
+        }
+    },
+    {
+        "name": "Console_EscapeCloseDialogs",
+        "type": "keystroke",
+        "definition": {
+            "keystrokes": [
+                27
+            ],
+            "triggerConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.GAME_PLAYABLE}": true
+                }
+            },
+            "onDownMessages": [
+                "Console.EscapeDialogStack.CLOSE_TOP"
+            ]
+        }
+    },
+    {
+        "name": "Console_EscapeStack_RegisterBetPanel",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "SELECT_MENU_ITEM_BET"
+            ],
+            "outputs": [
+                {
+                    "code": "Console.EscapeDialogStack.PUSH",
+                    "parcel": {
+                        "id": "console.betPanel",
+                        "closeMessages": [
+                            "HIDE_CONSOLE_MENU"
+                        ],
+                        "priority": 50
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "Console_EscapeStack_RemoveBetPanel",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "HIDE_CONSOLE_MENU",
+                "CLOSE_ALL_DIALOGS"
+            ],
+            "outputs": [
+                {
+                    "code": "Console.EscapeDialogStack.REMOVE",
+                    "parcel": {
+                        "id": "console.betPanel"
+                    }
+                }
+            ]
+        }
+    }
+]

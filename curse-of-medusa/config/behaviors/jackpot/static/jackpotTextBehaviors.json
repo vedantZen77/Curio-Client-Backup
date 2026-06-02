@@ -1,0 +1,30 @@
+[
+    {
+        "name": "GrandAwardTextSetter",
+        "type": "awardTextSetter",
+        "definition": {
+            "multiplier": 5000
+        }
+    },
+    {
+        "name": "MajorAwardTextSetter",
+        "type": "awardTextSetter",
+        "definition": {
+            "multiplier": 100
+        }
+    },
+    {
+        "name": "MinorAwardTextSetter",
+        "type": "awardTextSetter",
+        "definition": {
+            "multiplier": 50
+        }
+    },
+    {
+        "name": "MiniAwardTextSetter",
+        "type": "awardTextSetter",
+        "definition": {
+            "multiplier": 15
+        }
+    }
+]

@@ -1,0 +1,765 @@
+Secondary_FreeSpinsOptions-0.png
+size: 2027, 2033
+format: png
+filter: Linear, Linear
+repeat: none
+BonusBuy_BK_M
+  rotate: false
+  xy: 1, 1
+  size: 510, 1676
+  orig: 510, 1676
+  offset: 0, 0
+  index: -1
+Selection_BK_0_M
+  rotate: false
+  xy: 1, 1679
+  size: 1341, 267
+  orig: 1341, 267
+  offset: 0, 0
+  index: -1
+Num_Header_20
+  rotate: false
+  xy: 1, 1948
+  size: 100, 70
+  orig: 100, 70
+  offset: 0, 0
+  index: -1
+Selection
+  rotate: false
+  xy: 1, 2020
+  size: 2, 5
+  orig: 2, 5
+  offset: 0, 0
+  index: -1
+Price_BK_Disabled
+  rotate: false
+  xy: 1, 2027
+  size: 1, 2
+  orig: 1, 2
+  offset: 0, 0
+  index: -1
+Txt2
+  rotate: false
+  xy: 1, 2031
+  size: 2, 1
+  orig: 2, 1
+  offset: 0, 0
+  index: -1
+_empty
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+BK1
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Btn
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Btn_Add
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Num_3
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_0
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_1
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_2
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Price_BK_3
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Scatter_Background
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Scatter_TXT
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+scatterFX
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Sparkle_Grey_1
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Txt
+  rotate: false
+  xy: 4, 2027
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+ReduceBet
+  rotate: false
+  xy: 5, 2020
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Selection_Neon
+  rotate: false
+  xy: 5, 2020
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Title
+  rotate: false
+  xy: 5, 2020
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Num_Header_13
+  rotate: false
+  xy: 103, 1948
+  size: 90, 70
+  orig: 90, 70
+  offset: 0, 0
+  index: -1
+Num_Header_10
+  rotate: false
+  xy: 195, 1948
+  size: 80, 70
+  orig: 80, 70
+  offset: 0, 0
+  index: -1
+Num_Header_15
+  rotate: false
+  xy: 277, 1948
+  size: 80, 70
+  orig: 80, 70
+  offset: 0, 0
+  index: -1
+Num_Header_07
+  rotate: false
+  xy: 359, 1948
+  size: 60, 70
+  orig: 60, 70
+  offset: 0, 0
+  index: -1
+Num_Header_05
+  rotate: false
+  xy: 421, 1948
+  size: 60, 66
+  orig: 60, 66
+  offset: 0, 0
+  index: -1
+Num_Header_25
+  rotate: false
+  xy: 483, 1948
+  size: 94, 60
+  orig: 94, 60
+  offset: 0, 0
+  index: -1
+BonusBuy_BK
+  rotate: false
+  xy: 513, 1
+  size: 1390, 1292
+  orig: 1390, 1292
+  offset: 0, 0
+  index: -1
+Selection_BK_1_M
+  rotate: false
+  xy: 513, 1295
+  size: 1341, 267
+  orig: 1341, 267
+  offset: 0, 0
+  index: -1
+Num_Multi_05
+  rotate: false
+  xy: 513, 1564
+  size: 260, 112
+  orig: 260, 112
+  offset: 0, 0
+  index: -1
+Num_Multi_25
+  rotate: false
+  xy: 1856, 1295
+  size: 170, 120
+  orig: 170, 120
+  offset: 0, 0
+  index: -1
+Over_Anim_M_00
+  rotate: false
+  xy: 1344, 1564
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_03
+  rotate: false
+  xy: 1344, 1799
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Num_Multi_10
+  rotate: false
+  xy: 1706, 1564
+  size: 300, 130
+  orig: 300, 130
+  offset: 0, 0
+  index: -1
+Num_Multi_07
+  rotate: false
+  xy: 1706, 1696
+  size: 250, 120
+  orig: 250, 120
+  offset: 0, 0
+  index: -1
+Num_Multi_13
+  rotate: false
+  xy: 1706, 1818
+  size: 230, 120
+  orig: 230, 120
+  offset: 0, 0
+  index: -1
+
+Secondary_FreeSpinsOptions-1.png
+size: 2047, 1966
+format: png
+filter: Linear, Linear
+repeat: none
+Selection_BK_2_M
+  rotate: false
+  xy: 1, 1
+  size: 1341, 267
+  orig: 1341, 267
+  offset: 0, 0
+  index: -1
+Selection_BK_3_M
+  rotate: false
+  xy: 1, 270
+  size: 1341, 267
+  orig: 1341, 267
+  offset: 0, 0
+  index: -1
+Selection_BK_4_M
+  rotate: false
+  xy: 1, 539
+  size: 1341, 267
+  orig: 1341, 267
+  offset: 0, 0
+  index: -1
+Selection_BK_5_M
+  rotate: false
+  xy: 1, 808
+  size: 1341, 267
+  orig: 1341, 267
+  offset: 0, 0
+  index: -1
+Selection_BK_6_M
+  rotate: false
+  xy: 1, 1077
+  size: 1341, 267
+  orig: 1341, 267
+  offset: 0, 0
+  index: -1
+Selection_BK_7_M
+  rotate: false
+  xy: 1, 1346
+  size: 1341, 267
+  orig: 1341, 267
+  offset: 0, 0
+  index: -1
+Selection_BK_Glow
+  rotate: false
+  xy: 1344, 1
+  size: 400, 913
+  orig: 400, 913
+  offset: 0, 0
+  index: -1
+Over_Anim_00
+  rotate: false
+  xy: 1746, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_03
+  rotate: false
+  xy: 1746, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Btn_BuyFree_BK
+  rotate: false
+  xy: 1344, 916
+  size: 377, 510
+  orig: 377, 510
+  offset: 0, 0
+  index: -1
+Btn_BuyFree_BK_M
+  rotate: false
+  xy: 1344, 916
+  size: 377, 510
+  orig: 377, 510
+  offset: 0, 0
+  index: -1
+Over_Anim_M_06
+  rotate: false
+  xy: 1, 1615
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_09
+  rotate: false
+  xy: 363, 1615
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_12
+  rotate: false
+  xy: 725, 1615
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_15
+  rotate: false
+  xy: 1344, 1428
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Num_Multi_15
+  rotate: false
+  xy: 1087, 1615
+  size: 220, 120
+  orig: 220, 120
+  offset: 0, 0
+  index: -1
+Over_Anim_M_18
+  rotate: false
+  xy: 1309, 1663
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Txt_Btn_BUYDouble
+  rotate: false
+  xy: 1, 1850
+  size: 207, 115
+  orig: 207, 115
+  offset: 0, 0
+  index: -1
+Num_Multi_20
+  rotate: false
+  xy: 1087, 1737
+  size: 200, 120
+  orig: 200, 120
+  offset: 0, 0
+  index: -1
+Over_Anim_M_21
+  rotate: false
+  xy: 1671, 1663
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+
+Secondary_FreeSpinsOptions-2.png
+size: 1872, 1990
+format: png
+filter: Linear, Linear
+repeat: none
+Over_Anim_06
+  rotate: false
+  xy: 1, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_09
+  rotate: false
+  xy: 1, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_12
+  rotate: false
+  xy: 303, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_15
+  rotate: false
+  xy: 303, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_18
+  rotate: false
+  xy: 605, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_21
+  rotate: false
+  xy: 605, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_24
+  rotate: false
+  xy: 907, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_27
+  rotate: false
+  xy: 907, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_30
+  rotate: false
+  xy: 1209, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_33
+  rotate: false
+  xy: 1209, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_36
+  rotate: false
+  xy: 1511, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_M_24
+  rotate: false
+  xy: 1, 1631
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_27
+  rotate: false
+  xy: 363, 1631
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_30
+  rotate: false
+  xy: 725, 1631
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_33
+  rotate: false
+  xy: 1087, 1631
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_36
+  rotate: false
+  xy: 1511, 816
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_39
+  rotate: false
+  xy: 1511, 1051
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_42
+  rotate: false
+  xy: 1511, 1286
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_45
+  rotate: false
+  xy: 1511, 1521
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_48
+  rotate: false
+  xy: 1449, 1756
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+
+Secondary_FreeSpinsOptions-3.png
+size: 1872, 1865
+format: png
+filter: Linear, Linear
+repeat: none
+Over_Anim_39
+  rotate: false
+  xy: 1, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_42
+  rotate: false
+  xy: 1, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_45
+  rotate: false
+  xy: 303, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_48
+  rotate: false
+  xy: 303, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_51
+  rotate: false
+  xy: 605, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_54
+  rotate: false
+  xy: 605, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_57
+  rotate: false
+  xy: 907, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_60
+  rotate: false
+  xy: 907, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_63
+  rotate: false
+  xy: 1209, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_66
+  rotate: false
+  xy: 1209, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_69
+  rotate: false
+  xy: 1511, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Over_Anim_M_51
+  rotate: false
+  xy: 1, 1631
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_54
+  rotate: false
+  xy: 363, 1631
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_57
+  rotate: false
+  xy: 725, 1631
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_60
+  rotate: false
+  xy: 1087, 1631
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_63
+  rotate: false
+  xy: 1511, 816
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_66
+  rotate: false
+  xy: 1511, 1051
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+Over_Anim_M_69
+  rotate: false
+  xy: 1511, 1286
+  size: 360, 233
+  orig: 360, 233
+  offset: 0, 0
+  index: -1
+
+Secondary_FreeSpinsOptions-4.png
+size: 1208, 1630
+format: png
+filter: Linear, Linear
+repeat: none
+Selection_BK_0
+  rotate: false
+  xy: 1, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Selection_BK_1
+  rotate: false
+  xy: 1, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Selection_BK_2
+  rotate: false
+  xy: 303, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Selection_BK_3
+  rotate: false
+  xy: 303, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Selection_BK_4
+  rotate: false
+  xy: 605, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Selection_BK_5
+  rotate: false
+  xy: 605, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Selection_BK_6
+  rotate: false
+  xy: 907, 1
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+Selection_BK_7
+  rotate: false
+  xy: 907, 816
+  size: 300, 813
+  orig: 300, 813
+  offset: 0, 0
+  index: -1
+

@@ -1,0 +1,102 @@
+[
+    {
+        "name": "ConsoleSpinButton_HandedMode_Panel",
+        "description": "Fills the space the mobile spin button would, used to create dynamic spacers in consolebar flow layouts.",
+        "type": "uiPanel",
+        "definition": {
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "width": 0,
+                            "height": 0
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "width": 166,
+                            "height": 66
+                        }
+                    }
+                }
+            },
+            "components": []
+        }
+    },
+    {
+        "name": "ConsoleSpinButton_LeftHand_Panel",
+        "prefab": "ConsoleSpinButton_HandedMode_Panel",
+        "description": "Pushes over the content of the console when the spin button would overlap it.",
+        "definition": {
+            "behaviors": [
+                "leftHandedConsoleSpinButtonShow",
+                "leftHandedConsoleSpinButtonHide"
+            ]
+        }
+    },
+    {
+        "name": "ConsoleSpinButton_LeftHand_Panel_Center",
+        "prefab": "ConsoleSpinButton_HandedMode_Panel",
+        "description": "Pushes over the content of the console when the spin button would overlap it.",
+        "definition": {
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "width": 0,
+                            "height": 0
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "width": 83,
+                            "height": 66
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "leftHandedConsoleSpinButtonShow",
+                "leftHandedConsoleSpinButtonHide"
+            ]
+        }
+    },
+    {
+        "name": "ConsoleSpinButton_RightHand_Panel_Center",
+        "prefab": "ConsoleSpinButton_HandedMode_Panel",
+        "description": "Pushes over the content of the console when the spin button would overlap it.",
+        "definition": {
+            "deviceOverrides": {
+                "mobile": {
+                    "portrait": {
+                        "size": {
+                            "width": 0,
+                            "height": 0
+                        }
+                    },
+                    "landscape": {
+                        "size": {
+                            "width": 83,
+                            "height": 66
+                        }
+                    }
+                }
+            },
+            "behaviors": [
+                "rightHandedConsoleSpinButtonShow",
+                "rightHandedConsoleSpinButtonHide"
+            ]
+        }
+    },
+    {
+        "name": "ConsoleSpinButton_RightHand_Panel",
+        "prefab": "ConsoleSpinButton_HandedMode_Panel",
+        "description": "Pushes over the content of the console when the spin button would overlap it.",
+        "definition": {
+            "behaviors": [
+                "rightHandedConsoleSpinButtonShow",
+                "rightHandedConsoleSpinButtonHide"
+            ]
+        }
+    }
+]

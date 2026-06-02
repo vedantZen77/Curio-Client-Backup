@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html>
+<!-- Meta Content / CSS Links -->
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/zen_paytable.css">
+  <link rel="stylesheet" href="css/zen_paytable_game.css">
+</head>
+<!-- Main Body Start -->
+
+<body>
+  <!-- HTML_START -->
+  <!-- Master Class zenPaytable we will use this to define all classes below to not conflict with other elements outside the paytable-->
+  <div class="zenPaytable">
+    <!-- Scroll Container for the actual content so that we arent scrolling outside the game space -->
+    <div class="scrollContainer">
+      <!-- Inner Container Limits the max width of the paytable and centers it to the scroll container -->
+      <div class="innerContainer">
+        <!-- Padding above the content of the paytable, this value is defined in the paytableConfig.json -->
+        <div id="paddingTop" style="padding-top:{{Padding_Top}}px"></div>
+
+        <!--
+          Paytable Content STARTS Here --- DO NOT TOUCH ANYTHING ABOVE ---
+        -->
+
+        <!-- Paytable Default Title -->
+
+        <div class="container">
+          <!-- Adjust .zenPaytable h1 media break in CSS if Paytable title gets cutoff in mobile portrait -->
+          <h1 id="Paytable_Title">{{Paytable_Title}}</h1>
+        </div>
+        <hr class="hrMargin">
+
+        <div class="container">
+          <!-- Single Col Container -->
+          <h2 id="Paytable_Extra_Reel_Title">{{Paytable_Extra_Reel_Title}}</h2>
+          <img draggable="false" src="images/Extra_Reel.jpg">
+          <p class="" id="Poseidon_Extra_Reel_0">{{Poseidon_Extra_Reel_0}}</p>
+        </div>
+
+        <hr>
+
+        <div class="container">
+          <!-- Single Col Container -->
+          <h2 class="sectionTitle" id="Paytable_Ways_Title">{{Paytable_Ways_Title}}</h2>
+          <img draggable="false" src="images/Ways.jpg">
+          <p class="" id="Poseidon_Paytable_Ways_0">{{Poseidon_Paytable_Ways_0}}</p>
+          <p class="" id="Poseidon_Paytable_Ways_1">{{Poseidon_Paytable_Ways_1}}</p>
+          <p class="" id="Poseidon_Paytable_Ways_2">{{Poseidon_Paytable_Ways_2}}</p>
+          <p class="" id="Poseidon_Paytable_Ways_3">{{Poseidon_Paytable_Ways_3}}</p>
+        </div>
+
+        <hr>
+
+        <div class="container">
+          <!-- Single Col Container -->
+          <h2 class="sectionTitle" id="Paytable_Cascading_Reels_Title">{{Paytable_Cascading_Reels_Title}}</h2>
+          <img draggable="false" src="images/Cascading_Reels.jpg">
+          <p class="" id="Poseidon_Cascading_Reels_0">{{Poseidon_Cascading_Reels_0}}</p>
+          <p class="" id="Poseidon_Cascading_Reels_1">{{Poseidon_Cascading_Reels_1}}</p>
+          <p class="" id="Poseidon_Cascading_Reels_2">{{Poseidon_Cascading_Reels_2}}</p>
+        </div>
+
+        <hr>
+
+        <div class="container">
+          <!-- Single Col Container -->
+          <h2 class="sectionTitle" id="Paytable_Wild_Title">{{Paytable_Wild_Title}}</h2>
+          <img draggable="false" src="images/Wild.jpg">
+          <p class="" id="Poseidon_Paytable_Wild_0">{{Poseidon_Paytable_Wild_0}}</p>
+          <p class="" id="Poseidon_Paytable_Wild_1">{{Poseidon_Paytable_Wild_1}}</p>
+        </div>
+
+        <hr>
+        <!-- JACKPOT_PROGRESSIVE -->
+        <div class="container">
+          <!-- Single Col Container -->
+          <h2 class="sectionTitle" id="Paytable_Prog_Pick_Game_Title">{{Paytable_Prog_Pick_Game_Title}}</h2>
+          <img draggable="false" src="images/Jackpot.jpg">
+          <p class="" id="Poseidon_Paytable_Prog_0">{{Poseidon_Paytable_Prog_0}}</p>
+        </div>
+        
+        <!-- SHOW_PROGRESSIVE_SEED_VALUES -->
+        
+        <!-- /SHOW_PROGRESSIVE_SEED_VALUES -->
+
+        <div class="container">
+          <!-- Single Col Container -->
+          <p class="" id="Poseidon_Paytable_Prog_1">{{Poseidon_Paytable_Prog_1}}</p>
+          <p class="" id="Poseidon_Paytable_Feature_0">{{Poseidon_Paytable_Feature_0}}</p>
+          <p class="" id="Poseidon_Paytable_Prog_2">{{Poseidon_Paytable_Prog_2}}</p>
+          <p class="" id="Poseidon_Paytable_Feature_1">{{Poseidon_Paytable_Feature_1}}</p>
+          <p class="" id="Poseidon_Paytable_Feature_2">{{Poseidon_Paytable_Feature_2}}</p>
+          <p class="" id="Poseidon_Paytable_Prog_3">{{Poseidon_Paytable_Prog_3}}</p>
+          <p class="" id="Poseidon_Paytable_Prog_4">{{Poseidon_Paytable_Prog_4}}</p>
+          <p class="" id="Poseidon_Paytable_Prog_5">{{Poseidon_Paytable_Prog_5}}</p>
+        </div>
+        <hr>
+        <!-- /JACKPOT_PROGRESSIVE -->
+
+        <!-- JACKPOT_STATIC -->
+        <div class="container">
+          <!-- ALLOW_JACKPOT_WORDING -->
+          <!-- Single Col Container -->
+          <h2 class="sectionTitle" id="Paytable_Jackpot_Pick_Game_Title">{{Paytable_Jackpot_Pick_Game_Title}}</h2>
+          <img draggable="false" src="images/Jackpot.jpg">
+          <p class="" id="Poseidon_Paytable_Jackpot_0">{{Poseidon_Paytable_Jackpot_0}}</p>
+        </div>
+        <div class="flex">
+          <!-- Two Column container the w# are the widths of each container and should equal up to 100 -->
+          <div class="w50 jackpotContainer">
+            <!-- Left Column -->
+            <h2 id="Paytable_Jackpot_Mega">{{Paytable_Jackpot_Mega}}</h2>
+            <p id="Jackpot.Mega">{{Jackpot.Mega}}</p>
+          </div>
+          <div class="w50 jackpotContainer">
+            <!-- Right Column -->
+            <h2 id="Paytable_Jackpot_Major">{{Paytable_Jackpot_Major}}</h2>
+            <p id="Jackpot.Major">{{Jackpot.Major}}</p>
+          </div>
+        </div>
+        <div class="flex bottomTable jackpotContainer">
+          <!-- Two Column container the w# are the widths of each container and should equal up to 100 -->
+          <div class="w50 jackpotContainer">
+            <!-- Left Column -->
+            <h2 id="Paytable_Jackpot_Minor">{{Paytable_Jackpot_Minor}}</h2>
+            <p id="Jackpot.Minor">{{Jackpot.Minor}}</p>
+          </div>
+          <div class="w50 jackpotContainer">
+            <!-- Right Column -->
+            <h2 id="Paytable_Jackpot_Mini">{{Paytable_Jackpot_Mini}}</h2>
+            <p id="Jackpot.Mini">{{Jackpot.Mini}}</p>
+          </div>
+        </div>
+        <div class="container">
+          <!-- Single Col Container -->
+          <p class="" id="Poseidon_Paytable_Jackpot_1">{{Poseidon_Paytable_Jackpot_1}}</p>
+          <p class="" id="Poseidon_Paytable_Feature_0">{{Poseidon_Paytable_Feature_0}}</p>
+          <p class="" id="Poseidon_Paytable_Jackpot_2">{{Poseidon_Paytable_Jackpot_2}}</p>
+          <p class="" id="Poseidon_Paytable_Feature_1">{{Poseidon_Paytable_Feature_1}}</p>
+          <p class="" id="Poseidon_Paytable_Feature_2">{{Poseidon_Paytable_Feature_2}}</p>
+          <p class="" id="Poseidon_Paytable_Jackpot_3">{{Poseidon_Paytable_Jackpot_3}}</p>
+          <p class="" id="Poseidon_Paytable_Jackpot_4">{{Poseidon_Paytable_Jackpot_4}}</p>
+          <p class="" id="Poseidon_Paytable_Jackpot_5">{{Poseidon_Paytable_Jackpot_5}}</p>
+        </div>
+        <!-- /ALLOW_JACKPOT_WORDING -->
+        <!-- DENY_JACKPOT_WORDING -->
+        <!-- Single Col Container -->
+        <h2 class="sectionTitle" id="Paytable_Jackpot_Pick_Game_Title">{{Paytable_Jackpot_Pick_Game_Title_Alt}}</h2>
+        <img class="jackpotImage" draggable="false" src="images/Jackpot.jpg">
+        <p class="" id="Poseidon_Paytable_Jackpot_0">{{Poseidon_Paytable_Jackpot_0_Alt}}</p>
+      </div>
+      <div class="flex">
+        <!-- Two Column container the w# are the widths of each container and should equal up to 100 -->
+        <div class="w50 jackpotContainer">
+          <!-- Left Column -->
+          <h2 id="Paytable_Jackpot_Mega">{{Paytable_Jackpot_Mega_Alt}}</h2>
+          <p id="Paytable_Jackpot_Mega_Pay">{{Jackpot.Mega}}</p>
+        </div>
+        <div class="w50 jackpotContainer">
+          <!-- Right Column -->
+          <h2 id="Paytable_Jackpot_Major">{{Paytable_Jackpot_Major_Alt}}</h2>
+          <p id="Paytable_Jackpot_Major_Pay">{{Jackpot.Major}}</p>
+        </div>
+      </div>
+      <div class="flex">
+        <!-- Two Column container the w# are the widths of each container and should equal up to 100 -->
+        <div class="w50 jackpotContainer">
+          <!-- Left Column -->
+          <h2 id="Paytable_Jackpot_Minor">{{Paytable_Jackpot_Minor_Alt}}</h2>
+          <p id="Paytable_Jackpot_Minor_Pay">{{Jackpot.Minor}}</p>
+        </div>
+        <div class="w50 bottomTable jackpotContainer">
+          <!-- Right Column -->
+          <h2 id="Paytable_Jackpot_Mini">{{Paytable_Jackpot_Mini_Alt}}</h2>
+          <p id="Paytable_Jackpot_Mini_Pay">{{Jackpot.Mini}}</p>
+        </div>
+      </div>
+      <div class="container">
+        <!-- Single Col Container -->
+        <p class="" id="Poseidon_Paytable_Jackpot_1">{{Poseidon_Paytable_Jackpot_1_Alt}}</p>
+        <p class="" id="Poseidon_Paytable_Feature_0">{{Poseidon_Paytable_Feature_0}}</p>
+        <p class="" id="Poseidon_Paytable_Jackpot_2">{{Poseidon_Paytable_Jackpot_2_Alt}}</p>
+        <p class="" id="Poseidon_Paytable_Feature_1">{{Poseidon_Paytable_Feature_1}}</p>
+        <p class="" id="Poseidon_Paytable_Feature_2">{{Poseidon_Paytable_Feature_2}}</p>
+        <p class="" id="Poseidon_Paytable_Jackpot_3">{{Poseidon_Paytable_Jackpot_3_Alt}}</p>
+        <p class="" id="Poseidon_Paytable_Jackpot_4">{{Poseidon_Paytable_Jackpot_4_Alt}}</p>
+        <p class="" id="Poseidon_Paytable_Jackpot_5">{{Poseidon_Paytable_Jackpot_5_Alt}}</p>
+      </div>
+      <!-- /DENY_JACKPOT_WORDING -->
+      <hr>
+      <!-- /JACKPOT_STATIC -->
+
+      <div class="container">
+        <!-- Single Col Container -->
+        <h2 class="sectionTitle" id="Paytable_Free_Spins_Title">{{Paytable_Free_Spins_Title}}</h2>
+        <img class="scatterGoldImage" draggable="false" src="images/Scatters.jpg">
+        <h4 class="scatterLabel" id="Paytable_Scatter_Title">{{Paytable_Scatter_Title}}</h4>
+        <p class="" id="Poseidon_Paytable_Free_Spins_0">{{Poseidon_Paytable_Free_Spins_0}}</p>
+        <img draggable="false" src="images/Extra_Scatter.jpg">
+        <p class="" id="Poseidon_Paytable_Free_Spins_1">{{Poseidon_Paytable_Free_Spins_1}}</p>
+        <p class="" id="Poseidon_Paytable_Free_Spins_2">{{Poseidon_Paytable_Free_Spins_2}}</p>
+        <img draggable="false" src="images/Retrigger.jpg">
+        <p class="" id="Poseidon_Paytable_Free_Spins_3">{{Poseidon_Paytable_Free_Spins_3}}</p>
+        <p class="" id="Poseidon_Paytable_Free_Spins_4">{{Poseidon_Paytable_Free_Spins_4}}</p>
+      </div>
+
+      <hr>
+
+      <div class="container">
+        <!-- Single Col Container -->
+        <h2 class="sectionTitle" id="Paytable_Symbols_Title">{{Paytable_Symbols_Title}}</h2>
+        <div class="flex">
+          <!-- Symbol Container -->
+          <div class="symbolContainer">
+            <div class="symbolImage">
+              <img draggable="false" class="fillSpace" src="images/High1.jpg">
+            </div>
+            <div class="symbolValues">
+              <!-- Make sure that the id matches what is displayed in the {{}} -->
+              <p id="High1.6">6&#8194;&#8201;{{High1.6}}</p>
+              <p id="High1.5">5&#8194;&#8201;{{High1.5}}</p>
+              <p id="High1.4">4&#8194;&#8201;{{High1.4}}</p>
+              <p id="High1.3">3&#8194;&#8201;{{High1.3}}</p>
+              <p id="High1.2">2&#8194;&#8201;{{High1.2}}</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex bottomTable">
+          <!-- Two Column container the w# are the widths of each container and should equal up to 100 -->
+          <div class="w33 symbolContainer">
+            <!-- Left Column -->
+            <!-- Symbol Container -->
+            <div class="symbolContainer">
+              <div class="symbolImage">
+                <img draggable="false" class="fillSpace" src="images/High2.jpg">
+              </div>
+              <div class="symbolValues">
+                <!-- Make sure that the id matches what is displayed in the {{}} -->
+                <p id="High2.6">6&#8194;&#8201;{{High2.6}}</p>
+                <p id="High2.5">5&#8194;&#8201;{{High2.5}}</p>
+                <p id="High2.4">4&#8194;&#8201;{{High2.4}}</p>
+                <p id="High2.3">3&#8194;&#8201;{{High2.3}}</p>
+              </div>
+            </div>
+          </div>
+          <div class="w33 symbolContainer">
+            <!-- Center Left Column -->
+            <!-- Symbol Container -->
+            <div class="symbolContainer">
+              <div class="symbolImage">
+                <img draggable="false" class="fillSpace" src="images/High3.jpg">
+              </div>
+              <div class="symbolValues">
+                <!-- Make sure that the id matches what is displayed in the {{}} -->
+                <p id="High3.6">6&#8194;&#8201;{{High3.6}}</p>
+                <p id="High3.5">5&#8194;&#8201;{{High3.5}}</p>
+                <p id="High3.4">4&#8194;&#8201;{{High3.4}}</p>
+                <p id="High3.3">3&#8194;&#8201;{{High3.3}}</p>
+              </div>
+            </div>
+          </div>
+          <div class="w33 symbolContainer">
+            <!-- Center Right Column -->
+            <!-- Symbol Container -->
+            <div class="symbolContainer">
+              <div class="symbolImage">
+                <img draggable="false" class="fillSpace" src="images/High4.jpg">
+              </div>
+              <div class="symbolValues">
+                <!-- Make sure that the id matches what is displayed in the {{}} -->
+                <p id="High4.6">6&#8194;&#8201;{{High4.6}}</p>
+                <p id="High4.5">5&#8194;&#8201;{{High4.5}}</p>
+                <p id="High4.4">4&#8194;&#8201;{{High4.4}}</p>
+                <p id="High4.3">3&#8194;&#8201;{{High4.3}}</p>
+              </div>
+            </div>
+          </div>
+          <div class="w33 symbolContainer">
+            <!-- Left Column -->
+            <!-- Symbol Container -->
+            <div class="symbolContainer">
+              <div class="symbolImage">
+                <img draggable="false" class="fillSpace" src="images/Low1.jpg">
+              </div>
+              <div class="symbolValues">
+                <!-- Make sure that the id matches what is displayed in the {{}} -->
+                <p id="Low1.6">6&#8194;&#8201;{{Low1.6}}</p>
+                <p id="Low1.5">5&#8194;&#8201;{{Low1.5}}</p>
+                <p id="Low1.4">4&#8194;&#8201;{{Low1.4}}</p>
+                <p id="Low1.3">3&#8194;&#8201;{{Low1.3}}</p>
+              </div>
+            </div>
+          </div>
+          <div class="w33 symbolContainer">
+            <!-- Center Left Column -->
+            <!-- Symbol Container -->
+            <div class="symbolContainer">
+              <div class="symbolImage">
+                <img draggable="false" class="fillSpace" src="images/Low2.jpg">
+              </div>
+              <div class="symbolValues">
+                <!-- Make sure that the id matches what is displayed in the {{}} -->
+                <p id="Low2.6">6&#8194;&#8201;{{Low2.6}}</p>
+                <p id="Low2.5">5&#8194;&#8201;{{Low2.5}}</p>
+                <p id="Low2.4">4&#8194;&#8201;{{Low2.4}}</p>
+                <p id="Low2.3">3&#8194;&#8201;{{Low2.3}}</p>
+              </div>
+            </div>
+          </div>
+          <div class="w33 symbolContainer">
+            <!-- Center Right Column -->
+            <!-- Symbol Container -->
+            <div class="symbolContainer">
+              <div class="symbolImage">
+                <img draggable="false" class="fillSpace" src="images/Low3.jpg">
+              </div>
+              <div class="symbolValues">
+                <!-- Make sure that the id matches what is displayed in the {{}} -->
+                <p id="Low3.6">6&#8194;&#8201;{{Low3.6}}</p>
+                <p id="Low3.5">5&#8194;&#8201;{{Low3.5}}</p>
+                <p id="Low3.4">4&#8194;&#8201;{{Low3.4}}</p>
+                <p id="Low3.3">3&#8194;&#8201;{{Low3.3}}</p>
+              </div>
+            </div>
+          </div>
+          <div class="w33 symbolContainer">
+            <!-- Left Column -->
+            <!-- Symbol Container -->
+            <div class="symbolContainer">
+              <div class="symbolImage">
+                <img draggable="false" class="fillSpace" src="images/Low4.jpg">
+              </div>
+              <div class="symbolValues">
+                <!-- Make sure that the id matches what is displayed in the {{}} -->
+                <p id="Low4.6">6&#8194;&#8201;{{Low4.6}}</p>
+                <p id="Low4.5">5&#8194;&#8201;{{Low4.5}}</p>
+                <p id="Low4.4">4&#8194;&#8201;{{Low4.4}}</p>
+                <p id="Low4.3">3&#8194;&#8201;{{Low4.3}}</p>
+              </div>
+            </div>
+          </div>
+          <div class="w33 symbolContainer">
+            <!-- Center Left Column -->
+            <!-- Symbol Container -->
+            <div class="symbolContainer">
+              <div class="symbolImage">
+                <img draggable="false" class="fillSpace" src="images/Low5.jpg">
+              </div>
+              <div class="symbolValues">
+                <!-- Make sure that the id matches what is displayed in the {{}} -->
+                <p id="Low5.6">6&#8194;&#8201;{{Low5.6}}</p>
+                <p id="Low5.5">5&#8194;&#8201;{{Low5.5}}</p>
+                <p id="Low5.4">4&#8194;&#8201;{{Low5.4}}</p>
+                <p id="Low5.3">3&#8194;&#8201;{{Low5.3}}</p>
+              </div>
+            </div>
+          </div>
+          <div class="w33 symbolContainer">
+            <!-- Center Right Column -->
+            <!-- Symbol Container -->
+            <div class="symbolContainer">
+              <div class="symbolImage">
+                <img draggable="false" class="fillSpace" src="images/Low6.jpg">
+              </div>
+              <div class="symbolValues">
+                <!-- Make sure that the id matches what is displayed in the {{}} -->
+                <p id="Low6.6">6&#8194;&#8201;{{Low6.6}}</p>
+                <p id="Low6.5">5&#8194;&#8201;{{Low6.5}}</p>
+                <p id="Low6.4">4&#8194;&#8201;{{Low6.4}}</p>
+                <p id="Low6.3">3&#8194;&#8201;{{Low6.3}}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <!-- Single Col Container -->
+        <p class="" id="Poseidon_Paytable_Lines_0">{{Poseidon_Paytable_Lines_0}}</p>
+        <p class="" id="Poseidon_Paytable_Lines_1">{{Poseidon_Paytable_Lines_1}}</p>
+        <p class="" id="Paytable_Malfunction">{{Paytable_Malfunction}}</p>
+      </div>
+
+      <!-- <div class="container">
+        <img draggable="false" src="images/Megaways_BTG_LicenseLine_Paytable.jpg">
+      </div> -->
+
+      <!--
+          Paytable Content ENDS Here --- DO NOT TOUCH ANYTHING BELOW ---
+        -->
+
+      <!-- Responsible Gaming Link required at the bottom of the paytable -->
+      <!-- RESPONSIBLE_GAMING -->
+      <div class="paytableResponsibleGaming">
+        <a draggable="false" id="Paytable_Responsible_Gaming" href="#">{{Paytable_Responsible_Gaming}}</a>
+      </div>
+      <!-- /RESPONSIBLE_GAMING -->
+      <!-- Padding below all the content of the Paytable this value is defined in the paytableConfig.json -->
+      <div id="paddingBottom" style="padding-bottom: {{Padding_Bottom}}px"></div>
+    </div>
+
+    <!-- Back button that is hooked onto to close the paytable -->
+    <div class="paytableBackButton" id="Paytable_Back_Button" style="margin-top:{{Padding_Top}}px">
+      <div class="backArrow"></div>
+    </div>
+    <!-- Engine Badge that is displayed at the bottom of the paytable but sits visible at all times. Contains the string of the studio name from the Paytable_Strings_Config.json -->
+    <!-- ENGINE_BADGE -->
+    <!-- <div class="paytableEngineBadge" id="ZenBottomBar">
+      <div draggable="false" id="Paytable_Engine_Badge_1">{{Paytable_Engine_Badge_1}}</div>
+    </div> -->
+    <!-- /ENGINE_BADGE -->
+  </div>
+  <!-- HTML_END -->
+</body>
+
+</html>

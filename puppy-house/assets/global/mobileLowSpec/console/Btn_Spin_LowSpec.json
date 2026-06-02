@@ -1,0 +1,2561 @@
+{
+    "skeleton": {
+        "hash": "vO0LofTqJ17nCbMOE2cA7SHvpxM",
+        "spine": "3.7.89",
+        "width": 87.21,
+        "height": 87.21,
+        "images": "./images/",
+        "audio": ""
+    },
+    "bones": [
+        {
+            "name": "root",
+            "scaleX": 0.265,
+            "scaleY": 0.265
+        },
+        {
+            "name": "MAIN",
+            "parent": "root"
+        },
+        {
+            "name": "Base_Arrow",
+            "parent": "MAIN"
+        },
+        {
+            "name": "Circle",
+            "parent": "MAIN"
+        },
+        {
+            "name": "Stop",
+            "parent": "MAIN"
+        },
+        {
+            "name": "Stop_Add",
+            "parent": "Stop"
+        },
+        {
+            "name": "Idle",
+            "parent": "MAIN",
+            "scaleX": 2,
+            "scaleY": 2,
+            "color": "ff5300ff"
+        },
+        {
+            "name": "ParticleBone",
+            "parent": "MAIN"
+        }
+    ],
+    "slots": [
+        {
+            "name": "Circle",
+            "bone": "Circle",
+            "attachment": "Main_Circle"
+        },
+        {
+            "name": "Circle_Add",
+            "bone": "Circle",
+            "color": "ffffff00",
+            "blend": "screen"
+        },
+        {
+            "name": "Arrow_Spin",
+            "bone": "Base_Arrow",
+            "attachment": "Arrow_Spin"
+        },
+        {
+            "name": "Arrow_Spin_Add",
+            "bone": "Base_Arrow",
+            "color": "ffffff00",
+            "blend": "screen"
+        },
+        {
+            "name": "Stop",
+            "bone": "Stop",
+            "color": "ffffff00"
+        },
+        {
+            "name": "Stop_Add",
+            "bone": "Stop_Add",
+            "color": "ffffff00",
+            "blend": "screen"
+        },
+        {
+            "name": "Idle",
+            "bone": "Idle",
+            "color": "ffffff00"
+        },
+        {
+            "name": "ParticleSlot",
+            "bone": "ParticleBone"
+        }
+    ],
+    "skins": {
+        "default": {
+            "Arrow_Spin": {
+                "Arrow_Spin": {
+                    "y": 8,
+                    "width": 380,
+                    "height": 380
+                }
+            },
+            "Arrow_Spin_Add": {
+                "Arrow_Spin": {
+                    "y": 8,
+                    "width": 380,
+                    "height": 380
+                }
+            },
+            "Circle": {
+                "Main_Circle": {
+                    "width": 510,
+                    "height": 510
+                }
+            },
+            "Circle_Add": {
+                "Main_Circle": {
+                    "width": 510,
+                    "height": 510
+                }
+            },
+            "Idle": {
+                "Idle_Button_00": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_01": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_02": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_03": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_04": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_05": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_06": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_07": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_08": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_09": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_10": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_11": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_12": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_13": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_14": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_15": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_16": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_17": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_18": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_19": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_20": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_21": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_22": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_23": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_24": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_25": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_26": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_27": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_28": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_29": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_30": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_31": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_32": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_33": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_34": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_35": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_36": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_37": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_38": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_39": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_40": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_41": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_42": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_43": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_44": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_45": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_46": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_47": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_48": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_49": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_50": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_51": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_52": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_53": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_54": {
+                    "width": 300,
+                    "height": 300
+                },
+                "Idle_Button_55": {
+                    "width": 300,
+                    "height": 300
+                }
+            },
+            "Stop": {
+                "Stop": {
+                    "y": 8,
+                    "width": 230,
+                    "height": 230
+                }
+            },
+            "Stop_Add": {
+                "Stop": {
+                    "y": 8,
+                    "width": 230,
+                    "height": 230
+                }
+            }
+        }
+    },
+    "animations": {
+        "Shake_Loop": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Arrow_Spin"
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "rotate": [
+                        {
+                            "time": 0,
+                            "angle": 0
+                        },
+                        {
+                            "time": 0.0667,
+                            "angle": 3
+                        },
+                        {
+                            "time": 0.1667,
+                            "angle": -3
+                        },
+                        {
+                            "time": 0.2667,
+                            "angle": 2.83
+                        },
+                        {
+                            "time": 0.3,
+                            "angle": 0
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Spin_Act_Static": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Arrow_Spin"
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Spin_Attract_Scale_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Arrow_Spin"
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Main_Circle"
+                        }
+                    ]
+                },
+                "Idle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Idle_Button_00"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "Idle_Button_01"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "Idle_Button_02"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "Idle_Button_03"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "Idle_Button_04"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "Idle_Button_05"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "Idle_Button_06"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "Idle_Button_07"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "Idle_Button_08"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "Idle_Button_09"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "Idle_Button_10"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "Idle_Button_11"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "Idle_Button_12"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "Idle_Button_13"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "Idle_Button_14"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "Idle_Button_15"
+                        },
+                        {
+                            "time": 0.5333,
+                            "name": "Idle_Button_16"
+                        },
+                        {
+                            "time": 0.5667,
+                            "name": "Idle_Button_17"
+                        },
+                        {
+                            "time": 0.6,
+                            "name": "Idle_Button_18"
+                        },
+                        {
+                            "time": 0.6333,
+                            "name": "Idle_Button_19"
+                        },
+                        {
+                            "time": 0.6667,
+                            "name": "Idle_Button_20"
+                        },
+                        {
+                            "time": 0.7,
+                            "name": "Idle_Button_21"
+                        },
+                        {
+                            "time": 0.7333,
+                            "name": "Idle_Button_22"
+                        },
+                        {
+                            "time": 0.7667,
+                            "name": "Idle_Button_23"
+                        },
+                        {
+                            "time": 0.8,
+                            "name": "Idle_Button_24"
+                        },
+                        {
+                            "time": 0.8333,
+                            "name": "Idle_Button_25"
+                        },
+                        {
+                            "time": 0.8667,
+                            "name": "Idle_Button_26"
+                        },
+                        {
+                            "time": 0.9,
+                            "name": "Idle_Button_27"
+                        },
+                        {
+                            "time": 0.9333,
+                            "name": "Idle_Button_28"
+                        },
+                        {
+                            "time": 0.9667,
+                            "name": "Idle_Button_29"
+                        },
+                        {
+                            "time": 1,
+                            "name": "Idle_Button_30"
+                        },
+                        {
+                            "time": 1.0333,
+                            "name": "Idle_Button_31"
+                        },
+                        {
+                            "time": 1.0667,
+                            "name": "Idle_Button_32"
+                        },
+                        {
+                            "time": 1.1,
+                            "name": "Idle_Button_33"
+                        },
+                        {
+                            "time": 1.1333,
+                            "name": "Idle_Button_34"
+                        },
+                        {
+                            "time": 1.1667,
+                            "name": "Idle_Button_35"
+                        },
+                        {
+                            "time": 1.2,
+                            "name": "Idle_Button_36"
+                        },
+                        {
+                            "time": 1.2333,
+                            "name": "Idle_Button_37"
+                        },
+                        {
+                            "time": 1.2667,
+                            "name": "Idle_Button_38"
+                        },
+                        {
+                            "time": 1.3,
+                            "name": "Idle_Button_39"
+                        },
+                        {
+                            "time": 1.3333,
+                            "name": "Idle_Button_40"
+                        },
+                        {
+                            "time": 1.3667,
+                            "name": "Idle_Button_41"
+                        },
+                        {
+                            "time": 1.4,
+                            "name": "Idle_Button_42"
+                        },
+                        {
+                            "time": 1.4333,
+                            "name": "Idle_Button_43"
+                        },
+                        {
+                            "time": 1.4667,
+                            "name": "Idle_Button_44"
+                        },
+                        {
+                            "time": 1.5,
+                            "name": "Idle_Button_45"
+                        },
+                        {
+                            "time": 1.5333,
+                            "name": "Idle_Button_46"
+                        },
+                        {
+                            "time": 1.5667,
+                            "name": "Idle_Button_47"
+                        },
+                        {
+                            "time": 1.6,
+                            "name": "Idle_Button_48"
+                        },
+                        {
+                            "time": 1.6333,
+                            "name": "Idle_Button_49"
+                        },
+                        {
+                            "time": 1.6667,
+                            "name": "Idle_Button_50"
+                        },
+                        {
+                            "time": 1.7,
+                            "name": "Idle_Button_51"
+                        },
+                        {
+                            "time": 1.7333,
+                            "name": "Idle_Button_52"
+                        },
+                        {
+                            "time": 1.7667,
+                            "name": "Idle_Button_53"
+                        },
+                        {
+                            "time": 1.8,
+                            "name": "Idle_Button_54"
+                        },
+                        {
+                            "time": 1.8333,
+                            "name": "Idle_Button_55"
+                        },
+                        {
+                            "time": 1.8667,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Spin_Attract_Sheen_Anim": {
+            "slots": {
+                "Arrow_Spin_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Arrow_Spin"
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Main_Circle"
+                        }
+                    ]
+                },
+                "Idle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Idle_Button_00"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "Idle_Button_01"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "Idle_Button_02"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "Idle_Button_03"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "Idle_Button_04"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "Idle_Button_05"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "Idle_Button_06"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "Idle_Button_07"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "Idle_Button_08"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "Idle_Button_09"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "Idle_Button_10"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "Idle_Button_11"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "Idle_Button_12"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "Idle_Button_13"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "Idle_Button_14"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "Idle_Button_15"
+                        },
+                        {
+                            "time": 0.5333,
+                            "name": "Idle_Button_16"
+                        },
+                        {
+                            "time": 0.5667,
+                            "name": "Idle_Button_17"
+                        },
+                        {
+                            "time": 0.6,
+                            "name": "Idle_Button_18"
+                        },
+                        {
+                            "time": 0.6333,
+                            "name": "Idle_Button_19"
+                        },
+                        {
+                            "time": 0.6667,
+                            "name": "Idle_Button_20"
+                        },
+                        {
+                            "time": 0.7,
+                            "name": "Idle_Button_21"
+                        },
+                        {
+                            "time": 0.7333,
+                            "name": "Idle_Button_22"
+                        },
+                        {
+                            "time": 0.7667,
+                            "name": "Idle_Button_23"
+                        },
+                        {
+                            "time": 0.8,
+                            "name": "Idle_Button_24"
+                        },
+                        {
+                            "time": 0.8333,
+                            "name": "Idle_Button_25"
+                        },
+                        {
+                            "time": 0.8667,
+                            "name": "Idle_Button_26"
+                        },
+                        {
+                            "time": 0.9,
+                            "name": "Idle_Button_27"
+                        },
+                        {
+                            "time": 0.9333,
+                            "name": "Idle_Button_28"
+                        },
+                        {
+                            "time": 0.9667,
+                            "name": "Idle_Button_29"
+                        },
+                        {
+                            "time": 1,
+                            "name": "Idle_Button_30"
+                        },
+                        {
+                            "time": 1.0333,
+                            "name": "Idle_Button_31"
+                        },
+                        {
+                            "time": 1.0667,
+                            "name": "Idle_Button_32"
+                        },
+                        {
+                            "time": 1.1,
+                            "name": "Idle_Button_33"
+                        },
+                        {
+                            "time": 1.1333,
+                            "name": "Idle_Button_34"
+                        },
+                        {
+                            "time": 1.1667,
+                            "name": "Idle_Button_35"
+                        },
+                        {
+                            "time": 1.2,
+                            "name": "Idle_Button_36"
+                        },
+                        {
+                            "time": 1.2333,
+                            "name": "Idle_Button_37"
+                        },
+                        {
+                            "time": 1.2667,
+                            "name": "Idle_Button_38"
+                        },
+                        {
+                            "time": 1.3,
+                            "name": "Idle_Button_39"
+                        },
+                        {
+                            "time": 1.3333,
+                            "name": "Idle_Button_40"
+                        },
+                        {
+                            "time": 1.3667,
+                            "name": "Idle_Button_41"
+                        },
+                        {
+                            "time": 1.4,
+                            "name": "Idle_Button_42"
+                        },
+                        {
+                            "time": 1.4333,
+                            "name": "Idle_Button_43"
+                        },
+                        {
+                            "time": 1.4667,
+                            "name": "Idle_Button_44"
+                        },
+                        {
+                            "time": 1.5,
+                            "name": "Idle_Button_45"
+                        },
+                        {
+                            "time": 1.5333,
+                            "name": "Idle_Button_46"
+                        },
+                        {
+                            "time": 1.5667,
+                            "name": "Idle_Button_47"
+                        },
+                        {
+                            "time": 1.6,
+                            "name": "Idle_Button_48"
+                        },
+                        {
+                            "time": 1.6333,
+                            "name": "Idle_Button_49"
+                        },
+                        {
+                            "time": 1.6667,
+                            "name": "Idle_Button_50"
+                        },
+                        {
+                            "time": 1.7,
+                            "name": "Idle_Button_51"
+                        },
+                        {
+                            "time": 1.7333,
+                            "name": "Idle_Button_52"
+                        },
+                        {
+                            "time": 1.7667,
+                            "name": "Idle_Button_53"
+                        },
+                        {
+                            "time": 1.8,
+                            "name": "Idle_Button_54"
+                        },
+                        {
+                            "time": 1.8333,
+                            "name": "Idle_Button_55"
+                        },
+                        {
+                            "time": 1.8667,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Spin_Dep_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "edededff"
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "e8e8e8ff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 0.95,
+                            "y": 0.95
+                        }
+                    ]
+                }
+            }
+        },
+        "Spin_Dis_Static": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "a8a8a8aa"
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "7e7e7eaa"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Spin_Dis_to_Act_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Spin_Intro_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Spin_Outro_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "Circle": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 0,
+                            "y": 0
+                        }
+                    ]
+                }
+            }
+        },
+        "Spin_Over_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff30"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Arrow_Spin"
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff30"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Main_Circle"
+                        }
+                    ]
+                },
+                "Stop": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1.01,
+                            "y": 1.01
+                        }
+                    ]
+                }
+            }
+        },
+        "Spin_Over_Off_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Spin_to_Dis_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "a8a8a8aa"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Arrow_Spin"
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "7e7e7eaa"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Spin_to_Stop_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Stop"
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "Stop": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                },
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Stop_Act_Static": {
+            "slots": {
+                "Arrow_Spin": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Stop"
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Stop_Dep_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "e8e8e8ff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Main_Circle"
+                        }
+                    ]
+                },
+                "Stop": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "edededff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Stop"
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 0.95,
+                            "y": 0.95
+                        }
+                    ]
+                }
+            }
+        },
+        "Stop_Dis_Static": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "7e7e7eaa"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "a8a8a8aa"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Stop"
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Stop_Over_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff30"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Main_Circle"
+                        }
+                    ]
+                },
+                "Stop": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Stop"
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff30"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Stop"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1.01,
+                            "y": 1.01
+                        }
+                    ]
+                }
+            }
+        },
+        "Stop_Over_Off_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Stop"
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Stop_to_Dis_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "a8a8a8aa"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Arrow_Spin"
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "7e7e7eaa"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Stop"
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff2e"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "Stop": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 0,
+                            "y": 0
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                },
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        },
+        "Stop_to_Spin_Anim": {
+            "slots": {
+                "Arrow_Spin": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": "Arrow_Spin"
+                        }
+                    ]
+                },
+                "Arrow_Spin_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff00"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Circle": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ]
+                },
+                "Circle_Add": {
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffffff"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "color": [
+                        {
+                            "time": 0,
+                            "color": "ffffff23"
+                        }
+                    ],
+                    "attachment": [
+                        {
+                            "time": 0,
+                            "name": null
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "Stop": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 0,
+                            "y": 0
+                        }
+                    ]
+                },
+                "Stop_Add": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1.121,
+                            "y": 1.121
+                        }
+                    ]
+                },
+                "MAIN": {
+                    "scale": [
+                        {
+                            "time": 0,
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

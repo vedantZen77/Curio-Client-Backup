@@ -1,0 +1,522 @@
+{
+"skeleton": { "hash": "etjqnhZvUJBY0aiEPX73ma9vUrI", "spine": "3.7.94", "width": 955.15, "height": 653.72, "images": "./images/", "audio": "D:/Project Data/Studio/Glory Of Poseidon/Spine/Reelcontainer" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "MAIN", "parent": "root", "y": 21.47 },
+	{ "name": "Reels", "parent": "MAIN" },
+	{ "name": "ExtraReel", "parent": "Reels", "x": -2.33, "y": 284.5 },
+	{ "name": "Megaways_Block", "parent": "ExtraReel" },
+	{ "name": "RightSide", "parent": "Reels", "x": 7.41, "y": 9.63, "scaleX": -1 },
+	{ "name": "BottomBlock2", "parent": "RightSide", "x": -408, "y": -261 },
+	{ "name": "MidBlock2", "parent": "RightSide", "x": -403.19, "y": -118 },
+	{ "name": "TopBlock2", "parent": "RightSide", "x": -395.94, "y": 32.67 },
+	{ "name": "TopColumn_Base_Bar2", "parent": "TopBlock2", "x": 25.93, "y": 66.33 },
+	{ "name": "BottomBase2", "parent": "RightSide", "x": -168, "y": -327.29 },
+	{ "name": "TopBlockPillar2", "parent": "RightSide", "x": -279.64, "y": 174.57 },
+	{ "name": "TopBlockPillar_bar2", "parent": "RightSide", "x": -126.67, "y": 242.34 },
+	{ "name": "LeftSide", "parent": "Reels", "x": -6.34, "y": 9.63 },
+	{ "name": "TopBlock3", "parent": "LeftSide", "x": -396.94, "y": 32.67 },
+	{ "name": "MidBlock3", "parent": "LeftSide", "x": -403.19, "y": -118},
+	{ "name": "BottomBlock3", "parent": "LeftSide", "x": -408, "y": -261.51 },
+	{ "name": "BottomBase3", "parent": "LeftSide", "x": -172, "y": -327.29 },
+	{ "name": "TopColumn_Base_Bar3", "parent": "TopBlock3", "x": 25.96, "y": 66.33 },
+	{ "name": "TopBlockPillar3", "parent": "LeftSide", "x": -279.64, "y": 174.57 },
+	{ "name": "TopBlockPillar_bar3", "parent": "LeftSide", "x": -118.67, "y": 242.34 }
+],
+"slots": [
+	{ "name": "ExtraReel_Mask", "bone": "Megaways_Block" },
+	{ "name": "BottomBaseReels_Base2", "bone": "BottomBase2", "attachment": "BottomBaseReels_Base" },
+	{ "name": "BottomBaseReels_Base3", "bone": "BottomBase3", "attachment": "BottomBaseReels_Base" },
+	{ "name": "ReelGlowMask", "bone": "MAIN", "blend": "additive" },
+	{ "name": "top gold bar3", "bone": "TopColumn_Base_Bar2", "attachment": "top gold bar" },
+	{ "name": "top gold bar5", "bone": "TopColumn_Base_Bar3", "attachment": "top gold bar" },
+	{ "name": "BaseColumn_Base2", "bone": "BottomBlock2", "attachment": "BaseColumn_Base" },
+	{ "name": "BaseColumn_Base3", "bone": "BottomBlock3", "attachment": "BaseColumn_Base" },
+	{ "name": "MidColumn_Base2", "bone": "MidBlock2", "attachment": "MidColumn_Base" },
+	{ "name": "MidColumn_Base3", "bone": "MidBlock3", "attachment": "MidColumn_Base" },
+	{ "name": "TopColumn_Base2", "bone": "TopBlock2", "attachment": "TopColumn_Base" },
+	{ "name": "TopColumn_Base3", "bone": "TopBlock3", "attachment": "TopColumn_Base" },
+	{ "name": "top gold bar4", "bone": "TopBlockPillar_bar2", "attachment": "top gold bar2" },
+	{ "name": "top gold bar6", "bone": "TopBlockPillar_bar3", "attachment": "top gold bar2" },
+	{ "name": "Pillar2", "bone": "TopBlockPillar2" },
+	{ "name": "Pillar3", "bone": "TopBlockPillar3" },
+	{ "name": "Ways", "bone": "Megaways_Block", "attachment": "Ways" },
+	{ "name": "Reel", "bone": "root", "color": "ffffff52" }
+],
+"skins": {
+	"default": {},
+	"Base": {
+		"BaseColumn_Base2": {
+			"BaseColumn_Base": { "width": 125, "height": 169 }
+		},
+		"BaseColumn_Base3": {
+			"BaseColumn_Base": { "width": 125, "height": 169 }
+		},
+		"BottomBaseReels_Base2": {
+			"BottomBaseReels_Base": { "width": 356, "height": 27 }
+		},
+		"BottomBaseReels_Base3": {
+			"BottomBaseReels_Base": { "width": 356, "height": 27 }
+		},
+		"ExtraReel_Mask": {
+			"ExtraReel_Mask": {
+				"type": "clipping",
+				"end": "ReelGlowMask",
+				"vertexCount": 4,
+				"vertices": [ -428.3, 122.45, 456.87, 120.66, 413.08, 378.68, -347.66, 355.42 ],
+				"color": "ce3a3aff"
+			}
+		},
+		"MidColumn_Base2": {
+			"MidColumn_Base": { "width": 92, "height": 124 }
+		},
+		"MidColumn_Base3": {
+			"MidColumn_Base": { "width": 92, "height": 124 }
+		},
+		"Pillar2": {
+			"Pillar": { "width": 96, "height": 159 }
+		},
+		"Pillar3": {
+			"Pillar": { "width": 96, "height": 159 }
+		},
+		"TopColumn_Base2": {
+			"TopColumn_Base": { "width": 101, "height": 183 }
+		},
+		"TopColumn_Base3": {
+			"TopColumn_Base": { "width": 101, "height": 183 }
+		},
+		"Ways": {
+			"Ways": { "width": 437, "height": 63 }
+		},
+		"top gold bar3": {
+			"top gold bar": { "x": 197.23, "width": 381, "height": 37 }
+		},
+		"top gold bar4": {
+			"top gold bar2": { "width": 262, "height": 30 }
+		},
+		"top gold bar5": {
+			"top gold bar": { "x": 188.56, "width": 381, "height": 37 }
+		},
+		"top gold bar6": {
+			"top gold bar2": { "width": 262, "height": 30 }
+		}
+	},
+	"ExtraReel_Mask": {
+		"ExtraReel_Mask": {
+			"ExtraReel_Mask": {
+				"type": "clipping",
+				"end": "ExtraReel_Mask",
+				"vertexCount": 8,
+				"vertices": [ -263.31, 250.07, -260.88, 251.14, 256.22, 251.95, 257.79, 249.85, 257.57, 237.14, 257.89, 138.54, -263.9, 138.39, -263.94, 246.21 ],
+				"color": "ce3a3aff"
+			}
+		}
+	},
+	"FS": {
+		"BaseColumn_Base2": {
+			"BaseColumn_Base": { "width": 125, "height": 169 }
+		},
+		"BaseColumn_Base3": {
+			"BaseColumn_Base": { "width": 125, "height": 169 }
+		},
+		"BottomBaseReels_Base2": {
+			"BottomBaseReels_Base": { "width": 356, "height": 27 }
+		},
+		"BottomBaseReels_Base3": {
+			"BottomBaseReels_Base": { "width": 356, "height": 27 }
+		},
+		"ExtraReel_Mask": {
+			"ExtraReel_Mask": {
+				"type": "clipping",
+				"end": "ReelGlowMask",
+				"vertexCount": 4,
+				"vertices": [ -428.3, 122.45, 456.87, 120.66, 413.08, 378.68, -347.66, 355.42 ],
+				"color": "ce3a3aff"
+			}
+		},
+		"MidColumn_Base2": {
+			"MidColumn_Base": { "width": 92, "height": 124 }
+		},
+		"MidColumn_Base3": {
+			"MidColumn_Base": { "width": 92, "height": 124 }
+		},
+		"Pillar2": {
+			"Pillar": { "width": 96, "height": 159 }
+		},
+		"Pillar3": {
+			"Pillar": { "width": 96, "height": 159 }
+		},
+		"TopColumn_Base2": {
+			"TopColumn_Base": { "width": 101, "height": 183 }
+		},
+		"TopColumn_Base3": {
+			"TopColumn_Base": { "width": 101, "height": 183 }
+		},
+		"Ways": {
+			"Ways": { "width": 437, "height": 63 }
+		},
+		"top gold bar3": {
+			"top gold bar": { "x": 197.23, "width": 381, "height": 37 }
+		},
+		"top gold bar4": {
+			"top gold bar2": { "width": 262, "height": 30 }
+		},
+		"top gold bar5": {
+			"top gold bar": { "x": 188.56, "width": 381, "height": 37 }
+		},
+		"top gold bar6": {
+			"top gold bar2": { "width": 262, "height": 30 }
+		}
+	},
+	"ReelGlowMask": {
+		"BaseColumn_Base2": {
+			"BaseColumn_Base": { "x": -2.15, "y": 1.25, "width": 125, "height": 169 }
+		},
+		"BaseColumn_Base3": {
+			"BaseColumn_Base": { "x": -2.4, "y": 0.83, "width": 125, "height": 169 }
+		},
+		"BottomBaseReels_Base2": {
+			"BottomBaseReels_Base": { "width": 356, "height": 27 }
+		},
+		"BottomBaseReels_Base3": {
+			"BottomBaseReels_Base": { "x": 2.34, "width": 356, "height": 27 }
+		},
+		"ExtraReel_Mask": {
+			"ExtraReel_Mask": {
+				"type": "clipping",
+				"end": "ReelGlowMask",
+				"vertexCount": 4,
+				"vertices": [ -428.3, 122.45, 456.87, 120.66, 413.08, 378.68, -347.66, 355.42 ],
+				"color": "ce3a3aff"
+			}
+		},
+		"MidColumn_Base2": {
+			"MidColumn_Base": { "width": 92, "height": 124 }
+		},
+		"MidColumn_Base3": {
+			"MidColumn_Base": { "width": 92, "height": 124 }
+		},
+		"Pillar2": {
+			"Pillar": { "width": 96, "height": 159 }
+		},
+		"Pillar3": {
+			"Pillar": { "width": 96, "height": 159 }
+		},
+		"TopColumn_Base2": {
+			"TopColumn_Base": { "y": -1.11, "width": 101, "height": 183 }
+		},
+		"TopColumn_Base3": {
+			"TopColumn_Base": { "y": -1.38, "width": 101, "height": 183 }
+		},
+		"Ways": {
+			"Ways": { "y": 0.57, "width": 437, "height": 63 }
+		},
+		"top gold bar3": {
+			"top gold bar": { "x": 197.23, "width": 381, "height": 37 }
+		},
+		"top gold bar4": {
+			"top gold bar2": { "y": 3.94, "width": 262, "height": 30 }
+		},
+		"top gold bar5": {
+			"top gold bar": { "x": 188.56, "width": 381, "height": 37 }
+		},
+		"top gold bar6": {
+			"top gold bar2": { "x": 2.13, "y": 3.83, "width": 262, "height": 30 }
+		}
+	}
+},
+"animations": {
+	"Collapse": {},
+	"Construct": {
+		"slots": {
+			"BottomBaseReels_Base2": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.3333, "color": "ffffffff" }
+				]
+			},
+			"BottomBaseReels_Base3": {
+				"color": [
+					{
+						"time": 0,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.3333, "color": "ffffffff" }
+				]
+			},
+			"Pillar2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 0.8333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.3333, "color": "ffffffff" }
+				]
+			},
+			"Pillar3": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 0.8333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.3333, "color": "ffffffff" }
+				]
+			},
+			"Ways": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 0.8333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.3333, "color": "ffffffff" }
+				]
+			},
+			"top gold bar3": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.3333, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff" }
+				]
+			},
+			"top gold bar4": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 0.8333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.3333, "color": "ffffffff" }
+				]
+			},
+			"top gold bar5": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.3333, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff" }
+				]
+			},
+			"top gold bar6": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{
+						"time": 0.8333,
+						"color": "ffffff00",
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.3333, "color": "ffffffff" }
+				]
+			}
+		},
+		"bones": {
+			"BottomBlock2": {
+				"rotate": [
+					{
+						"time": 0,
+						"angle": -25.25,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.3333, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 147.78,
+						"y": -245.08,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.3333, "x": 0, "y": 0 }
+				]
+			},
+			"BottomBase2": {
+				"translate": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": -62.02,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.3333, "x": 0, "y": 0 }
+				]
+			},
+			"MidBlock2": {
+				"rotate": [
+					{ "time": 0, "angle": -25.6, "curve": "stepped" },
+					{
+						"time": 0.1667,
+						"angle": -25.6,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.6667, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 150.42, "y": -417.91, "curve": "stepped" },
+					{ "time": 0.1667, "x": 150.42, "y": -417.91 },
+					{ "time": 0.6667, "x": 0, "y": 0 }
+				]
+			},
+			"TopBlock2": {
+				"rotate": [
+					{ "time": 0, "angle": -62.56, "curve": "stepped" },
+					{
+						"time": 0.1667,
+						"angle": -62.56,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.8333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": -533.86, "curve": "stepped" },
+					{ "time": 0.1667, "x": 0, "y": -533.86 },
+					{ "time": 0.8333, "x": 0, "y": 0 }
+				]
+			},
+			"Megaways_Block": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": -65.63, "curve": "stepped" },
+					{
+						"time": 0.8333,
+						"x": 0,
+						"y": -65.63,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				]
+			},
+			"TopBlockPillar_bar2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": -66.15, "curve": "stepped" },
+					{
+						"time": 0.8333,
+						"x": 0,
+						"y": -66.15,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				]
+			},
+			"BottomBlock3": {
+				"rotate": [
+					{
+						"time": 0,
+						"angle": -25.25,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.3333, "angle": 0 }
+				],
+				"translate": [
+					{
+						"time": 0,
+						"x": 147.78,
+						"y": -279.75,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.3333, "x": 0, "y": 0 }
+				]
+			},
+			"MidBlock3": {
+				"rotate": [
+					{ "time": 0, "angle": -25.6, "curve": "stepped" },
+					{
+						"time": 0.1667,
+						"angle": -25.6,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.6667, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 150.42, "y": -470.55, "curve": "stepped" },
+					{ "time": 0.1667, "x": 150.42, "y": -470.55 },
+					{ "time": 0.6667, "x": 0, "y": 0 }
+				]
+			},
+			"TopBlock3": {
+				"rotate": [
+					{ "time": 0, "angle": -62.56, "curve": "stepped" },
+					{
+						"time": 0.1667,
+						"angle": -62.56,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.8333, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": -531.29, "curve": "stepped" },
+					{
+						"time": 0.1667,
+						"x": 0,
+						"y": -531.29,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.8333, "x": 0, "y": 0 }
+				]
+			},
+			"BottomBase3": {
+				"translate": [
+					{
+						"time": 0,
+						"x": 0,
+						"y": -62.02,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 0.3333, "x": 0, "y": 0 }
+				]
+			},
+			"TopBlockPillar_bar3": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": -66.15, "curve": "stepped" },
+					{
+						"time": 0.8333,
+						"x": 0,
+						"y": -66.15,
+						"curve": [ 0.25, 0, 0.75, 1 ]
+					},
+					{ "time": 1.3333, "x": 0, "y": 0 }
+				]
+			},
+			"TopColumn_Base_Bar3": {
+				"rotate": [
+					{ "time": 0, "angle": -86.93 },
+					{ "time": 0.3333, "angle": -50.24, "curve": "stepped" },
+					{ "time": 0.5, "angle": -50.24 },
+					{ "time": 0.8333, "angle": 0 }
+				]
+			},
+			"TopColumn_Base_Bar2": {
+				"rotate": [
+					{ "time": 0, "angle": -86.93 },
+					{ "time": 0.3333, "angle": -50.24 },
+					{ "time": 0.8333, "angle": 0 }
+				]
+			}
+		}
+	},
+	"FSGlow": {
+		"slots": {
+			"ReelGlowMask": {
+				"color": [
+					{ "time": 0.5, "color": "ffffffff" }
+				]
+			}
+		}
+	},
+	"FSGlow2": {},
+	"FSGlow2Refresh": {},
+	"FSGlow3": {},
+	"FSGlow3Refresh": {},
+	"FSGlowBinWin": {},
+	"ReelLightingGlow": {},
+	"Reels": {}
+}
+}

@@ -1,0 +1,13 @@
+// Defines purchase options available in the game
+{
+    "availableOptionIds": {
+        "buy": [
+            0,
+            1,
+            2
+        ]
+    },
+    "forceBetEvaluationMessages": [
+        "${Game.Transition.Notifications.ON_TRANSITION_TO_BASE_COMPLETED}"
+    ]
+}

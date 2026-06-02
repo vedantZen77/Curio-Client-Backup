@@ -1,0 +1,820 @@
+[
+    {
+        "name": "updateBetSize",
+        "type": "updateBetSize",
+        "definition": {
+            "outputMessage": "UPDATE_BET_SIZE",
+            "messages": [
+                "UPDATE_BET_SIZE_IF_BET_CHANGED"
+            ]
+        }
+    },
+    {
+        "name": "setBetText",
+        "type": "setBetText",
+        "description": "Sets the owning UILabel's text to the bet size.",
+        "definition": {
+            "messages": [
+                "BET_UPDATED",
+                "FinancialMessage.BetChanged"
+            ]
+        }
+    },
+    {
+        "name": "disableOnMinBet",
+        "type": "disableOnMinBet",
+        "definition": {
+            "messages": [
+                "BET_UPDATED",
+                "ENABLE_CONSOLE_CONTROLS"
+            ]
+        }
+    },
+    {
+        "name": "disableOnMaxBet",
+        "type": "disableOnMaxBet",
+        "definition": {
+            "messages": [
+                "BET_UPDATED",
+                "ENABLE_CONSOLE_CONTROLS"
+            ]
+        }
+    },
+    {
+        "name": "updateAutoplayText",
+        "type": "updateAutoplayText",
+        "definition": {
+            "messages": [
+                "AUTOPLAY_SPIN_INFO"
+            ]
+        }
+    },
+    {
+        "name": "consoleDialogBackgroundShow",
+        "type": "visibilityOnMessage",
+        "description": "Shows the dialog bg when the message is recieved",
+        "definition": {
+            "messages": [
+                "DIALOG_FREEGAMES_COMPLETE",
+                "DIALOG_FREEGAMES_COMPLETE_ALL",
+                "DIALOG_FREEGAMES_COMPLETE_WINS",
+                "DIALOG_FREEGAMES_COMPLETE_ALL_WINS",
+                "DIALOG_FREEGAMES_AWARDED",
+                "DIALOG_FREEGAMES_RESUME",
+                "DIALOG_FREEGAMES_DISCARD",
+                "DIALOG_FREEGAMES_EXPIRED",
+                "DIALOG_FREEGAMES_REMAINING",
+                "SHOW_DIALOG_BG"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "consoleDialogBackgroundHide",
+        "type": "visibilityOnMessage",
+        "description": "Hides the dialog bg when the message is recieved",
+        "definition": {
+            "messages": [
+                "CLOSE_ALL_DIALOGS"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "FGRubbishHide",
+        "type": "visibilityOnMessage",
+        "description": "Hides the rubbish bin when the message is recieved",
+        "definition": {
+            "name": "FGRubbishHide",
+            "messages": [
+                "FG_RUBBISH_HIDE"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "FGRubbishShow",
+        "type": "visibilityOnMessage",
+        "description": "Shows the rubbish bin when the message is recieved",
+        "definition": {
+            "name": "FGRubbishShow",
+            "messages": [
+                "FG_RUBBISH_SHOW"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "FGPlayLaterButtonHide",
+        "type": "visibilityOnMessage",
+        "description": "Hides the play later button when the message is recieved",
+        "definition": {
+            "name": "FGPlayLaterButtonHide",
+            "messages": [
+                "FG_PLAY_LATER_BUTTON_HIDE"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "FGPlayLaterButtonShow",
+        "type": "visibilityOnMessage",
+        "description": "Shows the play later button when the message is recieved",
+        "definition": {
+            "name": "FGPlayLaterButtonShow",
+            "messages": [
+                "FG_PLAY_LATER_BUTTON_SHOW"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "handleMenuAutoplayClick",
+        "type": "handleAutoplayClick",
+        "definition": {
+            "autoplayPanelName": "autoplay",
+            "messages": [
+                "MENU_AUTOPLAY_CLICKED"
+            ],
+            "showPanelMessages": [
+                "HIDE_CONSOLE_BALANCE",
+                "SHOW_CONSOLE_SETTINGS",
+                "SHOW_AUTOPLAY_PANEL",
+                "SELECT_MENU_SETTINGS",
+                "CLOSE_ALL_DIALOGS",
+                "SHOW_CONSOLE_MENU"
+            ],
+            "hidePanelMessages": [
+                "HIDE_CONSOLE_MENU",
+                "CLOSE_ALL_DIALOGS",
+                "SHOW_CONSOLE_MENU"
+            ],
+            "hasCustomMessages": [
+                "AutoPlay.Configure"
+            ],
+            "hasCustomFreeGamesUserData": "untilstop"
+        }
+    },
+    {
+        "name": "handleMenuAutoplayClickMobile",
+        "type": "handleAutoplayClick",
+        "definition": {
+            "autoplayPanelName": "autoplay",
+            "messages": [
+                "MENU_AUTOPLAY_CLICKED"
+            ],
+            "showPanelMessages": [
+                "HIDE_CONSOLE_MENU",
+                "SHOW_AUTOPLAY_PANEL"
+            ],
+            "hidePanelMessages": [
+                "HIDE_CONSOLE_MENU"
+            ],
+            "hasCustomMessages": [
+                "AutoPlay.Configure"
+            ],
+            "hasCustomFreeGamesUserData": "untilstop"
+        }
+    },
+    {
+        "name": "handleAutoplayClick",
+        "type": "handleAutoplayClick",
+        "definition": {
+            "autoplayPanelName": "autoplay",
+            "messages": [
+                "AUTOPLAY_CLICKED"
+            ],
+            "showPanelMessages": [
+                "CLOSE_ALL_DIALOGS",
+                "HIDE_CONSOLE_BALANCE",
+                "SHOW_CONSOLE_SETTINGS",
+                "SHOW_AUTOPLAY_PANEL",
+                "SELECT_MENU_SETTINGS",
+                "SHOW_CONSOLE_MENU"
+            ],
+            "hidePanelMessages": [
+                "HIDE_CONSOLE_MENU"
+            ],
+            "hasCustomMessages": [
+                "AutoPlay.Configure"
+            ],
+            "hasCustomFreeGamesUserData": "untilstop"
+        }
+    },
+    {
+        "name": "handleAutoplayClickMobile",
+        "type": "handleAutoplayClick",
+        "definition": {
+            "autoplayPanelName": "autoplay",
+            "messages": [
+                "AUTOPLAY_CLICKED"
+            ],
+            "showPanelMessages": [
+                "SHOW_AUTOPLAY_PANEL"
+            ],
+            "hidePanelMessages": [
+                "HIDE_CONSOLE_MENU"
+            ],
+            "hasCustomMessages": [
+                "AutoPlay.Configure"
+            ],
+            "hasCustomFreeGamesUserData": "untilstop"
+        }
+    },
+    {
+        "name": "tutorialPanelPortraitSideShow",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "TUTORIAL_SHOW_PORTRAIT_SIDE_PANEL"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "tutorialPanelPortraitCenterHide",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "TUTORIAL_SHOW_PORTRAIT_SIDE_PANEL"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "tutorialPanelPortraitSideHide",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "TUTORIAL_HIDE_PORTRAIT_SIDE_PANEL"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "tutorialPanelPortraitCenterShow",
+        "type": "visibilityOnMessage",
+        "definition": {
+            "messages": [
+                "TUTORIAL_HIDE_PORTRAIT_SIDE_PANEL"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "enableTutorialPanelFadeOut",
+        "type": "tutorialPanelFadeOut",
+        "definition": {
+            "activateMessages": [
+                "HIDE_INTRO_SCREEN"
+            ],
+            "deactivateMessages": [
+                "SHOW_INTRO_SCREEN",
+                "TUTORIAL_PANEL_FADE",
+                "HIDE_TUTORIAL_PANEL"
+            ]
+        }
+    },
+    {
+        "name": "tutorialPanelShow",
+        "type": "changePropertiesOnMessage",
+        "description": "Show tutorial panel when message received",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "SHOW_TUTORIAL_PANEL"
+                    ],
+                    "properties": {
+                        "isVisible": true,
+                        "alpha": 1.0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "tutorialFadeOut",
+        "type": "tweenOnMessage",
+        "description": "Decreases the alpha over time when the 'START_TUTORIAL_FADEOUT' message is posted.",
+        "definition": {
+            "name": "tutorialFadeOut",
+            "destroyAfterTrigger": true,
+            "messages": {
+                "start": [
+                    "TUTORIAL_PANEL_FADE"
+                ],
+                "reset": []
+            },
+            "tweens": [
+                {
+                    "name": "fadeOut",
+                    "autoRun": false,
+                    "ease": "linear",
+                    "duration": 1.0,
+                    "to": {
+                        "alpha": 0.0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "tutorialPanelHide",
+        "type": "visibilityOnMessage",
+        "description": "Show tutorial panel when message received",
+        "definition": {
+            "messages": [
+                "HIDE_TUTORIAL_PANEL",
+                "SHOW_TUTORIAL_SCREEN",
+                "SHOW_CONSOLE_MENU"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "hideWhenMenuOpen",
+        "type": "visibilityOnMessage",
+        "description": "Hide spin button when message received",
+        "definition": {
+            "messages": [
+                "SHOW_CONSOLE_MENU"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "showWhenMenuClosed",
+        "type": "visibilityOnMessage",
+        "description": "Show spin button when message received",
+        "definition": {
+            "messages": [
+                "HIDE_CONSOLE_MENU",
+                "BET_CLICKED"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "tutorialBackgroundShow",
+        "type": "visibilityOnMessage",
+        "description": "Show tutorial background when message received",
+        "definition": {
+            "messages": [
+                "SHOW_TUTORIAL_SCREEN"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "tutorialBackgroundHide",
+        "type": "visibilityOnMessage",
+        "description": "Show tutorial background when message received",
+        "definition": {
+            "messages": [
+                "HIDE_TUTORIAL_SCREEN"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "moveSpinButtonToTarget",
+        "type": "moveSpinButtonToTarget",
+        "description": "Change game objects target",
+        "definition": {
+            "messages": [
+                "DRAGGABLE_SPIN_BUTTON_TARGET"
+            ]
+        }
+    },
+    {
+        "name": "consoleSpinButtonPositionLabel_Landscape",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.5,
+                "y": 0.340
+            }
+        }
+    },
+    {
+        "name": "consoleTapOrDragLabel_Landscape",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.5,
+                "y": 0.506
+            }
+        }
+    },
+    {
+        "name": "consoleTapAnywhereLabel_Landscape",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.5,
+                "y": 0.756
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonPositionLabel_Portrait",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.5,
+                "y": 0.382
+            }
+        }
+    },
+    {
+        "name": "consoleTapOrDragLabel_Portrait",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.5,
+                "y": 0.491
+            }
+        }
+    },
+    {
+        "name": "consoleTapAnywhereLabel_Portrait",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.5,
+                "y": 0.631
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget1_Portrait",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.211,
+                "y": 0.785
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget2_Portrait",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.500,
+                "y": 0.785
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget3_Portrait",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.789,
+                "y": 0.785
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget1_Landscape",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.071,
+                "y": 0.122
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget2_Landscape",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.071,
+                "y": 0.311
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget3_Landscape",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.071,
+                "y": 0.500
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget4_Landscape",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.071,
+                "y": 0.689
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget5_Landscape",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.071,
+                "y": 0.878
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget6_Landscape",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.929,
+                "y": 0.122
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget7_Landscape",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.929,
+                "y": 0.311
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget8_Landscape",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.929,
+                "y": 0.500
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget9_Landscape",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.929,
+                "y": 0.689
+            }
+        }
+    },
+    {
+        "name": "consoleSpinButtonTarget10_Landscape",
+        "type": "positionRelativeToParent",
+        "description": "Position relative to parent's size normalized",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ],
+            "normalizedPosition": {
+                "x": 0.929,
+                "y": 0.878
+            }
+        }
+    },
+    {
+        "name": "leftHandedConsoleSpinButtonShow",
+        "type": "visibilityOnMessage",
+        "description": "Show tutorial panel when message received",
+        "definition": {
+            "messages": [
+                "SHOW_LEFT_HAND_SPIN_BUTTON"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "leftHandedConsoleSpinButtonHide",
+        "type": "visibilityOnMessage",
+        "description": "Show tutorial panel when message received",
+        "definition": {
+            "messages": [
+                "HIDE_LEFT_HAND_SPIN_BUTTON"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "rightHandedConsoleSpinButtonShow",
+        "type": "visibilityOnMessage",
+        "description": "Show tutorial panel when message received",
+        "definition": {
+            "messages": [
+                "SHOW_RIGHT_HAND_SPIN_BUTTON"
+            ],
+            "visibility": true
+        }
+    },
+    {
+        "name": "rightHandedConsoleSpinButtonHide",
+        "type": "visibilityOnMessage",
+        "description": "Show tutorial panel when message received",
+        "definition": {
+            "messages": [
+                "HIDE_RIGHT_HAND_SPIN_BUTTON"
+            ],
+            "visibility": false
+        }
+    },
+    {
+        "name": "ConsoleElementsFadeOut",
+        "type": "tweenOnMessage",
+        "description": "Decreases the alpha over time when the 'FADE_OUT_CONSOLE' message is posted.",
+        "definition": {
+            "messages": {
+                "onTweenComplete": "FADE_OUT_CONSOLE_COMPLETE",
+                "start": [
+                    "FADE_OUT_CONSOLE"
+                ],
+                "reset": []
+            },
+            "tweens": [
+                {
+                    "name": "fadeOut",
+                    "autoRun": false,
+                    "ease": "linear",
+                    "delay": 0,
+                    "duration": 0.5,
+                    "to": {
+                        "alpha": 0.0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleElementsFadeIn",
+        "type": "tweenOnMessage",
+        "description": "Decreases the alpha over time when the 'FADE_IN_CONSOLE' message is posted.",
+        "definition": {
+            "messages": {
+                "onTweenComplete": "FADE_IN_CONSOLE_COMPLETE",
+                "start": [
+                    "FADE_IN_CONSOLE"
+                ],
+                "reset": []
+            },
+            "tweens": [
+                {
+                    "name": "fadeIn",
+                    "autoRun": false,
+                    "ease": "linear",
+                    "delay": 0,
+                    "duration": 0.5,
+                    "to": {
+                        "alpha": 1.0
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "ConsoleButterflyVisibility",
+        "type": "changePropertiesOnMessage",
+        "description": "Hides and shows the entire spin button and butterfly system as a unit.",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "HIDE_BUTTERFLY"
+                    ],
+                    "properties": {
+                        "isVisible": false
+                    }
+                },
+                {
+                    "messages": [
+                        "SHOW_BUTTERFLY"
+                    ],
+                    "properties": {
+                        "isVisible": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "FGPlayNowButtonRepositionWhenPlayLaterHidden",
+        "type": "changePropertiesOnMessage",
+        "description": "Repositions the Play Now button when the Play Later button is hidden",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "FG_PLAY_LATER_BUTTON_HIDE"
+                    ],
+                    "properties": {
+                        "transform.position.x": 382
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "FGPlayNowButtonRepositionWhenPlayLaterShown",
+        "type": "changePropertiesOnMessage",
+        "description": "Repositions the Play Now button to its original position when the Play Later button is shown",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "FG_PLAY_LATER_BUTTON_SHOW"
+                    ],
+                    "properties": {
+                        "transform.position.x": 192
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "resetScrollPosition",
+        "type": "resetScrollPosition",
+        "definition": {
+            "messages": [
+                "UI_FITTED"
+            ]
+        }
+    }
+]

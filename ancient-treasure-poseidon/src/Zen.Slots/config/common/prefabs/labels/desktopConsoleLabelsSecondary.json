@@ -1,0 +1,60 @@
+[
+    {
+        "name": "Console_ClickToContinue_Label",
+        "definition": {
+            "type": "uiLabel",
+            "text": "ConsoleBar_Lbl_ClickContinue",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "size": {
+                "width": 840,
+                "height": 60
+            },
+            "transform": {
+                "position": {
+                    "x": 385,
+                    "y": 10
+                }
+            },
+            "style": {
+                "fontFamily": "Helvetica",
+                "fontWeight": "bold",
+                "fontSize": "18pt",
+                "fill": "#e8e8e8"
+            },
+            "fitToSize": true,
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    },
+    {
+        "name": "Console_TapToContinue_Label",
+        "definition": {
+            "type": "uiLabel",
+            "text": "ConsoleBar_Lbl_TapContinue",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "size": {
+                "width": 480,
+                "height": 32
+            },
+            "transform": {
+                "position": {
+                    "x": 385,
+                    "y": 10
+                }
+            },
+            "style": {
+                "fontFamily": "Helvetica",
+                "fontWeight": "bold",
+                "fontSize": "12pt",
+                "fill": "#e8e8e8"
+            },
+            "fitToSize": true,
+            "behaviors": [
+                "simpleLocalizeTextBehavior"
+            ]
+        }
+    }
+]

@@ -1,0 +1,35 @@
+[
+    {
+        "name": "welcomeSequencePrefab",
+        "description": "welcome screen modal message with scrim",
+        "definition": {
+            "alpha": 0,
+            "isVisible": false,
+            "behaviors": [
+                "hideWelcomeMessageProxy",
+                "welcomeMessageSequencer",
+                "welcomePrefabTweens"
+            ],
+            "children": [
+                {
+                    "name": "scrimContainer",
+                    "components": [
+                        "winScrimComponent"
+                    ],
+                    "transform": {
+                        "scale": {
+                            "x": 28,
+                            "y": 16
+                        }
+                    }
+                },
+                {
+                    "name": "modalContainer",
+                    "components": [
+                        "modalComponent"
+                    ]
+                }
+            ]
+        }
+    }
+]

@@ -1,0 +1,374 @@
+.zenPaytable {
+	-ms-text-size-adjust: 100%;
+	-webkit-text-size-adjust: 100%;
+	font-family: Helvetica, Arial Bold;
+	background-color: black;
+	-webkit-user-select: none;
+	-webkit-user-drag: none;
+	-moz-user-select: none;
+	-o-user-select: none;
+	user-select: none;
+	user-drag: none;
+	-moz-user-drag: none;
+	-o-user-drag: none;
+	height: 100%;
+	overflow: hidden;
+	color: white;
+	text-align: center;
+	align-content: center;
+	align-items: center;
+	font-size: 12px; /* This value is the minimum size of text in our paytable and the basis for all scaling text */
+	line-height: 12px;
+}
+
+.zenPaytable p {
+	margin-block-start: 1em;
+	margin-block-end: 1em;
+	margin-inline-start: 0px;
+	margin-inline-end: 0px;
+}
+
+.zenPaytable hr {
+	margin: 45px 0;
+}
+
+.zenPaytable .jackpotImage {
+	padding: 30px 0;
+}
+
+.zenPaytable .scatterGoldImage {
+	padding-bottom: 10px;
+}
+
+.zenPaytable .bottomTable {
+	margin-bottom: 40px !important;
+}
+
+.zenPaytable .scrollContainer {
+	height: 100%;
+	overflow-x: hidden;
+	overflow-y: scroll;
+	-webkit-overflow-scrolling: touch;
+}
+
+.zenPaytable .innerContainer {
+	width: 80%;
+	margin: auto;
+	font-size: calc(
+		1em + 0.5vw
+	); /* Adding a little dynamic scaling based on the width of the window */
+	line-height: calc(
+		1em + 0.5vw
+	); /* Adding a little dynamic scaling based on the width of the window */
+}
+
+.zenPaytable .paytableBackButton {
+	/* Circle */
+	top: 4vh;
+	height: 20px;
+	width: 20px;
+	right: 3vw;
+	position: fixed;
+	z-index: 2;
+	background-color: #f91100;
+	border-radius: 100px;
+	border: 1px solid #880900;
+	display: inline-block;
+	cursor: pointer;
+	color: #ffffff;
+	font-size: 17px;
+	padding: 1.3vw;
+	text-decoration: none;
+
+	/* Points down connected to top
+  height: 6vmin;
+  width: 20px;;
+  max-height: 55px;
+  top: 0;
+  right: 20px;
+  position: fixed;
+  z-index: 2;
+  background-color: #f91100;
+  border-radius: 0 0 100px 100px;
+  border: 1px solid #880900;
+  display: inline-block;
+  cursor: pointer;
+  color: #ffffff;
+  font-size: 17px;
+  padding: calc(1em + 0.7vw) 1.3vw;
+  text-decoration: none;
+  */
+}
+.backArrow:after {
+	content: "";
+	background: #fff;
+	position: absolute;
+	height: 3px;
+	width: 25px;
+	transform: rotate(-45deg);
+}
+.backArrow::before {
+	content: "";
+	background: #fff;
+	position: absolute;
+	height: 3px;
+	width: 25px;
+	transform: rotate(45deg);
+}
+.backArrow {
+	position: absolute;
+	padding-top: 9px;
+	margin-left: -3px;
+	/* Previous version
+  position: absolute;
+  padding-top: 4vmin;
+  margin-left:-3px;
+  */
+	/* Old Back Arrow just in case
+  background: #fff;
+  height: 3px;
+  width: 20px;
+  margin: 0 auto;
+  position: relative;
+  cursor: pointer;*/
+}
+
+/* Hover State of the Back Button
+  NOTE: Creating a transition will cause the button to linger after the paytable is closed to finish the animation.
+*/
+
+#Paytable_Back_Button:hover {
+	-webkit-filter: brightness(1.5);
+	filter: brightness(1.5);
+}
+
+/* Added down state */
+
+#Paytable_Back_Button:active {
+	transform: scale(0.98);
+	transform-origin: 0% 50%;
+}
+
+/* Engine Badge */
+
+.zenPaytable .paytableEngineBadge {
+	background: -webkit-linear-gradient(rgba(0, 0, 0, 0.2), black 40%);
+	background: linear-gradient(rgba(0, 0, 0, 0.8), black 40%);
+	color: #ffffff;
+	bottom: 0;
+	left: 0;
+	right: 5px;
+	position: fixed;
+	z-index: 1;
+	width: 100%;
+	padding: 10px 0;
+	font-size: calc(1em + 5px);
+}
+
+@media (orientation: landscape) {
+	.paytableIOS .paytableEngineBadge {
+		padding-bottom: 30px;
+		padding-top: 30px;
+	}
+}
+
+/* Responsible Gaming Link */
+
+.zenPaytable a {
+	color: #1eaedb;
+	background-color: transparent;
+}
+
+.zenPaytable a:hover {
+	color: #0fa0ce;
+}
+
+.zenPaytable img {
+	max-width: 100%;
+	height: auto;
+	padding: 20px 0;
+}
+
+.zenPaytable h1 {
+	font-size: calc(2em + 1vw);
+	line-height: calc(1em + 1vw);
+}
+
+.zenPaytable h2 {
+	font-size: calc(1em + 0.75vw);
+	line-height: 1em;
+	margin: 20px 0;
+}
+
+.zenPaytable h3 {
+	font-size: calc(1em + 1vw);
+	line-height: calc(1em + 1vw);
+}
+
+.zenPaytable .symbolContainer {
+	display: flex;
+	margin: auto;
+	min-width: 250px;
+}
+
+.zenPaytable .symbolImage {
+	padding-right: 10px;
+	width: 70%;
+	vertical-align: middle;
+	margin: auto;
+}
+
+.zenPaytable .symbolValues {
+	padding-right: 30px;
+	width: 30%;
+	text-align: left;
+	vertical-align: middle;
+	margin: auto;
+	white-space: nowrap;
+}
+.zenPaytable .symbolValues p {
+	padding: 2px 0;
+}
+
+/*–––––––––––––––––––––––––––  Utilities –––––––––––––––––––––––*/
+.zenPaytable .w10 {
+	width: 10% !important;
+}
+.zenPaytable .w15 {
+	width: 15% !important;
+}
+.zenPaytable .w20 {
+	width: 20% !important;
+}
+.zenPaytable .w25 {
+	width: 25% !important;
+}
+.zenPaytable .w30 {
+	width: 30% !important;
+}
+.zenPaytable .w33 {
+	width: 33% !important;
+}
+.zenPaytable .w35 {
+	width: 35% !important;
+}
+.zenPaytable .w40 {
+	width: 40% !important;
+}
+.zenPaytable .w45 {
+	width: 45% !important;
+}
+.zenPaytable .w50 {
+	width: 50% !important;
+}
+.zenPaytable .w55 {
+	width: 55% !important;
+}
+.zenPaytable .w60 {
+	width: 60% !important;
+}
+.zenPaytable .w65 {
+	width: 65% !important;
+}
+.zenPaytable .w66 {
+	width: 66% !important;
+}
+.zenPaytable .w70 {
+	width: 70% !important;
+}
+.zenPaytable .w75 {
+	width: 75% !important;
+}
+.zenPaytable .w80 {
+	width: 80% !important;
+}
+.zenPaytable .w85 {
+	width: 85% !important;
+}
+.zenPaytable .w90 {
+	width: 90% !important;
+}
+.zenPaytable .w95 {
+	width: 95% !important;
+}
+.zenPaytable .w100 {
+	width: 100% !important;
+}
+
+.zenPaytable .fillSpace {
+	margin: auto;
+}
+
+.zenPaytable .alignLeft {
+	text-align: left;
+	align-content: left;
+	align-items: left;
+}
+
+.zenPaytable .alignRight {
+	text-align: right;
+	align-content: right;
+	align-items: right;
+}
+
+.zenPaytable .alignCenter {
+	text-align: center;
+	align-content: center;
+	align-items: center;
+}
+
+.zenPaytable .flex {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	margin: auto;
+}
+
+.zenPaytable .paragraphFill {
+	height: 1em;
+}
+
+.zenPaytable .scatterLabel {
+	padding-bottom: 10px;
+	font-weight: bold;
+	margin-top: 0px;
+}
+
+.zenPaytable .sectionTitle {
+	padding-top: 5px;
+}
+
+@media (max-width: 1270px) {
+	.hideMobile {
+		display: none;
+	}
+	.zenPaytable .symbolContainer {
+		min-width: 400px;
+	}
+	.zenPaytable {
+		font-size: 15px;
+	}
+	.zenPaytable .paytableEngineBadge {
+		padding-bottom: 20px;
+	}
+}
+
+@media (max-width: 500px) {
+	.zenPaytable .jackpotContainer {
+		width: 100% !important;
+	}
+}
+
+@media (max-width: 450px) {
+	.zenPaytable .symbolContainer {
+		min-width: 250px;
+		flex-direction: column;
+	}
+	.zenPaytable .symbolImage {
+		width: 100% !important;
+	}
+	.zenPaytable .symbolValues {
+		width: 100% !important;
+		text-align: center;
+	}
+}

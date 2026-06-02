@@ -1,0 +1,83 @@
+[
+    {
+        "name": "Console_Game_Title_Label_Top",
+        "override": "merge",
+        "style": {
+            "fill": "#ffffff",
+            "fontSize": "18pt"
+        },
+        "size": {
+            "width": 148,
+            "height": 30
+        },
+        "margin": {
+            "top": -15,
+            "bottom": 30
+        },
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "left": 0
+                    },
+                    "size": {
+                        "width": 200,
+                        "height": 22
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "left": -20
+                    },
+                    "size": {
+                        "width": 240,
+                        "height": 27
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "Console_Game_Title_Label_Bottom",
+        "override": "merge",
+        "style": {
+            "fill": "#ffffff",
+            "fontSize": "18pt"
+        },
+        "size": {
+            "width": 200,
+            "height": 30
+        },
+        "margin": {
+            "left": -25,
+            "top": 42,
+            "bottom": -15
+        },
+        "deviceOverrides": {
+            "mobile": {
+                "portrait": {
+                    "margin": {
+                        "left": 0,
+                        "top": 55,
+                        "bottom": -25
+                    },
+                    "size": {
+                        "width": 200,
+                        "height": 22
+                    }
+                },
+                "landscape": {
+                    "margin": {
+                        "left": 10,
+                        "top": 50,
+                        "bottom": -20
+                    },
+                    "size": {
+                        "width": 178,
+                        "height": 27
+                    }
+                }
+            }
+        }
+    }
+]

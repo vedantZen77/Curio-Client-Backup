@@ -1,0 +1,615 @@
+Secondary_PickItems.png
+size: 1017, 1441
+format: png
+filter: Linear, Linear
+repeat: none
+BlueGlow_10
+  rotate: false
+  xy: 1, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Gold_Frame_Pip
+  rotate: false
+  xy: 153, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Ring
+  rotate: false
+  xy: 153, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+GoldFrame_Mega_Pip
+  rotate: false
+  xy: 305, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Ring2
+  rotate: false
+  xy: 305, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Major
+  rotate: false
+  xy: 457, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Mega
+  rotate: false
+  xy: 609, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Mini
+  rotate: false
+  xy: 761, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Empty
+  rotate: false
+  xy: 913, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+Minor
+  rotate: false
+  xy: 1, 153
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Pressed_FX_00
+  rotate: false
+  xy: 153, 153
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_01
+  rotate: false
+  xy: 289, 153
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_02
+  rotate: false
+  xy: 425, 153
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_03
+  rotate: false
+  xy: 561, 153
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_04
+  rotate: false
+  xy: 697, 153
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_05
+  rotate: false
+  xy: 833, 153
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_06
+  rotate: false
+  xy: 153, 274
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_07
+  rotate: false
+  xy: 1, 305
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_08
+  rotate: false
+  xy: 289, 274
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_09
+  rotate: false
+  xy: 425, 274
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_10
+  rotate: false
+  xy: 561, 274
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_11
+  rotate: false
+  xy: 697, 274
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_12
+  rotate: false
+  xy: 833, 274
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_13
+  rotate: false
+  xy: 137, 395
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_14
+  rotate: false
+  xy: 1, 426
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_15
+  rotate: false
+  xy: 273, 395
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_16
+  rotate: false
+  xy: 409, 395
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_17
+  rotate: false
+  xy: 545, 395
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_18
+  rotate: false
+  xy: 681, 395
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_19
+  rotate: false
+  xy: 817, 395
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_20
+  rotate: false
+  xy: 137, 516
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_21
+  rotate: false
+  xy: 1, 547
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_22
+  rotate: false
+  xy: 273, 516
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_23
+  rotate: false
+  xy: 409, 516
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_24
+  rotate: false
+  xy: 545, 516
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_25
+  rotate: false
+  xy: 681, 516
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_26
+  rotate: false
+  xy: 817, 516
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_27
+  rotate: true
+  xy: 1, 668
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_28
+  rotate: true
+  xy: 1, 804
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Pressed_FX_29
+  rotate: true
+  xy: 1, 804
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+Coin_Rotation_00
+  rotate: false
+  xy: 1, 940
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+CoinIdle00
+  rotate: false
+  xy: 1, 940
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+CoinIdle01
+  rotate: false
+  xy: 1, 940
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_01
+  rotate: false
+  xy: 122, 668
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_02
+  rotate: false
+  xy: 122, 797
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_03
+  rotate: false
+  xy: 1, 1069
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_04
+  rotate: false
+  xy: 1, 1198
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_05
+  rotate: false
+  xy: 130, 926
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_06
+  rotate: false
+  xy: 251, 637
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_07
+  rotate: false
+  xy: 251, 766
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_08
+  rotate: false
+  xy: 130, 1055
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_09
+  rotate: false
+  xy: 130, 1184
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_10
+  rotate: false
+  xy: 130, 1313
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_11
+  rotate: false
+  xy: 259, 895
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_12
+  rotate: false
+  xy: 380, 637
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_13
+  rotate: false
+  xy: 380, 766
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+Coin_Rotation_14
+  rotate: false
+  xy: 259, 1024
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+FX1_00
+  rotate: false
+  xy: 259, 1153
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_01
+  rotate: false
+  xy: 259, 1279
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_02
+  rotate: false
+  xy: 385, 1153
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_03
+  rotate: false
+  xy: 385, 1279
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_04
+  rotate: false
+  xy: 388, 895
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_05
+  rotate: false
+  xy: 388, 1021
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_06
+  rotate: false
+  xy: 509, 637
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_07
+  rotate: false
+  xy: 509, 763
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_08
+  rotate: false
+  xy: 511, 1147
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_09
+  rotate: false
+  xy: 511, 1273
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_10
+  rotate: false
+  xy: 514, 889
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_11
+  rotate: false
+  xy: 514, 1015
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_12
+  rotate: false
+  xy: 635, 637
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_13
+  rotate: false
+  xy: 635, 763
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_14
+  rotate: false
+  xy: 761, 637
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_15
+  rotate: false
+  xy: 887, 637
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_16
+  rotate: false
+  xy: 761, 763
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_17
+  rotate: false
+  xy: 887, 763
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_18
+  rotate: false
+  xy: 637, 1141
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_19
+  rotate: false
+  xy: 637, 1267
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_20
+  rotate: false
+  xy: 640, 889
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_21
+  rotate: false
+  xy: 640, 1015
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_22
+  rotate: false
+  xy: 766, 889
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_23
+  rotate: false
+  xy: 892, 889
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_24
+  rotate: false
+  xy: 766, 1015
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_25
+  rotate: false
+  xy: 892, 1015
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_26
+  rotate: false
+  xy: 763, 1141
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_27
+  rotate: false
+  xy: 889, 1141
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_28
+  rotate: false
+  xy: 763, 1267
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+FX1_29
+  rotate: false
+  xy: 889, 1267
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+

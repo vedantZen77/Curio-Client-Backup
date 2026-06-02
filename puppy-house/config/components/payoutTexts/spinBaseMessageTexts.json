@@ -1,0 +1,158 @@
+[
+    {
+        "name": "spinBaseMessageText_GoodLuck",
+        "description": "Base game spin message text - Good Luck",
+        "type": "systemText",
+        "definition": {
+            "text": "",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "Arial",
+                "fontSize": 95,
+                "fontWeight": "bold",
+                "dropShadow": true,
+                "dropShadowDistance": 3,
+                "dropShadowColor": "#000000",
+                "dropShadowAlpha": 1
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "style": {
+                        "fontSize": 28
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fontSize": 28
+                        }
+                    },
+                    "landscape": {
+                        "style": {
+                            "fontSize": 28
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "spinBaseMessageText_HoldSpace",
+        "description": "Base game spin message text - Hold Space For Turbo Spin",
+        "type": "systemText",
+        "definition": {
+            "text": "",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "Arial",
+                "fontSize": 95,
+                "fontWeight": "bold",
+                "dropShadow": true,
+                "dropShadowDistance": 3,
+                "dropShadowColor": "#000000",
+                "dropShadowAlpha": 1
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "style": {
+                        "fontSize": 28
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fontSize": 28
+                        }
+                    },
+                    "landscape": {
+                        "style": {
+                            "fontSize": 28
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "spinBaseMessageText_PlaceYourBets",
+        "description": "Base game spin message text - Place Your Bets",
+        "type": "systemText",
+        "definition": {
+            "text": "",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "Arial",
+                "fontSize": 95,
+                "fontWeight": "bold",
+                "dropShadow": true,
+                "dropShadowDistance": 3,
+                "dropShadowColor": "#000000",
+                "dropShadowAlpha": 1
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "style": {
+                        "fontSize": 28
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fontSize": 28
+                        }
+                    },
+                    "landscape": {
+                        "style": {
+                            "fontSize": 28
+                        }
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "spinBaseMessageText_SpinToWin",
+        "description": "Base game spin message text - Spin To Win",
+        "type": "systemText",
+        "definition": {
+            "text": "",
+            "hAlign": "center",
+            "vAlign": "middle",
+            "style": {
+                "fill": "#ffffff",
+                "fontFamily": "Arial",
+                "fontSize": 95,
+                "fontWeight": "bold",
+                "dropShadow": true,
+                "dropShadowDistance": 3,
+                "dropShadowColor": "#000000",
+                "dropShadowAlpha": 1
+            },
+            "deviceOverrides": {
+                "desktop": {
+                    "style": {
+                        "fontSize": 28
+                    }
+                },
+                "mobile": {
+                    "portrait": {
+                        "style": {
+                            "fontSize": 28
+                        }
+                    },
+                    "landscape": {
+                        "style": {
+                            "fontSize": 28
+                        }
+                    }
+                }
+            }
+        }
+    }
+]

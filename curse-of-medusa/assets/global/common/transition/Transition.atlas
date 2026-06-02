@@ -1,0 +1,446 @@
+Transition.png
+size: 1960, 1960
+format: png
+filter: Linear, Linear
+repeat: none
+Transition_Smoke_00
+  rotate: false
+  xy: 1, 1
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_01
+  rotate: false
+  xy: 1, 246
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_02
+  rotate: false
+  xy: 1, 491
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_03
+  rotate: false
+  xy: 1, 736
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_04
+  rotate: false
+  xy: 1, 981
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_05
+  rotate: false
+  xy: 1, 1226
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_06
+  rotate: false
+  xy: 1, 1471
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_07
+  rotate: false
+  xy: 1, 1716
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_08
+  rotate: false
+  xy: 246, 1
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_09
+  rotate: false
+  xy: 246, 246
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_10
+  rotate: false
+  xy: 246, 491
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_11
+  rotate: false
+  xy: 246, 736
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_12
+  rotate: false
+  xy: 246, 981
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_13
+  rotate: false
+  xy: 246, 1226
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_14
+  rotate: false
+  xy: 246, 1471
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_15
+  rotate: false
+  xy: 246, 1716
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_16
+  rotate: false
+  xy: 491, 1
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_17
+  rotate: false
+  xy: 491, 246
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_18
+  rotate: false
+  xy: 491, 491
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_19
+  rotate: false
+  xy: 491, 736
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_20
+  rotate: false
+  xy: 491, 981
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_21
+  rotate: false
+  xy: 491, 1226
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_22
+  rotate: false
+  xy: 491, 1471
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_23
+  rotate: false
+  xy: 491, 1716
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_24
+  rotate: false
+  xy: 736, 1
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_25
+  rotate: false
+  xy: 736, 246
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_26
+  rotate: false
+  xy: 736, 491
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_27
+  rotate: false
+  xy: 736, 736
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_28
+  rotate: false
+  xy: 736, 981
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_29
+  rotate: false
+  xy: 736, 1226
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_30
+  rotate: false
+  xy: 736, 1471
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_31
+  rotate: false
+  xy: 736, 1716
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_32
+  rotate: false
+  xy: 981, 1
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_33
+  rotate: false
+  xy: 981, 246
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_34
+  rotate: false
+  xy: 981, 491
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_35
+  rotate: false
+  xy: 981, 736
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_36
+  rotate: false
+  xy: 981, 981
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_37
+  rotate: false
+  xy: 981, 1226
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_38
+  rotate: false
+  xy: 981, 1471
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_39
+  rotate: false
+  xy: 981, 1716
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_40
+  rotate: false
+  xy: 1226, 1
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_41
+  rotate: false
+  xy: 1226, 246
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_42
+  rotate: false
+  xy: 1226, 491
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_43
+  rotate: false
+  xy: 1226, 736
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_44
+  rotate: false
+  xy: 1226, 981
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_45
+  rotate: false
+  xy: 1226, 1226
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_46
+  rotate: false
+  xy: 1226, 1471
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_47
+  rotate: false
+  xy: 1226, 1716
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_48
+  rotate: false
+  xy: 1471, 1
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_49
+  rotate: false
+  xy: 1471, 246
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_50
+  rotate: false
+  xy: 1471, 491
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_51
+  rotate: false
+  xy: 1471, 736
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_52
+  rotate: false
+  xy: 1471, 981
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_53
+  rotate: false
+  xy: 1471, 1226
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_54
+  rotate: false
+  xy: 1471, 1471
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_55
+  rotate: false
+  xy: 1471, 1716
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_56
+  rotate: false
+  xy: 1716, 1
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_57
+  rotate: false
+  xy: 1716, 246
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_58
+  rotate: false
+  xy: 1716, 491
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Transition_Smoke_59
+  rotate: false
+  xy: 1716, 736
+  size: 243, 243
+  orig: 243, 243
+  offset: 0, 0
+  index: -1
+Retrigger
+  rotate: false
+  xy: 1716, 981
+  size: 89, 83
+  orig: 89, 83
+  offset: 0, 0
+  index: -1
+Gradient
+  rotate: false
+  xy: 1716, 1066
+  size: 83, 83
+  orig: 83, 83
+  offset: 0, 0
+  index: -1
+Center
+  rotate: false
+  xy: 1, 1
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

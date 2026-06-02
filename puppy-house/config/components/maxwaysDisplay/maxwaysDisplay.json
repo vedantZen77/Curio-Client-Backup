@@ -1,0 +1,102 @@
+[
+  {
+    "name": "maxwaysDisplayTitle",
+    "type": "sprite",
+    "definition": {
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": -76,
+              "y": -174
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": -40,
+                "y": 144.5
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": -106,
+                "y": 86.5
+              },
+              "scale": {
+                "x": 1.05,
+                "y": 1.05
+              }
+            }
+          }
+        }
+      },
+      "assetName": "Logo_Maxways.png",
+      "behaviors": []
+    }
+  },
+  {
+    "name": "maxwaysDisplayBackground",
+    "type": "sprite",
+    "definition": {
+      "assetName": "Bg_Maxways.png"
+    }
+  },
+  {
+    "name": "maxwaysDisplayValue",
+    "description": "Value Showing how many ways",
+    "type": "bitmapText",
+    "definition": {
+      "font": "Fnt_Maxways_Num",
+      "behaviors": [
+        "maxwaysNumberDisplay"
+      ],
+      "text": "",
+      "wordWrap": false,
+      "hAlign": "center",
+      "vAlign": "middle",
+      "clientAreaWidth": 225,
+      "clientAreaHeight": 34,
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": {
+              "x": 30,
+              "y": -106
+            }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": {
+                "x": 69.5,
+                "y": 218
+              },
+              "scale": {
+                "x": 0.55,
+                "y": 0.25
+              }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": {
+                "x": 6,
+                "y": 162
+              },
+              "scale": {
+                "x": 1.05,
+                "y": 1.05
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,19 @@
+[
+    {
+        "name": "symbolLandBubblesPrefab",
+        "description": "--------------   Bubbles that occur at base of symbol backplate on symbol land  -------------------",
+        "definition": {
+            "assetDependencies": [],
+            "components": [
+                "SymLandBubblesComponent"
+            ],
+            "transform": {
+                "position": {
+                    "x": -135,
+                    "y": -285
+                }
+            },
+            "behaviors": []
+        }
+    }
+]

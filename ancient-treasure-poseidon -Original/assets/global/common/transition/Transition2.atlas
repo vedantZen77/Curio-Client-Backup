@@ -1,0 +1,19 @@
+Transition2.png
+size: 300, 383
+format: png8
+filter: Linear, Linear
+repeat: none
+Glow_Circle
+  rotate: false
+  xy: 0, 0
+  size: 300, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+Retrigger
+  rotate: false
+  xy: 0, 300
+  size: 89, 83
+  orig: 89, 83
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,13 @@
+Initial_Common_Fx.jpg
+size: 129, 129
+format: jpg
+filter: Linear, Linear
+repeat: none
+MiniRays
+  rotate: false
+  xy: 2, 2
+  size: 125, 125
+  orig: 125, 125
+  offset: 0, 0
+  index: -1
+

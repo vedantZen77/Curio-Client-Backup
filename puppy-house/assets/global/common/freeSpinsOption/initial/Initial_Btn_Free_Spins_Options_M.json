@@ -1,0 +1,2574 @@
+{
+	"skeleton": {
+		"hash": "kdtE1UbxAluAW5kEWGpfCjawsa4",
+		"spine": "3.7.94",
+		"width": 335.25,
+		"height": 68.58,
+		"images": "./images/",
+		"audio": "D:/ProjectData/003_5LinonMaxways/Spine/FeatureBuy/"
+	},
+	"bones": [
+		{
+			"name": "root"
+		},
+		{
+			"name": "MAIN",
+			"parent": "root"
+		},
+		{
+			"name": "Sym",
+			"parent": "MAIN"
+		},
+		{
+			"name": "AnimOver",
+			"parent": "MAIN"
+		}
+	],
+	"slots": [
+		{
+			"name": "OuterGlow_Left",
+			"bone": "MAIN"
+		},
+		{
+			"name": "OuterGlow_Right",
+			"bone": "MAIN"
+		},
+		{
+			"name": "SelectionBW",
+			"bone": "MAIN",
+			"attachment": "Selection"
+		},
+		{
+			"name": "Text_FreeSpin",
+			"bone": "Sym",
+			"attachment": "Text_FreeSpin"
+		},
+		{
+			"name": "Num_Multi",
+			"bone": "Sym",
+			"attachment": "Num_Multi"
+		},
+		{
+			"name": "Num_Header",
+			"bone": "Sym",
+			"attachment": "Num_Header"
+		},
+		{
+			"name": "SelectionBWStatic",
+			"bone": "MAIN",
+			"attachment": "Selection"
+		},
+		{
+			"name": "SelectionBWADD",
+			"bone": "MAIN",
+			"attachment": "Selection",
+			"blend": "screen"
+		},
+		{
+			"name": "SelectionBWADD2",
+			"bone": "MAIN",
+			"attachment": "Selection",
+			"blend": "screen"
+		},
+		{
+			"name": "SelectionBWADD3",
+			"bone": "MAIN",
+			"attachment": "Selection",
+			"blend": "screen"
+		},
+		{
+			"name": "Selection_Add",
+			"bone": "MAIN",
+			"attachment": "Selection"
+		},
+		{
+			"name": "Selection_ADD_Idle",
+			"bone": "MAIN",
+			"attachment": "Selection"
+		},
+		{
+			"name": "Num",
+			"bone": "MAIN",
+			"attachment": "Num"
+		},
+		{
+			"name": "Num_ADD",
+			"bone": "MAIN",
+			"attachment": "Num"
+		},
+		{
+			"name": "Text_FreeSpinAdd",
+			"bone": "Sym",
+			"attachment": "Text_FreeSpinAdd"
+		},
+		{
+			"name": "Num_MultiAdd",
+			"bone": "Sym",
+			"attachment": "Num_MultiAdd"
+		},
+		{
+			"name": "Num_Header_Add",
+			"bone": "Sym",
+			"attachment": "Num_Header_Add"
+		},
+		{
+			"name": "Neon_Glow",
+			"bone": "MAIN",
+			"attachment": "Neon_Glow"
+		},
+		{
+			"name": "Price_BK",
+			"bone": "MAIN",
+			"attachment": "Price_BK"
+		},
+		{
+			"name": "Price_BK2",
+			"bone": "MAIN"
+		},
+		{
+			"name": "Price_BK_Add",
+			"bone": "MAIN",
+			"attachment": "Price_BK"
+		},
+		{
+			"name": "Price_BK_Add2",
+			"bone": "MAIN"
+		},
+		{
+			"name": "Price_BK_Disabled",
+			"bone": "MAIN"
+		},
+		{
+			"name": "Price_BK_Disabled2",
+			"bone": "MAIN",
+			"attachment": "Price_BK_Disabled"
+		},
+		{
+			"name": "Over_Anim_0",
+			"bone": "AnimOver",
+			"attachment": "Over_Anim_M_00"
+		},
+		{
+			"name": "Over_Anim_0_Glow",
+			"bone": "AnimOver",
+			"attachment": "Over_Anim_M_00",
+			"blend": "screen"
+		}
+	],
+	"skins": {
+		"default": {
+			"OuterGlow_Left": {
+				"Selection_BK_0": {
+					"color": "ffe896ff",
+					"x": -62,
+					"width": 300,
+					"height": 813
+				}
+			},
+			"OuterGlow_Right": {
+				"Selection_BK_0": {
+					"color": "ffe896ff",
+					"x": 62,
+					"scaleX": -1,
+					"width": 300,
+					"height": 813
+				}
+			},
+			"Over_Anim_0": {
+				"Over_Anim_M_00": {
+					"y": 0.5,
+					"width": 360,
+					"height": 233
+				}
+			},
+			"Over_Anim_0_Glow": {
+				"Over_Anim_M_00": {
+					"y": 0.5,
+					"width": 360,
+					"height": 233
+				}
+			}
+		},
+		"Outer": {
+			"Num": {
+				"Num": {
+					"name": "Num_3",
+					"x": 0.5,
+					"y": 0.5,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_ADD": {
+				"Num": {
+					"name": "Num_3",
+					"x": 0.5,
+					"y": 0.5,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_Header": {
+				"Num_Header": {
+					"name": "Txt_Btn_BUYDouble",
+					"width": 207,
+					"height": 115
+				}
+			},
+			"Num_Header_Add": {
+				"Num_Header_Add": {
+					"name": "Txt_Btn_BUYDouble",
+					"width": 207,
+					"height": 115
+				}
+			},
+			"Num_Multi": {
+				"Num_Multi": {
+					"name": "Txt_Btn_BUYDouble",
+					"width": 207,
+					"height": 115
+				}
+			},
+			"Num_MultiAdd": {
+				"Num_MultiAdd": {
+					"name": "Txt_Btn_BUYDouble",
+					"width": 207,
+					"height": 115
+				}
+			},
+			"Price_BK": {
+				"Price_BK": {
+					"name": "Btn_BuyFree_BK_M",
+					"width": 377,
+					"height": 510
+				}
+			},
+			"Price_BK2": {
+				"Price_BK": {
+					"name": "Btn_BuyFree_BK_M",
+					"width": 377,
+					"height": 510
+				}
+			},
+			"Price_BK_Add": {
+				"Price_BK": {
+					"name": "Btn_BuyFree_BK_M",
+					"width": 377,
+					"height": 510
+				}
+			},
+			"Price_BK_Add2": {
+				"Price_BK": {
+					"name": "Btn_BuyFree_BK_M",
+					"width": 377,
+					"height": 510
+				}
+			},
+			"Price_BK_Disabled": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"x": 0.5,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled2": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"x": 0.5,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"SelectionBW": {
+				"Selection": {
+					"name": "Btn_BuyFree_BK_M",
+					"width": 377,
+					"height": 510
+				}
+			},
+			"SelectionBWADD": {
+				"Selection": {
+					"name": "Btn_BuyFree_BK_M",
+					"width": 377,
+					"height": 510
+				}
+			},
+			"SelectionBWADD2": {
+				"Selection": {
+					"name": "Btn_BuyFree_BK_M",
+					"width": 377,
+					"height": 510
+				}
+			},
+			"SelectionBWADD3": {
+				"Selection": {
+					"name": "Btn_BuyFree_BK_M",
+					"width": 377,
+					"height": 510
+				}
+			},
+			"SelectionBWStatic": {
+				"Selection": {
+					"name": "Btn_BuyFree_BK_M",
+					"width": 377,
+					"height": 510
+				}
+			},
+			"Selection_ADD_Idle": {
+				"Selection": {
+					"name": "Btn_BuyFree_BK_M",
+					"width": 377,
+					"height": 510
+				}
+			},
+			"Selection_Add": {
+				"Selection": {
+					"name": "Btn_BuyFree_BK_M",
+					"width": 377,
+					"height": 510
+				}
+			},
+			"Text_FreeSpin": {
+				"Text_FreeSpin": {
+					"name": "Txt_Btn_BUYDouble",
+					"width": 207,
+					"height": 115
+				}
+			},
+			"Text_FreeSpinAdd": {
+				"Text_FreeSpinAdd": {
+					"name": "Txt_Btn_BUYDouble",
+					"width": 207,
+					"height": 115
+				}
+			}
+		},
+		"Selection_0": {
+			"Neon_Glow": {
+				"Neon_Glow": {
+					"name": "Selection_Neon",
+					"color": "c6faaaff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_ADD": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_Header": {
+				"Num_Header": {
+					"name": "Num_Header_25",
+					"x": -400,
+					"y": 32,
+					"width": 94,
+					"height": 60
+				}
+			},
+			"Num_Header_Add": {
+				"Num_Header_Add": {
+					"name": "Num_Header_25",
+					"x": -400,
+					"y": 32,
+					"width": 94,
+					"height": 60
+				}
+			},
+			"Num_Multi": {
+				"Num_Multi": {
+					"name": "Num_Multi_25",
+					"x": 414,
+					"width": 170,
+					"height": 120
+				}
+			},
+			"Num_MultiAdd": {
+				"Num_MultiAdd": {
+					"name": "Num_Multi_25",
+					"x": 414,
+					"width": 170,
+					"height": 120
+				}
+			},
+			"Price_BK": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": -61,
+					"y": -116.58,
+					"scaleX": 1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled2": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": 61,
+					"y": -116.58,
+					"scaleX": -1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"SelectionBW": {
+				"Selection": {
+					"name": "Selection_BK_0_M",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD": {
+				"Selection": {
+					"name": "Selection_BK_0_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD2": {
+				"Selection": {
+					"name": "Selection_BK_0_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD3": {
+				"Selection": {
+					"name": "Selection_BK_0_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWStatic": {
+				"Selection": {
+					"name": "Over_Anim_M_00",
+					"y": 0.5,
+					"width": 360,
+					"height": 233
+				}
+			},
+			"Selection_ADD_Idle": {
+				"Selection": {
+					"name": "Selection_BK_0_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Selection_Add": {
+				"Selection": {
+					"name": "Selection_BK_0_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Text_FreeSpin": {
+				"Text_FreeSpin": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			},
+			"Text_FreeSpinAdd": {
+				"Text_FreeSpinAdd": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			}
+		},
+		"Selection_1": {
+			"Neon_Glow": {
+				"Neon_Glow": {
+					"name": "Selection_Neon",
+					"color": "c6faaaff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_ADD": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_Header": {
+				"Num_Header": {
+					"name": "Num_Header_20",
+					"x": -400,
+					"y": 32,
+					"width": 100,
+					"height": 70
+				}
+			},
+			"Num_Header_Add": {
+				"Num_Header_Add": {
+					"name": "Num_Header_20",
+					"x": -400,
+					"y": 32,
+					"width": 100,
+					"height": 70
+				}
+			},
+			"Num_Multi": {
+				"Num_Multi": {
+					"name": "Num_Multi_20",
+					"x": 414,
+					"width": 200,
+					"height": 120
+				}
+			},
+			"Num_MultiAdd": {
+				"Num_MultiAdd": {
+					"name": "Num_Multi_20",
+					"x": 414,
+					"width": 200,
+					"height": 120
+				}
+			},
+			"Price_BK": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": -61,
+					"y": -116.58,
+					"scaleX": 1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled2": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": 61,
+					"y": -116.58,
+					"scaleX": -1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"SelectionBW": {
+				"Selection": {
+					"name": "Selection_BK_1_M",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD": {
+				"Selection": {
+					"name": "Selection_BK_1_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD2": {
+				"Selection": {
+					"name": "Selection_BK_1_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD3": {
+				"Selection": {
+					"name": "Selection_BK_1_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWStatic": {
+				"Selection": {
+					"name": "Over_Anim_M_00",
+					"y": 0.5,
+					"width": 360,
+					"height": 233
+				}
+			},
+			"Selection_ADD_Idle": {
+				"Selection": {
+					"name": "Selection_BK_1_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Selection_Add": {
+				"Selection": {
+					"name": "Selection_BK_1_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Text_FreeSpin": {
+				"Text_FreeSpin": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			},
+			"Text_FreeSpinAdd": {
+				"Text_FreeSpinAdd": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			}
+		},
+		"Selection_2": {
+			"Neon_Glow": {
+				"Neon_Glow": {
+					"name": "Selection_Neon",
+					"color": "c6faaaff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_ADD": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_Header": {
+				"Num_Header": {
+					"name": "Num_Header_15",
+					"x": -400,
+					"y": 32,
+					"width": 80,
+					"height": 70
+				}
+			},
+			"Num_Header_Add": {
+				"Num_Header_Add": {
+					"name": "Num_Header_15",
+					"x": -400,
+					"y": 32,
+					"width": 80,
+					"height": 70
+				}
+			},
+			"Num_Multi": {
+				"Num_Multi": {
+					"name": "Num_Multi_15",
+					"x": 414,
+					"width": 220,
+					"height": 120
+				}
+			},
+			"Num_MultiAdd": {
+				"Num_MultiAdd": {
+					"name": "Num_Multi_15",
+					"x": 414,
+					"width": 220,
+					"height": 120
+				}
+			},
+			"Price_BK": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": -61,
+					"y": -116.58,
+					"scaleX": 1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled2": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": 61,
+					"y": -116.58,
+					"scaleX": -1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"SelectionBW": {
+				"Selection": {
+					"name": "Selection_BK_2_M",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD": {
+				"Selection": {
+					"name": "Selection_BK_2_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD2": {
+				"Selection": {
+					"name": "Selection_BK_2_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD3": {
+				"Selection": {
+					"name": "Selection_BK_2_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWStatic": {
+				"Selection": {
+					"name": "Over_Anim_M_00",
+					"y": 0.5,
+					"width": 360,
+					"height": 233
+				}
+			},
+			"Selection_ADD_Idle": {
+				"Selection": {
+					"name": "Selection_BK_2_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Selection_Add": {
+				"Selection": {
+					"name": "Selection_BK_2_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Text_FreeSpin": {
+				"Text_FreeSpin": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			},
+			"Text_FreeSpinAdd": {
+				"Text_FreeSpinAdd": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			}
+		},
+		"Selection_3": {
+			"Neon_Glow": {
+				"Neon_Glow": {
+					"name": "Selection_Neon",
+					"color": "c6faaaff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_ADD": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_Header": {
+				"Num_Header": {
+					"name": "Num_Header_13",
+					"x": -400,
+					"y": 32,
+					"width": 90,
+					"height": 70
+				}
+			},
+			"Num_Header_Add": {
+				"Num_Header_Add": {
+					"name": "Num_Header_13",
+					"x": -400,
+					"y": 32,
+					"width": 90,
+					"height": 70
+				}
+			},
+			"Num_Multi": {
+				"Num_Multi": {
+					"name": "Num_Multi_13",
+					"x": 414,
+					"width": 230,
+					"height": 120
+				}
+			},
+			"Num_MultiAdd": {
+				"Num_MultiAdd": {
+					"name": "Num_Multi_13",
+					"x": 414,
+					"width": 230,
+					"height": 120
+				}
+			},
+			"Price_BK": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": -61,
+					"y": -116.58,
+					"scaleX": 1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled2": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": 61,
+					"y": -116.58,
+					"scaleX": -1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"SelectionBW": {
+				"Selection": {
+					"name": "Selection_BK_3_M",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD": {
+				"Selection": {
+					"name": "Selection_BK_3_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD2": {
+				"Selection": {
+					"name": "Selection_BK_3_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD3": {
+				"Selection": {
+					"name": "Selection_BK_3_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWStatic": {
+				"Selection": {
+					"name": "Over_Anim_M_00",
+					"y": 0.5,
+					"width": 360,
+					"height": 233
+				}
+			},
+			"Selection_ADD_Idle": {
+				"Selection": {
+					"name": "Selection_BK_3_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Selection_Add": {
+				"Selection": {
+					"name": "Selection_BK_3_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Text_FreeSpin": {
+				"Text_FreeSpin": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			},
+			"Text_FreeSpinAdd": {
+				"Text_FreeSpinAdd": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			}
+		},
+		"Selection_4": {
+			"Neon_Glow": {
+				"Neon_Glow": {
+					"name": "Selection_Neon",
+					"color": "c6faaaff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_ADD": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_Header": {
+				"Num_Header": {
+					"name": "Num_Header_10",
+					"x": -400,
+					"y": 32,
+					"width": 80,
+					"height": 70
+				}
+			},
+			"Num_Header_Add": {
+				"Num_Header_Add": {
+					"name": "Num_Header_10",
+					"x": -400,
+					"y": 32,
+					"width": 80,
+					"height": 70
+				}
+			},
+			"Num_Multi": {
+				"Num_Multi": {
+					"name": "Num_Multi_10",
+					"x": 414,
+					"width": 300,
+					"height": 130
+				}
+			},
+			"Num_MultiAdd": {
+				"Num_MultiAdd": {
+					"name": "Num_Multi_10",
+					"x": 414,
+					"width": 300,
+					"height": 130
+				}
+			},
+			"Price_BK": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": -61,
+					"y": -116.58,
+					"scaleX": 1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled2": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": 61,
+					"y": -116.58,
+					"scaleX": -1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"SelectionBW": {
+				"Selection": {
+					"name": "Selection_BK_4_M",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD": {
+				"Selection": {
+					"name": "Selection_BK_4_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD2": {
+				"Selection": {
+					"name": "Selection_BK_4_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD3": {
+				"Selection": {
+					"name": "Selection_BK_4_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWStatic": {
+				"Selection": {
+					"name": "Over_Anim_M_00",
+					"y": 0.5,
+					"width": 360,
+					"height": 233
+				}
+			},
+			"Selection_ADD_Idle": {
+				"Selection": {
+					"name": "Selection_BK_4_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Selection_Add": {
+				"Selection": {
+					"name": "Selection_BK_4_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Text_FreeSpin": {
+				"Text_FreeSpin": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			},
+			"Text_FreeSpinAdd": {
+				"Text_FreeSpinAdd": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			}
+		},
+		"Selection_5": {
+			"Neon_Glow": {
+				"Neon_Glow": {
+					"name": "Selection_Neon",
+					"color": "c6faaaff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_ADD": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_Header": {
+				"Num_Header": {
+					"name": "Num_Header_07",
+					"x": -400,
+					"y": 32,
+					"width": 60,
+					"height": 70
+				}
+			},
+			"Num_Header_Add": {
+				"Num_Header_Add": {
+					"name": "Num_Header_07",
+					"x": -400,
+					"y": 32,
+					"width": 60,
+					"height": 70
+				}
+			},
+			"Num_Multi": {
+				"Num_Multi": {
+					"name": "Num_Multi_07",
+					"x": 414,
+					"width": 250,
+					"height": 120
+				}
+			},
+			"Num_MultiAdd": {
+				"Num_MultiAdd": {
+					"name": "Num_Multi_07",
+					"x": 414,
+					"width": 250,
+					"height": 120
+				}
+			},
+			"Price_BK": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": -61,
+					"y": -116.58,
+					"scaleX": 1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled2": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": 61,
+					"y": -116.58,
+					"scaleX": -1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"SelectionBW": {
+				"Selection": {
+					"name": "Selection_BK_5_M",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD": {
+				"Selection": {
+					"name": "Selection_BK_5_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD2": {
+				"Selection": {
+					"name": "Selection_BK_5_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD3": {
+				"Selection": {
+					"name": "Selection_BK_5_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWStatic": {
+				"Selection": {
+					"name": "Over_Anim_M_00",
+					"y": 0.5,
+					"width": 360,
+					"height": 233
+				}
+			},
+			"Selection_ADD_Idle": {
+				"Selection": {
+					"name": "Selection_BK_5_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Selection_Add": {
+				"Selection": {
+					"name": "Selection_BK_5_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Text_FreeSpin": {
+				"Text_FreeSpin": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			},
+			"Text_FreeSpinAdd": {
+				"Text_FreeSpinAdd": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			}
+		},
+		"Selection_6": {
+			"Neon_Glow": {
+				"Neon_Glow": {
+					"name": "Selection_Neon",
+					"color": "c6faaaff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_ADD": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_Header": {
+				"Num_Header": {
+					"name": "Num_Header_05",
+					"x": -400,
+					"y": 32,
+					"width": 60,
+					"height": 66
+				}
+			},
+			"Num_Header_Add": {
+				"Num_Header_Add": {
+					"name": "Num_Header_05",
+					"x": -400,
+					"y": 32,
+					"width": 60,
+					"height": 66
+				}
+			},
+			"Num_Multi": {
+				"Num_Multi": {
+					"name": "Num_Multi_05",
+					"x": 414,
+					"width": 260,
+					"height": 112
+				}
+			},
+			"Num_MultiAdd": {
+				"Num_MultiAdd": {
+					"name": "Num_Multi_05",
+					"x": 414,
+					"width": 260,
+					"height": 112
+				}
+			},
+			"Price_BK": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": -61,
+					"y": -116.58,
+					"scaleX": 1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled2": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": 61,
+					"y": -116.58,
+					"scaleX": -1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"SelectionBW": {
+				"Selection": {
+					"name": "Selection_BK_6_M",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD": {
+				"Selection": {
+					"name": "Selection_BK_6_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD2": {
+				"Selection": {
+					"name": "Selection_BK_6_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD3": {
+				"Selection": {
+					"name": "Selection_BK_6_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWStatic": {
+				"Selection": {
+					"name": "Over_Anim_M_00",
+					"y": 0.5,
+					"width": 360,
+					"height": 233
+				}
+			},
+			"Selection_ADD_Idle": {
+				"Selection": {
+					"name": "Selection_BK_6_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Selection_Add": {
+				"Selection": {
+					"name": "Selection_BK_6_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Text_FreeSpin": {
+				"Text_FreeSpin": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			},
+			"Text_FreeSpinAdd": {
+				"Text_FreeSpinAdd": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			}
+		},
+		"Selection_7": {
+			"Neon_Glow": {
+				"Neon_Glow": {
+					"name": "Selection_Neon",
+					"color": "c6faaaff",
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_ADD": {
+				"Num": {
+					"name": "Num_3",
+					"y": 132.36,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Num_Header": {
+				"Num_Header": {
+					"name": "Num_Header_Myst",
+					"x": -400,
+					"y": 32,
+					"width": 300,
+					"height": 60
+				}
+			},
+			"Num_Header_Add": {
+				"Num_Header_Add": {
+					"name": "Num_Header_Myst",
+					"x": -400,
+					"y": 32,
+					"width": 300,
+					"height": 60
+				}
+			},
+			"Num_Multi": {
+				"Num_Multi": {
+					"name": "Num_Multi_Myst",
+					"x": 414,
+					"width": 300,
+					"height": 100
+				}
+			},
+			"Num_MultiAdd": {
+				"Num_MultiAdd": {
+					"name": "Num_Multi_Myst",
+					"x": 414,
+					"width": 300,
+					"height": 100
+				}
+			},
+			"Price_BK": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": -63,
+					"y": -140.31,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Add2": {
+				"Price_BK": {
+					"name": "Price_BK_0",
+					"x": 61.5,
+					"y": -140.31,
+					"scaleY": -1,
+					"rotation": 180,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": -61,
+					"y": -116.58,
+					"scaleX": 1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"Price_BK_Disabled2": {
+				"Price_BK_Disabled": {
+					"name": "ReduceBet",
+					"color": "98ff55ff",
+					"x": 61,
+					"y": -116.58,
+					"scaleX": -1.4,
+					"width": 1,
+					"height": 1
+				}
+			},
+			"SelectionBW": {
+				"Selection": {
+					"name": "Selection_BK_7_M",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD": {
+				"Selection": {
+					"name": "Selection_BK_7_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD2": {
+				"Selection": {
+					"name": "Selection_BK_7_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWADD3": {
+				"Selection": {
+					"name": "Selection_BK_7_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"SelectionBWStatic": {
+				"Selection": {
+					"name": "Over_Anim_M_00",
+					"y": 0.5,
+					"width": 360,
+					"height": 233
+				}
+			},
+			"Selection_ADD_Idle": {
+				"Selection": {
+					"name": "Selection_BK_7_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Selection_Add": {
+				"Selection": {
+					"name": "Selection_BK_7_M",
+					"color": "ffffff78",
+					"width": 1341,
+					"height": 267
+				}
+			},
+			"Text_FreeSpin": {
+				"Text_FreeSpin": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			},
+			"Text_FreeSpinAdd": {
+				"Text_FreeSpinAdd": {
+					"name": "Txt_FreeSpin_1Line",
+					"x": -390,
+					"y": -30,
+					"width": 500,
+					"height": 120
+				}
+			}
+		}
+	},
+	"animations": {
+		"Active": {
+			"slots": {
+				"Neon_Glow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"OuterGlow_Left": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"OuterGlow_Right": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Over_Anim_0_Glow": {
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				}
+			}
+		},
+		"Dep": {
+			"slots": {
+				"Num": {
+					"color": [
+						{
+							"time": 0,
+							"color": "cacacaff"
+						}
+					]
+				},
+				"Over_Anim_0": {
+					"color": [
+						{
+							"time": 0,
+							"color": "a0a0a0ff"
+						}
+					],
+					"color": [
+						{
+							"time": 0,
+							"color": "a0a0a0ff"
+						}
+					]
+				},
+				"Over_Anim_0_Glow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "a0a0a0ff"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"SelectionBW": {
+					"color": [
+						{
+							"time": 0,
+							"color": "a0a0a0a0"
+						}
+					]
+				},
+				"SelectionBWADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "a0a0a0a0"
+						}
+					]
+				},
+				"SelectionBWADD2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "a0a0a0a0"
+						}
+					]
+				},
+				"SelectionBWADD3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "a0a0a0a0"
+						}
+					]
+				},
+				"SelectionBWStatic": {
+					"color": [
+						{
+							"time": 0,
+							"color": "fff3f3ff"
+						}
+					]
+				},
+				"Selection_ADD_Idle": {
+					"color": [
+						{
+							"time": 0,
+							"color": "a0a0a0a0"
+						}
+					]
+				},
+				"Selection_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "a0a0a0a0"
+						}
+					]
+				}
+			}
+		},
+		"Disabled": {
+			"slots": {
+				"Neon_Glow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Num": {
+					"color": [
+						{
+							"time": 0,
+							"color": "747474ff"
+						}
+					]
+				},
+				"Num_ADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "747474ff"
+						}
+					]
+				},
+				"Num_Header": {
+					"color": [
+						{
+							"time": 0,
+							"color": "747474ff"
+						}
+					]
+				},
+				"Num_Header_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "747474ff"
+						}
+					]
+				},
+				"Num_Multi": {
+					"color": [
+						{
+							"time": 0,
+							"color": "747474ff"
+						}
+					],
+					"color": [
+						{
+							"time": 0,
+							"color": "747474ff"
+						}
+					]
+				},
+				"Num_MultiAdd": {
+					"color": [
+						{
+							"time": 0,
+							"color": "747474ff"
+						}
+					]
+				},
+				"OuterGlow_Left": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"OuterGlow_Right": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Over_Anim_0": {
+					"color": [
+						{
+							"time": 0,
+							"color": "797878ff"
+						}
+					]
+				},
+				"Over_Anim_0_Glow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "797878ff"
+						}
+					],
+					"attachment": [
+						{
+							"time": 0,
+							"name": null
+						}
+					]
+				},
+				"Price_BK": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Price_BK2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Price_BK_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Price_BK_Add2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"SelectionBW": {
+					"color": [
+						{
+							"time": 0,
+							"color": "8b8a8aff"
+						}
+					]
+				},
+				"SelectionBWADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "8b8a8aff"
+						}
+					]
+				},
+				"SelectionBWADD2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "8b8a8aff"
+						}
+					]
+				},
+				"SelectionBWADD3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "8b8a8aff"
+						}
+					]
+				},
+				"Selection_ADD_Idle": {
+					"color": [
+						{
+							"time": 0,
+							"color": "8b8a8aff"
+						}
+					]
+				},
+				"Selection_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "8b8a8aff"
+						}
+					]
+				},
+				"Text_FreeSpin": {
+					"color": [
+						{
+							"time": 0,
+							"color": "747474ff"
+						}
+					]
+				},
+				"Text_FreeSpinAdd": {
+					"color": [
+						{
+							"time": 0,
+							"color": "747474ff"
+						}
+					]
+				}
+			}
+		},
+		"Idle": {
+			"slots": {
+				"Neon_Glow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.5,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1,
+							"color": "ffffff00"
+						},
+						{
+							"time": 1.5,
+							"color": "ffffffff"
+						},
+						{
+							"time": 2,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Over_Anim_0_Glow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.235,
+								0.11,
+								0.57,
+								0.56
+							]
+						},
+						{
+							"time": 0.4,
+							"color": "ffffffff",
+							"curve": [
+								0.27,
+								0.51,
+								0.605,
+								1
+							]
+						},
+						{
+							"time": 0.8333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Price_BK_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 1,
+							"color": "ffffff7e",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 2,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Price_BK_Add2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "6e7c1d00"
+						},
+						{
+							"time": 1,
+							"color": "ffffff7e",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 2,
+							"color": "6e7c1d00"
+						}
+					]
+				},
+				"SelectionBW": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": [
+								0.232,
+								0.11,
+								0.567,
+								0.57
+							]
+						},
+						{
+							"time": 1,
+							"color": "e4ca31ff",
+							"curve": [
+								0.273,
+								0.52,
+								0.608,
+								1
+							]
+						},
+						{
+							"time": 2,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"SelectionBWADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1,
+							"color": "e4ca31ff",
+							"curve": [
+								0.18,
+								0.11,
+								0.52,
+								1
+							]
+						},
+						{
+							"time": 2,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"SelectionBWADD2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1,
+							"color": "e4ca31ff",
+							"curve": [
+								0.18,
+								0.11,
+								0.52,
+								1
+							]
+						},
+						{
+							"time": 2,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"SelectionBWADD3": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1,
+							"color": "e4ca31ff",
+							"curve": [
+								0.18,
+								0.11,
+								0.52,
+								1
+							]
+						},
+						{
+							"time": 2,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Selection_ADD_Idle": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1,
+							"color": "e4ca31ff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 2,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Selection_Add": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": [
+								0.232,
+								0.11,
+								0.567,
+								0.57
+							]
+						},
+						{
+							"time": 1,
+							"color": "e4ca31ff",
+							"curve": [
+								0.273,
+								0.52,
+								0.608,
+								1
+							]
+						},
+						{
+							"time": 2,
+							"color": "ffffffff"
+						}
+					]
+				}
+			}
+		},
+		"Over": {
+			"slots": {
+				"Neon_Glow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff96"
+						}
+					]
+				},
+				"Num_ADD": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff52"
+						}
+					]
+				},
+				"OuterGlow_Left": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff96"
+						}
+					]
+				},
+				"OuterGlow_Right": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff96"
+						}
+					]
+				},
+				"Over_Anim_0_Glow": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.235,
+								0.11,
+								0.57,
+								0.56
+							]
+						},
+						{
+							"time": 0.4,
+							"color": "ffffffff",
+							"curve": [
+								0.27,
+								0.51,
+								0.605,
+								1
+							]
+						},
+						{
+							"time": 0.8333,
+							"color": "ffffff00"
+						}
+					]
+				}
+			}
+		}
+	}
+}

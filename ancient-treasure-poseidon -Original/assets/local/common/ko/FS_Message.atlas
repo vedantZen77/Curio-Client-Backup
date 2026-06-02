@@ -1,0 +1,33 @@
+FS_Message.png
+size: 461, 169
+format: png8
+filter: Linear, Linear
+repeat: none
+Txt_Free_Spins
+  rotate: false
+  xy: 3, 3
+  size: 329, 100
+  orig: 329, 100
+  offset: 0, 0
+  index: -1
+Txt_Extra_Glyphs
+  rotate: false
+  xy: 336, 3
+  size: 97, 100
+  orig: 97, 100
+  offset: 0, 0
+  index: -1
+Txt_Unlimited
+  rotate: false
+  xy: 3, 107
+  size: 239, 59
+  orig: 239, 59
+  offset: 0, 0
+  index: -1
+Txt_Extra_Free_Spins
+  rotate: false
+  xy: 246, 107
+  size: 212, 59
+  orig: 212, 59
+  offset: 0, 0
+  index: -1

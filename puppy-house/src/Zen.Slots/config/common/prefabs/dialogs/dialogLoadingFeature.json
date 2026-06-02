@@ -1,0 +1,15 @@
+[
+    {
+        "name": "Console_Dialog_LoadingFeature",
+        "prefab": "Console_Dialog",
+        "definition": {
+            "children": [
+                {
+                    "name": "LoadingFeature_Label",
+                    "prefab": "Console_Dialog_Label",
+                    "text": "Window_Loading_Lbl_LoadingFeature"
+                }
+            ]
+        }
+    }
+]

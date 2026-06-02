@@ -1,0 +1,426 @@
+[
+    {
+        "name": "fadeInDuringPickBonus", 
+        "type": "tweenOnMessage",
+        "definition": {
+            "tweenEntries": [
+                {
+                    // Show
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_REFRESH_TO_PICK_BONUS}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeIn",
+                            "delay": 0,
+                            "ease": "ease_in",
+                            "duration": 0.25,
+                            "to": {
+                                "isVisible": true,
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    // Hide
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_FROM_PICK_BONUS}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "name": "fadeOut",
+                            "delay": 0,
+                            "ease": "ease_out",
+                            "duration": 0.5,
+                            "to": {
+                                "isVisible": false,
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "fadeOutDuringPickBonus",
+        "template": "fadeInDuringPickBonus",
+        "definition": {
+            "tweenEntries": [
+                {
+                    // Hide
+                    "tweens": [
+                        {
+                            "to": {
+                                "isVisible": false,
+                                "alpha": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    // Show
+                    "tweens": [
+                        {
+                            "to": {
+                                "isVisible": true,
+                                "alpha": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "jackpotTweenT0Behavior",
+        "type": "tweenOnMessage",
+        "description": "Moves the Jackpot Meters to the correct spot for the pick bonus",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_TRANSITION_TO_PICK_BONUS}"
+                        ],
+                        "skip": [
+                            "${Game.Transition.Operations.DO_REFRESH_TO_PICK_BONUS}",
+                            "Config.PickBonus.Operations.DO_UPDATE_JACKPOT_METER_POSITIONS"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "ease_out",
+                            "duration": 1,
+                            "to": {
+                                "transform.position.x": 22,
+                                "transform.position.y": -130,
+                                "transform.scale.x": 1.1,
+                                "transform.scale.y": 1.1
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "to": {
+                                            "transform.position.x": 22,
+                                            "transform.position.y": -125,
+                                            "transform.scale.x": 1.1,
+                                            "transform.scale.y": 1.1
+                                        }
+                                    },
+                                    "portrait": {
+                                        "to": {
+                                            "transform.position.x": -164,
+                                            "transform.position.y": -98,
+                                            "transform.scale.x": 1.5,
+                                            "transform.scale.y": 1.5
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "ease": "ease_out",
+                            "duration": 1,
+                            "to": {
+                                "transform.position.x": 0,
+                                "transform.position.y": -158,
+                                "transform.scale.x": 1.05,
+                                "transform.scale.y": 1.05,
+                                "alpha": 1
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "to": {
+                                            "transform.position.x": 0,
+                                            "transform.position.y": -125,
+                                            "transform.scale.x": 1.05,
+                                            "transform.scale.y": 1.05,
+                                            "alpha": 1
+                                        }
+                                    },
+                                    "portrait": {
+                                        "to": {
+                                            "transform.position.x": 0,
+                                            "transform.position.y": -140,
+                                            "transform.scale.x": 1.1,
+                                            "transform.scale.y": 1.1,
+                                            "alpha": 1
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.PickBonus.Notifications.ON_WIN_TIER_0"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "duration": 0.25,
+                            "to": {
+                                "alpha": 0
+                            },
+                            "delay": 1.25
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "jackpotTweenT1Behavior",
+        "template": "jackpotTweenT0Behavior",
+        "description": "Moves the Jackpot Meters to the correct spot for the pick bonus",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "tweens": [
+                        {
+                            "to": {
+                                "transform.position.y": 24,
+                                "transform.scale.x": 1.05,
+                                "transform.scale.y": 1.05
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "to": {
+                                            "transform.position.y": 28,
+                                            "transform.scale.x": 1.05,
+                                            "transform.scale.y": 1.05
+                                        }
+                                    },
+                                    "portrait": {
+                                        "to": {
+                                            "transform.position.x": -166,
+                                            "transform.position.y": 85,
+                                            "transform.scale.x": 1.30,
+                                            "transform.scale.y": 1.30
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        // Message added on only one tier so it is sent only once for all meter tweens having completed.
+                        "onTweenComplete": [
+                            "Config.Transition.Notifications.ON_METER_LAYOUT_RESTORED"
+                        ]
+                    },
+                    "tweens": [
+                        {
+                            "deviceOverrides": {
+                                "desktop": {
+                                    "to": {
+                                        "transform.position.y": -41,
+                                        "transform.scale.x": 1,
+                                        "transform.scale.y": 1
+                                    }
+                                },
+                                "mobile": {
+                                    "landscape": {
+                                        "to": {
+                                            "transform.position.y": -37,
+                                            "transform.scale.x": 1,
+                                            "transform.scale.y": 1
+                                        }
+                                    },
+                                    "portrait": {
+                                        "to": {
+                                            "transform.position.y": -41,
+                                            "transform.scale.x": 1,
+                                            "transform.scale.y": 1
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.PickBonus.Notifications.ON_WIN_TIER_1"
+                        ]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "jackpotTweenT2Behavior",
+        "template": "jackpotTweenT0Behavior",
+        "description": "Moves the Jackpot Meters to the correct spot for the pick bonus",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "tweens": [
+                        {
+                            "to": {
+                                "transform.position.y": 171,
+                                "transform.scale.x": 1,
+                                "transform.scale.y": 1
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "to": {
+                                            "transform.position.y": 172,
+                                            "transform.scale.x": 1,
+                                            "transform.scale.y": 1
+                                        }
+                                    },
+                                    "portrait": {
+                                        "to": {
+                                            "transform.position.x": -468,
+                                            "transform.position.y": 198,
+                                            "transform.scale.x": 1.2,
+                                            "transform.scale.y": 1.2
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "tweens": [
+                        {
+                            "to": {
+                                "transform.position.y": 70,
+                                "transform.scale.x": 0.95,
+                                "transform.scale.y": 0.95
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "to": {
+                                            "transform.position.y": 71,
+                                            "transform.scale.x": 0.95,
+                                            "transform.scale.y": 0.95
+                                        }
+                                    },
+                                    "portrait": {
+                                        "to": {
+                                            "transform.position.y": 41,
+                                            "transform.scale.x": 0.95,
+                                            "transform.scale.y": 0.95
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.PickBonus.Notifications.ON_WIN_TIER_2"
+                        ]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name": "jackpotTweenT3Behavior",
+        "template": "jackpotTweenT0Behavior",
+        "description": "Moves the Jackpot Meters to the correct spot for the pick bonus",
+        "definition": {
+            "tweenEntries": [
+                {
+                    "tweens": [
+                        {
+                            "to": {
+                                "transform.position.y": 305,
+                                "transform.scale.x": 0.95,
+                                "transform.scale.y": 0.95
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "to": {
+                                            "transform.position.y": 310,
+                                            "transform.scale.x": 0.95,
+                                            "transform.scale.y": 0.95
+                                        }
+                                    },
+                                    "portrait": {
+                                        "to": {
+                                            "transform.position.x": 131,
+                                            "transform.position.y": 197,
+                                            "transform.scale.x": 1.2,
+                                            "transform.scale.y": 1.2
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "tweens": [
+                        {
+                            "to": {
+                                "transform.position.y": 165,
+                                "transform.scale.x": 0.9,
+                                "transform.scale.y": 0.9
+                            },
+                            "deviceOverrides": {
+                                "mobile": {
+                                    "landscape": {
+                                        "to": {
+                                            "transform.position.y": 170,
+                                            "transform.scale.x": 0.9,
+                                            "transform.scale.y": 0.9
+                                        }
+                                    },
+                                    "portrait": {
+                                        "to": {
+                                            "transform.position.y": 119,
+                                            "transform.scale.x": 0.9,
+                                            "transform.scale.y": 0.9
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": {
+                        "start": [
+                            "Config.PickBonus.Notifications.ON_WIN_TIER_3"
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+]

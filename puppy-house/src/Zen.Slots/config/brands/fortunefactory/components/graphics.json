@@ -1,0 +1,42 @@
+[
+    {
+        "name": "RoundedPanelBackground",
+        "type": "nineSlicePlane",
+        "definition": {
+            "assetName": "Btn_ToolTip.png",
+            "top": 0,
+            "right": 26,
+            "bottom": 0,
+            "left": 26,
+            "width": 195,
+            "height": 60
+        }
+    },
+    {
+        "name": "RoundedPanelBackground_Landscape",
+        "template": "RoundedPanelBackground",
+        "definition": {
+            "deviceOverrides": {
+                "mobile": {
+                    "landscape": {
+                        "isVisible": true
+                    },
+                    "portrait": {
+                        "isVisible": false
+                    }
+                }
+            }
+        }
+    },
+    {
+        "name": "RoundedPanelBackground_Landscape_FreeGames",
+        "template": "RoundedPanelBackground_Landscape",
+        "definition": {
+            "assetName": "Btn_FreeGames_BG.png",
+            "right": 13,
+            "left": 13,
+            "width": 402,
+            "height": 30
+        }
+    }
+]

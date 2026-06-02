@@ -1,0 +1,64 @@
+[
+    {
+        "name": "Console_BetProxy_MaxBet",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "BetProxy.MaxBet"
+            ],
+            "outputs": [
+                "Proxy:BetMax",
+                "Analytics:BetLastFromMax",
+                "CLOSE_ALL_DIALOGS",
+                "HIDE_CONSOLE_MENU"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetProxy_BetClicked",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "BetProxy.BetClicked"
+            ],
+            "outputs": [
+                "resetConsoleMenuRadioGroup",
+                "BET_CLICKED",
+                "SELECT_MENU_ITEM_BET",
+                "AutoPlay.Stop"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetProxy_IncreaseBet",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "BetProxy.IncreaseBet"
+            ],
+            "outputs": [
+                "FinancialMessage.IncreaseBet",
+                "BET_UPDATED",
+                "Analytics:BetLastFromBottom",
+                "CLOSE_ALL_DIALOGS",
+                "HIDE_CONSOLE_MENU"
+            ]
+        }
+    },
+    {
+        "name": "Console_BetProxy_DecreaseBet",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "BetProxy.DecreaseBet"
+            ],
+            "outputs": [
+                "FinancialMessage.DecreaseBet",
+                "BET_UPDATED",
+                "Analytics:BetLastFromBottom",
+                "CLOSE_ALL_DIALOGS",
+                "HIDE_CONSOLE_MENU"
+            ]
+        }
+    }    
+]

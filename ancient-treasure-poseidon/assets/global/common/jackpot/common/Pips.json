@@ -1,0 +1,1230 @@
+{
+	"skeleton": {
+		"hash": "8wLx0VhVu9WWismi7QJz1OZESwU",
+		"spine": "3.7.94",
+		"width": 152.55,
+		"height": 40.88,
+		"images": "./images/",
+		"audio": ""
+	},
+	"bones": [
+		{
+			"name": "root",
+			"scaleX": 0.25,
+			"scaleY": 0.25
+		},
+		{
+			"name": "MAIN",
+			"parent": "root",
+			"x": 20.6,
+			"y": 2
+		},
+		{
+			"name": "JP_PipLeft",
+			"parent": "MAIN",
+			"x": -234.68,
+			"y": -139.83,
+			"scaleX": 0.545,
+			"scaleY": 0.545
+		},
+		{
+			"name": "JP_PipsMid",
+			"parent": "MAIN",
+			"x": -7.64,
+			"y": -139.83,
+			"scaleX": 0.545,
+			"scaleY": 0.545
+		},
+		{
+			"name": "JP_PipsRight",
+			"parent": "MAIN",
+			"x": 212.67,
+			"y": -139.83,
+			"scaleX": 0.545,
+			"scaleY": 0.545
+		},
+		{
+			"name": "Glow",
+			"parent": "MAIN"
+		},
+		{
+			"name": "Glow2",
+			"parent": "MAIN"
+		},
+		{
+			"name": "Glow3",
+			"parent": "MAIN"
+		}
+	],
+	"slots": [
+		{
+			"name": "Pick Slots2",
+			"bone": "JP_PipLeft",
+			"color": "ffffff00",
+			"attachment": "Pip"
+		},
+		{
+			"name": "Pick Slots6",
+			"bone": "JP_PipsMid",
+			"color": "ffffff00",
+			"attachment": "Pip"
+		},
+		{
+			"name": "Pick Slots10",
+			"bone": "JP_PipsRight",
+			"color": "ffffff00",
+			"attachment": "Pip"
+		},
+		{
+			"name": "Pick Slots",
+			"bone": "JP_PipLeft",
+			"color": "ffffff00",
+			"attachment": "Pip"
+		},
+		{
+			"name": "Pick Slots5",
+			"bone": "JP_PipsMid",
+			"color": "ffffff00",
+			"attachment": "Pip"
+		},
+		{
+			"name": "Pick Slots9",
+			"bone": "JP_PipsRight",
+			"color": "ffffff00",
+			"attachment": "Pip"
+		},
+		{
+			"name": "BlueGlow_10",
+			"bone": "Glow"
+		},
+		{
+			"name": "BlueGlow_11",
+			"bone": "Glow2"
+		},
+		{
+			"name": "BlueGlow_12",
+			"bone": "Glow3"
+		}
+	],
+	"skins": {
+		"default": {
+			"BlueGlow_10": {
+				"BlueGlow_10": {
+					"width": 300,
+					"height": 300
+				}
+			},
+			"BlueGlow_11": {
+				"BlueGlow_10": {
+					"width": 300,
+					"height": 300
+				}
+			},
+			"BlueGlow_12": {
+				"BlueGlow_10": {
+					"width": 300,
+					"height": 300
+				}
+			}
+		},
+		"Tier_0": {
+			"Pick Slots": {
+				"Pip": {
+					"name": "GoldFrame_Mega_Pip",
+					"x": 1.17,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots10": {
+				"Pip": {
+					"name": "Mega",
+					"x": -2.94,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots2": {
+				"Pip": {
+					"name": "Mega",
+					"x": 1.17,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots5": {
+				"Pip": {
+					"name": "GoldFrame_Mega_Pip",
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots6": {
+				"Pip": {
+					"name": "Mega",
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots9": {
+				"Pip": {
+					"name": "GoldFrame_Mega_Pip",
+					"x": -2.94,
+					"width": 300,
+					"height": 300
+				}
+			}
+		},
+		"Tier_1": {
+			"Pick Slots": {
+				"Pip": {
+					"name": "Gold_Frame_Pip",
+					"x": 1.17,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots10": {
+				"Pip": {
+					"name": "Major",
+					"x": -2.94,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots2": {
+				"Pip": {
+					"name": "Major",
+					"x": 1.17,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots5": {
+				"Pip": {
+					"name": "Gold_Frame_Pip",
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots6": {
+				"Pip": {
+					"name": "Major",
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots9": {
+				"Pip": {
+					"name": "Gold_Frame_Pip",
+					"x": -2.94,
+					"width": 300,
+					"height": 300
+				}
+			}
+		},
+		"Tier_2": {
+			"Pick Slots": {
+				"Pip": {
+					"name": "Gold_Frame_Pip",
+					"x": 1.17,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots10": {
+				"Pip": {
+					"name": "Minor",
+					"x": -2.94,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots2": {
+				"Pip": {
+					"name": "Minor",
+					"x": 1.17,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots5": {
+				"Pip": {
+					"name": "Gold_Frame_Pip",
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots6": {
+				"Pip": {
+					"name": "Minor",
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots9": {
+				"Pip": {
+					"name": "Gold_Frame_Pip",
+					"x": -2.94,
+					"width": 300,
+					"height": 300
+				}
+			}
+		},
+		"Tier_3": {
+			"Pick Slots": {
+				"Pip": {
+					"name": "Gold_Frame_Pip",
+					"x": 1.17,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots10": {
+				"Pip": {
+					"name": "Mini",
+					"x": -2.94,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots2": {
+				"Pip": {
+					"name": "Mini",
+					"x": 1.17,
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots5": {
+				"Pip": {
+					"name": "Gold_Frame_Pip",
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots6": {
+				"Pip": {
+					"name": "Mini",
+					"width": 300,
+					"height": 300
+				}
+			},
+			"Pick Slots9": {
+				"Pip": {
+					"name": "Gold_Frame_Pip",
+					"width": 300,
+					"height": 300
+				}
+			}
+		}
+	},
+	"animations": {
+		"PipEmptyStatic": {
+			"slots": {
+				"Pick Slots": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "272727ff"
+						}
+					]
+				},
+				"Pick Slots5": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots6": {
+					"color": [
+						{
+							"time": 0,
+							"color": "272727ff"
+						}
+					]
+				},
+				"Pick Slots9": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots10": {
+					"color": [
+						{
+							"time": 0,
+							"color": "272727ff"
+						}
+					]
+				}
+			}
+		},
+		"PipPickFadeIn": {
+			"slots": {
+				"BlueGlow_10": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.1,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"BlueGlow_11": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.1,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"BlueGlow_12": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.1,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Pick Slots": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.2667,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.5333,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 1,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.2667,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.5333,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1,
+							"color": "272727ff"
+						}
+					]
+				},
+				"Pick Slots5": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.2667,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.5333,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 1,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots6": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.2667,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.5333,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1,
+							"color": "272727ff"
+						}
+					]
+				},
+				"Pick Slots9": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.2667,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots10": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						},
+						{
+							"time": 0.2667,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.5333,
+							"color": "ffffffff",
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 1,
+							"color": "272727ff"
+						}
+					]
+				}
+			},
+			"bones": {
+				"Glow": {
+					"translate": [
+						{
+							"time": 0,
+							"x": -219.91,
+							"y": -146.61
+						}
+					],
+					"scale": [
+						{
+							"time": 0,
+							"x": 2.287,
+							"y": 2.132
+						}
+					]
+				},
+				"Glow2": {
+					"translate": [
+						{
+							"time": 0,
+							"x": 4.31,
+							"y": -146.61
+						}
+					],
+					"scale": [
+						{
+							"time": 0,
+							"x": 2.287,
+							"y": 2.132
+						}
+					]
+				},
+				"Glow3": {
+					"translate": [
+						{
+							"time": 0,
+							"x": 228.54,
+							"y": -146.61
+						}
+					],
+					"scale": [
+						{
+							"time": 0,
+							"x": 2.287,
+							"y": 2.132
+						}
+					]
+				},
+				"JP_PipLeft": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1
+						},
+						{
+							"time": 0.2667,
+							"x": 1.324,
+							"y": 1.324
+						},
+						{
+							"time": 0.3667,
+							"x": 0.906,
+							"y": 0.906,
+							"curve": [
+								0.25,
+								0,
+								0.779,
+								0.42
+							]
+						},
+						{
+							"time": 0.5333,
+							"x": 1,
+							"y": 1
+						}
+					]
+				},
+				"JP_PipsMid": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1
+						},
+						{
+							"time": 0.2667,
+							"x": 1.324,
+							"y": 1.324
+						},
+						{
+							"time": 0.3667,
+							"x": 0.906,
+							"y": 0.906,
+							"curve": [
+								0.25,
+								0,
+								0.779,
+								0.42
+							]
+						},
+						{
+							"time": 0.5333,
+							"x": 1,
+							"y": 1
+						}
+					]
+				},
+				"JP_PipsRight": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1
+						},
+						{
+							"time": 0.2667,
+							"x": 1.324,
+							"y": 1.324
+						},
+						{
+							"time": 0.3667,
+							"x": 0.906,
+							"y": 0.906,
+							"curve": [
+								0.25,
+								0,
+								0.779,
+								0.42
+							]
+						},
+						{
+							"time": 0.5333,
+							"x": 1,
+							"y": 1
+						}
+					]
+				}
+			}
+		},
+		"PipPickFadeOut": {
+			"slots": {
+				"Pick Slots": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Pick Slots2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Pick Slots5": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Pick Slots6": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Pick Slots9": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Pick Slots10": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffff00"
+						}
+					]
+				}
+			}
+		},
+		"PipPickOne": {
+			"slots": {
+				"Pick Slots": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.2,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "272727ff"
+						},
+						{
+							"time": 0.2,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots5": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots6": {
+					"color": [
+						{
+							"time": 0,
+							"color": "272727ff"
+						}
+					]
+				},
+				"Pick Slots9": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots10": {
+					"color": [
+						{
+							"time": 0,
+							"color": "272727ff"
+						}
+					]
+				}
+			},
+			"bones": {
+				"JP_PipLeft": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1
+						},
+						{
+							"time": 0.2,
+							"x": 1.519,
+							"y": 1.519,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.5,
+							"x": 0.856,
+							"y": 0.856
+						},
+						{
+							"time": 0.6667,
+							"x": 1,
+							"y": 1
+						}
+					]
+				}
+			}
+		},
+		"PipPickThree": {
+			"slots": {
+				"Pick Slots": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots5": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots6": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots9": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.2,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots10": {
+					"color": [
+						{
+							"time": 0,
+							"color": "272727ff"
+						},
+						{
+							"time": 0.2,
+							"color": "ffffffff"
+						}
+					]
+				}
+			},
+			"bones": {
+				"JP_PipsRight": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1
+						},
+						{
+							"time": 0.2,
+							"x": 1.519,
+							"y": 1.519,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.5,
+							"x": 0.856,
+							"y": 0.856
+						},
+						{
+							"time": 0.6667,
+							"x": 1,
+							"y": 1
+						}
+					]
+				}
+			}
+		},
+		"PipPickTwo": {
+			"slots": {
+				"Pick Slots": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots5": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff",
+							"curve": "stepped"
+						},
+						{
+							"time": 0.2,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots6": {
+					"color": [
+						{
+							"time": 0,
+							"color": "272727ff"
+						},
+						{
+							"time": 0.2,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots9": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots10": {
+					"color": [
+						{
+							"time": 0,
+							"color": "272727ff"
+						}
+					]
+				}
+			},
+			"bones": {
+				"JP_PipsMid": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1
+						},
+						{
+							"time": 0.2,
+							"x": 1.519,
+							"y": 1.519,
+							"curve": [
+								0.25,
+								0,
+								0.75,
+								1
+							]
+						},
+						{
+							"time": 0.5,
+							"x": 0.856,
+							"y": 0.856
+						},
+						{
+							"time": 0.6667,
+							"x": 1,
+							"y": 1
+						}
+					]
+				}
+			}
+		},
+		"PipPickWinAllThree": {
+			"slots": {
+				"Pick Slots": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots2": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots5": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots6": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots9": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				},
+				"Pick Slots10": {
+					"color": [
+						{
+							"time": 0,
+							"color": "ffffffff"
+						}
+					]
+				}
+			},
+			"bones": {
+				"JP_PipLeft": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1
+						}
+					]
+				},
+				"JP_PipsMid": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1
+						}
+					]
+				},
+				"JP_PipsRight": {
+					"scale": [
+						{
+							"time": 0,
+							"x": 1,
+							"y": 1
+						}
+					]
+				}
+			}
+		},
+		"Static": {},
+		"WinFadeOut": {
+			"slots": {
+				"Pick Slots": {
+					"color": [
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Pick Slots2": {
+					"color": [
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Pick Slots5": {
+					"color": [
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Pick Slots6": {
+					"color": [
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Pick Slots9": {
+					"color": [
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				},
+				"Pick Slots10": {
+					"color": [
+						{
+							"time": 1,
+							"color": "ffffffff"
+						},
+						{
+							"time": 1.3333,
+							"color": "ffffff00"
+						}
+					]
+				}
+			}
+		}
+	}
+}

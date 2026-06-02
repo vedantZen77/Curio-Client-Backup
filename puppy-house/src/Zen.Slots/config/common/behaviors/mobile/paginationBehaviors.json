@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Menu_Pagination",
+        "type": "pagination",
+        "definition": {
+            "scrollPanelName": "Mobile_Console_Menu",
+            "paginationDotNames": [
+                "Mobile_Console_Menu_Pagination_Dot_01",
+                "Mobile_Console_Menu_Pagination_Dot_02",
+                "Mobile_Console_Menu_Pagination_Dot_03"
+            ]
+        }
+    }
+]

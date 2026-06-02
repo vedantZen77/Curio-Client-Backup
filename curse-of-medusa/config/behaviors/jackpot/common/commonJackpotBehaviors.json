@@ -1,0 +1,102 @@
+[
+    {
+        "name": "updateJackpotOnSecondaryLoad",
+        "type": "updateJackpotContext",
+        "description": "Updates the context of the jackpot from the packet on secondary asset load.",
+        "definition": {
+            "messages": [
+                "${Game.Jackpot.Operations.DO_UPDATE_POT_LEVEL}"
+            ],
+            "contextName": "CumulativeWildCounter",
+            "clearIfUndefined": true,
+            "tokensToGrowPot": 5,
+            "tokensToGrowOverrides": {
+                "0": 1
+            },
+            "potGrowthTiers": 7
+        }
+    },
+    {
+        "name": "notifyInDesktop",
+        "type": "messageProxy",
+        "definition": {
+            "destroyAfterTrigger": true,
+            "inputs": [
+                "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.BasicDeviceType.DESKTOP}"
+            ],
+            "outputs": [
+                "Config.General.Notifications.ON_LOAD_INTO_DESKTOP",
+                {
+                    "code": "Config.General.Notifications.ON_LOAD_INTO_DESKTOP_DELAYED",
+                    "postType": "post"
+                }
+            ]
+        }
+    },
+    {
+        "name": "moveJackpotInDesktop",
+        "type": "changeParentingOnMessage",
+        "definition": {
+            "entries": [
+                {
+                    "triggerMessages": [
+                        "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.PORTRAIT}"
+                    ],
+                    "index": 1
+                },
+                {
+                    "triggerMessages": [
+                        "Config.General.Notifications.ON_LOAD_INTO_DESKTOP",
+                        "Config.General.Notifications.ON_LOAD_INTO_DESKTOP_DELAYED",
+                        "${Zen.BrowserManager.MESSAGE_ORIENTATION_CHANGED}:${Zen.Orientation.LANDSCAPE}"
+                    ],
+                    "index": 4
+                }
+            ]
+        }
+    },
+    {
+        "name": "pokerStarsJackpotPositionController",
+        "type": "changePropertiesOnMessage",
+        "definition": {
+            "states": [
+                {
+                    "messages": [
+                        "OrientationChanged:landscape"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.ClientData.ALTERNATIVE_MENU_POSITION}": true
+                        }
+                    },
+                    "properties": {
+                        "transform":{
+                            "position":{
+                                "x": 192,
+                                "y": 218
+                            }
+                        }
+                    }
+                },
+                {
+                    "messages": [
+                        "OrientationChanged:landscape"
+                    ],
+                    "conditions": {
+                        "dataKeys": {
+                            "${Zen.Slots.ClientData.ALTERNATIVE_MENU_POSITION}": false
+                        }
+                    },
+                    "properties": {
+                        "transform":{
+                            "position":{
+                                "x": 192,
+                                "y": 218
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    }
+]

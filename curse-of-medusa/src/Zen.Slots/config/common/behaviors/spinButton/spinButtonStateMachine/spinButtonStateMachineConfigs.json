@@ -1,0 +1,407 @@
+[
+    {
+        "name": "consoleSpinButtonDynamicStateMachine",
+        "type": "dynamicStateMachine",
+        "description": "Swaps the spin buttons visual states",
+        "definition": {
+            "stateGroupMessageCode": "SPIN_BUTTON_CHANGE_STATE",
+            "states": [
+                "${Zen.Console.SpinButtonStates.STATE_INIT}",
+                "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}",
+                "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}",
+                "${Zen.Console.SpinButtonStates.STATE_DISABLED}",
+                "${Zen.Console.SpinButtonStates.STATE_DISABLED_STOP}",
+                "${Zen.Console.SpinButtonStates.STATE_HIDDEN}",
+                "${Zen.Console.SpinButtonStates.TRANSITION_SPIN_INTO_DISABLED_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.TRANSITION_SPIN_INTO_READY_TO_STOP_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.STATE_FREESPIN_READY_TO_SPIN}",
+                "${Zen.Console.SpinButtonStates.STATE_SPIN_INTO_HIDDEN_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_SPIN_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_SPIN_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.TRANSITION_DISABLED_SPIN_TO_READY_TO_SPIN_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.TRANSITION_READY_TO_STOP_TO_READY_TO_SPIN_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_STOP_ANIMATION}"
+            ]
+        }
+    },
+    {
+        "name": "${Zen.Console.SpinButtonStates.STATE_INIT}",
+        "type": "buttonState",
+        "description": "The state the spin button is in while the game loads.  It does not respond to input or run any animations.",
+        "definition": {
+            "stateName": "${Zen.Console.SpinButtonStates.STATE_INIT}",
+            "changeMap": {
+                "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_SPIN_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.STATE_DISABLED}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_SPIN_ANIMATION}"
+            }
+        }
+    },
+    {
+        "name": "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}",
+        "type": "spinButtonState",
+        "description": "Snaps to enabled visual and responds to user input with base game visuals.  Has base game visuals for the attract. Sends 'GAME_START_ROUND' when activated, locks and transitions to 'Primed' state until an action queue tells it the next state to enter.",
+        "definition": {
+            "stateName": "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}",
+            "changeMap": {
+                "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.STATE_DISABLED}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_SPIN_ANIMATION}"
+            },
+            "enterMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "SWAP_ASSETS_SPIN_BUTTON"
+                },
+                {
+                    "code": "spinButton_baseGame_attract_control",
+                    "parcel": {
+                        "start": true
+                    }
+                }
+            ],
+            "onMouseClickMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "Analytics:SpinOriginButton"
+                }
+            ],
+            "onKeyClickMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "Analytics:SpinOriginSpace"
+                }
+            ],
+            "onClickMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_spin_idle"
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "SPIN_BUTTON_CHANGE_STATE",
+                    "parcel": {
+                        "newState": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_SPIN_ANIMATION}"
+                    }
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "DISABLE_CONSOLE_CONTROLS"
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "GAME_START_ROUND"
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "PLAYER_INITIATED_SPIN"
+                }
+            ],
+            "longPressEnabled": true,
+            "onLongPressMessages": [
+                {
+                    "code": "SHOW_TUTORIAL_SCREEN"
+                },
+                {
+                    "code": "HIDE_CONSOLE_MENU"
+                }
+            ],
+            "onOverMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_baseGame_attract_control",
+                    "parcel": {
+                        "stop": true
+                    }
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_spin_onOver"
+                }
+            ],
+            "onOutMessages": [
+                {
+                    "code": "spinButton_baseGame_attract_control",
+                    "parcel": {
+                        "start": true
+                    }
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_spin_onOut"
+                }
+            ],
+            "onDownMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_spin_onDown"
+                }
+            ],
+            "onUpOutsideMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_spin_idle"
+                }
+            ],
+            "lockOnClick": true,
+            "exitMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_baseGame_attract_control",
+                    "parcel": {
+                        "stop": true
+                    }
+                }
+            ],
+            "updateBehaviors": [
+                "baseGameAttractTimedMessage"
+            ]
+        }
+    },
+    {
+        "name": "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}",
+        "type": "spinButtonState",
+        "description": "Has Stop button visuals, best entered via a Transition. Responds to user input with base game quick stop visuals.  Sends 'signalQuickStop' message when activated, locks and transitions to 'QuiskStopped' state until an action queue tells it the next state to enter.",
+        "definition": {
+            "stateName": "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}",
+            "changeMap": {
+                "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}": "${Zen.Console.SpinButtonStates.TRANSITION_READY_TO_STOP_TO_READY_TO_SPIN_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.STATE_DISABLED}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_SPIN_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.STATE_DISABLED_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_STOP_ANIMATION}"
+            },
+            "onMouseClickMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "Analytics:StopOriginButton"
+                }
+            ],
+            "onKeyClickMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "Analytics:StopOriginSpace"
+                }
+            ],
+            "onClickMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_stop_to_disabled"
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "SPIN_BUTTON_CHANGE_STATE",
+                    "parcel": {
+                        "newState": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_SPIN_ANIMATION}"
+                    }
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "signalQuickStop"
+                }
+            ],
+            "onOverMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_stop_onOver"
+                }
+            ],
+            "onOutMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_stop_onOut"
+                }
+            ],
+            "onDownMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_stop_onDown"
+                }
+            ],
+            "onUpOutsideMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_stop_idle"
+                }
+            ],
+            "lockOnClick": true
+        }
+    },
+    {
+        "name": "${Zen.Console.SpinButtonStates.STATE_DISABLED}",
+        "type": "buttonState",
+        "description": "The transition into this state updates the visuals (see change maps on other states). This state stops responing to input with the exception of sending the generic 'SPIN_CLICKED' message when activated",
+        "definition": {
+            "stateName": "${Zen.Console.SpinButtonStates.STATE_DISABLED}",
+            "changeMap": {
+                "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}": "${Zen.Console.SpinButtonStates.TRANSITION_DISABLED_SPIN_TO_READY_TO_SPIN_ANIMATION}"
+            },
+            "enterMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_disabledSpin_idle"
+                }
+            ],
+            "exitMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_disabledSpin_to_spin"
+                }
+            ]
+        }
+    },
+    {
+        "name": "${Zen.Console.SpinButtonStates.STATE_DISABLED_STOP}",
+        "type": "buttonState",
+        "description": "The transition into this state updates the visuals (see change maps on other states). This state stops responding to input with the exception of sending the generic 'SPIN_CLICKED' message when activated",
+        "definition": {
+            "stateName": "${Zen.Console.SpinButtonStates.STATE_DISABLED_STOP}",
+            "changeMap": {
+                "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}"
+            },
+            "enterMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_disabledStop_idle"
+                }
+            ],
+            "exitMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_disabledStop_to_stop"
+                }
+            ]
+        }
+    },
+    {
+        "name": "${Zen.Console.SpinButtonStates.STATE_HIDDEN}",
+        "type": "buttonState",
+        "description": "The transition into this state updates the visuals (see change maps on other states). This state stops responding to all input.",
+        "definition": {
+            "stateName": "${Zen.Console.SpinButtonStates.STATE_HIDDEN}",
+            "changeMap": {
+                "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_SPIN_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.STATE_DISABLED}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_SPIN_ANIMATION}"
+            },
+            "enterMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "HIDE_SPIN_BUTTON"
+                }
+            ],
+            "exitMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "SHOW_SPIN_BUTTON"
+                }
+            ]
+        }
+    },
+    {
+        "name": "${Zen.Console.SpinButtonStates.STATE_FREESPIN_READY_TO_SPIN}",
+        "type": "spinButtonState",
+        "description": "Play an into animation and responds to user input with feature visuals.  Has feature specific visuals for the attract. Sends 'GAME_START_ROUND' when clicked, transitions directly to 'Disabled' when clicked. ",
+        "definition": {
+            "stateName": "${Zen.Console.SpinButtonStates.STATE_FREESPIN_READY_TO_SPIN}",
+            "changeMap": {
+                "${Zen.Console.SpinButtonStates.STATE_READY_TO_STOP}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_STOP_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.STATE_READY_TO_SPIN}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_READY_TO_SPIN_ANIMATION}",
+                "${Zen.Console.SpinButtonStates.STATE_DISABLED}": "${Zen.Console.SpinButtonStates.TRANSITION_SNAP_TO_DISABLED_SPIN_ANIMATION}"
+            },
+            "enterMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_freeSpin_intro"
+                },
+                {
+                    "code": "spinButton_freeSpin_attract_control",
+                    "parcel": {
+                        "start": true
+                    }
+                }
+            ],
+            "onClickMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_spin_idle"
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "SPIN_BUTTON_CHANGE_STATE",
+                    "parcel": {
+                        "newState": "${Zen.Console.SpinButtonStates.STATE_SPIN_INTO_HIDDEN_ANIMATION}"
+                    }
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "DISABLE_CONSOLE_CONTROLS"
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "GAME_START_ROUND"
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "PLAYER_INITIATED_SPIN"
+                }
+            ],
+            "longPressEnabled": true,
+            "onLongPressMessages": [
+                {
+                    "code": "SHOW_TUTORIAL_SCREEN"
+                },
+                {
+                    "code": "HIDE_CONSOLE_MENU"
+                }
+            ],
+            "onOverMessages": [
+                {
+                    "code": "spinButton_freeSpin_attract_control",
+                    "parcel": {
+                        "stop": true
+                    }
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_spin_onOver"
+                }
+            ],
+            "onOutMessages": [
+                {
+                    "code": "spinButton_freeSpin_attract_control",
+                    "parcel": {
+                        "start": true
+                    }
+                },
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_spin_onOut"
+                }
+            ],
+            "onDownMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_spin_onDown"
+                }
+            ],
+            "onUpOutsideMessages": [
+                {
+                    "postType": "postPriority",
+                    "code": "spinButton_spin_idle"
+                }
+            ],
+            "lockOnClick": true,
+            "exitMessages": [
+                {
+                    "code": "spinButton_freeSpin_attract_control",
+                    "parcel": {
+                        "stop": true
+                    }
+                }
+            ],
+            "updateBehaviors": [
+                "freeSpinAttractTimedMessage"
+            ]
+        }
+    }
+]

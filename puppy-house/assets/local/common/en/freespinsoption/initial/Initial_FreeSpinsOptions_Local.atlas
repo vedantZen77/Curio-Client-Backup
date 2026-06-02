@@ -1,0 +1,41 @@
+Initial_FreeSpinsOptions_Local-0.png
+size: 1408, 122
+format: png
+filter: Linear, Linear
+repeat: none
+Txt_FeatureBuy_Menu_FREEGAMES
+  rotate: false
+  xy: 4, 4
+  size: 992, 112
+  orig: 992, 112
+  offset: 0, 0
+  index: -1
+Txt_FreeSpin_2Line
+  rotate: false
+  xy: 1000, 4
+  size: 150, 70
+  orig: 150, 70
+  offset: 0, 0
+  index: -1
+Num_Header_Myst
+  rotate: false
+  xy: 1000, 78
+  size: 150, 30
+  orig: 150, 30
+  offset: 0, 0
+  index: -1
+Txt_FreeSpin_1Line
+  rotate: false
+  xy: 1154, 4
+  size: 250, 60
+  orig: 250, 60
+  offset: 0, 0
+  index: -1
+Num_Multi_Myst
+  rotate: false
+  xy: 1154, 68
+  size: 150, 50
+  orig: 150, 50
+  offset: 0, 0
+  index: -1
+

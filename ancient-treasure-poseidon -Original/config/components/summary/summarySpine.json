@@ -1,0 +1,73 @@
+[
+    {
+        "name": "pickBonusSummarySpine",
+        "type": "spineAnimation",
+        "description": "Spine Component for the Pick Bonus summary.",
+        "definition": {
+            "assetName": "Initial_JM_Summary_Pick.json",
+            "secondaryAssets": [
+                {
+                    "autoPlayOnLoad": false,
+                    "assetName": "JM_Summary_Pick.json",
+                    "messages": [
+                        "${Zen.AssetManager.Messages.AssetLoaded}:JM_Summary_Pick.json",
+                        "Config.Loading.Notifications.ON_JACKPOT_SECONDARY_LOADED",
+                        "${Game.Transition.Operations.DO_SET_SUMMARY_AWARD_TEXT}",
+                        "${Game.Transition.Notifications.ON_PLAY_SUMMARY}",
+                        "${Game.Transition.Notifications.ON_PLAY_SUMMARY_REFRESH}"
+                    ]
+                }
+            ],
+            "animationId": "Intro_Seq",
+            "loop": false,
+            "autoPlay": false,
+            "setVisibleOnPlay": true,
+            "skinChangeMessages": {
+                "Config.PickBonus.Notifications.ON_WIN_TIER_0": "Tier_0",
+                "Config.PickBonus.Notifications.ON_WIN_TIER_1": "Tier_1",
+                "Config.PickBonus.Notifications.ON_WIN_TIER_2": "Tier_2",
+                "Config.PickBonus.Notifications.ON_WIN_TIER_3": "Tier_3"
+            },
+            "animationSequences": [
+                {
+                    "name": "Intro_Seq",
+                    "loop": false,
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY}",
+                        "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_REFRESH}"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "animation",
+                            "animationName": "PickSummaryFadeIn",
+                            "loop": false
+                        },
+                        {
+                            "type": "animation",
+                            "animationName": "PickSummaryLoop",
+                            "loop": true
+                        }
+                    ]
+                },
+                {
+                    "name": "Outro_Seq",
+                    "loop": false,
+                    "playMessages": [
+                        "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY_OUTRO}"
+                    ],
+                    "sequenceEntries": [
+                        {
+                            "type": "timer",
+                            "duration": 1.0
+                        },
+                        {
+                            "type": "animation",
+                            "animationName": "PickSummaryFadeOut",
+                            "loop": false
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

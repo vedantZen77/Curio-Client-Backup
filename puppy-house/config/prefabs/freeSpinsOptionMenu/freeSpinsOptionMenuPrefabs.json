@@ -1,0 +1,323 @@
+[
+  {
+    "name": "freeSpinsOptionMenuContainer",
+    "prefab": "reelScaleCenterOffset",
+    "definition": {
+      "alpha": 0,
+      "isVisible": false,
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+            "position": { "x": 610, "y": 330 },
+            "scale": { "x": 0.5, "y": 0.45 }
+          }
+        },
+        "mobile": {
+          "landscape": {
+            "transform": {
+              "position": { "x": 640, "y": 320 },
+              "scale": { "x": 0.5, "y": 0.5 }
+            }
+          },
+          "portrait": {
+            "transform": {
+              "position": { "x": 352, "y": 550 },
+              "scale": { "x": 0.3, "y": 0.4 }
+            }
+          }
+        }
+      },
+      "children": [{ "prefab": "freeSpinsOptionMenu_SelectionDialog" }],
+      "behaviors": [
+        "freeSpinsOptionMenu_ShowHide",
+        "reparentFreeSpinsOptionMenuToUpperLayer",
+        "hideConsoleWhenFreeSpinsOptionMenuOpens",
+        "showConsoleWhenFreeSpinsOptionMenuCloses",
+        "setFreeSpinsChoicePickIndex"
+      ]
+    }
+  },
+  {
+    "name": "freeSpinsOptionMenu_SelectionDialog",
+    "definition": {
+      "alpha": 1,
+      "isVisible": true,
+      "children": [
+        {
+          "name": "menuBKSelectionContainer",
+          "components": ["freeSpinsOptionMenu_MenuBK"],
+          "deviceOverrides": {
+            "desktop": {
+               "transform":{
+                  "position": { "x": 50, "y": 10 }
+               }
+            },
+            "mobile": {
+              "landscape": {
+                "transform": {
+                  "position": { "x": 50, "y": -10 },
+                  "scale": { "x": 0.87, "y": 0.87 }
+                }
+              },
+              "portrait": {
+                "transform": {
+                  "position": { "x": 30, "y": 150 },
+                  "scale": { "x": 1.2, "y": 1.05 }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "menuSelectionBtnContainer",
+          "deviceOverrides": {
+            "desktop": {
+              "transform": {
+                "position": { "x": -70, "y": -140 },
+                "scale": { "x": 0.98, "y": 0.98 }
+              }
+            },
+            "mobile": {
+              "landscape": {
+                "transform": {
+                  "position": { "x": -50, "y": -140 }, 
+                  "scale": { "x": 0.85, "y": 0.85 }
+                }
+              },
+              "portrait": {
+                "transform": {
+                  "position": { "x": 0, "y": 10 },
+                  "scale": { "x": 0.8, "y": 0.82 }
+                }
+              }
+            }
+          },
+          "children": [
+            {
+              "name": "freeSpinsOptionMenu_BtnRow_0",
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": { "x": -1000, "y": 300 },
+                    "scale": { "x": 1, "y": 1 }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                      "position": { "x": -1000, "y": 300 },
+                      "scale": { "x": 1, "y": 1 }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": { "x": 40, "y": -1050 },
+                      "scale": { "x": 1.6, "y": 1.4 }
+                    }
+                  }
+                }
+              },
+              "children": [{ "prefab": "freeSpinsOptionMenu_Btn_0" }]
+            },
+            {
+              "name": "freeSpinsOptionMenu_BtnRow_1",
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": { "x": -680, "y": 300 },
+                    "scale": { "x": 1, "y": 1 }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                      "position": { "x": -680, "y": 300 },
+                      "scale": { "x": 1, "y": 1 }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": { "x": 40, "y": -665 },
+                      "scale": { "x": 1.6, "y": 1.4 }
+                    }
+                  }
+                }
+              },
+              "children": [{ "prefab": "freeSpinsOptionMenu_Btn_1" }]
+            },
+            {
+              "name": "freeSpinsOptionMenu_BtnRow_2",
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": { "x": -360, "y": 300 },
+                    "scale": { "x": 1, "y": 1 }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                      "position": { "x": -360, "y": 300 },
+                      "scale": { "x": 1, "y": 1 }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": { "x": 40, "y": -275 },
+                      "scale": { "x": 1.6, "y": 1.4 }
+                    }
+                  }
+                }
+              },
+              "children": [{ "prefab": "freeSpinsOptionMenu_Btn_2" }]
+            },
+            {
+              "name": "freeSpinsOptionMenu_BtnRow_3",
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": { "x": -40, "y": 300 },
+                    "scale": { "x": 1, "y": 1 }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                      "position": { "x": -40, "y": 300 },
+                      "scale": { "x": 1, "y": 1 }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": { "x": 40, "y": 110 },
+                      "scale": { "x": 1.6, "y": 1.4 }
+                    }
+                  }
+                }
+              },
+              "children": [{ "prefab": "freeSpinsOptionMenu_Btn_3" }]
+            },
+            {
+              "name": "freeSpinsOptionMenu_BtnRow_4",
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": { "x": 280, "y": 300 },
+                    "scale": { "x": 1, "y": 1 }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                     "position": { "x": 280, "y": 300 },
+                     "scale": { "x": 1, "y": 1 }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": { "x": 40, "y": 490 },
+                      "scale": { "x": 1.6, "y": 1.4 }
+                    }
+                  }
+                }
+              },
+              "children": [{ "prefab": "freeSpinsOptionMenu_Btn_4" }]
+            },
+            {
+              "name": "freeSpinsOptionMenu_BtnRow_5",
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": { "x": 600, "y": 300 },
+                    "scale": { "x": 1, "y": 1 }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                      "position": { "x": 600, "y": 300 },
+                      "scale": { "x": 1, "y": 1 }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": { "x": 40, "y": 870 },
+                      "scale": { "x": 1.6, "y": 1.4 }
+                    }
+                  }
+                }
+              },
+              "children": [{ "prefab": "freeSpinsOptionMenu_Btn_5" }]
+            },
+            {
+              "name": "freeSpinsOptionMenu_BtnRow_6",
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": { "x": 920, "y": 300 },
+                    "scale": { "x": 1, "y": 1 }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                      "position": { "x": 920, "y": 300 },
+                      "scale": { "x": 1, "y": 1 }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": { "x": 40, "y": 1250 },
+                      "scale": { "x": 1.6, "y": 1.4 }
+                    }
+                  }
+                }
+              },
+              "children": [{ "prefab": "freeSpinsOptionMenu_Btn_6" }]
+            },
+            {
+              "name": "freeSpinsOptionMenu_BtnRow_7",
+              "deviceOverrides": {
+                "desktop": {
+                  "transform": {
+                    "position": { "x": 1240, "y": 300 },
+                    "scale": { "x": 1, "y": 1 }
+                  }
+                },
+                "mobile": {
+                  "landscape": {
+                    "transform": {
+                      "position": { "x": 1240, "y": 300 },
+                      "scale": { "x": 1, "y": 1 }
+                    }
+                  },
+                  "portrait": {
+                    "transform": {
+                      "position": { "x": 40, "y": 1630 },
+                      "scale": { "x": 1.6, "y": 1.4 }
+                    }
+                  }
+                }
+              },
+              "children": [{ "prefab": "freeSpinsOptionMenu_Btn_7" }]
+            }
+          ]
+        }
+      ],
+      "deviceOverrides": {
+        "desktop": {
+          "transform": {
+              "position":{
+                "x": 0,
+                "y": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1
+              }
+            }
+          }
+        }
+      }
+    }
+]

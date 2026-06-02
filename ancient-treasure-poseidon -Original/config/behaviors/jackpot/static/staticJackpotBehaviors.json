@@ -1,0 +1,74 @@
+[
+    {
+        "name": "staticJackpotAttractTimer",
+        "type": "environmentalController",
+        "description": "Posts the configured messages periodically. Used in jackpot meters",
+        "definition": {
+            "minDuration": 12,
+            "maxDuration": 15,
+            "startMessages": [
+                "Config.Jackpot.Notifications.ON_TOKEN_LAND_COLLECT_COMPLETE"
+            ],
+            "stopMessages": [
+                "Config.Jackpot.Notifications.ON_TOKEN_LAND_COLLECT"
+            ],
+            "onTimerEndMessages": [
+                "Config.Jackpot.Operations.DO_ATTRACT_STATIC_JACKPOT_METERS"
+            ],
+            "creationConditions": {
+                "dataKeys": {
+                    "${Game.General.Data.IS_PROGRESSIVE}": false
+                }
+            }
+        }
+    },
+    {
+        "name": "jackpotMeterAttractTimerTimeline",
+        "type": "messageTimeline",
+        "definition": {
+            "startMessages": [
+                "Config.Jackpot.Operations.DO_ATTRACT_STATIC_JACKPOT_METERS"
+            ],
+            "stopMessages": [],
+            "maximumLoops": 1,
+            "timeline": [
+                {
+                    "time": 0.1,
+                    "messages": [
+                        {
+                            "code": "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_3",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 0.3,
+                    "messages": [
+                        {
+                            "code": "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_2",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 0.5,
+                    "messages": [
+                        {
+                            "code": "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_1",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "time": 0.7,
+                    "messages": [
+                        {
+                            "code": "Config.Jackpot.Operations.DO_ATTRACT_STATIC_METER_0",
+                            "postType": "postPriority"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

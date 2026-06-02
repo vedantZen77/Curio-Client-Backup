@@ -1,0 +1,10784 @@
+	{
+		"skeleton": {
+			"hash": "YSkB/BMz27kTUOtElYMlcXAQvvM",
+			"spine": "3.7.94",
+			"width": 122.88,
+			"height": 191,
+			"fps": 35,
+			"images": "./images/",
+			"audio": "D:/ProjectData/003_5LinonMaxways/Spine/Symbol_v8"
+		},
+		"bones": [
+			{
+				"name": "root",
+				"scaleX": 0.12,
+				"scaleY": 0.125
+			},
+			{
+				"name": "Main_sym2",
+				"parent": "root"
+			},
+			{
+				"name": "Back",
+				"parent": "Main_sym2"
+			},
+			{
+				"name": "SymAnim2",
+				"parent": "Main_sym2"
+			},
+			{
+				"name": "TranslateAnim",
+				"parent": "SymAnim2"
+			},
+			{
+				"name": "ScaleAnim",
+				"parent": "TranslateAnim"
+			},
+			{
+				"name": "Explosion",
+				"parent": "Back"
+			}
+		],
+		"slots": [
+			{
+				"name": "BP_H2",
+				"bone": "Back",
+				"color": "cc3704ff"
+			},
+			{
+				"name": "BP_H3",
+				"bone": "Back",
+				"color": "cc3704ff"
+			},
+			{
+				"name": "BP_H4",
+				"bone": "Back",
+				"color": "cc3704ff"
+			},
+			{
+				"name": "BP_H5",
+				"bone": "Back",
+				"color": "cc3704ff"
+			},
+			{
+				"name": "BP_H5_Frame",
+				"bone": "Back"
+			},
+			{
+				"name": "BP_H6",
+				"bone": "Back",
+				"color": "cc3704ff"
+			},
+			{
+				"name": "BP_H6_Frame",
+				"bone": "Back"
+			},
+			{
+				"name": "BP_H7",
+				"bone": "Back",
+				"color": "cc3704ff"
+			},
+			{
+				"name": "BP_H7_Frame",
+				"bone": "Back"
+			},
+			{
+				"name": "BP_H8",
+				"bone": "Back",
+				"color": "cc3704ff"
+			},
+			{
+				"name": "BP_H8_Frame",
+				"bone": "Back"
+			},
+			{
+				"name": "BP_H2_Frame",
+				"bone": "Back"
+			},
+			{
+				"name": "BP_H3_Frame",
+				"bone": "Back"
+			},
+			{
+				"name": "BP_H4_Frame",
+				"bone": "Back"
+			},
+			{
+				"name": "SymAnim2_Mask",
+				"bone": "ScaleAnim"
+			},
+			{
+				"name": "SymAnim2",
+				"bone": "ScaleAnim",
+				"attachment": "SymAnim2_00"
+			},
+			{
+				"name": "SymBlur2_Mask",
+				"bone": "ScaleAnim",
+				"attachment": "SymBlur2_Mask"
+			},
+			{
+				"name": "SymBlur2",
+				"bone": "ScaleAnim"
+			},
+			{
+				"name": "Explosion_mask",
+				"bone": "Explosion",
+				"attachment": "Explosion_mask"
+			},
+			{
+				"name": "Cracks5",
+				"bone": "Explosion",
+				"color": "ffa802ff",
+				"attachment": "FX1_10",
+				"blend": "screen"
+			},
+			{
+				"name": "Cracks6",
+				"bone": "Explosion",
+				"color": "ff690181",
+				"attachment": "FX1_10",
+				"blend": "screen"
+			}
+		],
+		"skins": {
+			"default": {
+				"Cracks5": {
+					"FX1_00": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_01": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_02": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_03": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_04": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_05": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_06": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_07": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_08": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_09": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_10": {
+						"width": 1536,
+						"height": 1536
+					}
+				},
+				"Cracks6": {
+					"FX1_00": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_01": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_02": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_03": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_04": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_05": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_06": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_07": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_08": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_09": {
+						"width": 1536,
+						"height": 1536
+					},
+					"FX1_10": {
+						"width": 1536,
+						"height": 1536
+					}
+				},
+				"Explosion_mask": {
+					"Explosion_mask": {
+						"type": "clipping",
+						"end": "BP_H2",
+						"vertexCount": 4,
+						"vertices": [
+							-439.26,
+							698.71,
+							446.81,
+							700.51,
+							441.54,
+							-735.55,
+							-434.86,
+							-735.55
+						],
+						"color": "ce3a3aff"
+					}
+				},
+				"SymAnim2_Mask": {
+					"SymAnim2_Mask": {
+						"type": "clipping",
+						"end": "SymAnim2",
+						"vertexCount": 20,
+						"vertices": [
+							-465.96,
+							-196.47,
+							-467.61,
+							-1345.79,
+							-385.72,
+							-1346.63,
+							-385.09,
+							-1391.89,
+							-341.72,
+							-1391.89,
+							-340.67,
+							-1479.42,
+							293.38,
+							-1480.72,
+							294.22,
+							-1392.72,
+							337.38,
+							-1393.35,
+							338.01,
+							-1347.87,
+							419.9,
+							-1346.61,
+							420.59,
+							-194.01,
+							336.59,
+							-194.43,
+							336.8,
+							-146.43,
+							294.27,
+							-146.22,
+							293.41,
+							-61.38,
+							-340.62,
+							-61.14,
+							-339.99,
+							-148.09,
+							-384.83,
+							-150.4,
+							-383.78,
+							-194.19
+						],
+						"color": "ce3a3aff"
+					}
+				},
+				"SymBlur2": {
+					"Sym02_Blur": {
+						"scaleX": 2,
+						"scaleY": 2,
+						"width": 512,
+						"height": 764
+					}
+				},
+				"SymBlur2_Mask": {
+					"SymBlur2_Mask": {
+						"type": "clipping",
+						"end": "SymBlur2",
+						"vertexCount": 16,
+						"vertices": [
+							-438.72,
+							-703.35,
+							-438.72,
+							-662.07,
+							-438.73,
+							-623.7,
+							-438.88,
+							698.76,
+							446.72,
+							705.32,
+							441.69,
+							-702.44,
+							441.65,
+							-713.48,
+							441.6,
+							-725.8,
+							441.57,
+							-735.93,
+							427.63,
+							-735.97,
+							414.13,
+							-736,
+							402.47,
+							-736.03,
+							-341.54,
+							-737.95,
+							-372.18,
+							-738.03,
+							-410.01,
+							-738.13,
+							-438.71,
+							-738.2
+						],
+						"color": "ce3a3aff"
+					}
+				}
+			},
+			"Sym2": {
+				"BP_H2": {
+					"BP_H2": {
+						"name": "Block_Low_Height2",
+						"y": -840,
+						"width": 1020,
+						"height": 1680
+					}
+				},
+				"BP_H2_Frame": {
+					"BP_H2_Frame": {
+						"name": "Block_Low_Height2_Frame_Orange",
+						"y": -840,
+						"width": 1020,
+						"height": 1680
+					}
+				},
+				"BP_H3": {
+					"BP_H3": {
+						"name": "Block_Low_Height3",
+						"y": -593,
+						"width": 1020,
+						"height": 1200
+					}
+				},
+				"BP_H3_Frame": {
+					"BP_H3_Frame": {
+						"name": "Block_Low_Height3_Frame_Orange",
+						"y": -575,
+						"width": 1020,
+						"height": 1143
+					}
+				},
+				"BP_H4": {
+					"BP_H4": {
+						"name": "Block_Low_Height4",
+						"y": -420,
+						"width": 1020,
+						"height": 840
+					}
+				},
+				"BP_H4_Frame": {
+					"BP_H4_Frame": {
+						"name": "Block_Low_Height4_Frame_Orange",
+						"y": -420,
+						"width": 1020,
+						"height": 840
+					}
+				},
+				"BP_H5": {
+					"BP_H5": {
+						"name": "Block_Low_Height5",
+						"y": -336,
+						"width": 1020,
+						"height": 672
+					}
+				},
+				"BP_H5_Frame": {
+					"BP_H5_Frame": {
+						"name": "Block_Low_Height5_Frame_Orange",
+						"y": -336,
+						"width": 1020,
+						"height": 672
+					}
+				},
+				"BP_H6": {
+					"BP_H6": {
+						"name": "Block_Low_Height6",
+						"y": -280,
+						"width": 1020,
+						"height": 560
+					}
+				},
+				"BP_H6_Frame": {
+					"BP_H6_Frame": {
+						"name": "Block_Low_Height6_Frame_Orange",
+						"y": -280,
+						"width": 1020,
+						"height": 560
+					}
+				},
+				"BP_H7": {
+					"BP_H7": {
+						"name": "Block_Low_Height7",
+						"y": -240,
+						"width": 1020,
+						"height": 480
+					}
+				},
+				"BP_H7_Frame": {
+					"BP_H7_Frame": {
+						"name": "Block_Low_Height7_Frame_Orange",
+						"y": -240,
+						"width": 1020,
+						"height": 480
+					}
+				},
+				"BP_H8": {
+					"BP_H8": {
+						"name": "Block_Low_Height8",
+						"y": -210,
+						"width": 1020,
+						"height": 420
+					}
+				},
+				"BP_H8_Frame": {
+					"BP_H8_Frame": {
+						"name": "Block_Low_Height8_Frame_Orange",
+						"y": -210,
+						"width": 1020,
+						"height": 420
+					}
+				},
+				"SymAnim2": {
+					"SymAnim2_0": {
+						"name": "H2_00",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_3": {
+						"name": "H2_03",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_6": {
+						"name": "H2_06",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_9": {
+						"name": "H2_09",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_12": {
+						"name": "H2_12",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_15": {
+						"name": "H2_15",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_18": {
+						"name": "H2_18",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_21": {
+						"name": "H2_21",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_24": {
+						"name": "H2_24",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_27": {
+						"name": "H2_27",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_30": {
+						"name": "H2_30",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_33": {
+						"name": "H2_33",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_36": {
+						"name": "H2_36",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_39": {
+						"name": "H2_39",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_42": {
+						"name": "H2_42",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_45": {
+						"name": "H2_45",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_48": {
+						"name": "H2_48",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_51": {
+						"name": "H2_51",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_54": {
+						"name": "H2_54",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_57": {
+						"name": "H2_57",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_60": {
+						"name": "H2_60",
+						"width": 1024,
+						"height": 1528
+					},
+					"SymAnim2_00": {
+						"name": "Sym02",
+						"width": 1024,
+						"height": 1528
+					}
+				}
+			}
+		},
+		"animations": {
+			"Anticipation": {
+				"slots": {
+					"SymAnim2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "Sym02_Blur"
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -381.75
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.657,
+								"y": 1.657
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -844.93
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.81,
+								"y": 0.81
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										134.4235,
+										901.5491,
+										136.13348,
+										1108.4534,
+										122.49622,
+										1109.1532,
+										121.53787,
+										1117.7115,
+										113.81656,
+										1116.9248,
+										113.05576,
+										1132.1252,
+										-65.50919,
+										1134.0487,
+										-65.74138,
+										1118.415,
+										-73.76538,
+										1118.6902,
+										-74.01004,
+										1110.8287,
+										-88.40015,
+										1109.556,
+										-88.97296,
+										898.8371,
+										-73.3443,
+										899.11176,
+										-73.5593,
+										888.7028,
+										-66.07045,
+										888.3302,
+										-65.36281,
+										876.5927,
+										112.73004,
+										876.21136,
+										111.61475,
+										890.72253,
+										121.31088,
+										893.08936,
+										120.23645,
+										899.04095
+									]
+								}
+							]
+						}
+					}
+				},
+				"drawOrder": [
+					{
+						"time": 0,
+						"offsets": [
+							{
+								"slot": "SymAnim2",
+								"offset": 1
+							}
+						]
+					}
+				]
+			},
+			"Blur": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H2"
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H2_Frame"
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "Sym02_Blur"
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -381.75
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.657,
+								"y": 1.657
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -844.93
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.81,
+								"y": 0.81
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										134.4235,
+										901.5491,
+										136.13348,
+										1108.4534,
+										122.49622,
+										1109.1532,
+										121.53787,
+										1117.7115,
+										113.81656,
+										1116.9248,
+										113.05576,
+										1132.1252,
+										-65.50919,
+										1134.0487,
+										-65.74138,
+										1118.415,
+										-73.76538,
+										1118.6902,
+										-74.01004,
+										1110.8287,
+										-88.40015,
+										1109.556,
+										-88.97296,
+										898.8371,
+										-73.3443,
+										899.11176,
+										-73.5593,
+										888.7028,
+										-66.07045,
+										888.3302,
+										-65.36281,
+										876.5927,
+										112.73004,
+										876.21136,
+										111.61475,
+										890.72253,
+										121.31088,
+										893.08936,
+										120.23645,
+										899.04095
+									]
+								}
+							]
+						},
+						"SymBlur2_Mask": {
+							"SymBlur2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										107.59786,
+										466.9425,
+										106.29556,
+										565.41907,
+										107.90964,
+										574.4747,
+										107.49361,
+										116.04297,
+										-114.59665,
+										109.15369,
+										-110.76571,
+										574.47736,
+										-110.39318,
+										476.8385,
+										-130.63403,
+										489.1189,
+										-177.30042,
+										498.72784,
+										-163.84943,
+										461.8147,
+										-186.32042,
+										461.6955,
+										-174.39946,
+										389.17126,
+										114.30457,
+										391.54755,
+										144.16948,
+										463.83392,
+										146.5887,
+										463.71692,
+										174.84117,
+										501.41614
+									]
+								}
+							]
+						}
+					}
+				},
+				"drawOrder": [
+					{
+						"time": 0,
+						"offsets": [
+							{
+								"slot": "SymAnim2",
+								"offset": 1
+							}
+						]
+					}
+				]
+			},
+			"Idle_Highs": {
+				"slots": {
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"offset": 1,
+									"vertices": [
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Idle_Scatter": {
+				"slots": {
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"offset": 1,
+									"vertices": [
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Idle_Volcano": {
+				"slots": {
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"offset": 1,
+									"vertices": [
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544,
+										-4.0E-5,
+										831.63544
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Land": {
+				"slots": {
+					"BP_H2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "cc3703ff"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -381.75
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.657,
+								"y": 1.657
+							}
+						]
+					},
+					"TranslateAnim": {
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.81,
+								"y": 0.81
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										134.4235,
+										901.5491,
+										136.13348,
+										1108.4534,
+										122.49622,
+										1109.1532,
+										121.53787,
+										1117.7115,
+										113.81656,
+										1116.9248,
+										113.05576,
+										1132.1252,
+										-65.50919,
+										1134.0487,
+										-65.74138,
+										1118.415,
+										-73.76538,
+										1118.6902,
+										-74.01004,
+										1110.8287,
+										-88.40015,
+										1109.556,
+										-88.97296,
+										898.8371,
+										-73.3443,
+										899.11176,
+										-73.5593,
+										888.7028,
+										-66.07045,
+										888.3302,
+										-65.36281,
+										876.5927,
+										112.73004,
+										876.21136,
+										111.61475,
+										890.72253,
+										121.31088,
+										893.08936,
+										120.23645,
+										899.04095
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Land_Scatter": {
+				"slots": {
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"offset": 1,
+									"vertices": [
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917,
+										0,
+										799.9917
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Land_Top_Row": {
+				"slots": {
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"offset": 1,
+									"vertices": [
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039,
+										0,
+										819.5039
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Static": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H2"
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H2_Frame"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -381.75
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.657,
+								"y": 1.657
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -844.93
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.81,
+								"y": 0.81
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										134.4235,
+										901.5491,
+										136.13348,
+										1108.4534,
+										122.49622,
+										1109.1532,
+										121.53787,
+										1117.7115,
+										113.81656,
+										1116.9248,
+										113.05576,
+										1132.1252,
+										-65.50919,
+										1134.0487,
+										-65.74138,
+										1118.415,
+										-73.76538,
+										1118.6902,
+										-74.01004,
+										1110.8287,
+										-88.40015,
+										1109.556,
+										-88.97296,
+										898.8371,
+										-73.3443,
+										899.11176,
+										-73.5593,
+										888.7028,
+										-66.07045,
+										888.3302,
+										-65.36281,
+										876.5927,
+										112.73004,
+										876.21136,
+										111.61475,
+										890.72253,
+										121.31088,
+										893.08936,
+										120.23645,
+										899.04095
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Height2": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H2"
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H2_Frame"
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -381.75
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.657,
+								"y": 1.657
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -844.93
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.81,
+								"y": 0.81
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										134.4235,
+										901.5491,
+										136.13348,
+										1108.4534,
+										122.49622,
+										1109.1532,
+										121.53787,
+										1117.7115,
+										113.81656,
+										1116.9248,
+										113.05576,
+										1132.1252,
+										-65.50919,
+										1134.0487,
+										-65.74138,
+										1118.415,
+										-73.76538,
+										1118.6902,
+										-74.01004,
+										1110.8287,
+										-88.40015,
+										1109.556,
+										-88.97296,
+										898.8371,
+										-73.3443,
+										899.11176,
+										-73.5593,
+										888.7028,
+										-66.07045,
+										888.3302,
+										-65.36281,
+										876.5927,
+										112.73004,
+										876.21136,
+										111.61475,
+										890.72253,
+										121.31088,
+										893.08936,
+										120.23645,
+										899.04095
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Height3": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H3"
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H3_Frame"
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -381.75
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.657,
+								"y": 1.657
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -660
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.7,
+								"y": 0.7
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										78.44913,
+										901.5505,
+										80.15912,
+										1340.6035,
+										78.39781,
+										1341.3035,
+										77.43947,
+										1342.7327,
+										73.72713,
+										1341.9458,
+										72.96632,
+										1344.3164,
+										-28.68854,
+										1346.24,
+										-28.92073,
+										1344.0186,
+										-30.65814,
+										1344.2936,
+										-30.9028,
+										1344.0964,
+										-34.16425,
+										1342.8237,
+										-34.73706,
+										898.83887,
+										-73.3443,
+										899.11176,
+										-73.5593,
+										888.7028,
+										-66.07045,
+										888.3302,
+										-65.36281,
+										802.7259,
+										112.73004,
+										802.34454,
+										111.61475,
+										890.72253,
+										121.31088,
+										893.08936,
+										120.23645,
+										899.04095
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Height4": {
+				"slots": {
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H4"
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H4_Frame"
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.269,
+								"y": 1.269
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -557.89
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.693,
+								"y": 0.693
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-44.74911,
+										593.9305,
+										-42.98965,
+										1267.3823,
+										-19.89688,
+										1268.5735,
+										-20.12012,
+										1255.0864,
+										-8.13556,
+										1255.0925,
+										-9.68335,
+										1230.7827,
+										57.45215,
+										1230.925,
+										56.91934,
+										1256.2307,
+										69.68823,
+										1256.8882,
+										68.99475,
+										1268.6287,
+										93.00125,
+										1267.669,
+										91.81918,
+										591.89886,
+										70.31934,
+										591.5475,
+										69.77454,
+										603.6792,
+										57.91055,
+										603.149,
+										58.68475,
+										629.04205,
+										-9.7121,
+										627.5615,
+										-10.64075,
+										603.4225,
+										-21.40356,
+										605.2861,
+										-22.4809,
+										591.382
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Height5": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H5"
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H5_Frame"
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -671.05
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.774,
+								"y": 1.774
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -261.39
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.512,
+								"y": 0.512
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-47.99069,
+										699.6452,
+										-44.51831,
+										1435.0125,
+										-57.08456,
+										1435.4148,
+										-57.72638,
+										1441.8423,
+										-63.45828,
+										1442.0928,
+										-64.32449,
+										1452.7688,
+										111.92053,
+										1454.832,
+										110.78189,
+										1443.5728,
+										105.86472,
+										1443.8037,
+										105.20325,
+										1436.4446,
+										92.96219,
+										1435.5725,
+										92.76773,
+										697.44464,
+										106.56323,
+										697.4176,
+										106.09955,
+										687.6092,
+										110.79941,
+										687.6228,
+										112.17529,
+										678.01117,
+										-65.52814,
+										678.0266,
+										-65.48734,
+										689.41125,
+										-58.09418,
+										692.12463,
+										-58.50336,
+										697.4061
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Height6": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H6"
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H6_Frame"
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -423.18
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.7,
+								"y": 1.7
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -261.39
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.512,
+								"y": 0.512
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-51.77243,
+										501.11566,
+										-48.30005,
+										1497.4565,
+										-26.83047,
+										1497.8589,
+										-27.47229,
+										1484.6824,
+										-13.539,
+										1484.9329,
+										-14.40521,
+										1459.3044,
+										62.19272,
+										1461.3677,
+										61.05408,
+										1487.2576,
+										73.96384,
+										1487.4885,
+										73.30237,
+										1499.5424,
+										96.40884,
+										1498.6703,
+										96.21439,
+										497.44458,
+										75.44778,
+										497.41754,
+										74.9841,
+										507.30695,
+										60.12378,
+										507.32056,
+										61.49966,
+										535.3644,
+										-15.12991,
+										535.3798,
+										-15.08911,
+										509.25348,
+										-26.67187,
+										511.96686,
+										-27.08105,
+										498.8766
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Height7": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H7"
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H7_Frame"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": 25
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.956,
+								"y": 0.956
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -570.58
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.97,
+								"y": 0.97
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-35.39297,
+										627.0496,
+										-34.16925,
+										1578.4763,
+										-46.06909,
+										1579.1003,
+										-46.53705,
+										1586.9143,
+										-54.07776,
+										1586.9143,
+										-54.85797,
+										1601.1494,
+										101.94498,
+										1602.1067,
+										101.32098,
+										1586.1938,
+										93.59412,
+										1586.6619,
+										93.12604,
+										1580.5989,
+										81.44348,
+										1579.6631,
+										80.93478,
+										624.3229,
+										95.26324,
+										624.6349,
+										95.10724,
+										614.39386,
+										101.8374,
+										614.2378,
+										102.47467,
+										602.9506,
+										-55.63907,
+										602.7744,
+										-56.10727,
+										616.8237,
+										-48.14456,
+										618.54,
+										-48.92465,
+										625.3661
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Height8": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H8"
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H8_Frame"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": 58.63
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.956,
+								"y": 0.956
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -570.58
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.97,
+								"y": 0.97
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-35.75717,
+										590.54285,
+										-34.48596,
+										1606.6472,
+										-47.02979,
+										1607.5225,
+										-47.51596,
+										1614.967,
+										-54.50656,
+										1614.967,
+										-55.31705,
+										1628.7822,
+										102.40994,
+										1629.5502,
+										101.76172,
+										1616.0061,
+										95.08319,
+										1616.719,
+										94.59698,
+										1607.8606,
+										82.08807,
+										1606.8887,
+										81.55969,
+										587.4831,
+										98.03806,
+										587.80725,
+										97.87601,
+										584.3907,
+										101.85156,
+										584.22845,
+										102.51352,
+										568.4307,
+										-56.2655,
+										568.2477,
+										-56.75189,
+										580.382,
+										-48.06644,
+										582.1649,
+										-48.87698,
+										588.79376
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Win_H2": {
+				"slots": {
+					"BP_H2": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H2"
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H2_Frame"
+							}
+						]
+					},
+					"BP_H3": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"color": [
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"color": [
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"color": [
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"color": [
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"color": [
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"color": [
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0.0286,
+								"name": "SymAnim2_0"
+							},
+							{
+								"time": 0.1143,
+								"name": "SymAnim2_3"
+							},
+							{
+								"time": 0.2,
+								"name": "SymAnim2_6"
+							},
+							{
+								"time": 0.2857,
+								"name": "SymAnim2_9"
+							},
+							{
+								"time": 0.3714,
+								"name": "SymAnim2_12"
+							},
+							{
+								"time": 0.4571,
+								"name": "SymAnim2_15"
+							},
+							{
+								"time": 0.5429,
+								"name": "SymAnim2_18"
+							},
+							{
+								"time": 0.6286,
+								"name": "SymAnim2_21"
+							},
+							{
+								"time": 0.7143,
+								"name": "SymAnim2_24"
+							},
+							{
+								"time": 0.8,
+								"name": "SymAnim2_27"
+							},
+							{
+								"time": 0.8857,
+								"name": "SymAnim2_30"
+							},
+							{
+								"time": 0.9714,
+								"name": "SymAnim2_33"
+							},
+							{
+								"time": 1.0571,
+								"name": "SymAnim2_36"
+							},
+							{
+								"time": 1.1429,
+								"name": "SymAnim2_39"
+							},
+							{
+								"time": 1.2286,
+								"name": "SymAnim2_42"
+							},
+							{
+								"time": 1.3143,
+								"name": "SymAnim2_45"
+							},
+							{
+								"time": 1.4,
+								"name": "SymAnim2_48"
+							},
+							{
+								"time": 1.4857,
+								"name": "SymAnim2_51"
+							},
+							{
+								"time": 1.5714,
+								"name": "SymAnim2_54"
+							},
+							{
+								"time": 1.6571,
+								"name": "SymAnim2_57"
+							},
+							{
+								"time": 1.7429,
+								"name": "SymAnim2_60"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -800
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.12,
+								"y": 1.12
+							}
+						]
+					},
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -381.75
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.657,
+								"y": 1.657
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -844.93
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.81,
+								"y": 0.81
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										19.84918,
+										16.53705,
+										-25.74545,
+										16.96289,
+										-25.11496,
+										24.27899,
+										19.32324,
+										24.27899
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										134.4235,
+										901.5491,
+										136.13348,
+										1108.4534,
+										122.49622,
+										1109.1532,
+										121.53787,
+										1117.7115,
+										113.81656,
+										1116.9248,
+										113.05576,
+										1132.1252,
+										-65.50919,
+										1134.0487,
+										-65.74138,
+										1118.415,
+										-73.76538,
+										1118.6902,
+										-74.01004,
+										1110.8287,
+										-88.40015,
+										1109.556,
+										-88.97296,
+										898.8371,
+										-73.3443,
+										899.11176,
+										-73.5593,
+										888.7028,
+										-66.07045,
+										888.3302,
+										-65.36281,
+										876.5927,
+										112.73004,
+										876.21136,
+										111.61475,
+										890.72253,
+										121.31088,
+										893.08936,
+										120.23645,
+										899.04095
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Win_H3": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H3"
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H3_Frame"
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0.0286,
+								"name": "SymAnim2_0"
+							},
+							{
+								"time": 0.1143,
+								"name": "SymAnim2_3"
+							},
+							{
+								"time": 0.2,
+								"name": "SymAnim2_6"
+							},
+							{
+								"time": 0.2857,
+								"name": "SymAnim2_9"
+							},
+							{
+								"time": 0.3714,
+								"name": "SymAnim2_12"
+							},
+							{
+								"time": 0.4571,
+								"name": "SymAnim2_15"
+							},
+							{
+								"time": 0.5429,
+								"name": "SymAnim2_18"
+							},
+							{
+								"time": 0.6286,
+								"name": "SymAnim2_21"
+							},
+							{
+								"time": 0.7143,
+								"name": "SymAnim2_24"
+							},
+							{
+								"time": 0.8,
+								"name": "SymAnim2_27"
+							},
+							{
+								"time": 0.8857,
+								"name": "SymAnim2_30"
+							},
+							{
+								"time": 0.9714,
+								"name": "SymAnim2_33"
+							},
+							{
+								"time": 1.0571,
+								"name": "SymAnim2_36"
+							},
+							{
+								"time": 1.1429,
+								"name": "SymAnim2_39"
+							},
+							{
+								"time": 1.2286,
+								"name": "SymAnim2_42"
+							},
+							{
+								"time": 1.3143,
+								"name": "SymAnim2_45"
+							},
+							{
+								"time": 1.4,
+								"name": "SymAnim2_48"
+							},
+							{
+								"time": 1.4857,
+								"name": "SymAnim2_51"
+							},
+							{
+								"time": 1.5714,
+								"name": "SymAnim2_54"
+							},
+							{
+								"time": 1.6571,
+								"name": "SymAnim2_57"
+							},
+							{
+								"time": 1.7429,
+								"name": "SymAnim2_60"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -554.61
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.12,
+								"y": 1.12
+							}
+						]
+					},
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -381.75
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.657,
+								"y": 1.657
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -680
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.7,
+								"y": 0.7
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										19.84915,
+										-232.06516,
+										-25.74545,
+										-232.44101,
+										-25.11502,
+										340.37628,
+										19.32324,
+										340.37628
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										78.44913,
+										901.5505,
+										80.15912,
+										1340.6035,
+										78.39781,
+										1341.3035,
+										77.43947,
+										1342.7327,
+										73.72713,
+										1341.9458,
+										72.96632,
+										1344.3164,
+										-28.68854,
+										1346.24,
+										-28.92073,
+										1344.0186,
+										-30.65814,
+										1344.2936,
+										-30.9028,
+										1344.0964,
+										-34.16425,
+										1342.8237,
+										-34.73706,
+										898.83887,
+										-73.3443,
+										899.11176,
+										-73.5593,
+										888.7028,
+										-66.07045,
+										888.3302,
+										-65.36281,
+										802.7259,
+										112.73004,
+										802.34454,
+										111.61475,
+										890.72253,
+										121.31088,
+										893.08936,
+										120.23645,
+										899.04095
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Win_H4": {
+				"slots": {
+					"BP_H4": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H4"
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H4_Frame"
+							}
+						]
+					},
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0.0286,
+								"name": "SymAnim2_0"
+							},
+							{
+								"time": 0.1143,
+								"name": "SymAnim2_3"
+							},
+							{
+								"time": 0.2,
+								"name": "SymAnim2_6"
+							},
+							{
+								"time": 0.2857,
+								"name": "SymAnim2_9"
+							},
+							{
+								"time": 0.3714,
+								"name": "SymAnim2_12"
+							},
+							{
+								"time": 0.4571,
+								"name": "SymAnim2_15"
+							},
+							{
+								"time": 0.5429,
+								"name": "SymAnim2_18"
+							},
+							{
+								"time": 0.6286,
+								"name": "SymAnim2_21"
+							},
+							{
+								"time": 0.7143,
+								"name": "SymAnim2_24"
+							},
+							{
+								"time": 0.8,
+								"name": "SymAnim2_27"
+							},
+							{
+								"time": 0.8857,
+								"name": "SymAnim2_30"
+							},
+							{
+								"time": 0.9714,
+								"name": "SymAnim2_33"
+							},
+							{
+								"time": 1.0571,
+								"name": "SymAnim2_36"
+							},
+							{
+								"time": 1.1429,
+								"name": "SymAnim2_39"
+							},
+							{
+								"time": 1.2286,
+								"name": "SymAnim2_42"
+							},
+							{
+								"time": 1.3143,
+								"name": "SymAnim2_45"
+							},
+							{
+								"time": 1.4,
+								"name": "SymAnim2_48"
+							},
+							{
+								"time": 1.4857,
+								"name": "SymAnim2_51"
+							},
+							{
+								"time": 1.5714,
+								"name": "SymAnim2_54"
+							},
+							{
+								"time": 1.6571,
+								"name": "SymAnim2_57"
+							},
+							{
+								"time": 1.7429,
+								"name": "SymAnim2_60"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -385.41
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.107,
+								"y": 0.64
+							}
+						]
+					},
+					"ScaleAnim": {
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.269,
+								"y": 1.269
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -557.89
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.693,
+								"y": 0.693
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										19.84915,
+										-148.13788,
+										-25.74545,
+										-148.51367,
+										-25.11502,
+										75.07513,
+										19.32324,
+										75.07513
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-44.74911,
+										593.9305,
+										-42.98965,
+										1267.3823,
+										-19.89688,
+										1268.5735,
+										-20.12012,
+										1255.0864,
+										-8.13556,
+										1255.0925,
+										-9.68335,
+										1230.7827,
+										57.45215,
+										1230.925,
+										56.91934,
+										1256.2307,
+										69.68823,
+										1256.8882,
+										68.99475,
+										1268.6287,
+										93.00125,
+										1267.669,
+										91.81918,
+										591.89886,
+										70.31934,
+										591.5475,
+										69.77454,
+										603.6792,
+										57.91055,
+										603.149,
+										58.68475,
+										629.04205,
+										-9.7121,
+										627.5615,
+										-10.64075,
+										603.4225,
+										-21.40356,
+										605.2861,
+										-22.4809,
+										591.382
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Win_H5": {
+				"slots": {
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H5"
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H5_Frame"
+							}
+						],
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0.0286,
+								"name": "SymAnim2_0"
+							},
+							{
+								"time": 0.1143,
+								"name": "SymAnim2_3"
+							},
+							{
+								"time": 0.2,
+								"name": "SymAnim2_6"
+							},
+							{
+								"time": 0.2857,
+								"name": "SymAnim2_9"
+							},
+							{
+								"time": 0.3714,
+								"name": "SymAnim2_12"
+							},
+							{
+								"time": 0.4571,
+								"name": "SymAnim2_15"
+							},
+							{
+								"time": 0.5429,
+								"name": "SymAnim2_18"
+							},
+							{
+								"time": 0.6286,
+								"name": "SymAnim2_21"
+							},
+							{
+								"time": 0.7143,
+								"name": "SymAnim2_24"
+							},
+							{
+								"time": 0.8,
+								"name": "SymAnim2_27"
+							},
+							{
+								"time": 0.8857,
+								"name": "SymAnim2_30"
+							},
+							{
+								"time": 0.9714,
+								"name": "SymAnim2_33"
+							},
+							{
+								"time": 1.0571,
+								"name": "SymAnim2_36"
+							},
+							{
+								"time": 1.1429,
+								"name": "SymAnim2_39"
+							},
+							{
+								"time": 1.2286,
+								"name": "SymAnim2_42"
+							},
+							{
+								"time": 1.3143,
+								"name": "SymAnim2_45"
+							},
+							{
+								"time": 1.4,
+								"name": "SymAnim2_48"
+							},
+							{
+								"time": 1.4857,
+								"name": "SymAnim2_51"
+							},
+							{
+								"time": 1.5714,
+								"name": "SymAnim2_54"
+							},
+							{
+								"time": 1.6571,
+								"name": "SymAnim2_57"
+							},
+							{
+								"time": 1.7429,
+								"name": "SymAnim2_60"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -281.41
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.8,
+								"y": 0.8
+							}
+						]
+					},
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -671.05
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.774,
+								"y": 1.774
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -261.39
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.512,
+								"y": 0.512
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-172.97314,
+										-376.06845,
+										158.31134,
+										-376.4443,
+										154.991,
+										276.5735,
+										-170.20288,
+										276.5735
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-47.99069,
+										699.6452,
+										-44.51831,
+										1435.0125,
+										-57.08456,
+										1435.4148,
+										-57.72638,
+										1441.8423,
+										-63.45828,
+										1442.0928,
+										-64.32449,
+										1452.7688,
+										111.92053,
+										1454.832,
+										110.78189,
+										1443.5728,
+										105.86472,
+										1443.8037,
+										105.20325,
+										1436.4446,
+										92.96219,
+										1435.5725,
+										92.76773,
+										697.44464,
+										106.56323,
+										697.4176,
+										106.09955,
+										687.6092,
+										110.79941,
+										687.6228,
+										112.17529,
+										678.01117,
+										-65.52814,
+										678.0266,
+										-65.48734,
+										689.41125,
+										-58.09418,
+										692.12463,
+										-58.50336,
+										697.4061
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Win_H6": {
+				"slots": {
+					"BP_H4": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"color": [
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"color": [
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"color": [
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H6"
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"color": [
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H6_Frame"
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0.0286,
+								"name": "SymAnim2_0"
+							},
+							{
+								"time": 0.1143,
+								"name": "SymAnim2_3"
+							},
+							{
+								"time": 0.2,
+								"name": "SymAnim2_6"
+							},
+							{
+								"time": 0.2857,
+								"name": "SymAnim2_9"
+							},
+							{
+								"time": 0.3714,
+								"name": "SymAnim2_12"
+							},
+							{
+								"time": 0.4571,
+								"name": "SymAnim2_15"
+							},
+							{
+								"time": 0.5429,
+								"name": "SymAnim2_18"
+							},
+							{
+								"time": 0.6286,
+								"name": "SymAnim2_21"
+							},
+							{
+								"time": 0.7143,
+								"name": "SymAnim2_24"
+							},
+							{
+								"time": 0.8,
+								"name": "SymAnim2_27"
+							},
+							{
+								"time": 0.8857,
+								"name": "SymAnim2_30"
+							},
+							{
+								"time": 0.9714,
+								"name": "SymAnim2_33"
+							},
+							{
+								"time": 1.0571,
+								"name": "SymAnim2_36"
+							},
+							{
+								"time": 1.1429,
+								"name": "SymAnim2_39"
+							},
+							{
+								"time": 1.2286,
+								"name": "SymAnim2_42"
+							},
+							{
+								"time": 1.3143,
+								"name": "SymAnim2_45"
+							},
+							{
+								"time": 1.4,
+								"name": "SymAnim2_48"
+							},
+							{
+								"time": 1.4857,
+								"name": "SymAnim2_51"
+							},
+							{
+								"time": 1.5714,
+								"name": "SymAnim2_54"
+							},
+							{
+								"time": 1.6571,
+								"name": "SymAnim2_57"
+							},
+							{
+								"time": 1.7429,
+								"name": "SymAnim2_60"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -281.41
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.6,
+								"y": 0.6
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -526.32
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.7,
+								"y": 0.7
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-374.98322,
+										-300.687,
+										369.1903,
+										-301.06287,
+										365.8699,
+										345.304,
+										-372.2129,
+										345.304
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-41.98917,
+										549.28656,
+										-40.78088,
+										1551.1412,
+										-18.54788,
+										1552.4075,
+										-19.09338,
+										1539.4688,
+										-7.29459,
+										1539.4688,
+										-9.30161,
+										1515.4485,
+										53.92484,
+										1515.322,
+										54.63635,
+										1541.241,
+										66.03943,
+										1541.895,
+										65.90515,
+										1553.7043,
+										88.61139,
+										1552.6326,
+										88.01294,
+										547.39453,
+										68.01599,
+										547.9094,
+										68.99731,
+										556.73083,
+										55.11887,
+										556.5917,
+										55.98566,
+										582.9393,
+										-9.31552,
+										582.54553,
+										-9.92328,
+										558.4344,
+										-20.4024,
+										560.91156,
+										-21.65207,
+										547.0758
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Win_H7": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H7"
+							}
+						],
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H7_Frame"
+							}
+						],
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0.0286,
+								"name": "SymAnim2_0"
+							},
+							{
+								"time": 0.1143,
+								"name": "SymAnim2_3"
+							},
+							{
+								"time": 0.2,
+								"name": "SymAnim2_6"
+							},
+							{
+								"time": 0.2857,
+								"name": "SymAnim2_9"
+							},
+							{
+								"time": 0.3714,
+								"name": "SymAnim2_12"
+							},
+							{
+								"time": 0.4571,
+								"name": "SymAnim2_15"
+							},
+							{
+								"time": 0.5429,
+								"name": "SymAnim2_18"
+							},
+							{
+								"time": 0.6286,
+								"name": "SymAnim2_21"
+							},
+							{
+								"time": 0.7143,
+								"name": "SymAnim2_24"
+							},
+							{
+								"time": 0.8,
+								"name": "SymAnim2_27"
+							},
+							{
+								"time": 0.8857,
+								"name": "SymAnim2_30"
+							},
+							{
+								"time": 0.9714,
+								"name": "SymAnim2_33"
+							},
+							{
+								"time": 1.0571,
+								"name": "SymAnim2_36"
+							},
+							{
+								"time": 1.1429,
+								"name": "SymAnim2_39"
+							},
+							{
+								"time": 1.2286,
+								"name": "SymAnim2_42"
+							},
+							{
+								"time": 1.3143,
+								"name": "SymAnim2_45"
+							},
+							{
+								"time": 1.4,
+								"name": "SymAnim2_48"
+							},
+							{
+								"time": 1.4857,
+								"name": "SymAnim2_51"
+							},
+							{
+								"time": 1.5714,
+								"name": "SymAnim2_54"
+							},
+							{
+								"time": 1.6571,
+								"name": "SymAnim2_57"
+							},
+							{
+								"time": 1.7429,
+								"name": "SymAnim2_60"
+							},
+							{
+								"time": 1.7714,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -560
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.75,
+								"y": 0.75
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -548
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.929,
+								"y": 0.929
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-375.00348,
+										-276.86255,
+										369.17145,
+										-277.2384,
+										365.85104,
+										486.39737,
+										-372.23315,
+										486.39737
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-35.39297,
+										627.0496,
+										-34.16925,
+										1578.4763,
+										-46.06909,
+										1579.1003,
+										-46.53705,
+										1586.9143,
+										-54.07776,
+										1586.9143,
+										-54.85797,
+										1601.1494,
+										101.94498,
+										1602.1067,
+										101.32098,
+										1586.1938,
+										93.59412,
+										1586.6619,
+										93.12604,
+										1580.5989,
+										81.44348,
+										1579.6631,
+										80.93478,
+										624.3229,
+										95.26324,
+										624.6349,
+										95.10724,
+										614.39386,
+										101.8374,
+										614.2378,
+										102.47467,
+										602.9506,
+										-55.63907,
+										602.7744,
+										-56.10727,
+										616.8237,
+										-48.14456,
+										618.54,
+										-48.92465,
+										625.3661
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Win_H8": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H8"
+							}
+						],
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H8_Frame"
+							}
+						],
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 1.6,
+								"name": "FX1_00"
+							},
+							{
+								"time": 1.6286,
+								"name": "FX1_01"
+							},
+							{
+								"time": 1.6571,
+								"name": "FX1_02"
+							},
+							{
+								"time": 1.6857,
+								"name": "FX1_03"
+							},
+							{
+								"time": 1.7143,
+								"name": "FX1_04"
+							},
+							{
+								"time": 1.7429,
+								"name": "FX1_05"
+							},
+							{
+								"time": 1.7714,
+								"name": "FX1_06"
+							},
+							{
+								"time": 1.8,
+								"name": "FX1_07"
+							},
+							{
+								"time": 1.8286,
+								"name": "FX1_08"
+							},
+							{
+								"time": 1.8571,
+								"name": "FX1_09"
+							},
+							{
+								"time": 1.8857,
+								"name": "FX1_10"
+							},
+							{
+								"time": 1.9143,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 1.7714,
+								"color": "ffffff00"
+							}
+						],
+						"attachment": [
+							{
+								"time": 0.0286,
+								"name": "SymAnim2_0"
+							},
+							{
+								"time": 0.1143,
+								"name": "SymAnim2_3"
+							},
+							{
+								"time": 0.2,
+								"name": "SymAnim2_6"
+							},
+							{
+								"time": 0.2857,
+								"name": "SymAnim2_9"
+							},
+							{
+								"time": 0.3714,
+								"name": "SymAnim2_12"
+							},
+							{
+								"time": 0.4571,
+								"name": "SymAnim2_15"
+							},
+							{
+								"time": 0.5429,
+								"name": "SymAnim2_18"
+							},
+							{
+								"time": 0.6286,
+								"name": "SymAnim2_21"
+							},
+							{
+								"time": 0.7143,
+								"name": "SymAnim2_24"
+							},
+							{
+								"time": 0.8,
+								"name": "SymAnim2_27"
+							},
+							{
+								"time": 0.8857,
+								"name": "SymAnim2_30"
+							},
+							{
+								"time": 0.9714,
+								"name": "SymAnim2_33"
+							},
+							{
+								"time": 1.0571,
+								"name": "SymAnim2_36"
+							},
+							{
+								"time": 1.1429,
+								"name": "SymAnim2_39"
+							},
+							{
+								"time": 1.2286,
+								"name": "SymAnim2_42"
+							},
+							{
+								"time": 1.3143,
+								"name": "SymAnim2_45"
+							},
+							{
+								"time": 1.4,
+								"name": "SymAnim2_48"
+							},
+							{
+								"time": 1.4857,
+								"name": "SymAnim2_51"
+							},
+							{
+								"time": 1.5714,
+								"name": "SymAnim2_54"
+							},
+							{
+								"time": 1.6571,
+								"name": "SymAnim2_57"
+							},
+							{
+								"time": 1.7429,
+								"name": "SymAnim2_60"
+							},
+							{
+								"time": 1.7714,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -281.41
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.6,
+								"y": 0.6
+							}
+						]
+					},
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": 58.63
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.956,
+								"y": 0.956,
+								"curve": [
+									0.18,
+									0.11,
+									0.52,
+									1
+								]
+							},
+							{
+								"time": 1.7714,
+								"x": 1,
+								"y": 1
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -570.58
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.97,
+								"y": 0.97
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-355.70886,
+										-266.10806,
+										349.83453,
+										-266.48392,
+										346.7178,
+										553.7234,
+										-353.10828,
+										553.7234
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-35.75717,
+										590.54285,
+										-34.48596,
+										1606.6472,
+										-47.02979,
+										1607.5225,
+										-47.51596,
+										1614.967,
+										-54.50656,
+										1614.967,
+										-55.31705,
+										1628.7822,
+										102.40994,
+										1629.5502,
+										101.76172,
+										1616.0061,
+										95.08319,
+										1616.719,
+										94.59698,
+										1607.8606,
+										82.08807,
+										1606.8887,
+										81.55969,
+										587.4831,
+										98.03806,
+										587.80725,
+										97.87601,
+										584.3907,
+										101.85156,
+										584.22845,
+										102.51352,
+										568.4307,
+										-56.2655,
+										568.2477,
+										-56.75189,
+										580.382,
+										-48.06644,
+										582.1649,
+										-48.87698,
+										588.79376
+									]
+								},
+								{
+									"time": 1.7429,
+									"vertices": [
+										-35.75717,
+										590.54285,
+										-34.48596,
+										1606.6472,
+										-47.02979,
+										1607.5225,
+										-47.51596,
+										1614.967,
+										-54.50656,
+										1614.967,
+										-55.31705,
+										1622.2725,
+										102.40994,
+										1623.0405,
+										101.76172,
+										1616.0061,
+										95.08319,
+										1616.719,
+										94.59698,
+										1607.8606,
+										82.08807,
+										1606.8887,
+										81.55969,
+										587.4831,
+										98.03806,
+										587.80725,
+										97.87601,
+										584.3907,
+										101.85156,
+										584.22845,
+										102.51352,
+										544.5632,
+										-56.2655,
+										544.3801,
+										-56.75189,
+										580.382,
+										-48.06644,
+										582.1649,
+										-48.87698,
+										588.79376
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Trigger": {
+				"slots": {
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"offset": 1,
+									"vertices": [
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Trigger_Volcano": {
+				"slots": {
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"offset": 1,
+									"vertices": [
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Turbo_Win_Height2": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H2"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H2_Frame"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -800
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.12,
+								"y": 1.12
+							}
+						]
+					},
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -381.75
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.657,
+								"y": 1.657
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -844.93
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.81,
+								"y": 0.81
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										19.84918,
+										16.53705,
+										-25.74545,
+										16.96289,
+										-25.11496,
+										24.27899,
+										19.32324,
+										24.27899
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										134.4235,
+										901.5491,
+										136.13348,
+										1108.4534,
+										122.49622,
+										1109.1532,
+										121.53787,
+										1117.7115,
+										113.81656,
+										1116.9248,
+										113.05576,
+										1132.1252,
+										-65.50919,
+										1134.0487,
+										-65.74138,
+										1118.415,
+										-73.76538,
+										1118.6902,
+										-74.01004,
+										1110.8287,
+										-88.40015,
+										1109.556,
+										-88.97296,
+										898.8371,
+										-73.3443,
+										899.11176,
+										-73.5593,
+										888.7028,
+										-66.07045,
+										888.3302,
+										-65.36281,
+										876.5927,
+										112.73004,
+										876.21136,
+										111.61475,
+										890.72253,
+										121.31088,
+										893.08936,
+										120.23645,
+										899.04095
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Turbo_Win_Height3": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H3"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H3_Frame"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -554.61
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.12,
+								"y": 1.12
+							}
+						]
+					},
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -381.75
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.657,
+								"y": 1.657
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -680
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.7,
+								"y": 0.7
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										19.84915,
+										-232.06516,
+										-25.74545,
+										-232.44101,
+										-25.11502,
+										340.37628,
+										19.32324,
+										340.37628
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										78.44913,
+										901.5505,
+										80.15912,
+										1340.6035,
+										78.39781,
+										1341.3035,
+										77.43947,
+										1342.7327,
+										73.72713,
+										1341.9458,
+										72.96632,
+										1344.3164,
+										-28.68854,
+										1346.24,
+										-28.92073,
+										1344.0186,
+										-30.65814,
+										1344.2936,
+										-30.9028,
+										1344.0964,
+										-34.16425,
+										1342.8237,
+										-34.73706,
+										898.83887,
+										-73.3443,
+										899.11176,
+										-73.5593,
+										888.7028,
+										-66.07045,
+										888.3302,
+										-65.36281,
+										802.7259,
+										112.73004,
+										802.34454,
+										111.61475,
+										890.72253,
+										121.31088,
+										893.08936,
+										120.23645,
+										899.04095
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Turbo_Win_Height4": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H4"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H4_Frame"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -385.41
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.107,
+								"y": 0.64
+							}
+						]
+					},
+					"ScaleAnim": {
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.269,
+								"y": 1.269
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -557.89
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.693,
+								"y": 0.693
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										19.84915,
+										-148.13788,
+										-25.74545,
+										-148.51367,
+										-25.11502,
+										75.07513,
+										19.32324,
+										75.07513
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-44.74911,
+										593.9305,
+										-42.98965,
+										1267.3823,
+										-19.89688,
+										1268.5735,
+										-20.12012,
+										1255.0864,
+										-8.13556,
+										1255.0925,
+										-9.68335,
+										1230.7827,
+										57.45215,
+										1230.925,
+										56.91934,
+										1256.2307,
+										69.68823,
+										1256.8882,
+										68.99475,
+										1268.6287,
+										93.00125,
+										1267.669,
+										91.81918,
+										591.89886,
+										70.31934,
+										591.5475,
+										69.77454,
+										603.6792,
+										57.91055,
+										603.149,
+										58.68475,
+										629.04205,
+										-9.7121,
+										627.5615,
+										-10.64075,
+										603.4225,
+										-21.40356,
+										605.2861,
+										-22.4809,
+										591.382
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Turbo_Win_Height5": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H5"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H5_Frame"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -281.41
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.8,
+								"y": 0.8
+							}
+						]
+					},
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -671.05
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.774,
+								"y": 1.774
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -261.39
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.512,
+								"y": 0.512
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-172.97314,
+										-376.06845,
+										158.31134,
+										-376.4443,
+										154.991,
+										276.5735,
+										-170.20288,
+										276.5735
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-47.99069,
+										699.6452,
+										-44.51831,
+										1435.0125,
+										-57.08456,
+										1435.4148,
+										-57.72638,
+										1441.8423,
+										-63.45828,
+										1442.0928,
+										-64.32449,
+										1452.7688,
+										111.92053,
+										1454.832,
+										110.78189,
+										1443.5728,
+										105.86472,
+										1443.8037,
+										105.20325,
+										1436.4446,
+										92.96219,
+										1435.5725,
+										92.76773,
+										697.44464,
+										106.56323,
+										697.4176,
+										106.09955,
+										687.6092,
+										110.79941,
+										687.6228,
+										112.17529,
+										678.01117,
+										-65.52814,
+										678.0266,
+										-65.48734,
+										689.41125,
+										-58.09418,
+										692.12463,
+										-58.50336,
+										697.4061
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Turbo_Win_Height6": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H6"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H6_Frame"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -281.41
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.6,
+								"y": 0.6
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -526.32
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.7,
+								"y": 0.7
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-374.98322,
+										-300.687,
+										369.1903,
+										-301.06287,
+										365.8699,
+										345.304,
+										-372.2129,
+										345.304
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-41.98917,
+										549.28656,
+										-40.78088,
+										1551.1412,
+										-18.54788,
+										1552.4075,
+										-19.09338,
+										1539.4688,
+										-7.29459,
+										1539.4688,
+										-9.30161,
+										1515.4485,
+										53.92484,
+										1515.322,
+										54.63635,
+										1541.241,
+										66.03943,
+										1541.895,
+										65.90515,
+										1553.7043,
+										88.61139,
+										1552.6326,
+										88.01294,
+										547.39453,
+										68.01599,
+										547.9094,
+										68.99731,
+										556.73083,
+										55.11887,
+										556.5917,
+										55.98566,
+										582.9393,
+										-9.31552,
+										582.54553,
+										-9.92328,
+										558.4344,
+										-20.4024,
+										560.91156,
+										-21.65207,
+										547.0758
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Turbo_Win_Height7": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H7"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H7_Frame"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -560
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.75,
+								"y": 0.75
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -548
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.929,
+								"y": 0.929
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-375.00348,
+										-276.86255,
+										369.17145,
+										-277.2384,
+										365.85104,
+										486.39737,
+										-372.23315,
+										486.39737
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-35.39297,
+										627.0496,
+										-34.16925,
+										1578.4763,
+										-46.06909,
+										1579.1003,
+										-46.53705,
+										1586.9143,
+										-54.07776,
+										1586.9143,
+										-54.85797,
+										1601.1494,
+										101.94498,
+										1602.1067,
+										101.32098,
+										1586.1938,
+										93.59412,
+										1586.6619,
+										93.12604,
+										1580.5989,
+										81.44348,
+										1579.6631,
+										80.93478,
+										624.3229,
+										95.26324,
+										624.6349,
+										95.10724,
+										614.39386,
+										101.8374,
+										614.2378,
+										102.47467,
+										602.9506,
+										-55.63907,
+										602.7744,
+										-56.10727,
+										616.8237,
+										-48.14456,
+										618.54,
+										-48.92465,
+										625.3661
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Turbo_Win_Height8": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H8"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H8_Frame"
+							}
+						],
+						"color": [
+							{
+								"time": 0.1667,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"Cracks5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"Cracks6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							},
+							{
+								"time": 0.0857,
+								"name": "FX1_00"
+							},
+							{
+								"time": 0.1143,
+								"name": "FX1_01"
+							},
+							{
+								"time": 0.1429,
+								"name": "FX1_02"
+							},
+							{
+								"time": 0.1714,
+								"name": "FX1_03"
+							},
+							{
+								"time": 0.2,
+								"name": "FX1_04"
+							},
+							{
+								"time": 0.2286,
+								"name": "FX1_05"
+							},
+							{
+								"time": 0.2571,
+								"name": "FX1_06"
+							},
+							{
+								"time": 0.2857,
+								"name": "FX1_07"
+							},
+							{
+								"time": 0.3143,
+								"name": "FX1_08"
+							},
+							{
+								"time": 0.3429,
+								"name": "FX1_09"
+							},
+							{
+								"time": 0.3714,
+								"name": "FX1_10"
+							},
+							{
+								"time": 0.4,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 0.1429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"bones": {
+					"Explosion": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -281.41
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.6,
+								"y": 0.6
+							}
+						]
+					},
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": 58.63
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.956,
+								"y": 0.956
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -570.58
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.97,
+								"y": 0.97
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"Explosion_mask": {
+							"Explosion_mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-355.70886,
+										-266.10806,
+										349.83453,
+										-266.48392,
+										346.7178,
+										553.7234,
+										-353.10828,
+										553.7234
+									]
+								}
+							]
+						},
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-35.75717,
+										590.54285,
+										-34.48596,
+										1606.6472,
+										-47.02979,
+										1607.5225,
+										-47.51596,
+										1614.967,
+										-54.50656,
+										1614.967,
+										-55.31705,
+										1628.7822,
+										102.40994,
+										1629.5502,
+										101.76172,
+										1616.0061,
+										95.08319,
+										1616.719,
+										94.59698,
+										1607.8606,
+										82.08807,
+										1606.8887,
+										81.55969,
+										587.4831,
+										98.03806,
+										587.80725,
+										97.87601,
+										584.3907,
+										101.85156,
+										584.22845,
+										102.51352,
+										568.4307,
+										-56.2655,
+										568.2477,
+										-56.75189,
+										580.382,
+										-48.06644,
+										582.1649,
+										-48.87698,
+										588.79376
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Win_FS": {
+				"slots": {
+					"BP_H2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffffff"
+							},
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffffff"
+							},
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"offset": 1,
+									"vertices": [
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Win_Lows": {
+				"slots": {
+					"BP_H2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffffff"
+							},
+							{
+								"time": 0.8857,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffffff"
+							},
+							{
+								"time": 0.8857,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"SymAnim2": {
+						"color": [
+							{
+								"time": 0.8857,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"color": [
+							{
+								"time": 0.8857,
+								"color": "ffffff00"
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"offset": 1,
+									"vertices": [
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Blur2": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H2"
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H2_Frame"
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "Sym02_Blur"
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -381.75
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.657,
+								"y": 1.657
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -844.93
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.81,
+								"y": 0.81
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										134.4235,
+										901.5491,
+										136.13348,
+										1108.4534,
+										122.49622,
+										1109.1532,
+										121.53787,
+										1117.7115,
+										113.81656,
+										1116.9248,
+										113.05576,
+										1132.1252,
+										-65.50919,
+										1134.0487,
+										-65.74138,
+										1118.415,
+										-73.76538,
+										1118.6902,
+										-74.01004,
+										1110.8287,
+										-88.40015,
+										1109.556,
+										-88.97296,
+										898.8371,
+										-73.3443,
+										899.11176,
+										-73.5593,
+										888.7028,
+										-66.07045,
+										888.3302,
+										-65.36281,
+										876.5927,
+										112.73004,
+										876.21136,
+										111.61475,
+										890.72253,
+										121.31088,
+										893.08936,
+										120.23645,
+										899.04095
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Blur3": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H3"
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H3_Frame"
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "Sym02_Blur"
+							}
+						]
+					}
+				},
+				"bones": {
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -650
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.7,
+								"y": 0.63
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-174.47037,
+										775.53516,
+										-173.24493,
+										1009.65967,
+										-124.60925,
+										1009.8274,
+										-124.43298,
+										991.2812,
+										-98.29344,
+										991.2812,
+										-98.96333,
+										952.5103,
+										144.90634,
+										952.76794,
+										145.14139,
+										992.55005,
+										170.9841,
+										992.676,
+										170.43753,
+										1011.6231,
+										220.4223,
+										1010.2271,
+										220.61383,
+										773.3618,
+										171.83328,
+										773.4458,
+										171.89203,
+										791.12244,
+										143.6709,
+										791.0805,
+										143.43097,
+										832.5526,
+										-100.1657,
+										832.5052,
+										-99.98941,
+										792.5865,
+										-126.05377,
+										794.2527,
+										-125.76002,
+										772.91425
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Blur4": {
+				"slots": {
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H4"
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H4_Frame"
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "Sym02_Blur"
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.269,
+								"y": 1.269
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -557.89
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.693,
+								"y": 0.693
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-44.74911,
+										593.9305,
+										-42.98965,
+										1267.3823,
+										-19.89688,
+										1268.5735,
+										-20.12012,
+										1255.0864,
+										-8.13556,
+										1255.0925,
+										-9.68335,
+										1230.7827,
+										57.45215,
+										1230.925,
+										56.91934,
+										1256.2307,
+										69.68823,
+										1256.8882,
+										68.99475,
+										1268.6287,
+										93.00125,
+										1267.669,
+										91.81918,
+										591.89886,
+										70.31934,
+										591.5475,
+										69.77454,
+										603.6792,
+										57.91055,
+										603.149,
+										58.68475,
+										629.04205,
+										-9.7121,
+										627.5615,
+										-10.64075,
+										603.4225,
+										-21.40356,
+										605.2861,
+										-22.4809,
+										591.382
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Blur5": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H5"
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H5_Frame"
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "Sym02_Blur"
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -671.05
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 1.774,
+								"y": 1.774
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -261.39
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.512,
+								"y": 0.512
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-47.99069,
+										699.6452,
+										-44.51831,
+										1435.0125,
+										-57.08456,
+										1435.4148,
+										-57.72638,
+										1441.8423,
+										-63.45828,
+										1442.0928,
+										-64.32449,
+										1452.7688,
+										111.92053,
+										1454.832,
+										110.78189,
+										1443.5728,
+										105.86472,
+										1443.8037,
+										105.20325,
+										1436.4446,
+										92.96219,
+										1435.5725,
+										92.76773,
+										697.44464,
+										106.56323,
+										697.4176,
+										106.09955,
+										687.6092,
+										110.79941,
+										687.6228,
+										112.17529,
+										678.01117,
+										-65.52814,
+										678.0266,
+										-65.48734,
+										689.41125,
+										-58.09418,
+										692.12463,
+										-58.50336,
+										697.4061
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Blur6": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H6"
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H6_Frame"
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "Sym02_Blur"
+							}
+						]
+					}
+				},
+				"bones": {
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -526.32
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.7,
+								"y": 0.7
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-41.03699,
+										549.28656,
+										-39.8287,
+										1551.1412,
+										-17.59567,
+										1552.4075,
+										-18.14117,
+										1540.6589,
+										-6.58044,
+										1540.6589,
+										-8.58746,
+										1517.829,
+										53.92484,
+										1517.7024,
+										54.63635,
+										1541.241,
+										66.03943,
+										1541.895,
+										65.90515,
+										1553.7043,
+										86.94501,
+										1552.6326,
+										86.34656,
+										547.39453,
+										66.82571,
+										547.9094,
+										67.80704,
+										556.73083,
+										53.69052,
+										556.5917,
+										54.55731,
+										582.9393,
+										-8.12521,
+										582.54553,
+										-8.73297,
+										558.4344,
+										-18.49796,
+										560.91156,
+										-19.74762,
+										547.0758
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Blur7": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H7"
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H7_Frame"
+							}
+						]
+					},
+					"SymAnim2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "Sym02_Blur"
+							}
+						]
+					}
+				},
+				"bones": {
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -560
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.75,
+								"y": 0.75
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-35.39297,
+										627.0496,
+										-34.16925,
+										1578.4763,
+										-46.06909,
+										1579.1003,
+										-46.53705,
+										1586.9143,
+										-54.07776,
+										1586.9143,
+										-54.85797,
+										1601.1494,
+										101.94498,
+										1602.1067,
+										101.32098,
+										1586.1938,
+										93.59412,
+										1586.6619,
+										93.12604,
+										1580.5989,
+										81.44348,
+										1579.6631,
+										80.93478,
+										624.3229,
+										95.26324,
+										624.6349,
+										95.10724,
+										614.39386,
+										101.8374,
+										614.2378,
+										102.47467,
+										602.9506,
+										-55.63907,
+										602.7744,
+										-56.10727,
+										616.8237,
+										-48.14456,
+										618.54,
+										-48.92465,
+										625.3661
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Sym2_Blur8": {
+				"slots": {
+					"BP_H2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H3_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H4_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H5_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H6_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H7_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"BP_H8": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H8"
+							}
+						]
+					},
+					"BP_H8_Frame": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "BP_H8_Frame"
+							}
+						]
+					},
+					"SymAnim2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": null
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					},
+					"SymBlur2": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "Sym02_Blur"
+							}
+						]
+					}
+				},
+				"bones": {
+					"ScaleAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": 58.63
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.956,
+								"y": 0.956
+							}
+						]
+					},
+					"TranslateAnim": {
+						"translate": [
+							{
+								"time": 0,
+								"x": 0,
+								"y": -570.58
+							}
+						],
+						"scale": [
+							{
+								"time": 0,
+								"x": 0.97,
+								"y": 0.97
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"vertices": [
+										-35.75717,
+										590.54285,
+										-34.48596,
+										1606.6472,
+										-47.02979,
+										1607.5225,
+										-47.51596,
+										1614.967,
+										-54.50656,
+										1614.967,
+										-55.31705,
+										1628.7822,
+										102.40994,
+										1629.5502,
+										101.76172,
+										1616.0061,
+										95.08319,
+										1616.719,
+										94.59698,
+										1607.8606,
+										82.08807,
+										1606.8887,
+										81.55969,
+										587.4831,
+										98.03806,
+										587.80725,
+										97.87601,
+										584.3907,
+										101.85156,
+										584.22845,
+										102.51352,
+										568.4307,
+										-56.2655,
+										568.2477,
+										-56.75189,
+										580.382,
+										-48.06644,
+										582.1649,
+										-48.87698,
+										588.79376
+									]
+								}
+							]
+						}
+					}
+				}
+			},
+			"Win_Lows_FS": {
+				"slots": {
+					"BP_H2": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffffff"
+							},
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"BP_H2_Frame": {
+						"color": [
+							{
+								"time": 0,
+								"color": "ffffffff"
+							},
+							{
+								"time": 1.7429,
+								"color": "ffffff00"
+							}
+						]
+					},
+					"SymAnim2_Mask": {
+						"attachment": [
+							{
+								"time": 0,
+								"name": "SymAnim2_Mask"
+							}
+						]
+					}
+				},
+				"deform": {
+					"default": {
+						"SymAnim2_Mask": {
+							"SymAnim2_Mask": [
+								{
+									"time": 0,
+									"offset": 1,
+									"vertices": [
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916,
+										0,
+										805.7916
+									]
+								}
+							]
+						}
+					}
+				}
+			}
+		}
+	}

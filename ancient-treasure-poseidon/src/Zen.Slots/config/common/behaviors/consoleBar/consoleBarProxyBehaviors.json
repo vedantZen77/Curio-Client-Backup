@@ -1,0 +1,14 @@
+[
+    {
+        "name": "AutoPlayDisableButtonsProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "AutoPlay.Start"
+            ],
+            "outputs": [
+                "DISABLE_CONSOLE_CONTROLS"
+            ]
+        }
+    }
+]

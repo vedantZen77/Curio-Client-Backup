@@ -1,0 +1,410 @@
+[
+    // ====== Text ======
+    {
+        "name": "winHistoryText_Base",
+        "type": "winHistoryDisplay",
+        "definition": {
+            "introTweenConfig": {
+                "name": "introTween",
+                "duration": 1.0,
+                "delay": 0,
+                "to": {
+                    "alpha": 1
+                }
+            },
+            "outroTweenConfig": {
+                "name": "outroTween",
+                "duration": 1.0,
+                "to": {
+                    "alpha": 0
+                }
+            }
+        }
+    },
+    {
+        "name": "winHistoryText_Tier0",
+        "prefab": "winHistoryText_Base",
+        "definition": {
+            "textComponentName": "winHistoryFontStyle_Tier0",
+            "components": [
+                "winHistoryClipping_Tier0"
+            ],
+            "transform": {
+                "position": {
+                    "y": 21
+                }
+            },
+            "messages": {
+                "doTransition": [
+                    "AO_SWAP_HISTORY_0"
+                ],
+                "onClearDisplay": [
+                    {
+                        "code": "Config.WinHistory.Notifications.ON_CLEAR_HISTORY_TIER_0",
+                        "postType": "postPriority"
+                    }
+                ]
+            },
+            "introTweenConfig": {
+                "options": {
+                    "messagesOnStart": [
+                        {
+                            "code": "Config.WinHistory.Notifications.ON_HISTORY_TEXT_UPDATED_0"
+                        }
+                    ]
+                }
+            },
+            "textConfigs": [
+                {
+                    "stringId": "Prog_History_HighestWin",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.HIGHEST_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 0,
+                        "period": "2y"
+                    },
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_PreviousWin",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.PREVIOUS_WIN}",
+                    "dataManagerParam": 0,
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_WinsLastYear",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.WINS_IN_DATE_RANGE}",
+                    "dataManagerParam": {
+                        "gamePayId": 0,
+                        "period": "1y"
+                    }
+                },
+                {
+                    "stringId": "Prog_History_WinsLast6Months",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.WINS_IN_DATE_RANGE}",
+                    "dataManagerParam": {
+                        "gamePayId": 0,
+                        "period": "6m"
+                    }
+                },
+                {
+                    "stringId": "Prog_History_DaysSinceLastWin",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.DAYS_SINCE_WIN}",
+                    "dataManagerParam": 0
+                },
+                {
+                    "stringId": "Prog_History_DaysAvg1",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.AVERAGE_DAYS_SINCE_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 0,
+                        "period": "1y"
+                    }
+                },
+                {
+                    "stringId": "Prog_History_AmountWonThisYear",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.TOTAL_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 0,
+                        "period": "1y"
+                    },
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_AmountWonThisMonth",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.TOTAL_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 0,
+                        "period": "1m"
+                    },
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_AmountWonThisWeek",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.TOTAL_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 0,
+                        "period": "1w"
+                    },
+                    "doCurrencyParsing": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "winHistoryText_Tier1",
+        "prefab": "winHistoryText_Base",
+        "definition": {
+            "textComponentName": "winHistoryFontStyle_Tier1",
+            "components": [
+                "winHistoryClipping_Tier1"
+            ],
+            "transform": {
+                "position": {
+                    "y": 21
+                }
+            },
+            "messages": {
+                "doTransition": [
+                    "AO_SWAP_HISTORY_1"
+                ],
+                "onClearDisplay": [
+                    {
+                        "code": "Config.WinHistory.Notifications.ON_CLEAR_HISTORY_TIER_1",
+                        "postType": "postPriority"
+                    }
+                ]
+            },
+            "introTweenConfig": {
+                "options": {
+                    "messagesOnStart": [
+                        {
+                            "code": "Config.WinHistory.Notifications.ON_HISTORY_TEXT_UPDATED_1"
+                        }
+                    ]
+                }
+            },
+            "textConfigs": [
+                {
+                    "stringId": "Prog_History_HighestWin",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.HIGHEST_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 1,
+                        "period": "2y"
+                    },
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_PreviousWin",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.PREVIOUS_WIN}",
+                    "dataManagerParam": 1,
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_WinsLastYear",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.WINS_IN_DATE_RANGE}",
+                    "dataManagerParam": {
+                        "gamePayId": 1,
+                        "period": "1y"
+                    }
+                },
+                {
+                    "stringId": "Prog_History_WinsLast6Months",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.WINS_IN_DATE_RANGE}",
+                    "dataManagerParam": {
+                        "gamePayId": 1,
+                        "period": "6m"
+                    }
+                },
+                {
+                    "stringId": "Prog_History_WinsLast3Months",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.WINS_IN_DATE_RANGE}",
+                    "dataManagerParam": {
+                        "gamePayId": 1,
+                        "period": "3m"
+                    }
+                },
+                {
+                    "stringId": "Prog_History_DaysSinceLastWin",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.DAYS_SINCE_WIN}",
+                    "dataManagerParam": 1
+                },
+                {
+                    "stringId": "Prog_History_DaysAvg1",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.AVERAGE_DAYS_SINCE_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 1,
+                        "period": "1y"
+                    }
+                },
+                {
+                    "stringId": "Prog_History_AmountWonThisYear",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.TOTAL_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 1,
+                        "period": "1y"
+                    },
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_AmountWonThisMonth",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.TOTAL_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 1,
+                        "period": "1m"
+                    },
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_AmountWonThisWeek",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.TOTAL_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 1,
+                        "period": "1w"
+                    },
+                    "doCurrencyParsing": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "winHistoryText_Tier2",
+        "prefab": "winHistoryText_Base",
+        "definition": {
+            "textComponentName": "winHistoryFontStyle_Tier2",
+            "components": [
+                "winHistoryClipping_Tier2"
+            ],
+            "transform": {
+                "position": {
+                    "y": 21
+                }
+            },
+            "messages": {
+                "doTransition": [
+                    "AO_SWAP_HISTORY_2"
+                ],
+                "onClearDisplay": [
+                    {
+                        "code": "Config.WinHistory.Notifications.ON_CLEAR_HISTORY_TIER_2",
+                        "postType": "postPriority"
+                    }
+                ]
+            },
+            "introTweenConfig": {
+                "options": {
+                    "messagesOnStart": [
+                        {
+                            "code": "Config.WinHistory.Notifications.ON_HISTORY_TEXT_UPDATED_2"
+                        }
+                    ]
+                }
+            },
+            "textConfigs": [
+                {
+                    "stringId": "Prog_History_HighestWin",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.HIGHEST_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 2,
+                        "period": "2y"
+                    },
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_WinsLastMonth",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.WINS_IN_DATE_RANGE}",
+                    "dataManagerParam": {
+                        "gamePayId": 2,
+                        "period": "1m"
+                    }
+                },
+                {
+                    "stringId": "Prog_History_AmountWonThisYear",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.TOTAL_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 2,
+                        "period": "1y"
+                    },
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_AmountWonThisMonth",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.TOTAL_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 2,
+                        "period": "1m"
+                    },
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_AmountWonThisWeek",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.TOTAL_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 2,
+                        "period": "1w"
+                    },
+                    "doCurrencyParsing": true
+                }
+            ]
+        }
+    },
+    {
+        "name": "winHistoryText_Tier3",
+        "prefab": "winHistoryText_Base",
+        "definition": {
+            "textComponentName": "winHistoryFontStyle_Tier3",
+            "components": [
+                "winHistoryClipping_Tier3"
+            ],
+            "transform": {
+                "position": {
+                    "y": 21
+                }
+            },
+            "messages": {
+                "doTransition": [
+                    "AO_SWAP_HISTORY_3"
+                ],
+                "onClearDisplay": [
+                    {
+                        "code": "Config.WinHistory.Notifications.ON_CLEAR_HISTORY_TIER_3",
+                        "postType": "postPriority"
+                    }
+                ]
+            },
+            "introTweenConfig": {
+                "options": {
+                    "messagesOnStart": [
+                        {
+                            "code": "Config.WinHistory.Notifications.ON_HISTORY_TEXT_UPDATED_3"
+                        }
+                    ]
+                }
+            },
+            "textConfigs": [
+                {
+                    "stringId": "Prog_History_HighestWin",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.HIGHEST_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 3,
+                        "period": "2y"
+                    },
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_WinsLastMonth",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.WINS_IN_DATE_RANGE}",
+                    "dataManagerParam": {
+                        "gamePayId": 3,
+                        "period": "1m"
+                    }
+                },
+                {
+                    "stringId": "Prog_History_AmountWonThisYear",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.TOTAL_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 3,
+                        "period": "1y"
+                    },
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_AmountWonThisMonth",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.TOTAL_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 3,
+                        "period": "1m"
+                    },
+                    "doCurrencyParsing": true
+                },
+                {
+                    "stringId": "Prog_History_AmountWonThisWeek",
+                    "dataManagerId": "${Zen.CasinoSystemAdapter.WinHistory.WinHistoryData.TOTAL_WIN}",
+                    "dataManagerParam": {
+                        "gamePayId": 3,
+                        "period": "1w"
+                    },
+                    "doCurrencyParsing": true
+                }
+            ]
+        }
+    }
+]

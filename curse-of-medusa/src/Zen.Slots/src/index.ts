@@ -1,0 +1,1 @@
+Zen.DataManager.setValue( Zen.AutomationProperties.TIMERS, Zen.TimeUtilities.currentTime, Zen.AutomationTimers.STARTUP );

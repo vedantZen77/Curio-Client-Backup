@@ -1,0 +1,207 @@
+[
+    // GAME ENTRY VO BEHAVIORS
+    {
+        // Sends a message indicating that the VO sprite has loaded.
+        "name": "voSpriteLoadedProxy",
+        "type": "messageProxy",
+        "definition": {
+            "inputs": [
+                "${Zen.AudioSystem.MESSAGES.AssetDecoded}"
+            ],
+            "conditions": {
+                "context": {
+                    "parcel": "VO_Sprite"
+                }
+            },
+            "outputs": [
+                {
+                    "code": "Config.Audio.Notifications.VO_SPRITE_LOADED",
+                    "postType": "postPriority"
+                }
+            ]
+        }
+    },
+    {
+        // Listens for the VO sprite to load. If it loads once the user has already clicked but before any gameplay occurs,
+        // immediately play the game entry VO. We wait for the user to click to ensure the audio context is active.
+        "name": "gameEntryVOConverter",
+        "type": "messageConverter",
+        "definition": {
+            "inputCodes": [
+                "Config.Audio.Notifications.VO_SPRITE_LOADED"
+            ],
+            "outputConditions": {
+                "dataKeys": {
+                    "${Zen.Slots.GameData.IS_REFRESH}": true
+                }
+            },
+            "messageStates": [
+                {
+                    "codes": [
+                        "${Zen.SystemMessage.WINDOW_MOUSE_DOWN}"
+                    ],
+                    "outputMessages": [
+                        "Config.Audio.Notifications.PLAY_GAME_ENTRY_VO"
+                    ]
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.Audio.Notifications.PLAY_GAME_ENTRY_VO"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        // Attempts to trigger the game entry VO once when first clicking.
+        "name": "gameEntryVOProxy",
+        "type": "messageConverter",
+        "definition": {
+            "inputCodes": [
+                "${Zen.SystemMessage.WINDOW_MOUSE_DOWN}"
+            ],
+            "messageStates": [
+                {
+                    "isDefault": true,
+                    "outputMessage": {
+                        "code": "Config.Audio.Notifications.PLAY_GAME_ENTRY_VO"
+                    }
+                },
+                {
+                    "codes": [
+                        "Config.Audio.Notifications.PLAY_GAME_ENTRY_VO"
+                    ]
+                }
+            ]
+        }
+    },
+    // PICK BONUS AUDIO BEHAVIORS
+    {
+        "name": "pickItemRiseConverterColumn1",
+        "type": "messageConverter",
+        "definition": {
+            "inputCodes": [
+                "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH_ROW_1"
+            ],
+            "messageStates": [
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "${Game.Transition.Operations.DO_PLAY_PICK_BONUS_SUMMARY}"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.Audio.Operations.DO_PLAY_LAVA_SPLASH_SOUND_1",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "codes": [
+                        "Config.Audio.Operations.DO_PLAY_LAVA_SPLASH_SOUND_1"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "pickItemRiseConverterColumn2",
+        "template": "pickItemRiseConverterColumn1",
+        "definition": {
+            "inputCodes": [
+                "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH_ROW_2"
+            ],
+            "messageStates": [
+                {
+                    "outputMessages": [
+                        {
+                            "code": "Config.Audio.Operations.DO_PLAY_LAVA_SPLASH_SOUND_2"
+                        }
+                    ]
+                },
+                {
+                    "codes": [
+                        "Config.Audio.Operations.DO_PLAY_LAVA_SPLASH_SOUND_2"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "pickItemRiseConverterColumn3",
+        "template": "pickItemRiseConverterColumn1",
+        "definition": {
+            "inputCodes": [
+                "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH_ROW_3"
+            ],
+            "messageStates": [
+                {
+                    "outputMessages": [
+                        {
+                            "code": "Config.Audio.Operations.DO_PLAY_LAVA_SPLASH_SOUND_3"
+                        }
+                    ]
+                },
+                {
+                    "codes": [
+                        "Config.Audio.Operations.DO_PLAY_LAVA_SPLASH_SOUND_3"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "pickItemRiseConverterColumn4",
+        "template": "pickItemRiseConverterColumn1",
+        "definition": {
+            "inputCodes": [
+                "Config.Transition.Operation.DO_PLAY_LAVA_SPLASH_ROW_4"
+            ],
+            "messageStates": [
+                {
+                    "outputMessages": [
+                        {
+                            "code": "Config.Audio.Operations.DO_PLAY_LAVA_SPLASH_SOUND_4"
+                        }
+                    ]
+                },
+                {
+                    "codes": [
+                        "Config.Audio.Operations.DO_PLAY_LAVA_SPLASH_SOUND_4"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "pickSummaryTridentSlamConverter",
+        "type": "messageConverter",
+        "definition": {
+            "inputCodes": [
+                "SPINE_EVENT:TridentSlam"
+            ],
+            "messageStates": [
+                {
+                    "codes": [
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_2",
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_3"
+                    ],
+                    "outputMessages": [
+                        {
+                            "code": "Config.Audio.Operations.DO_PLAY_TRIDENT_SLAM_SOUND",
+                            "postType": "postPriority"
+                        }
+                    ]
+                },
+                {
+                    "isDefault": true,
+                    "codes": [
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_0",
+                        "Config.PickBonus.Notifications.ON_WIN_TIER_1"
+                    ]
+                }
+            ]
+        }
+    }
+]
